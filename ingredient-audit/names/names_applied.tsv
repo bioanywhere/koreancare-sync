@@ -1,0 +1,86 @@
+handle	id	inci_name	old_name	new_name	reason
+acetyl-heptapeptide-9	gid://shopify/Metaobject/369433903175	ACETYL HEPTAPEPTIDE-9	Acetylheptapeptide-9	Acetyl Heptapeptide-9	spacing or punctuation fixed to match the INCI name
+acrylates-steareth-20-itaconate-copolymer	gid://shopify/Metaobject/369429446727	ACRYLATES/STEARETH-20 ITACONATE COPOLYMER	Acrylates/Steareth-20Itaconate Copolymer	Acrylates/Steareth-20 Itaconate Copolymer	spacing or punctuation fixed to match the INCI name
+alcohol-denat	gid://shopify/Metaobject/369406640199	ALCOHOL DENAT.	Alcohol Denat	Alcohol Denat.	spacing or punctuation fixed to match the INCI name
+bht	gid://shopify/Metaobject/369412079687	BHT	Bht	BHT	capitalisation
+bis-hydroxyethoxypropyl-dimethicone-ipdi-copolymer-ethylcarbamate	gid://shopify/Metaobject/369435377735	BIS-HYDROXYETHOXYPROPYL DIMETHICONE/IPDI COPOLYMER ETHYLCARBAMATE	Bis-Hydroxyethoxypropyl Dimethicone/Ipdi Copolymer Ethylcarbamate	Bis-Hydroxyethoxypropyl Dimethicone/IPDI Copolymer Ethylcarbamate	capitalisation
+bis-peg-15-dimethicone-ipdi-copolymer	gid://shopify/Metaobject/369392582727	BIS-PEG-15 DIMETHICONE/IPDI COPOLYMER	Bis-PEG-15 Dimethicone/Ipdi Copolymer	Bis-PEG-15 Dimethicone/IPDI Copolymer	capitalisation
+brassica-oleracea-italica-extract	gid://shopify/Metaobject/369474437191	BRASSICA OLERACEA ITALICA EXTRACT	Brassica oleracea italica extract	Brassica Oleracea Italica Extract	capitalisation
+carica-papaya-fruit-water	gid://shopify/Metaobject/369401987143	CARICA PAPAYA FRUIT WATER	Carica Papaya(Papaya) Fruit Water	Carica Papaya (Papaya) Fruit Water	missing space before the bracket
+cedrus-atlantica-oil-extract	gid://shopify/Metaobject/369438687303	CEDRUS ATLANTICA OIL/EXTRACT	Cedrus Atlantica Oil/ Extract	Cedrus Atlantica Oil/Extract	spacing or punctuation fixed to match the INCI name
+cetyl-pg-hydroxyethyl-palmitamide	gid://shopify/Metaobject/369405132871	CETYL-PG HYDROXYETHYL PALMITAMIDE	Cetyl PG Hydroxyethyl Palmitamide	Cetyl-PG Hydroxyethyl Palmitamide	spacing or punctuation fixed to match the INCI name
+chamomilla-recutita-oil	gid://shopify/Metaobject/369405689927	CHAMOMILLA RECUTITA OIL	Chamomilla Recutita (Bergamot) Oil	Chamomilla Recutita Oil	"wrong common name in brackets removed (Chamomilla recutita is chamomile, the label said ""Bergamot"")"
+ci-15880	gid://shopify/Metaobject/369441046599	CI 15880	Red 34(CI 15880:1)	Red 34 (CI 15880:1)	missing space before the bracket
+ci-15985	gid://shopify/Metaobject/369413259335	CI 15985	Ci 15985	CI 15985	capitalisation
+ci-19140	gid://shopify/Metaobject/369404510279	CI 19140	Ci 19140	CI 19140	capitalisation
+ci-47005	gid://shopify/Metaobject/369458577479	CI 47005	Yellow 10 Lake (Ci 47005)	Yellow 10 Lake (CI 47005)	"colour code written ""Ci"""
+ci-77266	gid://shopify/Metaobject/369420959815	CI 77266	Carbon Black(CI 77266)	Carbon Black (CI 77266)	missing space before the bracket
+citrus-aurantium-amara-flower-extract	gid://shopify/Metaobject/369442029639	CITRUS AURANTIUM AMARA FLOWER EXTRACT	Citrus Auran- tium Amara (Bitter Orange) Flower Extract	Citrus Aurantium Amara (Bitter Orange) Flower Extract	split word rejoined
+citrus-medica-peel-oil	gid://shopify/Metaobject/369408507975	CITRUS MEDICA PEEL OIL	Citrus Medica (Orange) Peel Oil	Citrus Medica Peel Oil	"wrong common name in brackets removed (Citrus medica is citron, the label said ""Orange"")"
+cocamide-methyl-mea	gid://shopify/Metaobject/369421320263	COCAMIDE METHYL MEA	Cocamide Methyl Mea	Cocamide Methyl MEA	capitalisation
+coix-lacryma-jobi-ma-yuen-seed-extract	gid://shopify/Metaobject/369397956679	COIX LACRYMA-JOBI MA-YUEN SEED EXTRACT	Coix Lacryma-Jobi Ma-yuen Seed Extract	Coix Lacryma-Jobi Ma-Yuen Seed Extract	capitalisation
+crithmum-maritimum-callus-culture-filtrate	gid://shopify/Metaobject/369444945991	CRITHMUM MARITIMUM CALLUS CULTURE FILTRATE	Crithmum maritimum callus culture filtrate	Crithmum Maritimum Callus Culture Filtrate	capitalisation
+galactooligosaccharides	gid://shopify/Metaobject/369422270535	GALACTOOLIGOSACCHARIDES	Galacto-oligosaccharides	Galactooligosaccharides	spacing or punctuation fixed to match the INCI name
+glucuronic-acid	gid://shopify/Metaobject/369449369671	GLUCURONIC ACID	Glucuronic acid	Glucuronic Acid	capitalisation
+helianthus-annuus-extract	gid://shopify/Metaobject/369450483783	HELIANTHUS ANNUUS EXTRACT	Helianthus Annuus (Bitter Grass) Extract	Helianthus Annuus Extract	"wrong common name in brackets removed (Helianthus annuus is sunflower, the label said ""Bitter Grass"" / ""Kirayata"")"
+helianthus-annuus-seed	gid://shopify/Metaobject/369426432071	HELIANTHUS ANNUUS SEED	Helianthus Annuus(sunflowers) Seed	Helianthus Annuus (Sunflower) Seed	bracket spacing and wording fixed
+houttuynia-cordata-flower-leaf-stem-water	gid://shopify/Metaobject/369451565127	HOUTTUYNIA CORDATA FLOWER/LEAF/STEM WATER	Houttuynia Cordata Flower Leaf Stem Water	Houttuynia Cordata Flower/Leaf/Stem Water	spacing or punctuation fixed to match the INCI name
+illicium-verum-fruit-seed-oil	gid://shopify/Metaobject/369479942215	ILLICIUM VERUM FRUIT/SEED OIL	Illicium Verum Fruit/seed Oil	Illicium Verum Fruit/Seed Oil	capitalisation
+isomaltulose	gid://shopify/Metaobject/369434394695	ISOMALTULOSE	Isomaltulose(Palatinose)	Isomaltulose	trade name in brackets removed (Palatinose is a brand of isomaltulose)
+lactic-acid-glycolic-acid-copolymer	gid://shopify/Metaobject/369411391559	LACTIC ACID/GLYCOLIC ACID COPOLYMER	Lactic Acid/Glycolic Acid Cop olymer	Lactic Acid/Glycolic Acid Copolymer	spacing or punctuation fixed to match the INCI name
+lactococcus-bean-seed-extract-ferment-filtrate	gid://shopify/Metaobject/369455726663	LACTOCOCCUS/BEAN SEED EXTRACT FERMENT FILTRATE	Lactococ cus/Bean Seed Extract Ferment Filtrate	Lactococcus/Bean Seed Extract Ferment Filtrate	spacing or punctuation fixed to match the INCI name
+lavandula-oil-extract	gid://shopify/Metaobject/369457397831	LAVANDULA OIL/EXTRACT	Lavandula Oil/ Extract	Lavandula Oil/Extract	spacing or punctuation fixed to match the INCI name
+lysimachia-foenum-graecum-extract	gid://shopify/Metaobject/369441144903	LYSIMACHIA FOENUM-GRAECUM EXTRACT	Lysimachia Foenum-graecum Extract	Lysimachia Foenum-Graecum Extract	capitalisation
+lysine-hcl	gid://shopify/Metaobject/369480204359	LYSINE HCL	Lysine HCL	Lysine HCl	capitalisation
+nasturtium-officinale-leaf-extract	gid://shopify/Metaobject/369446486087	NASTURTIUM OFFICINALE LEAF EXTRACT	Nasturtium Officinale (Nasturtium) Leaf Extract	Nasturtium Officinale Leaf Extract	misleading common name in brackets removed (Nasturtium officinale is watercress)
+octadecane	gid://shopify/Metaobject/369461428295	OCTADECANE	Octad ecane	Octadecane	spacing or punctuation fixed to match the INCI name
+oleth-10	gid://shopify/Metaobject/369461854279	OLETH-10	Oleth 10	Oleth-10	spacing or punctuation fixed to match the INCI name
+oleyl-alcohol	gid://shopify/Metaobject/369468244039	OLEYL ALCOHOL	Oleyl alcohol	Oleyl Alcohol	capitalisation
+pca	gid://shopify/Metaobject/369413750855	PCA	Pca	PCA	capitalisation
+peg-10-phytosterol	gid://shopify/Metaobject/369402445895	PEG-10 PHYTOSTEROL	Peg-10 Phytosterol	PEG-10 Phytosterol	capitalisation
+peg-10-rapeseed-sterol	gid://shopify/Metaobject/369449140295	PEG-10 RAPESEED STEROL	Peg-10 Rapeseed Sterol	PEG-10 Rapeseed Sterol	capitalisation
+peg-14m	gid://shopify/Metaobject/369390714951	PEG-14M	Peg-14m	PEG-14M	capitalisation
+peg-150	gid://shopify/Metaobject/369427644487	PEG-150	Peg-150	PEG-150	capitalisation
+peg-150-distearate	gid://shopify/Metaobject/369427808327	PEG-150 DISTEARATE	Peg-150 Distearate	PEG-150 Distearate	capitalisation
+peg-20-methyl-glucose-sesquistearate	gid://shopify/Metaobject/369453334599	PEG-20 METHYL GLUCOSE SESQUISTEARATE	PEG-20 methylglucose sesquistearate	PEG-20 Methyl Glucose Sesquistearate	spacing or punctuation fixed to match the INCI name
+peg-32	gid://shopify/Metaobject/369481711687	PEG-32	Peg-32	PEG-32	capitalisation
+peg-60-almond-glycerides	gid://shopify/Metaobject/369469128775	PEG-60 ALMOND GLYCERIDES	Peg-60 Almond Glycerides	PEG-60 Almond Glycerides	capitalisation
+peg-75	gid://shopify/Metaobject/369427939399	PEG-75	Peg-75	PEG-75	capitalisation
+peg-8	gid://shopify/Metaobject/369390846023	PEG-8	Peg-8	PEG-8	capitalisation
+pentaerythrityl-tetra-di-t-butyl-hydroxyhydrocinnamate	gid://shopify/Metaobject/369403887687	PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE	Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate	Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate	capitalisation
+petroselinum-crispum-extract	gid://shopify/Metaobject/369456185415	PETROSELINUM CRISPUM EXTRACT	Petroselinum Cris- pum (Parsley) Extract	Petroselinum Crispum (Parsley) Extract	split word rejoined
+phytosphingosine-hcl	gid://shopify/Metaobject/369457496135	PHYTOSPHINGOSINE HCL	Phytosphingosine HCL	Phytosphingosine HCl	capitalisation
+pigment-blue-15	gid://shopify/Metaobject/369466179655	PIGMENT BLUE 15	Pigment Blue 15(CI 74160)	Pigment Blue 15 (CI 74160)	missing space before the bracket
+pisces-extract	gid://shopify/Metaobject/369466671175	PISCES EXTRACT	Pisces extract	Pisces Extract	capitalisation
+polyglyceryl-6-caprate	gid://shopify/Metaobject/369460281415	POLYGLYCERYL-6 CAPRATE	Polyglyceryl- 6 Caprate	Polyglyceryl-6 Caprate	spacing or punctuation fixed to match the INCI name
+polygonatum-officinale-rhizome-root-extract	gid://shopify/Metaobject/369469915207	POLYGONATUM OFFICINALE RHIZOME/ROOT EXTRACT	Polygonatum Officinale Rhizome/root Extract	Polygonatum Officinale Rhizome/Root Extract	capitalisation
+prunus-amygdalus-dulcis-bark-extract	gid://shopify/Metaobject/369465032775	PRUNUS AMYGDALUS DULCIS BARK EXTRACT	Prunus Amygdalus Dulcis (White Willow) Bark Extract	Prunus Amygdalus Dulcis Bark Extract	"wrong common name in brackets removed (Prunus amygdalus dulcis is sweet almond, the label said ""White Willow"")"
+prunus-domestica-seed-oil	gid://shopify/Metaobject/369466310727	PRUNUS DOMESTICA SEED OIL	Prunus Domestica Seed oil	Prunus Domestica Seed Oil	capitalisation
+ptfe	gid://shopify/Metaobject/369467752519	PTFE	Ptfe	PTFE	capitalisation
+pvp	gid://shopify/Metaobject/369476272199	PVP	Pvp	PVP	capitalisation
+rh-oligopeptide-1	gid://shopify/Metaobject/369473617991	RH-OLIGOPEPTIDE-1	RH-oligopeptide-1	rh-Oligopeptide-1	capitalisation
+rh-polypeptide-1	gid://shopify/Metaobject/369469161543	RH-POLYPEPTIDE-1	Rh-Polypeptide-1	rh-Polypeptide-1	capitalisation
+saccharomyces-coix-lacryma-jobi-ma-yuen-seed-ferment-filtrate	gid://shopify/Metaobject/369415684167	SACCHAROMYCES/COIX LACRYMA-JOBI MA-YUEN SEED FERMENT FILTRATE	Saccharomyces/Coix Lacryma-Jobi Ma-yuen Seed Ferment Filtrate	Saccharomyces/Coix Lacryma-Jobi Ma-Yuen Seed Ferment Filtrate	capitalisation
+salvia-officinalis-leaf-oil	gid://shopify/Metaobject/369473257543	SALVIA OFFICINALIS LEAF OIL	Salvia Officinalis (Citrus) Leaf Oil	Salvia Officinalis Leaf Oil	"wrong common name in brackets removed (Salvia officinalis is sage, the label said ""Citrus"")"
+schisandra-chinensis-extract	gid://shopify/Metaobject/369474338887	SCHISANDRA CHINENSIS EXTRACT	Schisandra chinensis extract	Schisandra Chinensis Extract	capitalisation
+sd-alcohol-40-b	gid://shopify/Metaobject/369474863175	SD ALCOHOL 40-B	SD Alcohol 40-b	SD Alcohol 40-B	capitalisation
+sh-decapeptide-7	gid://shopify/Metaobject/369483579463	SH-DECAPEPTIDE-7	S-H Decapeptide-7	sh-Decapeptide-7	spacing or punctuation fixed to match the INCI name
+sh-octapeptide-4	gid://shopify/Metaobject/369483677767	SH-OCTAPEPTIDE-4	S-H Octapeptide-4	sh-Octapeptide-4	spacing or punctuation fixed to match the INCI name
+sh-oligopeptide-1	gid://shopify/Metaobject/369452286023	SH-OLIGOPEPTIDE-1	Sh-Oligopeptide-1	sh-Oligopeptide-1	capitalisation
+sh-oligopeptide-2	gid://shopify/Metaobject/369396875335	SH-OLIGOPEPTIDE-2	Sh-Oligopeptide-2	sh-Oligopeptide-2	capitalisation
+sh-pentapeptide-19	gid://shopify/Metaobject/369475256391	SH-PENTAPEPTIDE-19	S-H-pentapeptide 19	sh-Pentapeptide-19	spacing or punctuation fixed to match the INCI name
+sh-polypeptide-1	gid://shopify/Metaobject/369481613383	SH-POLYPEPTIDE-1	SH-Polypeptide-1	sh-Polypeptide-1	capitalisation
+sh-polypeptide-11	gid://shopify/Metaobject/369418928199	SH-POLYPEPTIDE-11	SH-Polypeptide-11	sh-Polypeptide-11	capitalisation
+sh-polypeptide-121	gid://shopify/Metaobject/369450156103	SH-POLYPEPTIDE-121	SH-Polypeptide-121	sh-Polypeptide-121	capitalisation
+sh-polypeptide-16	gid://shopify/Metaobject/369392844871	SH-POLYPEPTIDE-16	SH-polypeptide-16	sh-Polypeptide-16	capitalisation
+sh-polypeptide-3	gid://shopify/Metaobject/369445896263	SH-POLYPEPTIDE-3	SH-polypeptide-3	sh-Polypeptide-3	capitalisation
+sh-polypeptide-62	gid://shopify/Metaobject/369403527239	SH-POLYPEPTIDE-62	SH-polypeptide-62	sh-Polypeptide-62	capitalisation
+sh-polypeptide-9	gid://shopify/Metaobject/369419092039	SH-POLYPEPTIDE-9	SH-Polypeptide-9	sh-Polypeptide-9	capitalisation
+sodium-lauryl-sulfate	gid://shopify/Metaobject/369478565959	SODIUM LAURYL SULFATE	Sodium lauryl sulfate	Sodium Lauryl Sulfate	capitalisation
+sodium-ma-diisobutylene-copolymer	gid://shopify/Metaobject/369422565447	SODIUM MA/DIISOBUTYLENE COPOLYMER	Sodium Ma/Diisobutylene Copolymer	Sodium MA/Diisobutylene Copolymer	capitalisation
+tamarindus-indica-seed-polysaccharide	gid://shopify/Metaobject/369481973831	TAMARINDUS INDICA SEED POLYSACCHARIDE	Tamarindus Indica Seed Polysaccharide(Tamarind seed-derived moisturizer)	Tamarindus Indica Seed Polysaccharide	marketing note in brackets removed
+taraxacum-platycarpum-extract	gid://shopify/Metaobject/369482268743	TARAXACUM PLATYCARPUM EXTRACT	Taraxacum Platycarpum Extract(Skin-Conditioning Agent)	Taraxacum Platycarpum Extract	function note in brackets removed
+thymus-vulgaris-extract	gid://shopify/Metaobject/369447272519	THYMUS VULGARIS EXTRACT	Thymus vulgaris extract	Thymus Vulgaris Extract	capitalisation
+toluene-2-5-diamine-sulfate	gid://shopify/Metaobject/369484333127	TOLUENE-2,5-DIAMINE SULFATE	Toluene-2,5-diamine Sulfate	Toluene-2,5-Diamine Sulfate	capitalisation
+tri-c14-15-alkyl-citrate	gid://shopify/Metaobject/369484431431	TRI-C14-15 ALKYL CITRATE	Tri-C 14.15 Alkyl citrate	Tri-C14-15 Alkyl Citrate	spacing or punctuation fixed to match the INCI name
+trioctyldodecyl-citrate	gid://shopify/Metaobject/369484726343	TRIOCTYLDODECYL CITRATE	Trioctyldodecyl citrate	Trioctyldodecyl Citrate	capitalisation

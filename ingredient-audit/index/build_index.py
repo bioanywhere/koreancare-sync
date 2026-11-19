@@ -10,10 +10,12 @@ Writes  bp-ingredients-index.json   the theme asset (assets/bp-ingredients-index
                                     for writing it into the theme with the theme tool (see README.md)
 
 File format (one entry per line, sorted by name, so diffs stay readable):
-  {"count": N, "described": D, "items": [ ["Name"], ["Name", "handle"], ["Name", "", 1], ["Name", "handle", 1], ... ]}
+  {"count": N, "described": D, "items": [ ["Name"], ["Name", "handle"], ["Name", "", 1], ["Name", "handle", 1], ["Name", "", 0, 12], ... ]}
   - handle is left out (or "") when it equals the name in lower case with every run of non-letters/digits turned into "-"
     (the page script rebuilds it the same way); this keeps the file small.
-  - a third element 1 marks an entry that has a description.
+  - a third element 1 marks an entry that has a description (0 when there is none but a fourth element follows).
+  - a fourth element is the number of products that contain the ingredient (the record's product_count, filled by
+    ../products/build_ingredient_products.py; run that first). Left out when it is 0 or not set.
 Read-only towards Shopify; safe to re-run.
 """
 import glob, json, os, re, sys
@@ -28,7 +30,7 @@ for _i, _a in enumerate(sys.argv):
 
 READ = '''query($cursor: String) { metaobjects(type: "ingredient", first: 250, after: $cursor) {
   nodes { handle capabilities { publishable { status } } name: field(key: "name") { value }
-          description: field(key: "description") { value } }
+          description: field(key: "description") { value } product_count: field(key: "product_count") { value } }
   pageInfo { hasNextPage endCursor } } }'''
 
 
@@ -44,16 +46,18 @@ def build():
             skipped += 1; continue
         name = ' '.join(((n['name'] or {}).get('value') or n['handle']).split())
         described = bool(((n['description'] or {}).get('value') or '').strip())
+        products = int(((n.get('product_count') or {}).get('value') or 0))
         row = [name]
-        if slug(name) != n['handle'] or described: row.append('' if slug(name) == n['handle'] else n['handle'])
-        if described: row.append(1)
+        if slug(name) != n['handle'] or described or products: row.append('' if slug(name) == n['handle'] else n['handle'])
+        if described or products: row.append(1 if described else 0)
+        if products: row.append(products)
         items.append(row)
     items.sort(key=lambda r: (r[0].lower(), r[0]))
-    lines = ['{"count":%d,"described":%d,"items":[' % (len(items), sum(1 for r in items if len(r) == 3))]
+    lines = ['{"count":%d,"described":%d,"items":[' % (len(items), sum(1 for r in items if len(r) > 2 and r[2] == 1))]
     lines += [json.dumps(r, ensure_ascii=False, separators=(',', ':')) + (',' if i < len(items) - 1 else '') for i, r in enumerate(items)]
     lines.append(']}')
     with open(OUT, 'w', encoding='utf-8') as f: f.write('\n'.join(lines) + '\n')
-    print('%d active entries (%d with a description), %d not active and left out' % (len(items), sum(1 for r in items if len(r) == 3), skipped))
+    print('%d active entries (%d with a description), %d not active and left out' % (len(items), sum(1 for r in items if len(r) > 2 and r[2] == 1), skipped))
 
 
 def chunk():
