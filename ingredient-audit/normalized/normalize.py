@@ -29,6 +29,7 @@ ALIASES = os.path.join(HERE, 'manual_aliases.tsv')
 SPOTCHECK = os.path.join(HERE, 'spotcheck.tsv')
 AUDIT_DISTINCT_NAMES = 12045      # from ../REPORT.md
 CANDIDATE_MIN_PRODUCTS = 3        # "appears in several products"
+CANDIDATE_MIN_BRANDS = 2          # ...from more than one brand (shade variants share one text)
 NON_COSMETIC_TAGS = {'colorlens', 'regulated-contact-lens'}   # lens material text, not INCI lists
 SHORT_LIST = 5                    # fewer linked ingredients than this is never "complete"
 
@@ -145,6 +146,11 @@ class Reference:
 
 
 REF = Reference()
+# Abbreviations that suppliers use as marketing shorthand ("AHA, BHA, PHA") although one of them
+# (BHA = butylated hydroxyanisole) is also a real INCI name. Never matched automatically.
+AMBIGUOUS = {'BHA', 'AHA', 'PHA', 'LHA'}
+# first words of colour names such as "Chromium Oxide Greens (CI 77288)" that are also INCI names
+ELEMENT_WORDS = {'CARBON', 'CHROMIUM', 'TIN', 'ZINC', 'GOLD', 'SILVER', 'COPPER'}
 USED_SYN = collections.Counter()      # (kind, supplier key, target inci, source) -> uses
 
 _r0_cache = {}
@@ -156,7 +162,7 @@ def r0(name):
     if k in _r0_cache:
         return _r0_cache[k]
     res = None
-    if k:
+    if k and k not in AMBIGUOUS:
         if k in REF.key_to_id:
             no = REF.key_to_id[k]
             c = REF.canon(no)
@@ -210,8 +216,16 @@ def r1(name):
         if res:
             ids.add(res[0])
     # "Red 7 Lake (CI 15850)": a short label followed by one bracketed reference name, nothing after it
+    bw = base.split()
     if (len(ids) == 1 and re.search(r'[\)\]]\s*$', name) and len(PAREN.findall(name)) == 1
-            and 1 <= len(base.split()) <= 4 and not re.search(r'[#:]', base)):
+            and 1 <= len(bw) <= 4 and not re.search(r'[#:]', base)):
+        # not when the label itself starts or ends with another reference name: that is two
+        # ingredients run together ("Tocopherol Carmine (CI 75470)"), left to the word splitter
+        for i in range(1, len(bw)):
+            if r0(' '.join(bw[i:])):
+                return None
+            if r0(' '.join(bw[:i])) and not (i == 1 and bw[0].upper() in ELEMENT_WORDS):
+                return None
         return (ids.pop(), 'parenthesis-content')
     return None
 
@@ -278,7 +292,7 @@ def space_split(text, partial=False):
                 continue
             res = r1(' '.join(toks[i:j]))
             # a name matched only through its bracketed part is a weaker piece than a direct match
-            cost = 1.5 if res and res[1] == 'parenthesis-content' else 1
+            cost = 1.25 if res and res[1] == 'parenthesis-content' else 1
             if res and best[j] + cost < best[i]:
                 best[i] = best[j] + cost
                 back[i] = (j, res[0])
@@ -322,6 +336,9 @@ BENEFIT = re.compile(r'(?i)\b(absorbs?|softens?|soothes?|moisturi[sz]\w*|improve
                      r'controls?|strengthen\w*|brighten\w*|hydrat\w+|reduces?|enhances?|retention|retension|'
                      r'exfoliat\w+|anti-\w+|nourish\w*|calms?|calming|soothing|firming|elasticity|wrinkles?|'
                      r'cruelty|hypoallergenic|vegan|paraben|tested|certified|skin)\b')
+GENERIC = set('''extract leaf root flower fruit seed oil water powder juice bark stem peel ferment filtrate
+acid alcohol gum wax butter complex essence bud sprout callus culture cell lysate sap resin kernel nut
+berry herb whole plant natural pure'''.split())
 EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿⬀-⯿]')
 DECOR_NUM = re.compile(r'(?i)[~≈]?\s*\d[\d.,]*\s*(?:%|ppm|ppb|mg/?g?|mcg|iu\b|㎎|g\b)')
 
@@ -355,7 +372,7 @@ def preclean(raw, flags):
         if re.fullmatch(r'(?i)\s*nano\s*', inner):
             return ' '
         flags.add('labels_removed')
-        return ' \x01 '                                               # label marker
+        return ', \x01 '                                              # label marker, starts a new entry
     t = re.sub(r'\[([^\[\]]*)\]', bracket, t)
     return t
 
@@ -366,7 +383,7 @@ def split_entries(line):
         commas = len(re.findall(r'(?<!\d),|,(?!\d)', g))
         return g.replace(',', '\x00') if len(g) <= 70 and commas <= 1 else g
     s = re.sub(r'\([^()]*\)', protect, line)
-    s = re.sub(r'[;•·ㆍ|▶◆■●★✔✅]', ',', s)
+    s = re.sub(r'[;•·ㆍ|▶◆■●★✔✅✓☑]', ',', s)
     if ',' not in s and (re.match(r'\s*-\s', s) or len(re.findall(r'\s-\s', s)) >= 2):
         s = re.sub(r'(?:^|\s)-\s', ',', s)
     parts = re.split(r'(?<!\d),|,(?!\d)', s)
@@ -376,7 +393,7 @@ def split_entries(line):
 def clean_entry(s):
     s = s.replace('\x01', ' ')
     s = EMOJI.sub(' ', s)
-    s = re.sub(r'[*†‡™®©"]', ' ', s)
+    s = re.sub(r'[*†‡©"]', ' ', s)
     s = DECOR_NUM.sub(' ', s)
     s = re.sub(r'\(\s*[\d\s.,~\-]*\)', ' ', s)            # emptied or number-only brackets
     s = re.sub(r'(?i)\(\s*nano\s*\)', ' ', s)
@@ -418,6 +435,8 @@ def name_like(s):
         return False
     if re.search(r"[^A-Za-z0-9 \-/(),.'+&]", s) or max(len(x) for x in w) < 4:
         return False
+    if all(x.lower() in GENERIC for x in w) or re.search(r'-\s|\s-', s):
+        return False                     # "Leaf Extract", "Extract": a fragment, not a name
     return s.count('(') == s.count(')')
 
 
@@ -551,11 +570,61 @@ def parse_product(raw, splits):
                     continue
                 got.extend(process_entry(e, first, flags, splits))
                 first = False
-        para.extend(got)
+        # "..., Cysteine, Fragrance This ingredient list applies to all variants ..." : in a real
+        # list, keep the name that a trailing note was glued to
+        if sum(1 for x in got if x[0] == 'ing') >= 5:
+            for n, it in enumerate(got):
+                if it[0] != 'prose':
+                    continue
+                w = it[1].split()
+                for cut in range(min(8, len(w) - 3), 0, -1):
+                    res = r2(' '.join(w[:cut]))
+                    if res and is_prose(' '.join(w[cut:])):
+                        got[n] = ('ing', ' '.join(w[:cut]), res[0], res[1])
+                        flags.add('prose_removed')
+                        break
+        para.append(got)
 
     def stats(p):
         c = collections.Counter(x[0] for x in p)
         return c['ing'], c['unm'], c['prose'], c['label']
+
+    # a single unknown entry on its own line directly above a list is a label (shade, set item)
+    for _, par in sections:
+        for n in range(len(par) - 1):
+            ln = par[n]
+            if len(ln) == 1 and ln[0][0] == 'unm' and sum(1 for x in par[n + 1] if x[0] in ('ing', 'unm')) >= 5:
+                par[n] = [('label', ln[0][1])]
+                flags.add('labels_removed')
+    # units = lines when a paragraph has several lines, so a highlights line above the list can go
+    units = []                                   # (kind, items)
+    for k, par in sections:
+        par = [ln for ln in par if ln]
+        big = [ln for ln in par if stats(ln)[0] >= 8]
+        if len(par) >= 2 and big:
+            merged, cur = [], []
+            for ln in par:
+                i, u, _, _ = stats(ln)
+                if ln in big or i + u > 6:
+                    cur.extend(ln)
+                else:
+                    if cur:
+                        merged.append(cur)
+                    merged.append(ln)
+                    cur = []
+            if cur:
+                merged.append(cur)
+            # glue short trailing lines back onto the list they continue
+            out = []
+            for m in merged:
+                if out and stats(m)[0] < 8 and stats(out[-1])[0] >= 8:
+                    out[-1] = out[-1] + m
+                else:
+                    out.append(m)
+            units.extend((k, m) for m in out)
+        else:
+            units.append((k, [x for ln in par for x in ln]))
+    sections = [[k, u] for k, u in units]
 
     full = [p for k, p in sections if k == 'full' and p]
     keyp = [p for k, p in sections if k == 'key' and p]
@@ -564,7 +633,8 @@ def parse_product(raw, splits):
             flags.add('key_ingredients_section_dropped')
         use = full
     elif any(stats(p)[0] for p in keyp):
-        flags.add('key_ingredients_only')
+        if max(stats(p)[0] for p in keyp) < 15:      # a long list under a "key" heading is the full list
+            flags.add('key_ingredients_only')
         use = keyp
     else:
         use = full + keyp
@@ -576,7 +646,13 @@ def parse_product(raw, splits):
         kept = []
         for p in use:
             i, u, pr, _ = stats(p)
-            if listlike(p) or ((i + u) >= 5 and pr <= 0.3 * (i + u + pr)):
+            mine = {x[2] for x in p if x[0] == 'ing'}
+            # highlights: a short run whose known names all reappear in a much longer list
+            echo = any(q is not p and listlike(q) and stats(q)[0] >= 2 * max(i + u, 3)
+                       and mine <= {x[2] for x in q if x[0] == 'ing'} for q in use)
+            if i + u <= 8 and echo:
+                flags.add('highlight_or_prose_paragraph_dropped')
+            elif listlike(p) or ((i + u) >= 5 and pr <= 0.3 * (i + u + pr)):
                 kept.append(p)
             else:
                 if i or u:
@@ -585,6 +661,13 @@ def parse_product(raw, splits):
                     flags.add('prose_removed')
         use = kept
         flags.add('has_full_list')
+    else:
+        # no real list anywhere: sentences that happen to name ingredients. Keep the names that
+        # match, drop the leftover sentence fragments.
+        tot = [sum(x) for x in zip(*[stats(p) for p in use])] if use else [0, 0, 0, 0]
+        if tot[2] >= 2 and tot[2] >= tot[0]:
+            use = [[x for x in p if x[0] != 'unm'] for p in use]
+            flags.add('prose_only_named_ingredients_kept')
     items, seen_ing, seen_unm, repeats, order = [], set(), set(), 0, []
     for p in use:
         for it in p:
@@ -644,15 +727,18 @@ class Fuzzy:
     def suggest(self, k):
         if len(k) < 6:
             return None
-        limit = 1 if len(k) < 9 else 2
+        limit = 1 if len(k) < 12 else 2
         votes = collections.Counter()
         for g in {k[i:i + 3] for i in range(len(k) - 2)}:
             for n in self.index.get(g, ()):
                 votes[n] += 1
         best = None
-        for n, _ in sorted(votes.items(), key=lambda x: (-x[1], x[0]))[:40]:
+        near = [(v, n) for n, v in votes.items() if abs(len(self.keys[n]) - len(k)) <= limit]
+        for _, n in sorted(near, key=lambda x: (-x[0], x[1]))[:80]:
             c = self.keys[n]
             d = within(k, c, limit)
+            if d == 2 and c[0] != k[0]:
+                continue                 # two edits and a different first letter: too loose
             if d is not None and d > 0 and (best is None or (d, c) < best):
                 best = (d, c)
         return best
@@ -714,7 +800,9 @@ def main():
     candidates = {}
     for k, prods in unm_products.items():
         best = sorted(unm_spell[k].items(), key=lambda x: (-x[1], x[0]))[0][0]
-        if len(prods) >= CANDIDATE_MIN_PRODUCTS and k not in suggestion and all(name_like(s) for s in unm_spell[k]):
+        brands = {re.sub(r'[^a-z0-9]', '', (products[n].get('brand') or '').lower()) for n in prods}
+        if (len(prods) >= CANDIDATE_MIN_PRODUCTS and len(brands) >= CANDIDATE_MIN_BRANDS and k not in suggestion
+                and all(name_like(s) for s in unm_spell[k])):
             candidates[k] = best
 
     # ---- assemble master and per-product output
@@ -785,8 +873,10 @@ def main():
             status = 'missing'
             flags.add('no_ingredient_list_found')
         else:
-            if len(handles) < SHORT_LIST or not full_list:
+            if len(handles) < SHORT_LIST or (not full_list and len(handles) < 10):
                 flags.add('short_or_highlights_only')
+            elif not full_list:
+                flags.add('low_match_rate')
             if (not unmatched and full_list and len(handles) >= SHORT_LIST
                     and 'key_ingredients_only' not in flags):
                 status = 'complete'

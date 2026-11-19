@@ -1,72 +1,74 @@
 {
- "candidate": 447,
- "complete_all_verified": 1948,
+ "candidate": 308,
+ "complete_all_verified": 1985,
  "cross": {
   "missing -> missing": 140,
-  "ok -> complete": 2122,
+  "ok -> complete": 2083,
   "ok -> missing": 5,
-  "ok -> partial": 883,
+  "ok -> partial": 922,
   "unparseable -> complete": 21,
-  "unparseable -> missing": 127,
-  "unparseable -> partial": 94
+  "unparseable -> missing": 139,
+  "unparseable -> partial": 82
  },
  "flags": {
   "contact_lens_not_a_cosmetic_list": 35,
-  "descriptions_removed": 257,
+  "descriptions_removed": 252,
   "gift_note_removed": 11,
-  "has_candidate_ingredients": 750,
-  "has_unmatched_names": 941,
-  "highlight_or_prose_paragraph_dropped": 167,
-  "key_ingredients_only": 14,
-  "key_ingredients_section_dropped": 398,
-  "labels_removed": 103,
+  "has_candidate_ingredients": 636,
+  "has_unmatched_names": 931,
+  "highlight_or_prose_paragraph_dropped": 266,
+  "key_ingredients_only": 7,
+  "key_ingredients_section_dropped": 399,
+  "labels_removed": 113,
+  "low_match_rate": 42,
   "may_contain_list": 22,
-  "multi_list": 235,
-  "no_ingredient_list_found": 135,
+  "multi_list": 219,
+  "no_ingredient_list_found": 147,
   "no_text": 137,
-  "prose_removed": 306,
+  "prose_only_named_ingredients_kept": 101,
+  "prose_removed": 254,
   "sales_restriction_removed": 78,
-  "short_or_highlights_only": 165,
+  "short_or_highlights_only": 111,
   "space_separated_list_recovered": 7
  },
- "links": 112698,
+ "links": 112142,
  "methods": {
-  "cosing-cross-reference": 2305,
-  "cosing-synonym": 473,
-  "exact": 102879,
-  "manual-alias": 590,
-  "parenthesis-content": 2284,
-  "parenthesis-dropped": 9219,
+  "cosing-cross-reference": 2396,
+  "cosing-synonym": 477,
+  "exact": 102959,
+  "manual-alias": 592,
+  "parenthesis-content": 2295,
+  "parenthesis-dropped": 9215,
   "same-ingredient-slash": 483,
   "slash-split": 28,
-  "space-split": 1396
+  "space-split": 1211
  },
  "products": 3392,
- "products_with_unmatched": 941,
+ "products_with_unmatched": 931,
  "ref_collisions": 52,
  "ref_entries": 30080,
  "ref_latest_update": "2023-06-13",
  "ref_redirects": 48,
  "ref_sha256": "e414d9b336ee8117b0853991d9d75f8b0075372512b3550255a962b959acf02f",
  "restricted_in_use": 206,
- "space_split_distinct": 201,
+ "space_split_distinct": 157,
  "status": {
-  "complete": 2143,
-  "missing": 272,
-  "partial": 977
+  "complete": 2104,
+  "missing": 284,
+  "partial": 1004
  },
  "top30": [
   [
    "1,2-Hexanediol",
    "1,2-HEXANEDIOL",
    "verified",
-   2642
+   2641
   ],
   [
    "Water",
    "AQUA",
    "verified",
-   2636
+   2639
   ],
   [
    "Butylene Glycol",
@@ -78,55 +80,55 @@
    "Glycerin",
    "GLYCERIN",
    "verified",
-   2218
+   2219
   ],
   [
    "Ethylhexylglycerin",
    "ETHYLHEXYLGLYCERIN",
    "verified",
-   2010
+   2013
   ],
   [
    "Sodium Hyaluronate",
    "SODIUM HYALURONATE",
    "verified",
-   1310
+   1311
   ],
   [
    "Niacinamide",
    "NIACINAMIDE",
    "verified",
-   1274
+   1273
   ],
   [
    "Disodium EDTA",
    "DISODIUM EDTA",
    "verified",
-   1255
+   1257
   ],
   [
    "Tocopherol",
    "TOCOPHEROL",
    "verified",
-   1199
+   1201
   ],
   [
    "Panthenol",
    "PANTHENOL",
    "verified",
-   1197
+   1199
   ],
   [
    "Adenosine",
    "ADENOSINE",
    "verified",
-   1149
+   1150
   ],
   [
    "Propanediol",
    "PROPANEDIOL",
    "verified",
-   1096
+   1095
   ],
   [
    "Xanthan Gum",
@@ -162,13 +164,13 @@
    "Tromethamine",
    "TROMETHAMINE",
    "verified",
-   847
+   850
   ],
   [
    "Fragrance",
    "PARFUM",
    "verified",
-   835
+   840
   ],
   [
    "Carbomer",
@@ -192,7 +194,7 @@
    "Titanium Dioxide (CI 77891)",
    "TITANIUM DIOXIDE",
    "verified",
-   743
+   748
   ],
   [
    "Ceramide NP",
@@ -210,7 +212,7 @@
    "Pentylene Glycol",
    "PENTYLENE GLYCOL",
    "verified",
-   691
+   690
   ],
   [
    "Betaine",
@@ -240,7 +242,7 @@
  "top_candidates": [
   [
    "Red Iron Oxide",
-   108
+   110
   ],
   [
    "Black Iron Oxide",
@@ -248,7 +250,7 @@
   ],
   [
    "Green Tea Extract",
-   55
+   53
   ],
   [
    "Shea Butter",
@@ -323,6 +325,10 @@
    21
   ],
   [
+   "Yellow No. 4",
+   21
+  ],
+  [
    "Fig Extract",
    19
   ],
@@ -333,10 +339,6 @@
   [
    "Spanish licorice root extract",
    18
-  ],
-  [
-   "Holy Basil Leaf Extract",
-   17
   ]
  ],
  "top_unmatched": [
@@ -359,11 +361,6 @@
    "Atractyloides Japonica Rhizome Extract",
    21,
    "ATRACTYLODES JAPONICA RHIZOME EXTRACT"
-  ],
-  [
-   "yellow No. 4",
-   21,
-   "HC YELLOW NO. 4"
   ],
   [
    "C14-22 alcohol",
@@ -406,6 +403,11 @@
    "LIPPIA CITRODORA LEAF EXTRACT"
   ],
   [
+   "apricot juice",
+   14,
+   ""
+  ],
+  [
    "ceresine",
    14,
    "CERESIN"
@@ -431,6 +433,16 @@
    "CETEARYL ALCOHOL"
   ],
   [
+   "TECA",
+   13,
+   ""
+  ],
+  [
+   "dimethicon",
+   13,
+   "DIMETHICONE"
+  ],
+  [
    "hydrogeneated lecithin",
    13,
    "HYDROGENATED LECITHIN"
@@ -441,46 +453,36 @@
    ""
   ],
   [
+   "Butanol",
+   12,
+   ""
+  ],
+  [
    "Schizandra Chinensis Fruit Extract",
    12,
    "SCHISANDRA CHINENSIS FRUIT EXTRACT"
   ],
   [
-   "golden extract",
-   12,
-   "POLLEN EXTRACT"
-  ],
-  [
    "Phytosterol",
    11,
    "PHYTOSTEROLS"
-  ],
-  [
-   "Zizyphus Jujuba Fruit Extract",
-   11,
-   "ZIZIPHUS JUJUBA FRUIT EXTRACT"
-  ],
-  [
-   "alginine",
-   11,
-   "ARGININE"
   ]
  ],
- "unmatched": 3855,
- "unmatched_mentions": 5246,
- "unmatched_namelike": 3630,
- "unmatched_once": 3195,
- "unmatched_with_suggestion": 861,
+ "unmatched": 3807,
+ "unmatched_mentions": 5600,
+ "unmatched_namelike": 3611,
+ "unmatched_once": 3035,
+ "unmatched_with_suggestion": 844,
  "verified": 3083,
- "water_products": 2636,
+ "water_products": 2639,
  "water_spellings": [
   [
    "Water",
-   2035
+   2046
   ],
   [
    "Purified water",
-   423
+   425
   ],
   [
    "WATER / AQUA / EAU",
@@ -488,7 +490,7 @@
   ],
   [
    "Water(Aqua)",
-   84
+   82
   ],
   [
    "Water (Aqua)",
