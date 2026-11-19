@@ -29,6 +29,7 @@ ALIASES = os.path.join(HERE, 'manual_aliases.tsv')
 SPOTCHECK = os.path.join(HERE, 'spotcheck.tsv')
 AUDIT_DISTINCT_NAMES = 12045      # from ../REPORT.md
 CANDIDATE_MIN_PRODUCTS = 3        # "appears in several products"
+NON_COSMETIC_TAGS = {'colorlens', 'regulated-contact-lens'}   # lens material text, not INCI lists
 SHORT_LIST = 5                    # fewer linked ingredients than this is never "complete"
 
 # --------------------------------------------------------------------------- helpers
@@ -306,6 +307,10 @@ which as while provides provide contains contain our you can care without into a
 have all also more than when after use used using'''.split())
 MARKETING = re.compile(r'(?i)\b(complex|formula|technology|capsules?|patented|free|ingredients?|'
                        r'care|effect|types?|kinds?|layers?|material|content)\b|[™®]')
+BENEFIT = re.compile(r'(?i)\b(absorbs?|softens?|soothes?|moisturi[sz]\w*|improves?|improving|protects?|protection|'
+                     r'controls?|strengthen\w*|brighten\w*|hydrat\w+|reduces?|enhances?|retention|retension|'
+                     r'exfoliat\w+|anti-\w+|nourish\w*|calms?|calming|soothing|firming|elasticity|wrinkles?|'
+                     r'cruelty|hypoallergenic|vegan|paraben|tested|certified|skin)\b')
 EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿⬀-⯿]')
 DECOR_NUM = re.compile(r'(?i)[~≈]?\s*\d[\d.,]*\s*(?:%|ppm|ppb|mg/?g?|mcg|iu\b|㎎|g\b)')
 
@@ -430,9 +435,12 @@ def process_entry(raw_entry, first, flags, splits):
             flags.add('labels_removed')
             return [('label', before), ('ing', after, ra[0], ra[1])]
         rb = r2(before) if before else None
-        if rb and after and (is_prose(after) or len(after.split()) >= 3):
+        if rb and after:
             flags.add('descriptions_removed')
             return [('ing', before, rb[0], rb[1]), ('prose', after)]
+        if before and after and name_like(before) and (is_prose(after) or BENEFIT.search(after)):
+            flags.add('descriptions_removed')
+            return [('unm', before), ('prose', after)]
         if first and after:
             sp = space_split(after)
             if sp:
@@ -452,7 +460,7 @@ def process_entry(raw_entry, first, flags, splits):
     if sp:
         splits.append((s, ' | '.join(x[1] for x in sp)))
         return [('ing', x[1], x[2], 'space-split') for x in sp]
-    if is_prose(s):
+    if is_prose(s) or BENEFIT.search(s):
         return [('prose', s)]
     if is_label(s) or has_marker and len(s.split()) <= 4 and not name_like(s):
         return [('label', s)]
@@ -638,6 +646,9 @@ def main():
     for p in products:
         if not p.get('raw') or not p['raw'].strip():
             parsed.append(([], {'no_text'}))
+            continue
+        if set(p.get('tags') or []) & NON_COSMETIC_TAGS:
+            parsed.append(([], {'contact_lens_not_a_cosmetic_list'}))
             continue
         sp = []
         items, flags = parse_product(p['raw'], sp)

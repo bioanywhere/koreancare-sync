@@ -1,6 +1,6 @@
 kind	supplier_name	mapped_to_inci	evidence	uses
-reference synonym	purified water	AQUA	CosIng description of WATER	417
-reference synonym	mineral oil	PARAFFINUM LIQUIDUM	CosIng INN name of PARAFFINUM LIQUIDUM	16
+reference synonym	purified water	AQUA	CosIng description of WATER	419
+reference synonym	mineral oil	PARAFFINUM LIQUIDUM	CosIng INN name of PARAFFINUM LIQUIDUM	14
 reference synonym	glycerol	GLYCERIN	CosIng INN name of GLYCERIN	7
 reference synonym	deionized water	AQUA	CosIng description of WATER	6
 reference synonym	octisalate	ETHYLHEXYL SALICYLATE	CosIng INN name of ETHYLHEXYL SALICYLATE	6
@@ -12,6 +12,8 @@ reference synonym	castor oil	RICINUS COMMUNIS SEED OIL	CosIng INN name of RICINU
 reference synonym	pyridoxine hydrochloride	PYRIDOXINE HCL	CosIng INN name of PYRIDOXINE HCL	1
 reference synonym	thiamine hydrochloride	THIAMINE HCL	CosIng INN name of THIAMINE HCL	1
 CosIng cross-reference	beeswax	CERA ALBA	CosIng description of BEESWAX: Beeswax absolute (RIFM),Beeswax concrete (RIFM),Beeswax, white (Apis mellifera L.) (RIFM),Bleached Beeswax,Cera Alba (EU	
+CosIng cross-reference	egg	OVUM	CosIng description of EGG: Ovum (EU),Whole Fresh Eggs	
+CosIng cross-reference	egg yolk extract	OVUM	CosIng description of EGG YOLK EXTRACT: Ovum (EU)	
 CosIng cross-reference	honey	MEL	CosIng description of HONEY: Mel (EU)	
 CosIng cross-reference	honey extract	MEL EXTRACT	CosIng description of HONEY EXTRACT: Mel Extract (EU)	
 CosIng cross-reference	microcrystalline wax	CERA MICROCRISTALLINA	CosIng description of MICROCRYSTALLINE WAX: Cera Microcristallina (EU),Hydrocarbon Waxes, Microcryst,Petroleum Wax, Microcrystalline	
@@ -19,6 +21,8 @@ CosIng cross-reference	silk	SERICA	CosIng description of SILK: Serica (EU)
 CosIng cross-reference	vegetable oil	OLUS OIL	CosIng description of VEGETABLE OIL: Olus Oil (EU)	
 CosIng cross-reference	vinegar	ACETUM	CosIng description of VINEGAR: Acetum (EU)	
 CosIng cross-reference	water	AQUA	CosIng description of WATER: Aqua (EU),Deionized Water,Distilled Water,Micromatrix Fractile AN,Onsen-Sui (JPN),Purified Water	
+CosIng cross-reference	yeast extract	FAEX	CosIng description of YEAST EXTRACT: Faex (EU),Yeast Extract (1),Yeast Extract (2),Yeast Extract (3),Yeast Extract (4),Yeast Extract (5)	
+CosIng cross-reference	lactic yeasts	FAEX	CosIng description of LACTIC YEASTS: Faex (EU)	
 CosIng cross-reference	fish extract	PISCES EXTRACT	CosIng description of FISH EXTRACT: Pisces Extract (EU)	
 CosIng cross-reference	milk protein	LACTIS PROTEINUM	CosIng description of MILK PROTEIN: Lactis Proteinum (EU),Proteins, Milk	
 CosIng cross-reference	sea salt	MARIS SAL	CosIng description of SEA SALT: Maris Sal (EU),Pink Salt	

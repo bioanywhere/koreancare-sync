@@ -1,58 +1,59 @@
 {
- "candidate": 453,
- "complete_all_verified": 1895,
+ "candidate": 447,
+ "complete_all_verified": 1937,
  "cross": {
   "missing -> missing": 140,
-  "ok -> complete": 2070,
+  "ok -> complete": 2117,
   "ok -> missing": 5,
-  "ok -> partial": 935,
+  "ok -> partial": 888,
   "unparseable -> complete": 13,
-  "unparseable -> missing": 104,
-  "unparseable -> partial": 125
+  "unparseable -> missing": 127,
+  "unparseable -> partial": 102
  },
  "flags": {
-  "descriptions_removed": 105,
+  "contact_lens_not_a_cosmetic_list": 35,
+  "descriptions_removed": 244,
   "gift_note_removed": 11,
-  "has_candidate_ingredients": 760,
-  "has_unmatched_names": 999,
-  "highlight_or_prose_paragraph_dropped": 158,
-  "key_ingredients_only": 39,
-  "key_ingredients_section_dropped": 373,
-  "labels_removed": 106,
+  "has_candidate_ingredients": 748,
+  "has_unmatched_names": 944,
+  "highlight_or_prose_paragraph_dropped": 164,
+  "key_ingredients_only": 17,
+  "key_ingredients_section_dropped": 396,
+  "labels_removed": 93,
   "may_contain_list": 22,
-  "multi_list": 233,
-  "no_ingredient_list_found": 112,
+  "multi_list": 234,
+  "no_ingredient_list_found": 135,
   "no_text": 137,
-  "prose_removed": 302,
+  "prose_removed": 303,
   "sales_restriction_removed": 78,
-  "short_or_highlights_only": 197,
+  "short_or_highlights_only": 174,
   "space_separated_list_recovered": 8
  },
- "links": 112256,
+ "links": 112262,
  "methods": {
-  "cosing-cross-reference": 2266,
+  "cosing-cross-reference": 2302,
   "cosing-synonym": 472,
-  "exact": 102829,
+  "exact": 102812,
   "manual-alias": 590,
-  "parenthesis-content": 2322,
-  "parenthesis-dropped": 9198,
-  "same-ingredient-slash": 482,
+  "parenthesis-content": 2336,
+  "parenthesis-dropped": 9204,
+  "same-ingredient-slash": 485,
   "slash-split": 28,
-  "space-split": 883
+  "space-split": 881
  },
  "products": 3392,
- "products_with_unmatched": 999,
+ "products_with_unmatched": 944,
  "ref_collisions": 52,
  "ref_entries": 30080,
  "ref_latest_update": "2023-06-13",
- "ref_redirects": 45,
+ "ref_redirects": 48,
  "ref_sha256": "e414d9b336ee8117b0853991d9d75f8b0075372512b3550255a962b959acf02f",
  "restricted_in_use": 205,
  "space_split_distinct": 178,
  "status": {
-  "complete": 2083,
-  "missing": 249,
-  "partial": 1060
+  "complete": 2130,
+  "missing": 272,
+  "partial": 990
  },
  "top30": [
   [
@@ -65,7 +66,7 @@
    "Water",
    "AQUA",
    "verified",
-   2602
+   2624
   ],
   [
    "Butylene Glycol",
@@ -95,7 +96,7 @@
    "Niacinamide",
    "NIACINAMIDE",
    "verified",
-   1263
+   1265
   ],
   [
    "Disodium EDTA",
@@ -179,7 +180,7 @@
    "Centella Asiatica Extract",
    "CENTELLA ASIATICA EXTRACT",
    "verified",
-   793
+   794
   ],
   [
    "Allantoin",
@@ -197,7 +198,7 @@
    "Ceramide NP",
    "CERAMIDE NP",
    "verified",
-   719
+   720
   ],
   [
    "Hydrolyzed Hyaluronic Acid",
@@ -227,7 +228,7 @@
    "Hyaluronic Acid",
    "HYALURONIC ACID",
    "verified",
-   594
+   596
   ],
   [
    "Hydroxyacetophenone",
@@ -247,7 +248,7 @@
   ],
   [
    "Green Tea Extract",
-   54
+   55
   ],
   [
    "Shea Butter",
@@ -314,12 +315,12 @@
    21
   ],
   [
-   "Lavender Oil",
+   "Grape extract",
    21
   ],
   [
-   "Grape extract",
-   20
+   "Lavender Oil",
+   21
   ],
   [
    "Fig Extract",
@@ -430,11 +431,6 @@
    "CETEARYL ALCOHOL"
   ],
   [
-   "Water Content",
-   13,
-   ""
-  ],
-  [
    "hydrogeneated lecithin",
    13,
    "HYDROGENATED LECITHIN"
@@ -442,11 +438,6 @@
   [
    "red 201",
    13,
-   ""
-  ],
-  [
-   "etc",
-   12,
    ""
   ],
   [
@@ -463,23 +454,33 @@
    "Zizyphus Jujuba Fruit Extract",
    11,
    "ZIZIPHUS JUJUBA FRUIT EXTRACT"
+  ],
+  [
+   "alginine",
+   11,
+   "ARGININE"
+  ],
+  [
+   "blue 1",
+   11,
+   ""
   ]
  ],
- "unmatched": 4000,
- "unmatched_mentions": 5461,
- "unmatched_namelike": 3630,
- "unmatched_once": 3306,
- "unmatched_with_suggestion": 866,
- "verified": 3083,
- "water_products": 2602,
+ "unmatched": 3861,
+ "unmatched_mentions": 5255,
+ "unmatched_namelike": 3627,
+ "unmatched_once": 3197,
+ "unmatched_with_suggestion": 862,
+ "verified": 3082,
+ "water_products": 2624,
  "water_spellings": [
   [
    "Water",
-   1997
+   2018
   ],
   [
    "Purified water",
-   420
+   422
   ],
   [
    "WATER / AQUA / EAU",
@@ -487,7 +488,7 @@
   ],
   [
    "Water(Aqua)",
-   80
+   82
   ],
   [
    "Water (Aqua)",
@@ -530,11 +531,11 @@
    9
   ],
   [
-   "Deionized Water",
-   6
+   "Water\\Aqua\\Eau",
+   7
   ],
   [
-   "Water\\Aqua\\Eau",
+   "Deionized Water",
    6
   ],
   [
@@ -579,10 +580,6 @@
   ],
   [
    "Water(Solvent)",
-   2
-  ],
-  [
-   "depth. Panthenol/Hyaluronic Acid : Contributes to immediate skin hydration improvement. Ascorbic Acid : Helps with skin antioxidation and brightening. FULL INGREDIENTS Water(Aqua)",
    2
   ],
   [
@@ -639,10 +636,6 @@
   ],
   [
    "FORMULA 1(UPPER): WATER / AQUA / EAU",
-   1
-  ],
-  [
-   "Ingredients WATER\\AQUA\\EAU",
    1
   ],
   [
