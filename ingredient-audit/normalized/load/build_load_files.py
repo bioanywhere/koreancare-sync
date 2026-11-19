@@ -36,11 +36,13 @@ def function_name(raw):
     """'SKIN CONDITIONING - EMOLLIENT' -> 'Skin conditioning - emollient' (case change only)."""
     s = re.sub(r'\s+', ' ', raw).strip().lower()
     s = s[:1].upper() + s[1:]
-    return re.sub(r'(?i)\buv\b', 'UV', s)
+    s = re.sub(r'(?i)\buv\b', 'UV', s)
+    return re.sub(r'^Ph\b', 'pH', s)
 
 
 def split_functions(s):
-    return [x.strip() for x in s.split(',') if x.strip()]
+    # "NOT REPORTED" is the reference saying it has no function on file; it is not a function
+    return [x.strip() for x in s.split(',') if x.strip() and x.strip().upper() != 'NOT REPORTED']
 
 
 def load_master():
