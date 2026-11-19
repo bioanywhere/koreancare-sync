@@ -1,0 +1,21 @@
+handle	result	note
+goodal-calming-mineral-filter-sunscreen-50ml	ok	Raw text and result agree: same names, same order, headings/notes removed.
+tonymoly-luminous-goddess-aura-bb-cream-45g-no-1-bright-beige	ok	Space-separated list with no commas: all 49 names recovered in order, including the first one (Water), which an earlier version of the script had lost.
+tiptoe-glowit-sorbet-tint-102-pink-sugar-5g	ok	Raw text and result agree: same names, same order, headings/notes removed.
+pyunkangyul-shampoo-dancheong-350ml	ok	Full list followed by marketing paragraphs: paragraphs dropped, 44 names linked.
+cosrx-hydrium-green-tea-aqua-soothing-gel-cream-50ml	ok	Raw text and result agree: same names, same order, headings/notes removed.
+dr-g-red-blemish-clear-soothing-cream-70ml	ok	Raw text and result agree: same names, same order, headings/notes removed.
+innisfree-youth-enhancing-ampoule-with-black-tea-30ml	ok	Raw text and result agree: same names, same order, headings/notes removed.
+benton-ac-bha-foam-cleansing-120ml	ok	Raw text and result agree: same names, same order, headings/notes removed.
+haruharuwonder-black-rice-bakuchiol-eye-cream-20ml	issue-fixed	"Two names cut in half by stray commas in the supplier text (""Zanthoxylum, Piperitum Fruit Extract""; ""Wheat, Amino Acids"") were left as four unmatched fragments. The script now rejoins such halves when together they are an exact reference name. Two typos remain unmatched, correctly."
+espoir-protailor-be-velvet-cover-cushion-no-20-vanilla	ok	Raw text and result agree: same names, same order, headings/notes removed.
+mary-may-vegan-blackberry-complex-cream-essence-140ml	ok	Raw text and result agree: same names, same order, headings/notes removed.
+sungboon-editorsilk-peptide-egf-intensive-gold-mask-37g-4ea	ok	"51 of 52 names linked; ""CI 77019"" is not in the reference file and is left unmatched."
+skin1004-madagascar-centella-ampoule-kit	ok	Kit with bracketed item labels: labels removed, union of the lists kept; 3 supplier typos left unmatched.
+wakemake-powder-jet-dual-brow-0-75g-08-ash-brown	ok	"Two lists (pencil and powder) joined by a ""[Powder]"" label: label removed, union kept, mistranslated ""Hydrogenated Coco-glycerase"" left unmatched."
+beautyofjoseon-hanbang-serum-discovery-kit-10ml-4ea	ok	Highlights of four serums, not full lists: partial. Common-name entries (Rice Extract, Barley Extract) are candidates, not verified.
+tiam-surprise-b-patch-24-count-pack-of-1	issue-fixed	"Not an ingredient list (a hydrocolloid patch). Correctly ""missing"", but a stray bullet character was kept in the unmatched name; now stripped."
+cellfusionc-centecassol-ointment-40ml	ok	"Marketing sentence under a ""KEY INGREDIENTS"" label, no INCI name in it: correctly nothing linked."
+vt-cosmetics-tx-toning-toner-200ml	issue-open	"Marketing sentences with no commas. Glutathione and Niacinamide are named inside the sentences but were not picked up, so the product is ""missing"" where ""partial (highlights only)"" would be more accurate. There is no real list in the text either way."
+foodology-coleology-cut-pro-600mg-60capsules	ok	A food supplement, not a cosmetic: partial, many names unmatched. Reasonable, but the product probably does not belong in a cosmetic ingredient database.
+dr-jart-dermaclear-daily-exfoliating-cleanser-100ml	issue-open	"Marketing sentences only. Cellulose and Salicylic Acid were kept, but ""Perlite"" (after the words ""Formulated with"") was not picked up. Status partial, flagged as highlights only, which is right."

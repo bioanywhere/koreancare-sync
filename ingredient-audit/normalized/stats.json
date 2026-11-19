@@ -1,26 +1,37 @@
 {
- "candidate": 308,
- "complete_all_verified": 1985,
+ "annex_ii_mentions": 39,
+ "audit_distinct": 12045,
+ "audit_water": 1681,
+ "both_tio2": 5,
+ "candidate": 307,
+ "candidate_min_brands": 2,
+ "candidate_min_products": 3,
+ "ci_77891_products": 18,
+ "colour_names": 55,
+ "colour_products": 70,
+ "complete_all_verified": 1996,
  "cross": {
   "missing -> missing": 140,
-  "ok -> complete": 2083,
+  "ok -> complete": 2096,
   "ok -> missing": 5,
-  "ok -> partial": 922,
+  "ok -> partial": 909,
   "unparseable -> complete": 21,
   "unparseable -> missing": 139,
   "unparseable -> partial": 82
  },
+ "distinct_now": 7134,
+ "fixable_by_suggestions": 185,
  "flags": {
   "contact_lens_not_a_cosmetic_list": 35,
   "descriptions_removed": 252,
   "gift_note_removed": 11,
-  "has_candidate_ingredients": 636,
-  "has_unmatched_names": 931,
+  "has_candidate_ingredients": 634,
+  "has_unmatched_names": 918,
   "highlight_or_prose_paragraph_dropped": 266,
   "key_ingredients_only": 7,
   "key_ingredients_section_dropped": 399,
   "labels_removed": 113,
-  "low_match_rate": 42,
+  "low_match_rate": 41,
   "may_contain_list": 22,
   "multi_list": 219,
   "no_ingredient_list_found": 147,
@@ -31,20 +42,32 @@
   "short_or_highlights_only": 111,
   "space_separated_list_recovered": 7
  },
- "links": 112142,
+ "links": 112174,
+ "lists_recovered": 7,
+ "manual_aliases": [
+  "Eau",
+  "Fragrance",
+  "Vitamin E"
+ ],
  "methods": {
   "cosing-cross-reference": 2396,
   "cosing-synonym": 477,
-  "exact": 102959,
+  "exact": 102998,
   "manual-alias": 592,
   "parenthesis-content": 2295,
-  "parenthesis-dropped": 9215,
+  "parenthesis-dropped": 9218,
   "same-ingredient-slash": 483,
   "slash-split": 28,
   "space-split": 1211
  },
+ "missing_lens": 35,
+ "missing_no_list": 112,
+ "missing_no_text": 137,
+ "partial_key_only": 7,
+ "partial_short": 111,
+ "partial_with_unmatched": 898,
  "products": 3392,
- "products_with_unmatched": 931,
+ "products_with_unmatched": 918,
  "ref_collisions": 52,
  "ref_entries": 30080,
  "ref_latest_update": "2023-06-13",
@@ -52,11 +75,174 @@
  "ref_sha256": "e414d9b336ee8117b0853991d9d75f8b0075372512b3550255a962b959acf02f",
  "restricted_in_use": 206,
  "space_split_distinct": 157,
+ "spotcheck": [
+  [
+   "goodal-calming-mineral-filter-sunscreen-50ml",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Goodal",
+   "ok",
+   "complete"
+  ],
+  [
+   "tonymoly-luminous-goddess-aura-bb-cream-45g-no-1-bright-beige",
+   "ok",
+   "Space-separated list with no commas: all 49 names recovered in order, including the first one (Water), which an earlier version of the script had lost.",
+   "TONYMOLY",
+   "unparseable",
+   "complete"
+  ],
+  [
+   "tiptoe-glowit-sorbet-tint-102-pink-sugar-5g",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Tiptoe",
+   "ok",
+   "complete"
+  ],
+  [
+   "pyunkangyul-shampoo-dancheong-350ml",
+   "ok",
+   "Full list followed by marketing paragraphs: paragraphs dropped, 44 names linked.",
+   "PyunkangYul",
+   "ok",
+   "complete"
+  ],
+  [
+   "cosrx-hydrium-green-tea-aqua-soothing-gel-cream-50ml",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Cosrx",
+   "ok",
+   "complete"
+  ],
+  [
+   "dr-g-red-blemish-clear-soothing-cream-70ml",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Dr.G",
+   "ok",
+   "complete"
+  ],
+  [
+   "innisfree-youth-enhancing-ampoule-with-black-tea-30ml",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Innisfree",
+   "ok",
+   "complete"
+  ],
+  [
+   "benton-ac-bha-foam-cleansing-120ml",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "benton",
+   "ok",
+   "complete"
+  ],
+  [
+   "haruharuwonder-black-rice-bakuchiol-eye-cream-20ml",
+   "issue-fixed",
+   "Two names cut in half by stray commas in the supplier text (\"Zanthoxylum, Piperitum Fruit Extract\"; \"Wheat, Amino Acids\") were left as four unmatched fragments. The script now rejoins such halves when together they are an exact reference name. Two typos remain unmatched, correctly.",
+   "haruharuwonder",
+   "ok",
+   "partial"
+  ],
+  [
+   "espoir-protailor-be-velvet-cover-cushion-no-20-vanilla",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Espoir",
+   "ok",
+   "partial"
+  ],
+  [
+   "mary-may-vegan-blackberry-complex-cream-essence-140ml",
+   "ok",
+   "Raw text and result agree: same names, same order, headings/notes removed.",
+   "Mary&May",
+   "ok",
+   "partial"
+  ],
+  [
+   "sungboon-editorsilk-peptide-egf-intensive-gold-mask-37g-4ea",
+   "ok",
+   "51 of 52 names linked; \"CI 77019\" is not in the reference file and is left unmatched.",
+   "SUNGBOON EDITOR",
+   "ok",
+   "partial"
+  ],
+  [
+   "skin1004-madagascar-centella-ampoule-kit",
+   "ok",
+   "Kit with bracketed item labels: labels removed, union of the lists kept; 3 supplier typos left unmatched.",
+   "Skin1004",
+   "ok",
+   "partial"
+  ],
+  [
+   "wakemake-powder-jet-dual-brow-0-75g-08-ash-brown",
+   "ok",
+   "Two lists (pencil and powder) joined by a \"[Powder]\" label: label removed, union kept, mistranslated \"Hydrogenated Coco-glycerase\" left unmatched.",
+   "WAKEMAKE",
+   "ok",
+   "partial"
+  ],
+  [
+   "beautyofjoseon-hanbang-serum-discovery-kit-10ml-4ea",
+   "ok",
+   "Highlights of four serums, not full lists: partial. Common-name entries (Rice Extract, Barley Extract) are candidates, not verified.",
+   "BeautyOfJoseon",
+   "ok",
+   "partial"
+  ],
+  [
+   "tiam-surprise-b-patch-24-count-pack-of-1",
+   "issue-fixed",
+   "Not an ingredient list (a hydrocolloid patch). Correctly \"missing\", but a stray bullet character was kept in the unmatched name; now stripped.",
+   "TIAM",
+   "unparseable",
+   "missing"
+  ],
+  [
+   "cellfusionc-centecassol-ointment-40ml",
+   "ok",
+   "Marketing sentence under a \"KEY INGREDIENTS\" label, no INCI name in it: correctly nothing linked.",
+   "CellFusionC",
+   "unparseable",
+   "missing"
+  ],
+  [
+   "vt-cosmetics-tx-toning-toner-200ml",
+   "issue-open",
+   "Marketing sentences with no commas. Glutathione and Niacinamide are named inside the sentences but were not picked up, so the product is \"missing\" where \"partial (highlights only)\" would be more accurate. There is no real list in the text either way.",
+   "VT Cosmetics",
+   "unparseable",
+   "missing"
+  ],
+  [
+   "foodology-coleology-cut-pro-600mg-60capsules",
+   "ok",
+   "A food supplement, not a cosmetic: partial, many names unmatched. Reasonable, but the product probably does not belong in a cosmetic ingredient database.",
+   "Foodology",
+   "unparseable",
+   "partial"
+  ],
+  [
+   "dr-jart-dermaclear-daily-exfoliating-cleanser-100ml",
+   "issue-open",
+   "Marketing sentences only. Cellulose and Salicylic Acid were kept, but \"Perlite\" (after the words \"Formulated with\") was not picked up. Status partial, flagged as highlights only, which is right.",
+   "Dr.Jart+",
+   "unparseable",
+   "partial"
+  ]
+ ],
  "status": {
-  "complete": 2104,
+  "complete": 2117,
   "missing": 284,
-  "partial": 1004
+  "partial": 991
  },
+ "titanium_dioxide_products": 748,
  "top30": [
   [
    "1,2-Hexanediol",
@@ -191,7 +377,7 @@
    760
   ],
   [
-   "Titanium Dioxide (CI 77891)",
+   "Titanium Dioxide",
    "TITANIUM DIOXIDE",
    "verified",
    748
@@ -238,6 +424,70 @@
    "verified",
    597
   ]
+ ],
+ "top30_functions": {
+  "1-2-hexanediol": "SKIN CONDITIONING, SOLVENT",
+  "adenosine": "SKIN CONDITIONING",
+  "allantoin": "SKIN CONDITIONING, SKIN PROTECTING, SOOTHING",
+  "aqua": "SOLVENT",
+  "betaine": "HAIR CONDITIONING, HUMECTANT, SKIN CONDITIONING - HUMECTANT",
+  "butylene-glycol": "FRAGRANCE, HUMECTANT, SKIN CONDITIONING, SOLVENT, VISCOSITY CONTROLLING",
+  "caprylic-capric-triglyceride": "FRAGRANCE, PERFUMING, SKIN CONDITIONING - OCCLUSIVE, SOLVENT",
+  "caprylyl-glycol": "DEODORANT, HAIR CONDITIONING, SKIN CONDITIONING, SKIN CONDITIONING - EMOLLIENT",
+  "carbomer": "EMULSION STABILISING, GEL FORMING, VISCOSITY CONTROLLING",
+  "centella-asiatica-extract": "CLEANSING, SKIN CONDITIONING, SMOOTHING, SOOTHING, TONIC",
+  "ceramide-np": "HAIR CONDITIONING, SKIN CONDITIONING - MISCELLANEOUS",
+  "dimethicone": "ANTIFOAMING, SKIN CONDITIONING, SKIN CONDITIONING - EMOLLIENT, SKIN PROTECTING",
+  "dipropylene-glycol": "FRAGRANCE, PERFUMING, SOLVENT, VISCOSITY CONTROLLING",
+  "disodium-edta": "CHELATING, VISCOSITY CONTROLLING",
+  "ethylhexylglycerin": "DEODORANT, SKIN CONDITIONING",
+  "glycerin": "DENATURANT, HAIR CONDITIONING, HUMECTANT, ORAL CARE, PERFUMING, SKIN CONDITIONING, SKIN PROTECTING, SOLVENT, VISCOSITY CONTROLLING",
+  "hyaluronic-acid": "ANTISTATIC, HUMECTANT, MOISTURISING, SKIN CONDITIONING",
+  "hydrogenated-lecithin": "SKIN CONDITIONING, SURFACTANT - EMULSIFYING",
+  "hydrolyzed-hyaluronic-acid": "HAIR CONDITIONING, HUMECTANT, SKIN CONDITIONING",
+  "hydroxyacetophenone": "ANTIOXIDANT",
+  "niacinamide": "SMOOTHING",
+  "panthenol": "ANTISTATIC, HAIR CONDITIONING, SKIN CONDITIONING",
+  "parfum": "FRAGRANCE, PERFUMING",
+  "pentylene-glycol": "SKIN CONDITIONING, SOLVENT",
+  "propanediol": "SOLVENT, VISCOSITY CONTROLLING",
+  "sodium-hyaluronate": "HUMECTANT, SKIN CONDITIONING",
+  "titanium-dioxide": "COLORANT, OPACIFYING, UV ABSORBER, UV FILTER",
+  "tocopherol": "ANTIOXIDANT, FRAGRANCE, SKIN CONDITIONING - MISCELLANEOUS, SKIN CONDITIONING - OCCLUSIVE",
+  "tromethamine": "BUFFERING, FRAGRANCE",
+  "xanthan-gum": "BINDING, EMULSION STABILISING, GEL FORMING, SKIN CONDITIONING, SURFACTANT - CLEANSING, SURFACTANT - EMULSIFYING, VISCOSITY CONTROLLING"
+ },
+ "top30_handles": [
+  "1-2-hexanediol",
+  "aqua",
+  "butylene-glycol",
+  "glycerin",
+  "ethylhexylglycerin",
+  "sodium-hyaluronate",
+  "niacinamide",
+  "disodium-edta",
+  "tocopherol",
+  "panthenol",
+  "adenosine",
+  "propanediol",
+  "xanthan-gum",
+  "hydrogenated-lecithin",
+  "caprylyl-glycol",
+  "dipropylene-glycol",
+  "caprylic-capric-triglyceride",
+  "tromethamine",
+  "parfum",
+  "carbomer",
+  "centella-asiatica-extract",
+  "allantoin",
+  "titanium-dioxide",
+  "ceramide-np",
+  "hydrolyzed-hyaluronic-acid",
+  "pentylene-glycol",
+  "betaine",
+  "dimethicone",
+  "hyaluronic-acid",
+  "hydroxyacetophenone"
  ],
  "top_candidates": [
   [
@@ -468,12 +718,15 @@
    "PHYTOSTEROLS"
   ]
  ],
- "unmatched": 3807,
- "unmatched_mentions": 5600,
- "unmatched_namelike": 3611,
- "unmatched_once": 3035,
- "unmatched_with_suggestion": 844,
- "verified": 3083,
+ "unmatched": 3743,
+ "unmatched_mentions": 5522,
+ "unmatched_namelike": 3550,
+ "unmatched_once": 2983,
+ "unmatched_with_suggestion": 842,
+ "unparseable_now_linked_short": 72,
+ "unparseable_now_linked_space": 7,
+ "verified": 3084,
+ "verified_once": 634,
  "water_products": 2639,
  "water_spellings": [
   [

@@ -28,6 +28,7 @@ REF_CSV = os.path.join(HERE, 'reference', 'COSING_Ingredients-Fragrance_Inventor
 ALIASES = os.path.join(HERE, 'manual_aliases.tsv')
 SPOTCHECK = os.path.join(HERE, 'spotcheck.tsv')
 AUDIT_DISTINCT_NAMES = 12045      # from ../REPORT.md
+AUDIT_WATER = 1681                # products with "Water" in ../REPORT.md
 CANDIDATE_MIN_PRODUCTS = 3        # "appears in several products"
 CANDIDATE_MIN_BRANDS = 2          # ...from more than one brand (shade variants share one text)
 NON_COSMETIC_TAGS = {'colorlens', 'regulated-contact-lens'}   # lens material text, not INCI lists
@@ -383,7 +384,7 @@ def split_entries(line):
         commas = len(re.findall(r'(?<!\d),|,(?!\d)', g))
         return g.replace(',', '\x00') if len(g) <= 70 and commas <= 1 else g
     s = re.sub(r'\([^()]*\)', protect, line)
-    s = re.sub(r'[;•·ㆍ|▶◆■●★✔✅✓☑]', ',', s)
+    s = re.sub(r'[;•·ㆍᆞ・|▶◆■●★✔✅✓☑]', ',', s)
     if ',' not in s and (re.match(r'\s*-\s', s) or len(re.findall(r'\s-\s', s)) >= 2):
         s = re.sub(r'(?:^|\s)-\s', ',', s)
     parts = re.split(r'(?<!\d),|,(?!\d)', s)
@@ -570,6 +571,14 @@ def parse_product(raw, splits):
                     continue
                 got.extend(process_entry(e, first, flags, splits))
                 first = False
+        # "Zanthoxylum, Piperitum Fruit Extract": one reference name cut in two by a stray comma
+        n = 0
+        while n < len(got) - 1:
+            if got[n][0] == 'unm' and got[n + 1][0] == 'unm':
+                res = r1(got[n][1] + ' ' + got[n + 1][1])
+                if res:
+                    got[n:n + 2] = [('ing', got[n][1] + ' ' + got[n + 1][1], res[0], res[1])]
+            n += 1
         # "..., Cysteine, Fragrance This ingredient list applies to all variants ..." : in a real
         # list, keep the name that a trailing note was glued to
         if sum(1 for x in got if x[0] == 'ing') >= 5:
@@ -748,7 +757,10 @@ class Fuzzy:
 
 def pick_display(spellings, fallback):
     """Most frequent supplier spelling written in mixed case; else title-cased fallback."""
-    mixed = [(c, s) for s, c in spellings.items() if s != s.upper() and s != s.lower() and s[:1].isupper()]
+    pool = {s: c for s, c in spellings.items() if not re.search(r'[#:\]\[]', s)} or dict(spellings)
+    plain = {s: c for s, c in pool.items() if r0(s)}          # spelling without bracketed additions
+    pool = plain or pool
+    mixed = [(c, s) for s, c in pool.items() if s != s.upper() and s != s.lower() and s[:1].isupper()]
     if mixed:
         return sorted(mixed, key=lambda x: (-x[0], x[1]))[0][1]
     small = {'Peg': 'PEG', 'Ppg': 'PPG', 'Edta': 'EDTA', 'Ci': 'CI', 'Pca': 'PCA', 'Vp': 'VP', 'Pvp': 'PVP',
@@ -978,6 +990,56 @@ def main():
         top_candidates=[(r['display'], len(r['products'])) for r in rows if r['classification'] == 'candidate'][:25],
         restricted_in_use=sum(1 for r in rows if r['restriction']),
     )
+    sug_keys = set(suggestion)
+    colour_pat = re.compile(r'(?i)^(red|yellow|blue|orange|green|violet|black|white)\s*(no\.?)?\s*\d+')
+    colour_prods, colour_names = set(), set()
+    for k, prods in unm_products.items():
+        best = sorted(unm_spell[k].items(), key=lambda x: (-x[1], x[0]))[0][0]
+        if colour_pat.match(best):
+            colour_names.add(k)
+            colour_prods |= prods
+    fixable = 0
+    for o in out_products:
+        if o['status'] == 'partial' and o['unmatched'] and all(key(u) in sug_keys for u in o['unmatched']) \
+                and not ({'short_or_highlights_only', 'key_ingredients_only', 'low_match_rate'} & set(o['flags'])):
+            fixable += 1
+    stats.update(
+        fixable_by_suggestions=fixable,
+        colour_names=len(colour_names), colour_products=len(colour_prods),
+        partial_with_unmatched=sum(1 for o in out_products if o['status'] == 'partial' and o['unmatched']),
+        partial_short=sum(1 for o in out_products if o['status'] == 'partial'
+                          and 'short_or_highlights_only' in o['flags']),
+        partial_key_only=sum(1 for o in out_products if o['status'] == 'partial'
+                             and 'key_ingredients_only' in o['flags']),
+        missing_no_text=sum(1 for o in out_products if 'no_text' in o['flags']),
+        missing_lens=sum(1 for o in out_products if 'contact_lens_not_a_cosmetic_list' in o['flags']),
+        missing_no_list=sum(1 for o in out_products if 'no_ingredient_list_found' in o['flags']
+                            and 'contact_lens_not_a_cosmetic_list' not in o['flags']),
+        unparseable_now_linked_space=sum(1 for p, o in zip(products, out_products) if p['status'] == 'unparseable'
+                                         and o['status'] != 'missing' and 'space_separated_list_recovered' in o['flags']),
+        unparseable_now_linked_short=sum(1 for p, o in zip(products, out_products) if p['status'] == 'unparseable'
+                                         and o['status'] != 'missing' and 'short_or_highlights_only' in o['flags']),
+        audit_water=AUDIT_WATER,
+        titanium_dioxide_products=len(master['titanium-dioxide']['products']) if 'titanium-dioxide' in master else 0,
+        ci_77891_products=len(master['ci-77891']['products']) if 'ci-77891' in master else 0,
+        both_tio2=len(master['titanium-dioxide']['products'] & master['ci-77891']['products'])
+        if 'titanium-dioxide' in master and 'ci-77891' in master else 0,
+        annex_ii_mentions=sum(1 for r in rows if re.search(r'(^|[;\s])II/', r['restriction'])),
+        verified_once=sum(1 for r in rows if r['classification'] == 'verified' and len(r['products']) == 1),
+        manual_aliases=sorted(a for _, a in REF.manual.values()),
+        top30_functions={r['handle']: r['functions'] for r in rows[:30]},
+        top30_handles=[r['handle'] for r in rows[:30]],
+        audit_distinct=AUDIT_DISTINCT_NAMES,
+        distinct_now=cls['verified'] + cls['candidate'] + len(unm_rows),
+        candidate_min_products=CANDIDATE_MIN_PRODUCTS, candidate_min_brands=CANDIDATE_MIN_BRANDS,
+        lists_recovered=flag_count['space_separated_list_recovered'],
+    )
+    if os.path.exists(SPOTCHECK):
+        by_handle = {o['handle']: (p.get('brand') or '', p['status'], o['status'])
+                     for p, o in zip(products, out_products)}
+        with open(SPOTCHECK, encoding='utf-8', newline='') as f:
+            stats['spotcheck'] = [[r['handle'], r['result'], r['note']] + list(by_handle.get(r['handle'], ('', '', '')))
+                                  for r in csv.DictReader(f, delimiter='\t')]
     with open(os.path.join(HERE, 'stats.json'), 'w', encoding='utf-8') as f:
         json.dump(stats, f, indent=1, ensure_ascii=False, sort_keys=True)
     write_report(stats)
@@ -988,7 +1050,7 @@ def main():
 def write_report(s):
     import report_text
     with open(os.path.join(HERE, 'NORMALIZATION_REPORT.md'), 'w', encoding='utf-8') as f:
-        f.write(report_text.render(s, SPOTCHECK))
+        f.write(report_text.render(s))
 
 
 if __name__ == '__main__':
