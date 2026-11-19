@@ -1,5 +1,8 @@
 # Ingredient editorial content (step 6): first 200 ingredients drafted
 
+> Superseded in part by step 10: the 200 texts were checked against public references, some links were removed,
+> 148 ingredients were added and the status is now `ai_source_checked`. See ../review/REVIEW_REPORT.md.
+
 Date: 2026-11-19. Everything described here was written by an AI model from general cosmetic knowledge.
 **No specialist has reviewed it.** It is marked as such in the data and on the page.
 
