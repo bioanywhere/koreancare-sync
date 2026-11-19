@@ -18,4 +18,5 @@ Product metafield definitions (namespace `beauty`)
 
 Supplier fields left untouched: custom.ingredients, custom.details, custom.how_to_use.
 Step 6 added `editorial_status` (none | ai_draft | reviewed) to ingredient; 9 skin_concern and 5 skin_type records; 200 AI-drafted descriptions (see enrichment/ENRICHMENT_REPORT.md).
+Step 7: `synonyms` now holds a cleaned display list (raw supplier spellings are in synonyms/synonyms_backup.jsonl; see synonyms/SYNONYMS_REPORT.md); A–Z index page at /pages/ingredients-a-z (see index/README.md).
 Loaded 2026-11-19: 73 ingredient_function and 3,081 ingredient records; all 3,392 products linked (see normalized/LOAD_REPORT.md).
