@@ -1,14 +1,19 @@
 #!/usr/bin/env python3
-"""Step 6: load the AI-drafted editorial content from ingredient_drafts.jsonl into Shopify.
+"""Step 6 and step 10: load the editorial content from ingredient_drafts.jsonl into Shopify.
 
 Usage:  python3 load_enrichment.py check     # validate the drafts file only, no network
         python3 load_enrichment.py load      # upsert skin_concern / skin_type, then update ingredients
         python3 load_enrichment.py verify    # read everything back and compare with the drafts file
 
-Safe to re-run: skin_concern / skin_type are upserted by handle; ingredients are updated by the ID
-in ../normalized/load/shopify_ids.tsv and only these four fields are ever sent:
-description, concerns, skin_types, editorial_status. Nothing is deleted. A draft line with an empty
-description is not sent at all (the record stays as it is).
+Safe to re-run: skin_concern / skin_type are upserted by handle; ingredients are matched by handle
+against the records read from Shopify, and only these fields are ever sent: description, concerns,
+skin_types, editorial_status and (step 10) source_urls. A record is written only when one of them
+differs from the file. Nothing is deleted. A draft line with an empty description is not sent at all
+(the record stays as it is).
+
+Step 10: editorial_status may be ai_source_checked (text and links checked by AI against public
+references; not a specialist review). A line with a "references" list gets those URLs appended to the
+record's source_urls; URLs already there (the CosIng link first) are kept in place.
 """
 import csv, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -34,13 +39,14 @@ SKIN_TYPES = [
     ('sensitive', 'Sensitive', 'Skin that tends to feel uncomfortable or look red with some products.'),
     ('normal', 'Normal', 'Skin that is neither noticeably oily nor noticeably dry.'),
 ]
-FIELDS = ('description', 'concerns', 'skin_types', 'editorial_status')
+FIELDS = ('description', 'concerns', 'skin_types', 'editorial_status', 'source_urls')
+STATUSES = ('ai_draft', 'ai_source_checked', 'reviewed')
 # Words that must not appear in a description (medical / drug framing, numbers, study claims).
 BANNED = re.compile(r'\b(treat\w*|cure\w*|heal(s|ing|ed)?\b|prevent\w*|anti-?inflammator\w*|inflammat\w*|acne|eczema|'
                     r'psoriasis|rosacea|dermatitis|infection\w*|disease\w*|wound\w*|antibacterial|antiseptic|medic\w*|'
                     r'therap\w*|clinical\w*|proven|stud(y|ies)|research|sunburn|spf|cancer|anti-?age?ing|wrinkle\w*|'
                     r'repair\w*|irritat\w*|collagen production|whiten\w*|bleach\w*|\d+)', re.I)
-ALLOW = re.compile(r'1,2|B3|B5|B12|CI \d+|C10-30|10/1')  # digits that are part of names only
+ALLOW = re.compile(r'1,2|B3|B5|B12|Q10|CI \d+|C10-30|10/1')  # digits that are part of names only
 
 
 def read_drafts():
@@ -62,7 +68,9 @@ def check(drafts):
         if not desc:
             if d['editorial_status'] != 'none' or d['concerns'] or d['skin_types']: bad('empty description must have status none and no references')
             continue
-        if d['editorial_status'] not in ('ai_draft', 'reviewed'): bad('status must be ai_draft or reviewed')
+        if d['editorial_status'] not in STATUSES: bad('status must be one of %s' % (STATUSES,))
+        for u in d.get('references', []):
+            if not u.startswith('https://'): bad('reference is not an https URL: %r' % u)
         if len(desc.split()) > 45: bad('description longer than 45 words (%d)' % len(desc.split()))
         if len(re.findall(r'[.!?](\s|$)', desc)) > 2: bad('more than two sentences')
         m = BANNED.search(ALLOW.sub('', desc))
@@ -86,8 +94,14 @@ READ = '''query($type: String!, $cursor: String) { metaobjects(type: $type, firs
   nodes { id handle fields { key value } } pageInfo { hasNextPage endCursor } } }'''
 
 
+def want_urls(current, d):
+    """Existing source_urls kept in order, references of the draft line appended (no duplicates)."""
+    cur = json.loads(current or '[]')
+    return cur + [u for u in d.get('references', []) if u not in cur]
+
+
 def load(drafts):
-    from shopify_api import gql
+    from shopify_api import gql, paginate
     ref = {}
     for typ, items in (('skin_concern', CONCERNS), ('skin_type', SKIN_TYPES)):
         for handle, name, desc in items:
@@ -96,23 +110,32 @@ def load(drafts):
             assert not r['userErrors'], r['userErrors']
             ref[(typ, handle)] = r['metaobject']['id']
     print('upserted %d skin_concern and %d skin_type records' % (len(CONCERNS), len(SKIN_TYPES)))
-    idmap = ids(); done = skipped = 0
+    live = {n['handle']: n for n in paginate(READ, ['metaobjects'], {'type': 'ingredient'})}
+    done = same = skipped = 0
     for d in drafts:
         if not d.get('description', '').strip():
             skipped += 1; continue
-        gid = idmap[('ingredient', d['handle'])]
-        fields = [
-            {'key': 'description', 'value': d['description'].strip()},
-            {'key': 'concerns', 'value': json.dumps([ref[('skin_concern', c)] for c in d['concerns']])},
-            {'key': 'skin_types', 'value': json.dumps([ref[('skin_type', t)] for t in d['skin_types']])},
-            {'key': 'editorial_status', 'value': d['editorial_status']},
-        ]
+        node = live[d['handle']]
+        cur = {x['key']: x['value'] for x in node['fields']}
+        want = {
+            'description': d['description'].strip(),
+            'concerns': json.dumps([ref[('skin_concern', c)] for c in d['concerns']]),
+            'skin_types': json.dumps([ref[('skin_type', t)] for t in d['skin_types']]),
+            'editorial_status': d['editorial_status'],
+            'source_urls': json.dumps(want_urls(cur.get('source_urls'), d)),
+        }
+        def norm(k):
+            v = cur.get(k) or ''
+            return json.dumps(json.loads(v or '[]')) if k in ('concerns', 'skin_types', 'source_urls') else v
+        fields = [{'key': k, 'value': v} for k, v in want.items() if norm(k) != v]
+        if not fields:
+            same += 1; continue
         assert all(f['key'] in FIELDS for f in fields)
-        r = gql(UPDATE, {'id': gid, 'm': {'fields': fields}})['metaobjectUpdate']
+        r = gql(UPDATE, {'id': node['id'], 'm': {'fields': fields}})['metaobjectUpdate']
         assert not r['userErrors'], (d['handle'], r['userErrors'])
         assert r['metaobject']['handle'] == d['handle'], (d['handle'], r['metaobject'])
         done += 1
-    print('updated %d ingredients, left %d untouched (no draft)' % (done, skipped))
+    print('updated %d ingredients, %d already up to date, left %d untouched (no draft)' % (done, same, skipped))
 
 
 def verify(drafts):
@@ -123,26 +146,30 @@ def verify(drafts):
     print('skin_concern records: %d, skin_type records: %d, ingredient records: %d' % (
         len(got['skin_concern']), len(got['skin_type']), len(got['ingredient'])))
     want = {d['handle']: d for d in drafts if d.get('description', '').strip()}
-    stats = {'ai_draft': 0, 'reviewed': 0, 'none_or_empty': 0}; mism = []; stray = []; vs = {}
+    stats = {'ai_draft': 0, 'ai_source_checked': 0, 'reviewed': 0, 'none_or_empty': 0}; mism = []; stray = []; vs = {}; nourl = []
     for h, n in got['ingredient'].items():
         f = {x['key']: x['value'] for x in n['fields']}
         vs[f.get('verification_status')] = vs.get(f.get('verification_status'), 0) + 1
         st = f.get('editorial_status') or ''
-        stats[st if st in ('ai_draft', 'reviewed') else 'none_or_empty'] += 1
+        stats[st if st in STATUSES else 'none_or_empty'] += 1
         cur = (f.get('description') or '', [by_id[i] for i in json.loads(f.get('concerns') or '[]')],
                [by_id[i] for i in json.loads(f.get('skin_types') or '[]')], st)
         if h in want:
             d = want[h]
             if cur != (d['description'].strip(), d['concerns'], d['skin_types'], d['editorial_status']):
                 mism.append(h)
+            urls = json.loads(f.get('source_urls') or '[]')
+            if [u for u in d.get('references', []) if u not in urls] or not urls or 'CosIng' not in urls[0]:
+                nourl.append(h)
         elif cur != ('', [], [], ''):
             stray.append(h)
         for k in ('cautions', 'pairs_well_with', 'use_with_care_with'):
             if f.get(k) not in (None, '', '[]'): stray.append(h + ':' + k)
     print('editorial_status:', stats); print('verification_status:', vs)
     print('drafted ingredients compared: %d, mismatches: %d %s' % (len(want), len(mism), mism[:10]))
+    print('drafted ingredients whose source_urls lack a reference of the file or no longer start with the CosIng link:', len(nourl), nourl[:10])
     print('records outside the drafts with editorial content, or with fields that must stay empty:', len(stray), stray[:10])
-    return not mism and not stray
+    return not mism and not stray and not nourl
 
 
 if __name__ == '__main__':
