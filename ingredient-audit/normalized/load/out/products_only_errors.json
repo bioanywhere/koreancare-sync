@@ -1,0 +1,51 @@
+{
+ "failed": [
+  {
+   "line": 0,
+   "input": {
+    "metafields": [
+     {
+      "ownerId": "gid://shopify/Product/9186078392391",
+      "namespace": "beauty",
+      "key": "ingredient_list",
+      "type": "list.metaobject_reference",
+      "value": "[\"gid://shopify/Metaobject/369385242695\", \"gid://shopify/Metaobject/369385537607\", \"gid://shopify/Metaobject/369385373767\", \"gid://shopify/Metaobject/369389174855\", \"gid://shopify/Metaobject/369385078855\", \"gid://shopify/Metaobject/369389011015\", \"gid://shopify/Metaobject/369386422343\", \"gid://shopify/Metaobject/369389797447\", \"gid://shopify/Metaobject/369400643655\", \"gid://shopify/Metaobject/369389633607\", \"gid://shopify/Metaobject/369426694215\", \"gid://shopify/Metaobject/369387962439\", \"gid://shopify/Metaobject/369391140935\", \"gid://shopify/Metaobject/369405657159\", \"gid://shopify/Metaobject/369415749703\", \"gid://shopify/Metaobject/369386553415\", \"gid://shopify/Metaobject/369382850631\", \"gid://shopify/Metaobject/369395105863\", \"gid://shopify/Metaobject/369394614343\", \"gid://shopify/Metaobject/369441603655\", \"gid://shopify/Metaobject/369411620935\", \"gid://shopify/Metaobject/369390977095\", \"gid://shopify/Metaobject/369393664071\", \"gid://shopify/Metaobject/369411588167\"]"
+     },
+     {
+      "ownerId": "gid://shopify/Product/9186078392391",
+      "namespace": "beauty",
+      "key": "ingredients_unmatched",
+      "type": "list.single_line_text_field",
+      "value": "[\"Lactobacillus Fermentation\", \"Bergamot Oil\", \"Shea Butter\", \"Green Tea Extract\", \"Red Iron Oxide\", \"Ginger Extract\", \"Salvia leaf extract\", \"Lemongrass extract\", \"Lavender Flower Extract\", \"Viniger\", \"Indian gooseberry fruit extract\", \"Low sweet blueberry extract\", \"Yeast/Bori Seed Fermented Filter\", \"Garlic Extract\", \"Camellia Leaf Extract\", \"Papaya Fruit Extract\", \"Carrot Extract\", \"Ginkgo Leaf Extract\", \"Spanish licorice root extract\", \"Herbal Root Extract\", \"Sunflower Seed Extract\", \"Shiitake Mushroom Extract\", \"Basil Leaf Extract\", \"Bellflower root extract\", \"Pine Leaf Extract\", \"Plum Extract\", \"Apple Extract\", \"Damask Rose Oil\", \"Lavender Oil\", \"Zeranyol\", \"hydrogeneated polydesene\", \"triethylhexanin\", \"hydrogeneated polyisobutene\", \"hydrogeneated lecithin\", \"pizzy-5glyceryl stearate\", \"pizzy-100 stearate\", \"woolly root extract\", \"setearyl alcohol\", \"thromethamine\", \"phytosteryl/isostearyl/stearyl/bhenyl dimerinolyate\", \"trisodium edithii\", \"sweet wormwood extract\", \"ceramide enpi\", \"broad-scented oil\", \"Boswellia resin extract\", \"palmitic acid seed\", \"arabian gum\", \"arabian flower extract\", \"lactobacillus/horserisia flower extract\", \"carum cinnamon extract\", \"carum cinnamon bark extract\", \"high heat medium/leaf extract\", \"clobrass extract\", \"fennel fruit extract\", \"Western pepper extract\", \"Western red pepper paste\", \"red pepper powder\", \"red pepper paste\", \"salvia seed extract\", \"salvia rootacillus/hymine extract\", \"yeast fermented soybean pasteuris extract\", \"carum cava root/grass root extract\", \"yeast fermented extract\", \"petrocellinamonammon bark extract\", \"yeast root medium/leaf extract\", \"clobflower root extract\", \"clover flower extract\", \"Western red pepper extract\", \"sweet red pepper extract\", \"Western red pepper pasteVegetable flower/leaf/stem extract\", \"Staanis extract\", \"Lactobacillus/Pomegranate fermented extract\", \"bitter mint extract\", \"blackcurmin seed extract\", \"isoamylaurate\", \"Asifam fruit extract\", \"Lactobacillus/belly fermented filter\", \"Lactobacillus/rye powder fermented filter\", \"Lactobacillus/Rye flour fermented extract\", \"Lactobacillus/Bureaucoma fermented extract\", \"monascus/rice fermented\", \"yeast/potato extract fermented filter\", \"yeast/Xylinum/red tea fermented\", \"maple leaf extract\", \"Changpo root extract\", \"Gaeul extract\", \"jimmo root extract\", \"mugwort root extract\", \"cabbage extract\", \"turnip root extract\", \"turnip leaf extract\", \"deciduous seed extract\", \"bottle seed extract\", \"quince seed extract\", \"matricaria root extract\", \"watermelon extract\", \"zucchini root extract\", \"citrus root extract\", \"cuneata root extract\", \"sweet root extract\", \"sweet potato root extract\", \"sweet potato leaf extract\", \"vegetable root extract\", \"vegetable seed extract\", \"sweet potato seed leaf extract\", \"vegetable leaf extract\", \"leafy green leaf extract\", \"leaf extract\", \"root extract\", \"root extract of apa root extract\", \"apa root extract\", \"ginka root extract\", \"long bottle leaf extract\", \"Spanish licoris root extract\", \"ginkia root extract\", \"leaf extractBird mushroom fruit body extract\", \"conch flower extract\", \"yakjomil extract\", \"lemon verbena leaf extract\", \"indigo vine extract\", \"lemon chestnut extract\", \"peppermint flower/leaf/stem extract\", \"wild mulberry leaf extract\", \"banana extract\", \"lotus root extract\", \"red bean extract\", \"apricot extract\", \"peach extract\", \"jihwang root extract\", \"roseberry leaf extract\", \"raspberry extract\", \"staining leaf extract\", \"sesame leaf extract\", \"spinach extract\", \"time leaf extract\", \"sea mustard extract\", \"tangerine peel oil\", \"small bean seed oil\", \"orange flower oil\", \"citronelliol\", \"citralalaniol\"]"
+     },
+     {
+      "ownerId": "gid://shopify/Product/9186078392391",
+      "namespace": "beauty",
+      "key": "ingredient_status",
+      "type": "single_line_text_field",
+      "value": "partial"
+     },
+     {
+      "ownerId": "gid://shopify/Product/9186078392391",
+      "namespace": "beauty",
+      "key": "ingredients_source_hash",
+      "type": "single_line_text_field",
+      "value": "c6028bac04ded9f6"
+     }
+    ]
+   },
+   "errors": [
+    {
+     "field": [
+      "metafields",
+      "1",
+      "value"
+     ],
+     "message": "Value has more than 128 elements.",
+     "code": "INVALID_VALUE"
+    }
+   ]
+  }
+ ],
+ "missing_lines": []
+}

@@ -17,4 +17,4 @@ Product metafield definitions (namespace `beauty`)
 - ingredients_source_hash  single_line_text_field
 
 Supplier fields left untouched: custom.ingredients, custom.details, custom.how_to_use.
-No ingredient records and no product links exist yet.
+Loaded 2026-11-19: 73 ingredient_function and 3,081 ingredient records; all 3,392 products linked (see normalized/LOAD_REPORT.md).

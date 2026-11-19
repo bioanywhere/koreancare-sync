@@ -1,0 +1,12 @@
+{
+ "stage": "functions",
+ "bulk_operation": "gid://shopify/BulkOperation/8343369941063",
+ "status": "COMPLETED",
+ "error_code": null,
+ "input_lines": 73,
+ "result_lines": 73,
+ "lines_with_errors": 0,
+ "lines_without_result": 0,
+ "created_at": "2026-11-19T03:55:19Z",
+ "completed_at": "2026-11-19T03:55:30Z"
+}

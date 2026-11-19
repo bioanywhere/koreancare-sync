@@ -99,14 +99,32 @@ def ingredient_fields(r, fn_ids, restrictions):
     return f
 
 
+MAX_TEXT_LIST = 128   # Shopify rejects a list.single_line_text_field with more than 128 entries
+                      # ("Value has more than 128 elements", tested 2026-11-19). Reference lists of 161 were accepted.
+
+
 def product_metafields(p, ing_ids):
-    """Expected values of the four beauty.* metafields for one product (also used by verify_load.py)."""
+    """Expected values of the four beauty.* metafields for one product (also used by verify_load.py).
+
+    If the unmatched-name list is longer than Shopify allows, the first MAX_TEXT_LIST names are stored in
+    their original order and the status is forced to "partial"; see truncated_unmatched()."""
+    um, status = p['shopify_unmatched'], p['status']
+    if len(um) > MAX_TEXT_LIST:
+        um = um[:MAX_TEXT_LIST]
+        if status == 'complete':
+            status = 'partial'
     return {
         'ingredient_list': ('list.metaobject_reference', json.dumps([ing_ids[h] for h in p['verified_handles']])),
-        'ingredients_unmatched': ('list.single_line_text_field', json.dumps(p['shopify_unmatched'], ensure_ascii=False)),
-        'ingredient_status': ('single_line_text_field', p['status']),
+        'ingredients_unmatched': ('list.single_line_text_field', json.dumps(um, ensure_ascii=False)),
+        'ingredient_status': ('single_line_text_field', status),
         'ingredients_source_hash': ('single_line_text_field', p['source_hash']),
     }
+
+
+def truncated_unmatched(prods):
+    """Products whose unmatched list did not fit: (handle, status, total, stored, names left out)."""
+    return [(p['handle'], p['status'], len(p['shopify_unmatched']), MAX_TEXT_LIST, p['shopify_unmatched'][MAX_TEXT_LIST:])
+            for p in prods if len(p['shopify_unmatched']) > MAX_TEXT_LIST]
 
 
 def build(what, sample=None, only_products=None):

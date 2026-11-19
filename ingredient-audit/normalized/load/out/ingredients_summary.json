@@ -1,0 +1,12 @@
+{
+ "stage": "ingredients",
+ "bulk_operation": "gid://shopify/BulkOperation/8343370793031",
+ "status": "COMPLETED",
+ "error_code": null,
+ "input_lines": 3081,
+ "result_lines": 3081,
+ "lines_with_errors": 0,
+ "lines_without_result": 0,
+ "created_at": "2026-11-19T03:55:35Z",
+ "completed_at": "2026-11-19T03:58:05Z"
+}

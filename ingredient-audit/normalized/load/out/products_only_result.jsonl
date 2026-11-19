@@ -1,0 +1,2 @@
+{"data":{"metafieldsSet":{"metafields":[],"userErrors":[{"field":["metafields","1","value"],"message":"Value has more than 128 elements.","code":"INVALID_VALUE"}]}},"__lineNumber":0}
+{"data":{"metafieldsSet":{"metafields":[{"id":"gid:\/\/shopify\/Metafield\/43528615002183","key":"ingredient_list"},{"id":"gid:\/\/shopify\/Metafield\/43528615034951","key":"ingredients_unmatched"},{"id":"gid:\/\/shopify\/Metafield\/43528615067719","key":"ingredient_status"},{"id":"gid:\/\/shopify\/Metafield\/43528615100487","key":"ingredients_source_hash"}],"userErrors":[]}},"__lineNumber":1}
