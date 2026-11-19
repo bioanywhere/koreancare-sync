@@ -56,6 +56,7 @@ NEW_RECORDS = os.path.join(HERE, 'new_ingredients.tsv')    # every ingredient / 
 NEEDS_PUBLISH = os.path.join(HERE, 'needs_publish.tsv')    # ACTIVE products that are not on the Online Store
 DRY_PLAN = os.path.join(HERE, 'dry_run_plan.jsonl')        # not kept in git
 UPLOADED_INDEX = os.path.join(HERE, 'theme_index_uploaded.json')   # copy of the A-Z file as last put into the theme
+INDEX_PATCH = os.path.join(HERE, 'theme_index_patch.sh')         # generated, not kept in git: see write_index_patch()
 INDEX_FILE = IDX.OUT
 
 SUPPLIER_VENDOR = 'vhy00t-a5'
@@ -512,6 +513,46 @@ def index_staleness():
     return sum(1 for k in a if b.get(k) != a[k]) + sum(1 for k in b if k not in a)
 
 
+AWK = ("awk 'NR==FNR{ n=$2; t=substr($0, length($1)+length($2)+3); if($1!=\"D\"){a[n]=a[n] t \"\\n\"} "
+       "if($1!=\"A\"){d[n]=1} next } { if(FNR in a) printf \"%s\", a[FNR]; if(!(FNR in d)) print }'")
+
+
+def write_index_patch():
+    """Write theme_index_patch.sh: a small script for the theme tool that turns the copy in the theme into the
+    fresh file by replacing only the lines that differ, and refuses to save unless the result is byte-identical
+    (md5). Returns its size in characters, or None if there is nothing to patch or no known theme copy."""
+    if os.path.exists(INDEX_PATCH):
+        os.remove(INDEX_PATCH)
+    if not os.path.exists(UPLOADED_INDEX):
+        return None
+    import difflib
+    old = open(UPLOADED_INDEX, encoding='utf-8').read().split('\n')[:-1]
+    new = open(INDEX_FILE, encoding='utf-8').read().split('\n')[:-1]
+    if old == new:
+        return None
+    ops = []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, old, new, autojunk=False).get_opcodes():
+        if tag == 'equal':
+            continue
+        if tag == 'replace' and i2 - i1 == j2 - j1:
+            ops += ['C %d %s' % (i1 + 1 + k, new[j1 + k]) for k in range(i2 - i1)]
+            continue
+        ops += ['A %d %s' % (i1 + 1, l) for l in new[j1:j2]]          # add before old line i1+1
+        ops += ['D %d' % (n + 1) for n in range(i1, i2)]              # drop old line
+    if any(l.strip() == 'BPEOF' for l in ops) or any(int(o.split(' ', 2)[1]) > len(old) for o in ops):
+        return None                                                    # cannot be expressed; upload the whole file
+    md5 = hashlib.md5(open(INDEX_FILE, 'rb').read()).hexdigest()
+    asset = IDX.ASSET
+    body = ("cat > /tmp/bp.patch <<'BPEOF'\n%s\nBPEOF\n%s /tmp/bp.patch %s > /tmp/bp-new.json\n"
+            "wc -c /tmp/bp-new.json\nmd5sum /tmp/bp-new.json\n"
+            "test \"$(md5sum < /tmp/bp-new.json | cut -d' ' -f1)\" = \"%s\" && cp /tmp/bp-new.json %s && echo COPIED\n"
+            "wc -c %s\njq -r '\"entries: \\(.items | length), count field: \\(.count)\"' %s\n"
+            % ('\n'.join(ops), AWK, asset, md5, asset, asset, asset))
+    with open(INDEX_PATCH, 'w', encoding='utf-8') as f:
+        f.write(body)
+    return len(body)
+
+
 # --------------------------------------------------------------------------- run
 
 class Log:
@@ -676,6 +717,7 @@ def cmd_run(args):
             IDX.build()
             IDX.chunk()
             stale = index_staleness()
+            write_index_patch()
             print('theme index asset is stale by %s entries' % ('an unknown number of' if stale is None else stale))
         except Exception as e:
             log.error('A-Z file: %s' % str(e)[:400])
@@ -775,6 +817,8 @@ def cmd_selftest(args):
 def cmd_mark(args):
     json.load(open(INDEX_FILE, encoding='utf-8'))
     shutil.copyfile(INDEX_FILE, UPLOADED_INDEX)
+    if os.path.exists(INDEX_PATCH):
+        os.remove(INDEX_PATCH)
     print('recorded: the theme now holds %s (%d bytes)' % (os.path.basename(INDEX_FILE), os.path.getsize(INDEX_FILE)))
     return 0
 
