@@ -19,6 +19,7 @@ hydrogeneated polyisobutene	14	name-like	HYDROGENATED POLYISOBUTENE	1	ohui-mirac
 setearyl alcohol	14	name-like	CETEARYL ALCOHOL	1	hera-uv-protector-tone-up-50ml
 hydrogeneated lecithin	13	name-like	HYDROGENATED LECITHIN	1	illiyoon-hyaluronic-moisture-cream-100ml
 red 201	13	other			3ce-soft-matte-lipstick-3-5g
+Schizandra Chinensis Fruit Extract	12	name-like	SCHISANDRA CHINENSIS FRUIT EXTRACT	1	sulwhasoo-perfecting-cushion-airy-15g-x-2ea-13n1-ivory
 golden extract	12	name-like	POLLEN EXTRACT	2	isoi-intensive-energizing-cream-ex-60ml
 Phytosterol	11	name-like	PHYTOSTEROLS	1	somebymi-beta-pantenol-repair-cream-50ml
 Zizyphus Jujuba Fruit Extract	11	name-like	ZIZIPHUS JUJUBA FRUIT EXTRACT	1	thehistoryofwhoo-gongjinhyang-radiant-white-moisture-cushion-foundation-no-23-x-2ea
@@ -29,7 +30,6 @@ cetylpyg/pig-10/1 dimethicone	11	name-like	CETYL PEG/PPG-10/1 DIMETHICONE	2	tipt
 fructooligosaccharide	11	name-like	FRUCTOOLIGOSACCHARIDES	1	foodology-coleology-drink-mix-pro-8g-15ea
 red 227	11	other			redcookies-glow-water-wrap-tint-4-5g
 tocoperyl acetate	11	name-like	TOCOPHERYL ACETATE	1	ohui-extreme-white-cream-50ml
-Schizandra Chinensis Fruit Extract	10	name-like	SCHISANDRA CHINENSIS FRUIT EXTRACT	1	sulwhasoo-perfecting-cushion-airy-15g-x-2ea-13n1-ivory
 glyceres-26	10	name-like	GLYCERETH-26	2	belif-ritual-time-honored-tincture-of-chamomile-cream-50ml
 hydrogeneated polydesene	10	name-like	HYDROGENATED POLYDECENE	2	ohui-the-first-geniture-eye-cream-25ml
 polysolbate60	10	name-like	POLYSORBATE 60	1	illiyoon-hyaluronic-moisture-cream-100ml
@@ -90,7 +90,6 @@ hexadecene copolymer	4	name-like	VP/HEXADECENE COPOLYMER	2	tiptoe-glide-shadow-s
 jojobaester	4	name-like	JOJOBA ESTERS	1	somebymi-beta-pantenol-repair-cream-50ml
 octyldodecylstearroylsterate	4	name-like	OCTYLDODECYL STEAROYL STEARATE	2	missha-cotton-contour-4g-baked-bagel
 polyglyceryl-3methylglucose dystearate	4	name-like	POLYGLYCERYL-3 METHYLGLUCOSE DISTEARATE	1	illiyoon-ceramide-unscented-vegan-handcream-50ml
-red	4	other			tiptoe-blurry-puree-blush-z02-rosie-filling-5g
 stearoylutamic acid	4	name-like	STEAROYL GLUTAMIC ACID	2	sulwhasoo-perfecting-cushion-airy-15g-x-2ea-11c1-cool-porcelain
 tocoferyl acetate	4	name-like	TOCOPHERYL ACETATE	2	tiptoe-jelly-stick-006-rosy-step-3-5g
 triethylhexanin	4	name-like	TRIETHYLHEXANOIN	1	ohui-miracle-moisture-emulsion-130ml
@@ -135,6 +134,7 @@ madecasic acid	3	name-like	MADECASSIC ACID	1	thefaceshop-dr-belmeur-advanced-cic
 monascus/rice fermented	3	name-like	MONASCUS/RICE FERMENT	2	su-m37-losecsumma-lumiere-sun-protector-spf50-pa-50ml
 octyldodeces-16	3	name-like	OCTYLDODECETH-16	2	ohui-extreme-white-skin-softner-150ml
 polymethylsiloxane	3	name-like	POLYDIETHYLSILOXANE	2	hera-glow-lasting-foundation-spf-25-pa-35ml-23n1-beige
+red	3	other			tiptoe-blurry-puree-blush-z02-rosie-filling-5g
 red No. 1	3	other			tiptoe-blurry-puree-blush-13-colors
 red No. 227	3	other			itsskin-prestige-foam-2x-ginseng-descargot-150ml
 red No.104	3	other			tiptoe-blurry-puree-blush-z04-sunkissed-tomato-5g
@@ -176,7 +176,6 @@ Blue No.404	2	name-like			tiptoe-syrup-paint-nail-polish-18-colors
 Bulguris Wormwood Extract	2	name-like			tonymoly-intense-care-gold24k-snail-toner-140ml
 Butylene	2	name-like			mary-may-seoul-edition-shea-butter-rice-bran-hand-cream-50ml
 C12-14 Alkes-12	2	name-like	C12-14 ALKETH-12	2	vt-cosmetics-cica-reti-a-mask-30ea
-CAVIAR EXTRACT DELERE Caviar PDRN Serum: WATER	2	other			delere-caviar-pdrn-vita-boost-shot-serum-15ml
 CENTELLA ASIATICA JUICE	2	name-like			centellian24-madeca-double-tightening-ampoule-pad-60pcs
 Capricl/Caprictraiglyceride	2	name-like			redcookies-glow-water-wrap-tint-4-5g
 Caprylic/Capric Triglyceride Ride	2	name-like			hera-glow-lasting-foundation-spf-25-pa-35ml-no-21c1-rose-vanilla
@@ -627,10 +626,7 @@ synthetic fluorofluorofluorophite	2	name-like			sulwhasoo-perfecting-cushion-air
 titanium/titanium dioxides	2	name-like	TITANIUM/TITANIUM DIOXIDE	1	tiptoe-jelly-stick-006-rosy-step-3-5g
 titanium/titanium dioxinolide	2	name-like			tiptoe-jelly-stick-011-tender-mood-3-5g
 tocoperol #Melow talc	2	other			bbia-ready-to-wear-eye-palette
-tocopherol #Cozy talc	2	other			bbia-ready-to-wear-eye-palette
-tocopherol #Darling Dimethicone	2	other			bbia-ready-to-wear-eye-palette
 tocopherol #Hershey iron oxide	2	other			bbia-ready-to-wear-eye-palette
-tocopherol #Toffee talc	2	other			bbia-ready-to-wear-eye-palette
 triethoxycapryl Lylsilane	2	name-like	TRIETHOXYCAPRYLYLSILANE	1	hera-glow-lasting-foundation-spf-25-pa-35ml-no-21c1-rose-vanilla
 triethoxycaprylaine	2	name-like			bbia-ready-to-wear-eye-palette
 triethoxycaprylane	2	name-like			tiptoe-glide-shadow-stick-101-2g
@@ -729,7 +725,6 @@ Acryrates/C10-30 Alkyl Acrylate Crosspolymer	1	name-like	ACRYLATES/C10-30 ALKYL 
 Actinidia Polygama Extract	1	name-like			su-m37-secret-multi-pad-70ea
 Adansonia Digitata Seed	1	name-like			blithe-vital-treatment-9-essential-seeds-150ml
 Adenosine Emulsion-Snail Mucus	1	name-like			dr-g-black-snail-emulsion-150ml
-Adenosine Others: Sodium DNA (PDRN)	1	other			vt-cosmetics-pdrn-cream-100-50ml
 Adlay Seed Extract	1	name-like			anua-heartleaf-77-clear-pad-70ea
 Agarum Cribosum Extract	1	name-like	AGARUM CRIBROSUM EXTRACT	1	heimish-moringa-ceramide-pressed-setting-powder-5g
 Al Zinin	1	name-like			wonjineffect-melaless-cream-80g
@@ -844,6 +839,7 @@ Blackberry Concentrate	1	name-like			foodology-coleology-cut-pro-600mg-60capsule
 Blackcurrant Concentrate	1	name-like			foodology-coleology-cut-pro-600mg-60capsules
 Blackcurrant Juice Concentrate	1	name-like			foodology-coleology-cut-pro-600mg-60capsules
 Blood Tosphingosine	1	name-like			blithe-inbetween-aurora-mist-serum-75ml
+Blue 1 Lake (CI 42090). #03 Rosebud Garden	1	other			romand-better-than-palette-6g-03-rosebud-garden
 Blueberry Juice Concentrate	1	name-like			foodology-coleology-cut-pro-600mg-60capsules
 Bombicola/Glucose/Methyl Rapeseedate Ferment	1	name-like			dr-ceuracle-ac-cure-solution-blue-one-50ml
 Boosting Ingredient Ingredient dedicated to replenishing ceramide	1	other			momonde-probiotics-ceramide-intense-cream-60ml
@@ -940,7 +936,6 @@ Carob Bean	1	name-like			blithe-vital-treatment-8-nourishing-beans-150ml
 Castanea Cretana (Chestnut) Shell Extract	1	name-like	CASTANEA CRENATA SHELL EXTRACT	2	isoi-acni-dr-1st-speedy-gel-cream-50ml
 Cedar Wood Oil	1	name-like			aromatica-vitalizing-rosemary-all-in-one-lotion-300ml
 Cell regeneration	1	name-like			barulab-530-s-peptide-ampoule-plus-2ml-x-30pcs
-Cellulose Other Ingredients: Water/Eau	1	other			thefaceshop-white-jewel-peeling-120ml
 Cenmide NP Phytosphingosine	1	name-like			haruharuwonder-black-rice-pure-mineral-relief-daily-sunscreen-unscented-spf50-50ml
 Centela Asiatica	1	name-like			neogen-real-heartleaf-soothing-essence-150ml
 Centela Asiatica Leaf Extract	1	name-like	CENTELLA ASIATICA LEAF EXTRACT	1	somebymi-truecica-mineral-calming-tone-up-suncream-50ml
@@ -1009,6 +1004,7 @@ Clean	1	name-like			rovectin-intense-moisture-sun-cream-spf-50-pa-50ml
 Clear Fit Master Patch	1	name-like			bundle-cosrx-blemish-duo-50-off
 Cltrus Aurantium Dulcis (Orange) Peel Oil	1	name-like	CITRUS AURANTIUM DULCIS PEEL OIL	1	ma-nyo-galactomy-enzyme-peeling-gel-75ml
 Cnidaria	1	name-like			hanyul-geuk-jin-toner-125ml
+Coccinia Indica Fruit Extract Active	1	name-like			vt-cosmetics-pdrn-cream-100-50ml
 Cocix Lacryma-Jobi Ma-yuen Seed Extract	1	name-like	COIX LACRYMA-JOBI MA-YUEN SEED EXTRACT	1	sulwhasoo-perfecting-cushion-airy-15g-x-2ea-13n1-ivory
 Coco-Betaina	1	name-like	COCO-BETAINE	1	cnp-laboratory-invisible-peeling-cleansing-gel-170ml
 Coco-CaprylateE/Caprate	1	name-like	COCO-CAPRYLATE/CAPRATE	1	mary-may-cica-soothing-sun-cream-spf50-pa-50ml
@@ -1099,7 +1095,6 @@ Driedlea rootstem/root extract	1	name-like			innisfree-perfect-9-intensive-eye-c
 Dry Yeast	1	name-like			foodology-coleology-cutting-jelly-25g-10sticks
 Drying Alcohol	1	name-like			haruharuwonder-rose-pdrn-firming-serum-30ml
 Dual Collagen	1	name-like			ruminae-bouncy-eye-serum-30ml
-Dymeticon isoamylaurate	1	name-like			3ce-soft-matte-lipstick-3-5g-speak-to-me
 Dysodium Adeno Syntrophosphate	1	name-like			ohui-the-first-geniture-cream-intensive-55ml
 Dysuste Aril Malate	1	name-like			hanyul-geuk-jin-eye-cream-30ml
 ETHYLEXYLGLYCERIN	1	name-like	ETHYLHEXYLGLYCERIN	1	nature-republic-super-aqua-max-combination-watery-cream-80ml
@@ -1146,6 +1141,7 @@ Evening Primrose Oil Mineral oil	1	name-like			haruharuwonder-black-rice-10-hyal
 FD&C Blue No. 1	1	name-like			medicube-pdrn-lip-sleeping-mask-10g
 FD&C Red No.40 Powder	1	name-like			foodology-coleology-cutting-jelly-25g-10sticks
 FERULA GALBANIFLUA (GALBANUM)	1	name-like			delere-caviar-pdrn-lift-neck-cream-60ml
+Featured	1	name-like			arencia-fresh-green-rice-mochi-cleanser-120ml
 Ferment	1	name-like			donginbi-red-ginseng-daily-defense-essence-30ml
 Fermented Black Rice extract	1	name-like			haruharuwonder-black-rice-10-hyaluronic-cream-50ml-unscented
 Fermented Black rice	1	name-like			haruharuwonder-black-rice-moisture-deep-cleansing-oil-30ml_official
@@ -1219,6 +1215,7 @@ Great Pine Leaf Extract	1	name-like			anua-heartleaf-77-clear-pad-70ea
 Green Apple Concentrate	1	name-like			foodology-collagen-centella-jelly-25g-10sticks
 Green Apple Flavor	1	name-like			foodology-collagen-centella-jelly-25g-10sticks
 Green Grape Flavor Powder	1	name-like			vitalbeautie-green-tea-probiotics-60-sticks
+Green Tea Dietary Fiber Mixture Powder(Xylitol)	1	name-like			vitalbeautie-green-tea-probiotics-60-sticks
 Green Tea Ext	1	name-like			pyunkangyul-kids-baby-dish-soap-750ml
 Green Tea Extract ( catechins) – Fat metabolism	1	other			foodology-coleology-cut-pro-600mg-60capsules
 Green Tea Poly-saccharide Milk included	1	name-like			vitalbeautie-super-collagen-28vials-25mlx28
@@ -1235,7 +1232,6 @@ Gum Arabic	1	name-like			foodology-coleology-drink-mix-pro-8g-15ea
 Gutylene Glycol	1	name-like	BUTYLENE GLYCOL	1	espoir-water-splash-sun-cream-tone-up-lasting-50ml
 Gwanggwak Oil	1	name-like			primera-organience-barrier-repair-hydration-cream-emulsion-160ml
 Gycolipids	1	name-like	GLYCOLIPIDS	1	centellian24-madeca-cream-time-reverse-50ml
-HYDROGENATED POLYISOBOUTEN	1	name-like	HYDROGENATED POLYISOBUTENE	2	3ce-soft-matte-lipstick-3-5g-speak-to-me
 HYDROLYZED GARDENIA FLORIDA	1	name-like			delere-caviar-pdrn-lift-neck-cream-60ml
 HYDROXYPROPYL	1	name-like			delere-caviar-pdrn-lift-neck-cream-60ml
 Haneulari root extract	1	name-like			thehistoryofwhoo-cheongidan-double-radiant-base-pink-40ml
@@ -1243,11 +1239,11 @@ Hanyeon vinegar leaf extract	1	name-like			atrue-origin-pure-balancing-cleansing
 Hanyeoncho leaf extract	1	name-like			brmud-recovery-mud-mask-110ml
 Hazel	1	name-like			cellfusionc-skin-blemish-balm-intensive-30ml-4-shades_mx
 Hedera Helix (Ivy) Leaf / Stem Eextract	1	name-like	HEDERA HELIX LEAF/STEM EXTRACT	1	blithe-honest-sunscreen-50ml
+Helianthus Annuus (Cape Aloe) Leaf Extract	1	name-like			torriden-balanceful-cica-cleansing-gel-200ml
 Helianthus Annuus (Quillaja) Bark Extract	1	name-like			torriden-balanceful-cica-cleansing-gel-200ml
 Herbal Wheat Extract	1	name-like			isoi-acni-dr-1st-black-deep-claensing-foam-75ml
 Hexyl Cinnama	1	name-like	HEXYL CINNAMAL	1	thehistoryofwhoo-cheongidan-illuminating-regenerating-essence-50ml
 Hexyl Ginnamal	1	name-like	HEXYL CINNAMAL	1	somebymi-super-matcha-pore-tightening-serum-50ml
-Hibiscus Sabdariffa Flower Extract Sub : Water	1	other			coeur-ghost-lifting-ampoule-30ml
 Hibiscus extract	1	name-like			dr-g-black-snail-toner-150ml
 Hierochuntica Extract	1	name-like			abib-collagen-eye-patch-jericho-rose-jelly-90g-60ea
 Hinoki Cypress Bark Extract	1	name-like			hyggee-relief-chamomile-mask-95ml
@@ -1264,7 +1260,6 @@ Humectants	1	name-like			centellian24-madeca-derma-mask-iii-intensive-formula-25
 Hungary	1	name-like			vitalbeautie-green-tea-probiotics-60-sticks
 Hyalulonic Acid	1	name-like	HYALURONIC ACID	1	neogen-real-heartleaf-soothing-essence-150ml
 Hyaluronic	1	name-like			cosrx-the-peptide-collagen-lifting-glow-hydrogel-mask-34g-3ea
-Hyaluronic Acid and Betaine Other Ingredients: Purified Water	1	other			thefaceshop-pomegranate-and-collagen-volume-lifting-toner-160ml
 Hydride Roxypropylcyclodextrin	1	name-like			medicube-soyxidil-shampoo-490ml
 Hydro Generated Lecithin	1	name-like	HYDROGENATED LECITHIN	2	hera-signia-youth-firming-eye-cream-30ml
 Hydrocolloid Adhesive Tape 0.39mm	1	name-like			pyunkangyul-clear-spot-patch-72ea
@@ -1328,10 +1323,10 @@ Isodododecane	1	name-like	ISODODECANE	2	innisfree-skinny-microcara-zero-no-2-bro
 Isomalto-oligosaccharide Mixture Powder Fructooligosaccharide	1	name-like			vitalbeautie-green-tea-probiotics-60-sticks
 Isononyl Isonononanoate	1	name-like	ISONONYL ISONONANOATE	2	entropy-tulle-gloss-7-colors
 Isopentanediol	1	name-like			vt-cosmetics-vitamin-c-astaxanthin-serum-30ml
-Isopropyl Miri State Iostearic Acid	1	name-like			3ce-soft-matte-lipstick-3-5g-speak-to-me
 Isopropyl Titanium Triisosterate	1	name-like	ISOPROPYL TITANIUM TRIISOSTEARATE	1	romand-back-me-tone-up-sun-cushion
 Isostearate	1	name-like			dr-ceuracle-recovery-balm-spf-28-pa-45ml
 Isostearyl	1	name-like			athe-authentic-lip-glowy-balm-3-3g-9-colors
+It uses ingredients like camellia extract	1	other			mediheal-derma-plus-camellia-mask-10ea
 Italian senna leaf extract	1	name-like			farmstay-cica-farm-regenerating-solution-toner-200ml
 JULUM DAVIDIANUM ROOT EXTRACT	1	name-like			centellian24-madeca-double-tightening-ampoule-pad-60pcs
 Japanese Elm Bark Extract	1	name-like			imfrom-rice-toner-pad-60ea
@@ -1476,6 +1471,7 @@ Mandarin Orange Extract	1	name-like			rovectin-aqua-soothing-sun-cream-spf-50-pa
 Mango Concentrate (Mango (Israel))	1	name-like			vitalbeautie-super-collagen-28vials-25mlx28
 Mango Flavor Base (Propylene Glycol, Artificial Flavoring)	1	name-like			vitalbeautie-super-collagen-28vials-25mlx28
 Manuka Leaf Extract	1	name-like			medicube-zero-one-day-exosome-shot-pore-ampoule-25000-13ml
+Marine water	1	name-like			heimish-moringa-ceramide-pressed-setting-powder-5g
 Marjoram Leaf Extract	1	name-like			dalba-white-truffle-repair-sun-serum-spf50-pa-35ml
 Marnesium Sulfate	1	name-like	MAGNESIUM SULFATE	1	haruharuwonder-black-rice-pure-mineral-relief-daily-sunscreen-unscented-spf50-50ml
 Mart Licaria flower/leaf extract	1	name-like			isoi-intensive-energizing-cream-ex-60ml
@@ -1653,7 +1649,6 @@ Pentafluoropropane-Diol-t-Butyl Hydroxylated Octadecyl Citrate	1	name-like			snp
 Peony Flower Extract	1	name-like			hera-uv-protector-multi-defense-fresh-50ml
 Perfume	1	name-like			hera-age-away-aesthetic-bx-emulsion-120ml
 Perila Frutesoens Leaf Extract	1	name-like	PERILLA FRUTESCENS LEAF EXTRACT	2	mediheal-derma-modeling-pack-collagen-firming-ampoule-2ml-powder-28g
-Persian Red Pomegranate Extract	1	name-like			thefaceshop-pomegranate-and-collagen-volume-lifting-toner-160ml
 Persimmon Herb Extract	1	name-like			isoi-acni-dr-1st-black-deep-claensing-foam-75ml
 Persimmon Root Extract extract	1	name-like			dalba-white-truffle-repair-sun-serum-spf50-pa-35ml
 Phaseolus	1	name-like			beplain-mung-bean-ph-balanced-cleansing-foam-80ml
@@ -1665,7 +1660,6 @@ Phus Pinaster Bark Extract	1	name-like	PINUS PINASTER BARK EXTRACT	2	mixsoon-pep
 Phyllostachis Bambusoides Juice	1	name-like	PHYLLOSTACHYS BAMBUSOIDES JUICE	1	iope-moist-cleansing-whipping-foam-180-ml
 Phytosaccharide	1	name-like			snp-gold-collagen-perfection-eye-patch-60-patches
 Phytosing high gods	1	name-like			hanyul-geuk-jin-eye-cream-30ml
-Phytosphingosine Botanical Extracts: Panax Ginseng Root Extract	1	other			vt-cosmetics-pdrn-cream-100-50ml
 Phytosterol/Behenyl/Octyldodecyl Lauroyl Glutamate	1	name-like	PHYTOSTERYL/BEHENYL/OCTYLDODECYL LAUROYL GLUTAMATE	1	snp-collagen-bounce-up-barrier-cream-50ml
 Phytosterol/Behenyl/Octyldodecyl Uroyl Glutamate	1	name-like			hanskin-collagen-peptide-eye-cream-80ml
 Phytosterol/Isostearyl/Cetyl/Stearyl/Behenyl Dimer Dilinoleate	1	name-like	PHYTOSTERYL/ISOSTEARYL/CETYL/STEARYL/BEHENYL DIMER DILINOLEATE	1	hanskin-7-layer-ceramide-cream-70ml
@@ -1701,7 +1695,6 @@ Polyglycery/-3 Methy glucose Distearate	1	name-like	POLYGLYCERYL-3 METHYLGLUCOSE
 Polyglycery/-4 Laurate	1	name-like	POLYGLYCERYL-4 LAURATE	1	mediheal-derma-modeling-pack-collagen-firming-ampoule-2ml-powder-28g
 Polyglyceryi-10 Myristate	1	name-like	POLYGLYCERYL-10 MYRISTATE	1	jumiso-niacinamide-5-overnight-cream-50ml
 Polyglyceryl-13	1	name-like			snp-collagen-bounce-up-hyperactive-gel-mask-28g-x-4ea
-Polyglyceryl-3 Polyricinoleate 2. Shading: Silica	1	other			etudehouse-play-101-stick-contour-stick-duo-5-8g-1-origianl
 Polyglyceryl-6 Polyricynolate	1	name-like	POLYGLYCERYL-6 POLYRICINOLEATE	2	mixsoon-shield-fit-pure-sun-cream-50ml-spf50-pa
 PolyglycerylDiisostearate/Polyhydroxystearate/Sebacate	1	name-like	POLYGLYCERYL-4 DIISOSTEARATE/POLYHYDROXYSTEARATE/SEBACATE	1	beautyofjoseon-matte-sun-stick-mugwort-camelia-18g
 Polygonatum Odoratum Extract	1	name-like	POLYGONUM ODORATUM EXTRACT	2	thehistoryofwhoo-gongjinhyang-mi-essential-makeup-base-40ml
@@ -1831,6 +1824,7 @@ SH-Olgopeptide-2	1	name-like	SH-OLIGOPEPTIDE-2	1	dear-klairs-freshly-juiced-vita
 SINENSIS LEAF WATER	1	name-like			dr-ceuracle-pro-balance-comfort-sun-stick-18g
 SODIUM STEAROYL	1	name-like			beplain-sunmuse-moisture-sunscreen-50ml
 SQUALANESUCROSE POLYSTEARATE	1	name-like			laneige-water-bank-blue-hyaluronic-cream-moisturizer-50ml-for-dry-to-normal-skin
+Saccharomyces Cerevisiae (Yeast) Ferment	1	name-like			tonymoly-intense-care-gold24k-snail-serum-35ml
 Saccharomyces cerevisiae Yeast	1	name-like			tonymoly-intense-care-gold24k-snail-emulsion-140ml
 Saccharomyces cerevisiae ferment extract	1	name-like			ma-nyo-ultimit-all-in-one-sun-lotion-100ml
 Saccharomyces/Barley Seed Ferment Filtrat	1	name-like	SACCHAROMYCES/BARLEY SEED FERMENT FILTRATE	1	mixsoon-natural-bean-lip-mask-balm-11g
@@ -2017,6 +2011,7 @@ Tyrosin	1	name-like	TYROSINE	1	vt-cosmetics-reedle-shot-1000-15ml
 U Zone Cream (White) Water	1	name-like			axis-y-cera-heart-my-type-duo-cream-60ml
 Ubiquitous	1	name-like			wonjineffect-melaless-toner-250g
 Ulgeum Root Extract	1	name-like			su-m37-losecsumma-lumiere-sun-protector-spf50-pa-50ml
+Ultramarines (CI 77007)Helianthus Annuus (Sunflower) Seed Oil	1	name-like			moonshot-conscious-fit-cushion-foundation-pink-moon-12g
 VP/Eicosen Copolymer	1	name-like	VP/EICOSENE COPOLYMER	1	cnp-laboratory-deep-cleansing-perfecta-150ml
 VP/Nuclear Age Cencopolymer	1	name-like			lilybyred-smiley-lip-blending-stick-03-be-happy-with-me
 VP/Nucleoside Decene Copolymer	1	name-like			lilybyred-smiley-lip-blending-stick-01-grin-with-me
@@ -2031,7 +2026,6 @@ Vetiver Oil	1	name-like	VETIVEROL	1	dewytree-pick-and-quick-hydrating-mask-30ea
 Vigna Radiata Seed Powder	1	name-like			morandi-park-grain-enzyme-powder-cleanser-60g
 Vinidamine	1	name-like			snp-collagen-bounce-up-barrier-cream-50ml
 Vinyi Dimethicone	1	name-like	VINYLDIMETHICONE	1	centellian24-madeca-cream-time-reverse-50ml
-Vinyl Dimethicon / Meticon Silsesquioxane	1	name-like			3ce-soft-matte-lipstick-3-5g-speak-to-me
 Vinyl Dimethicon Cross Polymer	1	name-like			redcookies-marshmallow-powder-lipstick-3-5g
 Vinyl Dimethicone/Methicone Silsesquioxane	1	name-like			romand-back-me-tone-up-sun-cushion
 Viola Odorata	1	name-like			delere-caviar-glow-aha-3-toner-250ml
@@ -2047,7 +2041,7 @@ Vitamin B12	1	name-like			foodology-coleology-drink-mix-pro-8g-15ea
 Vitamin B2	1	name-like			foodology-coleology-drink-mix-pro-8g-15ea
 Vitamin B5	1	name-like			neogen-dermalogy-real-hyal-panthenol-serum-30ml
 Vitamin B6	1	name-like			foodology-coleology-drink-mix-pro-8g-15ea
-Vitamin C Other Ingredients: Chicory Root Extract	1	other			vitalbeautie-meta-green-slim-plus-30days-60pills
+Vitamin C Other	1	name-like			vitalbeautie-meta-green-slim-plus-30days-60pills
 Vitamin D3	1	name-like			foodology-coleology-drink-mix-pro-8g-15ea
 Vitamin Mineral Mix Powder	1	name-like			foodology-collagen-centella-jelly-25g-10sticks
 Vitamin Tree Sap	1	name-like			rovectin-vita-tone-up-suncream-spf50-pa-50ml

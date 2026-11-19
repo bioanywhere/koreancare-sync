@@ -190,6 +190,12 @@ def r1(name):
     base = strip_parens(name)
     if base and base != name and '(' not in base and ')' not in base:
         res = r0(base)
+        if res and re.fullmatch(r'[A-Z]{2,4}', base):
+            # "BHA (Salicylic Acid)": a marketing abbreviation explained in brackets; trust the brackets
+            inner = [r0(m.group(0)[1:-1]) for m in PAREN.finditer(name)]
+            inner = {r[0] for r in inner if r}
+            if len(inner) == 1 and res[0] not in inner:
+                return (inner.pop(), 'parenthesis-content')
         if res:
             return (res[0], 'parenthesis-dropped')
     if not re.search(r'[\)\]]\s*$', name) and base:
@@ -203,7 +209,9 @@ def r1(name):
             res = r0(mm.group(1)) if mm else None
         if res:
             ids.add(res[0])
-    if len(ids) == 1 and not name.lstrip().startswith(('(', '[')):
+    # "Red 7 Lake (CI 15850)": a short label followed by one bracketed reference name, nothing after it
+    if (len(ids) == 1 and re.search(r'[\)\]]\s*$', name) and len(PAREN.findall(name)) == 1
+            and 1 <= len(base.split()) <= 4 and not re.search(r'[#:]', base)):
         return (ids.pop(), 'parenthesis-content')
     return None
 
@@ -220,7 +228,8 @@ def r2(name):
             hit = [r for r in rs if r]
             # every part names the same entry, or (label in several languages) at least two
             # parts name the same entry and the remaining parts are not reference names at all
-            if hit and len({r[0] for r in hit}) == 1 and (len(hit) == len(rs) or len(hit) >= 2):
+            rest_ok = all(len(p.split()) <= 4 and not re.search(r'[#:]', p) for p, r in zip(parts, rs) if not r)
+            if hit and len({r[0] for r in hit}) == 1 and (len(hit) == len(rs) or len(hit) >= 2 and rest_ok):
                 return (hit[0][0], 'same-ingredient-slash')
     return None
 
@@ -268,8 +277,10 @@ def space_split(text, partial=False):
             if depth != 0 or best[j] >= INF:
                 continue
             res = r1(' '.join(toks[i:j]))
-            if res and best[j] + 1 < best[i]:
-                best[i] = best[j] + 1
+            # a name matched only through its bracketed part is a weaker piece than a direct match
+            cost = 1.5 if res and res[1] == 'parenthesis-content' else 1
+            if res and best[j] + cost < best[i]:
+                best[i] = best[j] + cost
                 back[i] = (j, res[0])
     if best[0] >= INF:
         return None
@@ -335,6 +346,7 @@ def preclean(raw, flags):
     t = re.sub(r'(?<![\d.])(\d)\s*,\s+(?=\d\s*-)', r'\1,', t)        # "1, 2-Hexanediol"
     # a heading printed in the middle of a line gets a line of its own
     t = re.sub(r'(?i)[ \t]*\b((?:full|key)[ \t]+ingredients?)\b[ \t]*:?[ \t]*', r'\n\1\n', t)
+    t = re.sub(r'(?i)(?<=\S)[ \t]+(ingredients?)[ \t]*:[ \t]*', r'\n\1:\n', t)
 
     def bracket(m):
         inner = m.group(1)
@@ -418,35 +430,51 @@ def process_entry(raw_entry, first, flags, splits):
     res = r2(s)
     if res:
         return [('ing', s, res[0], res[1])]
-    # "...Tocopherol #Shade: Talc..."  (two shade lists run together on one line)
-    m = re.match(r'^(.+?)\s*(#[^:#]{1,40})\s*:\s*(.+)$', s)
-    if m and r2(clean_entry(m.group(1))):
-        flags.add('labels_removed')
-        return (process_entry(m.group(1), False, flags, splits) + [('label', m.group(2))]
-                + process_entry(m.group(3), True, flags, splits))
-    # "Label: Name"  /  "#01 Shade - Name"  /  "Name: what it does"
-    for pat in (r'^(.{1,80}?)\s*:\s*(.+)$', r'^(.{1,50}?)\s+[-–—]\s+(.+)$'):
+    # "Label: Name" / "#01 Shade - Name" / "Name: what it does" / "...Tocopherol #Shade: Talc..."
+    for pat in (r'^(.{1,80}?)\s*:\s*(.+)$', r'^(.{1,50}?)\s+[-–—]\s+(.+)$', r'^(#.{1,40}?)\s+[-–—]\s*(.+)$'):
         m = re.match(pat, s)
         if not m:
             continue
         before, after = clean_entry(m.group(1)), clean_entry(m.group(2))
-        ra = r2(after) if after else None
-        if ra and first:
-            flags.add('labels_removed')
-            return [('label', before), ('ing', after, ra[0], ra[1])]
-        rb = r2(before) if before else None
-        if rb and after:
+        if not before or not after:
+            continue
+        ra = r2(after)
+        sp = None if ra else space_split(after)
+        if ra or sp:
+            tail = [('ing', after, ra[0], ra[1])] if ra else [('ing', x[1], x[2], 'space-split') for x in sp]
+            if sp:
+                splits.append((after, ' | '.join(x[1] for x in sp)))
+            bw = before.split()
+            for cut in range(len(bw) - 1, 0, -1):          # "Tocopherol #Bare" -> Tocopherol + label
+                rp = r2(' '.join(bw[:cut]))
+                if rp:
+                    flags.add('labels_removed')
+                    return [('ing', ' '.join(bw[:cut]), rp[0], rp[1]), ('label', ' '.join(bw[cut:]))] + tail
+            if first or before.startswith('#') or is_label(before) or len(bw) <= 3 and not name_like(before):
+                flags.add('labels_removed')
+                return [('label', before)] + tail
+            if first is False and not is_prose(before) and len(bw) <= 3:
+                flags.add('labels_removed')
+                return [('label', before)] + tail
+            return [('prose', before) if is_prose(before) else ('unm', before)] + tail
+        rb = r2(before)
+        if rb:
             flags.add('descriptions_removed')
             return [('ing', before, rb[0], rb[1]), ('prose', after)]
-        if before and after and name_like(before) and (is_prose(after) or BENEFIT.search(after)):
+        if name_like(before) and (is_prose(after) or BENEFIT.search(after)):
             flags.add('descriptions_removed')
             return [('unm', before), ('prose', after)]
-        if first and after:
-            sp = space_split(after)
-            if sp:
-                flags.add('labels_removed')
-                splits.append((s, ' | '.join(x[1] for x in sp)))
-                return [('label', before)] + [('ing', x[1], x[2], 'space-split') for x in sp]
+    if '#' in s[1:]:                                        # "Simethicone #2 Brown Water / Aqua / Eau"
+        i = s.index('#', 1)
+        rb = r2(clean_entry(s[:i]))
+        aw = s[i:].split()
+        if rb:
+            for cut in range(1, min(5, len(aw))):
+                ra = r2(' '.join(aw[cut:]))
+                if ra:
+                    flags.add('labels_removed')
+                    return [('ing', clean_entry(s[:i]), rb[0], rb[1]), ('label', ' '.join(aw[:cut])),
+                            ('ing', ' '.join(aw[cut:]), ra[0], ra[1])]
     ss = slash_split(s)
     if ss:
         return [('ing', p, rid, 'slash-split') for p, rid in ss]
@@ -460,6 +488,12 @@ def process_entry(raw_entry, first, flags, splits):
     if sp:
         splits.append((s, ' | '.join(x[1] for x in sp)))
         return [('ing', x[1], x[2], 'space-split') for x in sp]
+    if len(s.split()) >= 8:                                  # long run with a few unknown words
+        sp = space_split(s, partial=True)
+        if sp:
+            splits.append((s, ' | '.join(('' if x[0] == 'ing' else '?? ') + x[1] for x in sp)))
+            return [('ing', x[1], x[2], 'space-split') if x[0] == 'ing' else
+                    (('prose', x[1]) if is_prose(x[1]) else ('unm', x[1])) for x in sp]
     if is_prose(s) or BENEFIT.search(s):
         return [('prose', s)]
     if is_label(s) or has_marker and len(s.split()) <= 4 and not name_like(s):

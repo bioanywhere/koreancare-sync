@@ -1,192 +1,192 @@
 {
  "candidate": 447,
- "complete_all_verified": 1937,
+ "complete_all_verified": 1948,
  "cross": {
   "missing -> missing": 140,
-  "ok -> complete": 2117,
+  "ok -> complete": 2122,
   "ok -> missing": 5,
-  "ok -> partial": 888,
-  "unparseable -> complete": 13,
+  "ok -> partial": 883,
+  "unparseable -> complete": 21,
   "unparseable -> missing": 127,
-  "unparseable -> partial": 102
+  "unparseable -> partial": 94
  },
  "flags": {
   "contact_lens_not_a_cosmetic_list": 35,
-  "descriptions_removed": 244,
+  "descriptions_removed": 257,
   "gift_note_removed": 11,
-  "has_candidate_ingredients": 748,
-  "has_unmatched_names": 944,
-  "highlight_or_prose_paragraph_dropped": 164,
-  "key_ingredients_only": 17,
-  "key_ingredients_section_dropped": 396,
-  "labels_removed": 93,
+  "has_candidate_ingredients": 750,
+  "has_unmatched_names": 941,
+  "highlight_or_prose_paragraph_dropped": 167,
+  "key_ingredients_only": 14,
+  "key_ingredients_section_dropped": 398,
+  "labels_removed": 103,
   "may_contain_list": 22,
-  "multi_list": 234,
+  "multi_list": 235,
   "no_ingredient_list_found": 135,
   "no_text": 137,
-  "prose_removed": 303,
+  "prose_removed": 306,
   "sales_restriction_removed": 78,
-  "short_or_highlights_only": 174,
-  "space_separated_list_recovered": 8
+  "short_or_highlights_only": 165,
+  "space_separated_list_recovered": 7
  },
- "links": 112262,
+ "links": 112698,
  "methods": {
-  "cosing-cross-reference": 2302,
-  "cosing-synonym": 472,
-  "exact": 102812,
+  "cosing-cross-reference": 2305,
+  "cosing-synonym": 473,
+  "exact": 102879,
   "manual-alias": 590,
-  "parenthesis-content": 2336,
-  "parenthesis-dropped": 9204,
-  "same-ingredient-slash": 485,
+  "parenthesis-content": 2284,
+  "parenthesis-dropped": 9219,
+  "same-ingredient-slash": 483,
   "slash-split": 28,
-  "space-split": 881
+  "space-split": 1396
  },
  "products": 3392,
- "products_with_unmatched": 944,
+ "products_with_unmatched": 941,
  "ref_collisions": 52,
  "ref_entries": 30080,
  "ref_latest_update": "2023-06-13",
  "ref_redirects": 48,
  "ref_sha256": "e414d9b336ee8117b0853991d9d75f8b0075372512b3550255a962b959acf02f",
- "restricted_in_use": 205,
- "space_split_distinct": 178,
+ "restricted_in_use": 206,
+ "space_split_distinct": 201,
  "status": {
-  "complete": 2130,
+  "complete": 2143,
   "missing": 272,
-  "partial": 990
+  "partial": 977
  },
  "top30": [
   [
    "1,2-Hexanediol",
    "1,2-HEXANEDIOL",
    "verified",
-   2632
+   2642
   ],
   [
    "Water",
    "AQUA",
    "verified",
-   2624
+   2636
   ],
   [
    "Butylene Glycol",
    "BUTYLENE GLYCOL",
    "verified",
-   2339
+   2354
   ],
   [
    "Glycerin",
    "GLYCERIN",
    "verified",
-   2204
+   2218
   ],
   [
    "Ethylhexylglycerin",
    "ETHYLHEXYLGLYCERIN",
    "verified",
-   2004
+   2010
   ],
   [
    "Sodium Hyaluronate",
    "SODIUM HYALURONATE",
    "verified",
-   1303
+   1310
   ],
   [
    "Niacinamide",
    "NIACINAMIDE",
    "verified",
-   1265
+   1274
   ],
   [
    "Disodium EDTA",
    "DISODIUM EDTA",
    "verified",
-   1251
-  ],
-  [
-   "Panthenol",
-   "PANTHENOL",
-   "verified",
-   1190
+   1255
   ],
   [
    "Tocopherol",
    "TOCOPHEROL",
    "verified",
-   1189
+   1199
+  ],
+  [
+   "Panthenol",
+   "PANTHENOL",
+   "verified",
+   1197
   ],
   [
    "Adenosine",
    "ADENOSINE",
    "verified",
-   1147
+   1149
   ],
   [
    "Propanediol",
    "PROPANEDIOL",
    "verified",
-   1090
+   1096
   ],
   [
    "Xanthan Gum",
    "XANTHAN GUM",
    "verified",
-   969
+   975
   ],
   [
    "Hydrogenated Lecithin",
    "HYDROGENATED LECITHIN",
    "verified",
-   940
+   949
   ],
   [
    "Caprylyl Glycol",
    "CAPRYLYL GLYCOL",
    "verified",
-   933
+   935
   ],
   [
    "Dipropylene Glycol",
    "DIPROPYLENE GLYCOL",
    "verified",
-   912
+   919
   ],
   [
    "Caprylic/Capric Triglyceride",
    "CAPRYLIC/CAPRIC TRIGLYCERIDE",
    "verified",
-   881
+   885
   ],
   [
    "Tromethamine",
    "TROMETHAMINE",
    "verified",
-   843
+   847
   ],
   [
    "Fragrance",
    "PARFUM",
    "verified",
-   833
+   835
   ],
   [
    "Carbomer",
    "CARBOMER",
    "verified",
-   825
+   830
   ],
   [
    "Centella Asiatica Extract",
    "CENTELLA ASIATICA EXTRACT",
    "verified",
-   794
+   802
   ],
   [
    "Allantoin",
    "ALLANTOIN",
    "verified",
-   757
+   760
   ],
   [
    "Titanium Dioxide (CI 77891)",
@@ -198,7 +198,7 @@
    "Ceramide NP",
    "CERAMIDE NP",
    "verified",
-   720
+   727
   ],
   [
    "Hydrolyzed Hyaluronic Acid",
@@ -210,31 +210,31 @@
    "Pentylene Glycol",
    "PENTYLENE GLYCOL",
    "verified",
-   680
+   691
   ],
   [
    "Betaine",
    "BETAINE",
    "verified",
-   633
+   636
   ],
   [
    "Dimethicone",
    "DIMETHICONE",
    "verified",
-   621
+   626
   ],
   [
    "Hyaluronic Acid",
    "HYALURONIC ACID",
    "verified",
-   596
+   597
   ],
   [
    "Hydroxyacetophenone",
    "HYDROXYACETOPHENONE",
    "verified",
-   589
+   597
   ]
  ],
  "top_candidates": [
@@ -441,6 +441,11 @@
    ""
   ],
   [
+   "Schizandra Chinensis Fruit Extract",
+   12,
+   "SCHISANDRA CHINENSIS FRUIT EXTRACT"
+  ],
+  [
    "golden extract",
    12,
    "POLLEN EXTRACT"
@@ -459,40 +464,35 @@
    "alginine",
    11,
    "ARGININE"
-  ],
-  [
-   "blue 1",
-   11,
-   ""
   ]
  ],
- "unmatched": 3861,
- "unmatched_mentions": 5255,
- "unmatched_namelike": 3627,
- "unmatched_once": 3197,
- "unmatched_with_suggestion": 862,
- "verified": 3082,
- "water_products": 2624,
+ "unmatched": 3855,
+ "unmatched_mentions": 5246,
+ "unmatched_namelike": 3630,
+ "unmatched_once": 3195,
+ "unmatched_with_suggestion": 861,
+ "verified": 3083,
+ "water_products": 2636,
  "water_spellings": [
   [
    "Water",
-   2018
+   2035
   ],
   [
    "Purified water",
-   422
+   423
   ],
   [
    "WATER / AQUA / EAU",
-   171
+   175
   ],
   [
    "Water(Aqua)",
-   82
+   84
   ],
   [
    "Water (Aqua)",
-   52
+   66
   ],
   [
    "Aqua",
@@ -524,7 +524,7 @@
   ],
   [
    "Water/Eau",
-   13
+   14
   ],
   [
    "Purified Water (Aqua)",
@@ -547,27 +547,11 @@
    5
   ],
   [
-   "23 Aura : WATER (AQUA)",
-   3
-  ],
-  [
    "Water(Aqua/Eau)",
    3
   ],
   [
-   "#1 Black WATER / AQUA / EAU",
-   2
-  ],
-  [
-   "17 Bare : WATER (AQUA)",
-   2
-  ],
-  [
-   "21 Soft : WATER (AQUA)",
-   2
-  ],
-  [
-   "SIMETHICONE #2 Brown WATER / AQUA / EAU",
+   "Brown WATER / AQUA / EAU",
    2
   ],
   [
@@ -583,10 +567,6 @@
    2
   ],
   [
-   "#Face Blur : WATER / AQUA / EAU",
-   1
-  ],
-  [
    "(1step) Aqua/Water",
    1
   ],
@@ -599,75 +579,11 @@
    1
   ],
   [
-   "10 Ease : WATER (AQUA)",
-   1
-  ],
-  [
-   "27 Unseen : WATER (AQUA)",
-   1
-  ],
-  [
-   "30 Melt : WATER (AQUA)",
-   1
-  ],
-  [
-   "40 Dew : WATER (AQUA)",
-   1
-  ],
-  [
-   "45 Calm : WATER (AQUA)",
-   1
-  ],
-  [
-   "50 Haze : WATER (AQUA)",
-   1
-  ],
-  [
-   "60 Trace : WATER (AQUA)",
-   1
-  ],
-  [
    "Aqua(Water/Eau)",
    1
   ],
   [
-   "DISODIUM EDTA FORMULA 2(LOWER): WATER / AQUA / EAU",
-   1
-  ],
-  [
-   "FORMULA 1(UPPER): WATER / AQUA / EAU",
-   1
-  ],
-  [
-   "Mary&May Bergamot & Pear Hand Cream 50ml Aqua(Water)",
-   1
-  ],
-  [
-   "Mary&May Shea Butter & Rice Bran Hand Cream 50ml Aqua(Water)",
-   1
-  ],
-  [
-   "Tocopherol Mary&May Muguet & Lotus Hand Cream 50ml Aqua(Water)",
-   1
-  ],
-  [
    "Water (Carbonated Water)",
-   1
-  ],
-  [
-   "Water(Aqua) Butyloctyl Salicylate",
-   1
-  ],
-  [
-   "Water(Aqua) Glycerin",
-   1
-  ],
-  [
-   "please read the list of ingredients on the packaging to ensure that it is suitable for your personal use. Aqua/Water/Eau",
-   1
-  ],
-  [
-   "synergistically enhancing the benefits of Korean Ginseng Actives. SHEA BUTTER- Helps moisturize and nourish the skin. INGREDIENTS: WATER / AQUA / EAU",
    1
   ]
  ]
