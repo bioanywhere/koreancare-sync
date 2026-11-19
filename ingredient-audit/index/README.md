@@ -19,16 +19,19 @@ a small data file in the theme that a script on the page reads.
 One entry per line, sorted by name:
 
     {"count":3081,"described":200,"items":[
-    ["1,2-Hexanediol","",1],
-    ["Abelmoschus Esculentus (Okra) Fruit Extract","abelmoschus-esculentus-fruit-extract"],
-    ["Abies Sibirica Oil"],
+    ["1,2-Hexanediol","",1,2641],
+    ["Abelmoschus Esculentus (Okra) Fruit Extract","abelmoschus-esculentus-fruit-extract",0,2],
+    ["Abies Sibirica Oil","",0,4],
     ...
     ]}
 
 - 1st element: the name shown.
 - 2nd element: the handle. Left out (or `""`) when it is simply the name in lower case with every run of
   other characters turned into `-`; the page script rebuilds it the same way.
-- 3rd element `1`: the entry has a description (shown in a heavier weight in the list).
+- 3rd element `1`: the entry has a description (shown in a heavier weight in the list); `0` when it has none
+  but a 4th element follows.
+- 4th element: number of products that contain the ingredient (the record's `product_count`), shown as a small
+  number after the name. Run `../products/build_ingredient_products.py load` first so the counts are current.
 
 ## When ingredients change (added, renamed, description added)
 
