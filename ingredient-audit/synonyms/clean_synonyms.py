@@ -34,7 +34,54 @@ NOTE = re.compile(
     r'moisturizing|exfoli|brighten|firming|whitening|elasticity|wrinkle|barrier|^korea', re.I)
 HANGUL = re.compile(r'[ᄀ-ᇿ㄰-㆏가-힯぀-ヿ一-鿿]')
 AMOUNT = re.compile(r'%|\d\s*(ppm|ppb|ppt|pp\b|p\s*pm|mg|μg|µg|ug|mcg|ml|iu)\b|\d[\d,. ]*\d\s*d(a|alton)?\b|/\s*g\b', re.I)
-JUNK = re.compile(r'\bcomplex\b|\btriple\b|\bblend\b|\d\s*step\b|^brown water$', re.I)
+JUNK = re.compile(r'\bcomplex\b|\btriple\b|\bblend\b|\d\s*step\b|\bbrown water\b', re.I)
+ACRONYMS = {'CI', 'BHA', 'AHA', 'PHA', 'LHA', 'FOS', 'PDRN', 'EGF', 'FCF', 'BCA', 'CN', 'MEA', 'DEA', 'PEG', 'PPG',
+            'VP', 'DNA', 'RNA', 'NP', 'AP', 'EOP', 'EDTA', 'PCA', 'HCL', 'PVP', 'SH', 'II', 'III', 'IV', 'VI'}
+SMALL = {'de', 'du', 'of', 'and', 'et'}
+# A second common name in brackets is kept only when it is one of these (reviewed by hand); otherwise the
+# first (most used) bracket spelling wins and later ones, mostly typos or wrong plants, are dropped.
+SECOND_COMMON_OK = {'chamomile', 'rosehip', 'marsh parsley', 'matricaria', 'sea buckthorn'}
+# Reviewed by hand (2026-11-19): entries that survive the rules but are not alternative names.
+# record name -> entries (compared with key(), so case and spacing do not matter)
+MANUAL_DROP = {
+    'Titanium Dioxide': ['citronilide', 'itanium Dioxide'],
+    'Tocopherol': ['Vitamine E'],
+    'Tocopheryl Acetate': ['Vitamin E'],
+    'Sodium Ascorbyl Phosphate': ['Vitamin C'],
+    'Ascorbic Acid': ['Pure Vitamin C'],
+    'Camellia Japonica Seed Oil': ['Plant-derived oils'],
+    'CI 77491': ['ultramarine'],
+    'CI 77492': ['red iron oxide', 'yellow oxide'],
+    'Dextrin': ['Sevenberry Concentrated Powder'],
+    'Propylene Glycol': ['Mango Flavor'],
+    'Zinc Oxide': ['Oligosaccharide Mixture Powder'],
+    'Rosmarinus Officinalis Leaf Extract': ['Infusion'],
+    'Lactobacillus': ['fermentation extract', 'lactinfermentates'],
+    'Lactobacillus/Centella Asiatica Extract Ferment Filtrate': ['Fermented Centella'],
+    'Polydextrose': ['Dietary Fiber'],
+    'Hydrolyzed Extensin': ['Carrot Collagen'],
+    'Sh-Oligopeptide-1': ['EGF Liposome'],
+    'Panax Ginseng Root Extract': ['Wild Simulated Ginseng'],
+    'Glucosyl Stevioside': ['Stevioside'],
+    'Hydrogenated Polydecene': ['C6-20 Olefin', 'C6-14 Olefin'],
+    'Caprylyl/Capryl Glucoside': ['Alkylpolyglucoside'],
+    'Coco-Glucoside': ['Alkylpolyglucoside'],
+    'Sea Salt': ['Pink Salt'],
+    'Oryza Sativa Extract': ['Black Rice'],
+    'Glycine Max Seed Extract': ['Glycine Max (Soy bean) Phytoplacenta Extract'],
+    'Polygonum Cuspidatum Extract': ['Polygonum Cuspidatum (Wormwood) Extract', 'Polygonum cuspidatum (Bitter Grass) Extract',
+                                     'Polygonum cuspidatum (Blue Lotus) Extract', 'Polygonum cuspidatum (Safflower) Extract'],
+    'Nasturtium Officinale Extract': ['nasturtium officinale (blue lotus) extract', 'nasturtium officinale (plate flower) extract'],
+    'Nasturtium Officinale Flower Extract': ['nasturtium officinale (blue lotus) flower extract'],
+    'Helianthus Annuus (Bitter Grass) Extract': ['Helianthus Annuus (Kirayata) Extract'],
+    'Carthamus Tinctorius (Safflower) Seed Oil': ['Carthamus Tinctorius (Sunflower) Seed Oil'],
+    'Lycium Chinense Fruit Extract': ['Lycium Chinense (Golgi Berry) Fruit Extract'],
+    'Citrus Grandis (Grapefruit) Seed Extract': ['Citrus Grandis (Graprfruit) Seed Extract'],
+    'Helianthus Annuus (Sunflower) Seed Wax': ['Helianthus Annuus (Suniower) Seed Wax'],
+}
+MANUAL_DROP = {k.lower(): v for k, v in MANUAL_DROP.items()}
+REWRITE = {'EthylAscorbyl Ether': 'Ethyl Ascorbyl Ether',
+           'Aronia Melanocarpa (Black ChokeBerry) Fruit Extract': 'Aronia Melanocarpa (Black Chokeberry) Fruit Extract'}
 CI_CODE = re.compile(r'^CI \d{5}(:\d)?$')
 
 
@@ -42,6 +89,7 @@ def key(s):
     """Comparison key: case, spaces, hyphens and punctuation removed; 'Cl 77891' reads as 'CI 77891'."""
     s = unicodedata.normalize('NFKC', s).lower()
     s = re.sub(r'\bcl(?=\s*\d{5})', 'ci', s)
+    s = re.sub(r'\bno\.?\s*(?=\d)', '', s)                          # 'Yellow No. 4' = 'Yellow 4'
     return ''.join(c for c in s if c.isalnum())
 
 
@@ -61,6 +109,25 @@ def tidy(s):
     s = re.sub(r'(?<=[A-Za-z])- (?=[a-z])', '', s)                   # "Auran- tium" -> "Aurantium"
     s = re.sub(r'\bC[Il]\s?(?=\d{5}\b)', 'CI ', s)                   # "CI77891", "Cl 77891" -> "CI 77891"
     return re.sub(r'\s+', ' ', s).strip()
+
+
+def recase(s):
+    """ALL-CAPS and all-lowercase entries get normal capitals; mixed-case entries are left as the supplier wrote them."""
+    letters = [c for c in s if c.isalpha()]
+    if not letters: return s
+    def cap(w):
+        m = re.match(r"^((?:[\W\d_])*)([^\W\d_](?:[^\W\d_]|')*)(.*)$", w)
+        if not m: return w
+        pre, word, post = m.groups()
+        if word.upper() in ACRONYMS: return pre + word.upper() + post
+        if word.lower() in SMALL: return pre + word.lower() + post
+        return pre + word[0].upper() + word[1:].lower() + (cap(post[1:]).join([post[0], '']) if post[:1] in '-/(' and len(post) > 1 else post)
+    if all(c.isupper() for c in letters):
+        if all(w.strip('()').upper() in ACRONYMS or not re.search(r'[A-Za-z]{2}', w) for w in re.split(r'[ \-/]', s)): return s
+        return ' '.join(cap(w) for w in s.split(' '))
+    if all(c.islower() for c in letters):
+        return ' '.join(cap(w) if w[:1].isascii() else w for w in s.split(' '))
+    return s
 
 
 def balanced(s):
@@ -115,13 +182,25 @@ def clean_record(name, inci, raw, other_names):
     """Returns (after, dropped) where dropped is a list of {entry, reason}."""
     name_k, inci_k = key(name), key(inci or '')
     vocab = {w.lower() for w in re.findall(r'[A-Za-z]{5,}', name + ' ' + (inci or ''))}
-    kept = []      # [key, text, position]
+    kept = []      # [key, text, key without bracket content]
+    manual = {key(x) for x in MANUAL_DROP.get(name.lower(), [])}
+    name_parts = {key(m) for m in re.findall(r'\(([^()]*)\)', name)} | {key(re.sub(r'\s*\([^()]*\)\s*$', '', name))} - {name_k, ''}
     dropped = []
 
     def offer(text, src, promoted=False):
-        k = key(text)
+        text = recase(REWRITE.get(text, text)); k = key(text)
+        if k in manual: dropped.append({'entry': src, 'reason': 'reviewed by hand: not an alternative name (%s)' % text}); return
+        if k in name_parts: dropped.append({'entry': src, 'reason': 'already part of the name'}); return
+        nb = key(re.sub(r'\([^()]*\)', '', text))
+        inner = [m.strip().lower() for m in re.findall(r'\(([^()]*)\)', text)]
+        if inner and nb != k:
+            for item in kept:
+                if item[2] == nb and item[0] != k and not (set(inner) & SECOND_COMMON_OK):
+                    dropped.append({'entry': src, 'reason': 'bracket variant of an earlier entry (typo or different plant name)'}); return
         if k == name_k: dropped.append({'entry': src, 'reason': 'same as the name'}); return
         if inci_k and k == inci_k: dropped.append({'entry': src, 'reason': 'same as the INCI name'}); return
+        if re.search(r'CI \d{5}', text) and not CI_CODE.match(text):
+            dropped.append({'entry': src, 'reason': 'mixes a colour code with other text'}); return
         if sum(c.isalpha() for c in text) < 3 and not CI_CODE.match(text):
             dropped.append({'entry': src, 'reason': 'fewer than 3 letters'}); return
         if promoted and k in other_names:
@@ -130,7 +209,7 @@ def clean_record(name, inci, raw, other_names):
             if item[0] == k:
                 if badness(text) < badness(item[1]): item[1] = text
                 dropped.append({'entry': src, 'reason': 'same as an earlier entry'}); return
-        kept.append([k, text])
+        kept.append([k, text, nb if inner else None])
 
     for src in raw:
         if HANGUL.search(src): dropped.append({'entry': src, 'reason': 'contains Korean text'}); continue
@@ -140,10 +219,10 @@ def clean_record(name, inci, raw, other_names):
         s = rejoin_split_words(s, vocab)
         if s.startswith('(') and s.endswith(')') and balanced(s[1:-1]): s = s[1:-1].strip()   # "(Water/Aqua)"
         s = re.sub(r'^\([^()]*\)\s*', '', s)                                                  # "(1step) Aqua/Water"
-        if JUNK.search(s): dropped.append({'entry': src, 'reason': 'marketing or product-step wording'}); continue
         if key(s) in (name_k, inci_k) or key(re.sub(r'\([^()]*\)', '', s)) == name_k and any(
                 key(m) and key(m) in name_k for m in re.findall(r'\(([^()]*)\)', s)):
             offer(s if key(s) in (name_k, inci_k) else name, src); continue
+        if JUNK.search(s): dropped.append({'entry': src, 'reason': 'marketing or product-step wording'}); continue
         parts = [p.strip() for p in s.split('/')]
         if len(parts) > 1 and any(key(p) in (name_k, inci_k) for p in parts) and all(
                 not split_trailing(p) or key(split_trailing(p)[0]) in (name_k, inci_k) or key(split_trailing(p)[1]) in (name_k, inci_k) for p in parts):
@@ -163,14 +242,16 @@ def clean_record(name, inci, raw, other_names):
                 dropped.append({'entry': src, 'reason': 'bracket with an amount or code removed: (%s)' % inner}); s = base; continue
             if NOTE.search(inner) or ',' in inner:
                 dropped.append({'entry': src, 'reason': 'bracket with a function/marketing note removed: (%s)' % inner}); s = base; continue
-            if key(base) in (name_k, inci_k) or key(inner) in (name_k, inci_k) or CI_CODE.match(tidy(inner)) or CI_CODE.match(base):
+            if key(base) in (name_k, inci_k) or key(inner) in (name_k, inci_k) or CI_CODE.match(tidy(inner)) or CI_CODE.match(base) \
+                    or any(item[0] == key(base) for item in kept):
                 alt = tidy(inner); s = base
             break
         if AMOUNT.search(s) and not split_trailing(s):
             dropped.append({'entry': src, 'reason': 'contains a percentage or amount'}); continue
         offer(s, src)
-        if alt: offer(alt, src, promoted=True)
-    after = [t for _, t in kept]
+        for a in ([p.strip() for p in alt.split('/')] if alt and any(key(p) in (name_k, inci_k) for p in alt.split('/')) else [alt] if alt else []):
+            offer(a, src, promoted=True)
+    after = [item[1] for item in kept]
     for t in after[CAP:]: dropped.append({'entry': t, 'reason': 'over the limit of %d entries' % CAP})
     return after[:CAP], dropped
 
