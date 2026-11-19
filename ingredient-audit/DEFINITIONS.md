@@ -1,0 +1,20 @@
+# Shopify definitions for the ingredient database (created 2026-11-19)
+
+Metaobject definitions
+- ingredient            gid://shopify/MetaobjectDefinition/41247670343
+- ingredient_function   gid://shopify/MetaobjectDefinition/41247572039
+- skin_concern          gid://shopify/MetaobjectDefinition/41247604807
+- skin_type             gid://shopify/MetaobjectDefinition/41247637575
+
+Ingredient fields: name, inci_name, synonyms, cas_number, functions, description, concerns,
+skin_types, cautions, regulatory_notes, source_urls, verification_status
+(verified | inferred | unreviewed), last_reviewed, pairs_well_with, use_with_care_with.
+
+Product metafield definitions (namespace `beauty`)
+- ingredient_list          list.metaobject_reference -> ingredient (declared order)
+- ingredients_unmatched    list.single_line_text_field
+- ingredient_status        complete | partial | missing
+- ingredients_source_hash  single_line_text_field
+
+Supplier fields left untouched: custom.ingredients, custom.details, custom.how_to_use.
+No ingredient records and no product links exist yet.
