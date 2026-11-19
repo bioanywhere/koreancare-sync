@@ -109,12 +109,8 @@ def product_metafields(p, ing_ids):
     }
 
 
-def main():
-    what = sys.argv[1]
-    sample = None
-    if '--sample' in sys.argv:
-        sample = json.load(open(os.path.join(HERE, 'sample.json')))
-    os.makedirs(OUT, exist_ok=True)
+def build(what, sample=None, only_products=None):
+    """Return (lines, mutation) for one stage. sample: dict like sample.json; only_products: set of handles."""
     master = load_master()
     if sample:
         master = [r for r in master if r['handle'] in sample['ingredients']]
@@ -141,6 +137,8 @@ def main():
         prods = load_products()
         if sample:
             prods = [p for p in prods if p['handle'] in sample['products']]
+        if only_products is not None:
+            prods = [p for p in prods if p['handle'] in only_products]
         for p in prods:
             mf = product_metafields(p, ing_ids)
             lines.append({'metafields': [{'ownerId': p['id'], 'namespace': 'beauty', 'key': k, 'type': t, 'value': v}
@@ -148,6 +146,16 @@ def main():
         mutation = MFSET
     else:
         sys.exit(__doc__)
+    return lines, mutation
+
+
+def main():
+    what = sys.argv[1]
+    sample = None
+    if '--sample' in sys.argv:
+        sample = json.load(open(os.path.join(HERE, 'sample.json')))
+    os.makedirs(OUT, exist_ok=True)
+    lines, mutation = build(what, sample)
     path = os.path.join(OUT, what + ('_sample' if sample else '') + '.jsonl')
     with open(path, 'w', encoding='utf-8') as f:
         for l in lines:

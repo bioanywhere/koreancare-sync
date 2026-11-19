@@ -1,0 +1,52 @@
+{
+ "function_records_in_shopify": 13,
+ "function_records_expected": 13,
+ "function_records_not_in_source": [],
+ "ingredient_records_in_shopify": 5,
+ "ingredient_records_expected": 5,
+ "ingredient_records_not_in_source": [],
+ "products_checked": 2,
+ "products_in_shopify": 3392,
+ "status_in_shopify": {
+  "partial": 2
+ },
+ "status_in_source_file": {
+  "partial": 2
+ },
+ "mismatches": 0,
+ "first_mismatches": [],
+ "spot_check": [
+  {
+   "handle": "madeca21-tecassoside-calming-ampoule-20ml",
+   "vendor": "vhy00t-a5",
+   "status_shopify": "partial",
+   "status_source": "partial",
+   "linked": 3,
+   "expected_linked": 3,
+   "order_identical_to_source_file": true,
+   "linked_names_found_in_original_text": 3,
+   "order_inversions_vs_original_text": 0,
+   "unmatched": 1,
+   "unmatched_expected": 1,
+   "unmatched_identical": true,
+   "unmatched_found_in_original_text": 0,
+   "original_text_chars": 71
+  },
+  {
+   "handle": "cosrx-acne-pimple-master-patch-24ea",
+   "vendor": "vhy00t-a5",
+   "status_shopify": "partial",
+   "status_source": "partial",
+   "linked": 1,
+   "expected_linked": 1,
+   "order_identical_to_source_file": true,
+   "linked_names_found_in_original_text": 1,
+   "order_inversions_vs_original_text": 0,
+   "unmatched": 6,
+   "unmatched_expected": 6,
+   "unmatched_identical": true,
+   "unmatched_found_in_original_text": 6,
+   "original_text_chars": 161
+  }
+ ]
+}

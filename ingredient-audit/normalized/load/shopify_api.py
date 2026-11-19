@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Minimal Shopify Admin GraphQL client for the ingredient load.
+
+The access token is NOT in this file or in the environment: the session's network proxy replaces the
+placeholder header value below with the real token. Reads throttleStatus on every response and waits
+when the cost bucket is low or Shopify answers THROTTLED.
+"""
+import json, sys, time
+import requests
+
+SHOP = 'vhy00t-a5.myshopify.com'
+URL = 'https://%s/admin/api/2025-10/graphql.json' % SHOP
+HEADERS = {'Content-Type': 'application/json', 'X-Shopify-Access-Token': 'proxy-injected'}
+_session = requests.Session()
+
+
+def gql(query, variables=None, tries=8):
+    """Run one GraphQL call. Returns the `data` dict. Raises on transport or top-level errors."""
+    body = json.dumps({'query': query, 'variables': variables or {}})
+    wait = 2.0
+    for attempt in range(tries):
+        try:
+            r = _session.post(URL, data=body.encode('utf-8'), headers=HEADERS, timeout=120)
+        except requests.RequestException as e:
+            sys.stderr.write('transport error (%s), retry in %.0fs\n' % (type(e).__name__, wait))
+            time.sleep(wait); wait = min(wait * 2, 60)
+            continue
+        if r.status_code in (429, 500, 502, 503, 504):
+            sys.stderr.write('HTTP %d, retry in %.0fs\n' % (r.status_code, wait))
+            time.sleep(float(r.headers.get('Retry-After', wait))); wait = min(wait * 2, 60)
+            continue
+        if r.status_code != 200:
+            raise RuntimeError('HTTP %d: %s' % (r.status_code, r.text[:500]))
+        j = r.json()
+        thr = (j.get('extensions') or {}).get('cost', {}).get('throttleStatus')
+        errs = j.get('errors')
+        if errs and any((e.get('extensions') or {}).get('code') == 'THROTTLED' for e in errs):
+            need = (j['extensions']['cost'].get('requestedQueryCost') or 500)
+            avail = thr['currentlyAvailable'] if thr else 0
+            pause = max(1.0, (need - avail) / (thr['restoreRate'] if thr else 50.0)) + 0.5
+            sys.stderr.write('THROTTLED, waiting %.1fs\n' % pause)
+            time.sleep(pause)
+            continue
+        if errs:
+            raise RuntimeError('GraphQL errors: %s' % json.dumps(errs)[:1500])
+        if thr and thr['currentlyAvailable'] < 0.25 * thr['maximumAvailable']:
+            time.sleep((0.5 * thr['maximumAvailable'] - thr['currentlyAvailable']) / thr['restoreRate'])
+        return j['data']
+    raise RuntimeError('gave up after %d tries' % tries)
+
+
+def paginate(query, path, variables=None):
+    """Yield nodes of a connection. `query` must take $cursor and select pageInfo{hasNextPage endCursor}."""
+    cursor = None
+    while True:
+        v = dict(variables or {}); v['cursor'] = cursor
+        d = gql(query, v)
+        for k in path:
+            d = d[k]
+        for n in d['nodes']:
+            yield n
+        if not d['pageInfo']['hasNextPage']:
+            return
+        cursor = d['pageInfo']['endCursor']
