@@ -17,4 +17,5 @@ Product metafield definitions (namespace `beauty`)
 - ingredients_source_hash  single_line_text_field
 
 Supplier fields left untouched: custom.ingredients, custom.details, custom.how_to_use.
+Step 6 added `editorial_status` (none | ai_draft | reviewed) to ingredient; 9 skin_concern and 5 skin_type records; 200 AI-drafted descriptions (see enrichment/ENRICHMENT_REPORT.md).
 Loaded 2026-11-19: 73 ingredient_function and 3,081 ingredient records; all 3,392 products linked (see normalized/LOAD_REPORT.md).
