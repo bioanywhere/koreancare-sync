@@ -1,0 +1,33 @@
+{
+ "candidate": 353,
+ "colour_name_candidates": 47,
+ "colour_name_products": 63,
+ "merges": {
+  "ci-77480": "gold",
+  "ci-77491-iron-oxide-red": "ci-77491",
+  "ci-77891": "titanium-dioxide",
+  "ci-77947": "zinc-oxide"
+ },
+ "products_after_merge": {
+  "ci-77491": 351,
+  "gold": 49,
+  "titanium-dioxide": 761,
+  "zinc-oxide": 109
+ },
+ "products_with_unmatched": 1038,
+ "status": {
+  "complete": 1999,
+  "missing": 289,
+  "partial": 1104
+ },
+ "status_change_from_step3": {
+  "complete -> complete": 1999,
+  "complete -> partial": 118,
+  "missing -> missing": 284,
+  "partial -> missing": 5,
+  "partial -> partial": 986
+ },
+ "unmatched_entries": 8011,
+ "verified": 3081,
+ "verified_links": 109679
+}
