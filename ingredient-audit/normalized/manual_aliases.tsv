@@ -1,0 +1,4 @@
+alias	target_inci	justification
+Eau	AQUA	French label word for water; suppliers print it only in trilingual labels such as "Water / Aqua / Eau". CosIng lists AQUA as the INCI name for water.
+Fragrance	PARFUM	"Fragrance" is the US label term for what the EU inventory calls PARFUM; suppliers print both together ("Fragrance / Parfum", "Fragrance (Parfum)"). CosIng has PARFUM (function FRAGRANCE, PERFUMING) and no entry named FRAGRANCE.
+Vitamin E	TOCOPHEROL	The CosIng description of TOCOPHEROL ends with "Vitamin E", so the reference itself supports this name. Note: a supplier may loosely write "Vitamin E" for tocopheryl acetate; review if exactness matters.

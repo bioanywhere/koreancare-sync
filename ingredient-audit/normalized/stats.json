@@ -1,0 +1,681 @@
+{
+ "candidate": 453,
+ "complete_all_verified": 1895,
+ "cross": {
+  "missing -> missing": 140,
+  "ok -> complete": 2070,
+  "ok -> missing": 5,
+  "ok -> partial": 935,
+  "unparseable -> complete": 13,
+  "unparseable -> missing": 104,
+  "unparseable -> partial": 125
+ },
+ "flags": {
+  "descriptions_removed": 105,
+  "gift_note_removed": 11,
+  "has_candidate_ingredients": 760,
+  "has_unmatched_names": 999,
+  "highlight_or_prose_paragraph_dropped": 158,
+  "key_ingredients_only": 39,
+  "key_ingredients_section_dropped": 373,
+  "labels_removed": 106,
+  "may_contain_list": 22,
+  "multi_list": 233,
+  "no_ingredient_list_found": 112,
+  "no_text": 137,
+  "prose_removed": 302,
+  "sales_restriction_removed": 78,
+  "short_or_highlights_only": 197,
+  "space_separated_list_recovered": 8
+ },
+ "links": 112256,
+ "methods": {
+  "cosing-cross-reference": 2266,
+  "cosing-synonym": 472,
+  "exact": 102829,
+  "manual-alias": 590,
+  "parenthesis-content": 2322,
+  "parenthesis-dropped": 9198,
+  "same-ingredient-slash": 482,
+  "slash-split": 28,
+  "space-split": 883
+ },
+ "products": 3392,
+ "products_with_unmatched": 999,
+ "ref_collisions": 52,
+ "ref_entries": 30080,
+ "ref_latest_update": "2023-06-13",
+ "ref_redirects": 45,
+ "ref_sha256": "e414d9b336ee8117b0853991d9d75f8b0075372512b3550255a962b959acf02f",
+ "restricted_in_use": 205,
+ "space_split_distinct": 178,
+ "status": {
+  "complete": 2083,
+  "missing": 249,
+  "partial": 1060
+ },
+ "top30": [
+  [
+   "1,2-Hexanediol",
+   "1,2-HEXANEDIOL",
+   "verified",
+   2632
+  ],
+  [
+   "Water",
+   "AQUA",
+   "verified",
+   2602
+  ],
+  [
+   "Butylene Glycol",
+   "BUTYLENE GLYCOL",
+   "verified",
+   2339
+  ],
+  [
+   "Glycerin",
+   "GLYCERIN",
+   "verified",
+   2204
+  ],
+  [
+   "Ethylhexylglycerin",
+   "ETHYLHEXYLGLYCERIN",
+   "verified",
+   2004
+  ],
+  [
+   "Sodium Hyaluronate",
+   "SODIUM HYALURONATE",
+   "verified",
+   1303
+  ],
+  [
+   "Niacinamide",
+   "NIACINAMIDE",
+   "verified",
+   1263
+  ],
+  [
+   "Disodium EDTA",
+   "DISODIUM EDTA",
+   "verified",
+   1251
+  ],
+  [
+   "Panthenol",
+   "PANTHENOL",
+   "verified",
+   1190
+  ],
+  [
+   "Tocopherol",
+   "TOCOPHEROL",
+   "verified",
+   1189
+  ],
+  [
+   "Adenosine",
+   "ADENOSINE",
+   "verified",
+   1147
+  ],
+  [
+   "Propanediol",
+   "PROPANEDIOL",
+   "verified",
+   1090
+  ],
+  [
+   "Xanthan Gum",
+   "XANTHAN GUM",
+   "verified",
+   969
+  ],
+  [
+   "Hydrogenated Lecithin",
+   "HYDROGENATED LECITHIN",
+   "verified",
+   940
+  ],
+  [
+   "Caprylyl Glycol",
+   "CAPRYLYL GLYCOL",
+   "verified",
+   933
+  ],
+  [
+   "Dipropylene Glycol",
+   "DIPROPYLENE GLYCOL",
+   "verified",
+   912
+  ],
+  [
+   "Caprylic/Capric Triglyceride",
+   "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "verified",
+   881
+  ],
+  [
+   "Tromethamine",
+   "TROMETHAMINE",
+   "verified",
+   843
+  ],
+  [
+   "Fragrance",
+   "PARFUM",
+   "verified",
+   833
+  ],
+  [
+   "Carbomer",
+   "CARBOMER",
+   "verified",
+   825
+  ],
+  [
+   "Centella Asiatica Extract",
+   "CENTELLA ASIATICA EXTRACT",
+   "verified",
+   793
+  ],
+  [
+   "Allantoin",
+   "ALLANTOIN",
+   "verified",
+   757
+  ],
+  [
+   "Titanium Dioxide (CI 77891)",
+   "TITANIUM DIOXIDE",
+   "verified",
+   743
+  ],
+  [
+   "Ceramide NP",
+   "CERAMIDE NP",
+   "verified",
+   719
+  ],
+  [
+   "Hydrolyzed Hyaluronic Acid",
+   "HYDROLYZED HYALURONIC ACID",
+   "verified",
+   710
+  ],
+  [
+   "Pentylene Glycol",
+   "PENTYLENE GLYCOL",
+   "verified",
+   680
+  ],
+  [
+   "Betaine",
+   "BETAINE",
+   "verified",
+   633
+  ],
+  [
+   "Dimethicone",
+   "DIMETHICONE",
+   "verified",
+   621
+  ],
+  [
+   "Hyaluronic Acid",
+   "HYALURONIC ACID",
+   "verified",
+   594
+  ],
+  [
+   "Hydroxyacetophenone",
+   "HYDROXYACETOPHENONE",
+   "verified",
+   589
+  ]
+ ],
+ "top_candidates": [
+  [
+   "Red Iron Oxide",
+   108
+  ],
+  [
+   "Black Iron Oxide",
+   70
+  ],
+  [
+   "Green Tea Extract",
+   54
+  ],
+  [
+   "Shea Butter",
+   45
+  ],
+  [
+   "Ethanol",
+   42
+  ],
+  [
+   "Yellow Iron Oxide",
+   41
+  ],
+  [
+   "Iron Oxide Red",
+   38
+  ],
+  [
+   "Macadamia Seed Oil",
+   36
+  ],
+  [
+   "Denatured Alcohol",
+   31
+  ],
+  [
+   "Sunflower Seed Oil",
+   31
+  ],
+  [
+   "Bergamot Oil",
+   30
+  ],
+  [
+   "Carrot Extract",
+   29
+  ],
+  [
+   "Olive Oil",
+   26
+  ],
+  [
+   "Cacao Extract",
+   24
+  ],
+  [
+   "Iron Oxide",
+   24
+  ],
+  [
+   "Peony Root Extract",
+   24
+  ],
+  [
+   "Apple Extract",
+   23
+  ],
+  [
+   "Flavoring",
+   22
+  ],
+  [
+   "Chestnut Bark Extract",
+   21
+  ],
+  [
+   "Lavender Oil",
+   21
+  ],
+  [
+   "Grape extract",
+   20
+  ],
+  [
+   "Fig Extract",
+   19
+  ],
+  [
+   "Jojoba Seed Oil",
+   19
+  ],
+  [
+   "Spanish licorice root extract",
+   18
+  ],
+  [
+   "Holy Basil Leaf Extract",
+   17
+  ]
+ ],
+ "top_unmatched": [
+  [
+   "acrylate/C10-30 alkyl acrylate crosspolymer",
+   56,
+   "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER"
+  ],
+  [
+   "capryl glycol",
+   25,
+   "CAPRYLYL GLYCOL"
+  ],
+  [
+   "triethoxycaprylsilane",
+   25,
+   "TRIETHOXYCAPRYLYLSILANE"
+  ],
+  [
+   "Atractyloides Japonica Rhizome Extract",
+   21,
+   "ATRACTYLODES JAPONICA RHIZOME EXTRACT"
+  ],
+  [
+   "yellow No. 4",
+   21,
+   "HC YELLOW NO. 4"
+  ],
+  [
+   "C14-22 alcohol",
+   20,
+   "C14-22 ALCOHOLS"
+  ],
+  [
+   "Glycerine",
+   20,
+   "GLYCERIN"
+  ],
+  [
+   "thromethamine",
+   18,
+   "TROMETHAMINE"
+  ],
+  [
+   "yellow 4",
+   17,
+   ""
+  ],
+  [
+   "ammonium acryloyldimethyltaurate/Vpicopolymer",
+   16,
+   "AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER"
+  ],
+  [
+   "red 202",
+   16,
+   ""
+  ],
+  [
+   "sorbitansequiolate",
+   16,
+   "SORBITAN SESQUIOLEATE"
+  ],
+  [
+   "Lippia Citriodora Leaf Extract",
+   15,
+   "LIPPIA CITRODORA LEAF EXTRACT"
+  ],
+  [
+   "ceresine",
+   14,
+   "CERESIN"
+  ],
+  [
+   "disteadymonium hectorite",
+   14,
+   "DISTEARDIMONIUM HECTORITE"
+  ],
+  [
+   "hexylaurate",
+   14,
+   "HEXYL LAURATE"
+  ],
+  [
+   "hydrogeneated polyisobutene",
+   14,
+   "HYDROGENATED POLYISOBUTENE"
+  ],
+  [
+   "setearyl alcohol",
+   14,
+   "CETEARYL ALCOHOL"
+  ],
+  [
+   "Water Content",
+   13,
+   ""
+  ],
+  [
+   "hydrogeneated lecithin",
+   13,
+   "HYDROGENATED LECITHIN"
+  ],
+  [
+   "red 201",
+   13,
+   ""
+  ],
+  [
+   "etc",
+   12,
+   ""
+  ],
+  [
+   "golden extract",
+   12,
+   "POLLEN EXTRACT"
+  ],
+  [
+   "Phytosterol",
+   11,
+   "PHYTOSTEROLS"
+  ],
+  [
+   "Zizyphus Jujuba Fruit Extract",
+   11,
+   "ZIZIPHUS JUJUBA FRUIT EXTRACT"
+  ]
+ ],
+ "unmatched": 4000,
+ "unmatched_mentions": 5461,
+ "unmatched_namelike": 3630,
+ "unmatched_once": 3306,
+ "unmatched_with_suggestion": 866,
+ "verified": 3083,
+ "water_products": 2602,
+ "water_spellings": [
+  [
+   "Water",
+   1997
+  ],
+  [
+   "Purified water",
+   420
+  ],
+  [
+   "WATER / AQUA / EAU",
+   171
+  ],
+  [
+   "Water(Aqua)",
+   80
+  ],
+  [
+   "Water (Aqua)",
+   52
+  ],
+  [
+   "Aqua",
+   36
+  ],
+  [
+   "Aqua (Water)",
+   36
+  ],
+  [
+   "Water/Aqua",
+   27
+  ],
+  [
+   "Water/ EAU",
+   18
+  ],
+  [
+   "Aqua(Water)",
+   17
+  ],
+  [
+   "Aqua/Water",
+   16
+  ],
+  [
+   "Water/Aqua/Eau",
+   16
+  ],
+  [
+   "Water/Eau",
+   13
+  ],
+  [
+   "Purified Water (Aqua)",
+   9
+  ],
+  [
+   "Deionized Water",
+   6
+  ],
+  [
+   "Water\\Aqua\\Eau",
+   6
+  ],
+  [
+   "Distilled Water",
+   5
+  ],
+  [
+   "Water (Glacier Water)",
+   5
+  ],
+  [
+   "23 Aura : WATER (AQUA)",
+   3
+  ],
+  [
+   "Water(Aqua/Eau)",
+   3
+  ],
+  [
+   "#1 Black WATER / AQUA / EAU",
+   2
+  ],
+  [
+   "17 Bare : WATER (AQUA)",
+   2
+  ],
+  [
+   "21 Soft : WATER (AQUA)",
+   2
+  ],
+  [
+   "SIMETHICONE #2 Brown WATER / AQUA / EAU",
+   2
+  ],
+  [
+   "Water(Carbonated Water)",
+   2
+  ],
+  [
+   "Water(Glacier Water)",
+   2
+  ],
+  [
+   "Water(Solvent)",
+   2
+  ],
+  [
+   "depth. Panthenol/Hyaluronic Acid : Contributes to immediate skin hydration improvement. Ascorbic Acid : Helps with skin antioxidation and brightening. FULL INGREDIENTS Water(Aqua)",
+   2
+  ],
+  [
+   "#Face Blur : WATER / AQUA / EAU",
+   1
+  ],
+  [
+   "(1step) Aqua/Water",
+   1
+  ],
+  [
+   "(2step) Aqua/Water",
+   1
+  ],
+  [
+   "(Water/Aqua)",
+   1
+  ],
+  [
+   "10 Ease : WATER (AQUA)",
+   1
+  ],
+  [
+   "27 Unseen : WATER (AQUA)",
+   1
+  ],
+  [
+   "30 Melt : WATER (AQUA)",
+   1
+  ],
+  [
+   "40 Dew : WATER (AQUA)",
+   1
+  ],
+  [
+   "45 Calm : WATER (AQUA)",
+   1
+  ],
+  [
+   "50 Haze : WATER (AQUA)",
+   1
+  ],
+  [
+   "60 Trace : WATER (AQUA)",
+   1
+  ],
+  [
+   "Aqua(Water/Eau)",
+   1
+  ],
+  [
+   "DISODIUM EDTA FORMULA 2(LOWER): WATER / AQUA / EAU",
+   1
+  ],
+  [
+   "FORMULA 1(UPPER): WATER / AQUA / EAU",
+   1
+  ],
+  [
+   "Ingredients WATER\\AQUA\\EAU",
+   1
+  ],
+  [
+   "Mary&May Bergamot & Pear Hand Cream 50ml Aqua(Water)",
+   1
+  ],
+  [
+   "Mary&May Shea Butter & Rice Bran Hand Cream 50ml Aqua(Water)",
+   1
+  ],
+  [
+   "Tocopherol Mary&May Muguet & Lotus Hand Cream 50ml Aqua(Water)",
+   1
+  ],
+  [
+   "Water (Carbonated Water)",
+   1
+  ],
+  [
+   "Water(Aqua) Butyloctyl Salicylate",
+   1
+  ],
+  [
+   "Water(Aqua) Glycerin",
+   1
+  ],
+  [
+   "please read the list of ingredients on the packaging to ensure that it is suitable for your personal use. Aqua/Water/Eau",
+   1
+  ],
+  [
+   "synergistically enhancing the benefits of Korean Ginseng Actives. SHEA BUTTER- Helps moisturize and nourish the skin. INGREDIENTS: WATER / AQUA / EAU",
+   1
+  ]
+ ]
+}
