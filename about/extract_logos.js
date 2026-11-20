@@ -89,7 +89,7 @@ async function tryUrl(ctx, url, shotPath) {
       const attempts = [];
       let best = null;
       const urls = [...sites[h]];
-      for (const u of [...urls, ...urls.map(u => 'https://web.archive.org/web/2026/' + u)]) {
+      for (const u of urls) {
         const r = await tryUrl(ctx, u, path.join(outDir, h + '_' + attempts.length + '.png'));
         const hay = norm((r.title || '') + ' ' + (r.ogsite || '') + ' ' + (r.text || '') + ' ' + (r.cands || []).map(c => c.ctx + ' ' + (c.src || '')).join(' '));
         r.brand_hit = hay.includes(norm(brand).slice(0, 6)) || hay.includes(norm(h).slice(0, 6));
