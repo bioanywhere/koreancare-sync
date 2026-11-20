@@ -1,0 +1,305 @@
+{
+ "also-tools": {
+  "all": 32
+ },
+ "color-lenses": {
+  "all": 35
+ },
+ "fragrance": {
+  "all": 3
+ },
+ "hair-body": {
+  "all": 115
+ },
+ "hair-body-body-hands": {
+  "all": 35
+ },
+ "hair-body-hair": {
+  "all": 37
+ },
+ "inner-beauty": {
+  "all": 9
+ },
+ "makeup-all": {
+  "all": 632
+ },
+ "makeup-base": {
+  "all": 223
+ },
+ "makeup-cheeks": {
+  "all": 127
+ },
+ "makeup-conceal-set": {
+  "all": 21
+ },
+ "makeup-eyes-brows": {
+  "all": 88
+ },
+ "makeup-lips": {
+  "all": 158
+ },
+ "makeup-prep": {
+  "all": 15
+ },
+ "makeup-with-spf": {
+  "all": 100,
+  "blem": 0,
+  "dry": 0,
+  "dull": 0,
+  "lines": 0,
+  "oily": 0,
+  "sens": 0
+ },
+ "mists": {
+  "all": 34,
+  "blem": 0,
+  "dry": 19,
+  "dull": 4,
+  "lines": 2,
+  "oily": 0,
+  "sens": 8
+ },
+ "nails": {
+  "all": 40
+ },
+ "oral-care": {
+  "all": 8
+ },
+ "routine-cleanse": {
+  "all": 267,
+  "blem": 24,
+  "dry": 30,
+  "dull": 9,
+  "lines": 6,
+  "oily": 33,
+  "sens": 54
+ },
+ "routine-creams": {
+  "all": 407,
+  "blem": 14,
+  "dry": 245,
+  "dull": 48,
+  "lines": 66,
+  "oily": 13,
+  "sens": 119
+ },
+ "routine-essence": {
+  "all": 73,
+  "blem": 2,
+  "dry": 26,
+  "dull": 8,
+  "lines": 12,
+  "oily": 3,
+  "sens": 9
+ },
+ "routine-eye-care": {
+  "all": 74,
+  "blem": 0,
+  "dry": 35,
+  "dull": 11,
+  "lines": 35,
+  "oily": 0,
+  "sens": 7
+ },
+ "routine-face-oils": {
+  "all": 13,
+  "blem": 0,
+  "dry": 3,
+  "dull": 3,
+  "lines": 1,
+  "oily": 0,
+  "sens": 0
+ },
+ "routine-first-cleanse": {
+  "all": 93,
+  "blem": 3,
+  "dry": 10,
+  "dull": 3,
+  "lines": 2,
+  "oily": 15,
+  "sens": 16
+ },
+ "routine-lip-care": {
+  "all": 50,
+  "blem": 0,
+  "dry": 14,
+  "dull": 13,
+  "lines": 3,
+  "oily": 0,
+  "sens": 2
+ },
+ "routine-lotions": {
+  "all": 109,
+  "blem": 4,
+  "dry": 73,
+  "dull": 9,
+  "lines": 13,
+  "oily": 3,
+  "sens": 17
+ },
+ "routine-moisturise": {
+  "all": 608,
+  "blem": 19,
+  "dry": 349,
+  "dull": 77,
+  "lines": 92,
+  "oily": 16,
+  "sens": 145
+ },
+ "routine-protect": {
+  "all": 212,
+  "blem": 4,
+  "dry": 33,
+  "dull": 38,
+  "lines": 5,
+  "oily": 9,
+  "sens": 58
+ },
+ "routine-second-cleanse": {
+  "all": 174,
+  "blem": 21,
+  "dry": 20,
+  "dull": 6,
+  "lines": 4,
+  "oily": 18,
+  "sens": 38
+ },
+ "routine-serums": {
+  "all": 488,
+  "blem": 19,
+  "dry": 214,
+  "dull": 129,
+  "lines": 104,
+  "oily": 31,
+  "sens": 167
+ },
+ "routine-sleeping-masks": {
+  "all": 29,
+  "blem": 1,
+  "dry": 14,
+  "dull": 4,
+  "lines": 9,
+  "oily": 0,
+  "sens": 7
+ },
+ "routine-spot-care": {
+  "all": 38,
+  "blem": 19,
+  "dry": 9,
+  "dull": 3,
+  "lines": 2,
+  "oily": 5,
+  "sens": 22
+ },
+ "routine-starter-sets": {
+  "all": 19
+ },
+ "routine-sun-cream": {
+  "all": 171,
+  "blem": 3,
+  "dry": 30,
+  "dull": 38,
+  "lines": 4,
+  "oily": 5,
+  "sens": 47
+ },
+ "routine-sun-sticks": {
+  "all": 35,
+  "blem": 1,
+  "dry": 3,
+  "dull": 0,
+  "lines": 1,
+  "oily": 4,
+  "sens": 11
+ },
+ "routine-tone": {
+  "all": 401,
+  "blem": 17,
+  "dry": 183,
+  "dull": 63,
+  "lines": 36,
+  "oily": 25,
+  "sens": 108
+ },
+ "routine-toner-pads": {
+  "all": 95,
+  "blem": 6,
+  "dry": 41,
+  "dull": 21,
+  "lines": 9,
+  "oily": 12,
+  "sens": 39
+ },
+ "routine-toners": {
+  "all": 199,
+  "blem": 9,
+  "dry": 97,
+  "dull": 30,
+  "lines": 13,
+  "oily": 10,
+  "sens": 52
+ },
+ "routine-treat": {
+  "all": 600,
+  "blem": 38,
+  "dry": 258,
+  "dull": 143,
+  "lines": 141,
+  "oily": 36,
+  "sens": 196
+ },
+ "sun-cushion": {
+  "all": 6,
+  "blem": 0,
+  "dry": 0,
+  "dull": 0,
+  "lines": 0,
+  "oily": 0,
+  "sens": 0
+ },
+ "weekly-care": {
+  "all": 415,
+  "blem": 15,
+  "dry": 147,
+  "dull": 86,
+  "lines": 79,
+  "oily": 30,
+  "sens": 134
+ },
+ "weekly-patches": {
+  "all": 28,
+  "blem": 1,
+  "dry": 8,
+  "dull": 12,
+  "lines": 14,
+  "oily": 0,
+  "sens": 3
+ },
+ "weekly-peels-scrubs": {
+  "all": 49,
+  "blem": 2,
+  "dry": 3,
+  "dull": 8,
+  "lines": 0,
+  "oily": 8,
+  "sens": 10
+ },
+ "weekly-sheet-masks": {
+  "all": 278,
+  "blem": 8,
+  "dry": 123,
+  "dull": 57,
+  "lines": 60,
+  "oily": 9,
+  "sens": 106
+ },
+ "weekly-wash-off-masks": {
+  "all": 60,
+  "blem": 4,
+  "dry": 13,
+  "dull": 9,
+  "lines": 5,
+  "oily": 13,
+  "sens": 15
+ }
+}
