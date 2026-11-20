@@ -1,0 +1,15 @@
+{%- comment -%}
+  My Beauty Profile loader (rendered in the <head> of layout/theme.liquid). See assets/bp-profile.js.
+{%- endcomment -%}
+{%- liquid
+  assign bp_cosmetic = false
+  if template.name == 'product'
+    assign bp_pt = product.metafields.beauty.product_type.value
+    if bp_pt != blank and bp_pt != 'K-pop album' and bp_pt != 'Beauty tools' and bp_pt != 'Colour lenses'
+      assign bp_cosmetic = true
+    endif
+  endif
+-%}
+{{ 'bp-profile.css' | asset_url | stylesheet_tag }}
+<script>window.BPProfileCfg = { v: {{ shop.metafields.bp_profile.version.value | default: '0' | json }}, data: {{ routes.root_url | append: 'pages/my-beauty-profile?view=bp-match-data' | replace: '//pages', '/pages' | json }}, page: {{ routes.root_url | append: 'pages/my-beauty-profile' | replace: '//pages', '/pages' | json }}, signedIn: {% if customer %}true{% else %}false{% endif %}, cosmetic: {{ bp_cosmetic }} };</script>
+<script src="{{ 'bp-profile.js' | asset_url }}" defer></script>

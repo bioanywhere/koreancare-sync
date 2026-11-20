@@ -1,0 +1,27 @@
+{%- comment -%}
+  My Beauty Profile page (/pages/my-beauty-profile, template page.beauty-profile).
+  The form is rendered by assets/bp-profile.js into #bp-profile-app from the shared taxonomy
+  (shop metafields bp_profile.*, see profile/README.md in the repository). The profile is saved in the
+  visitor's browser only.
+{%- endcomment -%}
+<div class="bp-pf">
+  <div class="bp-pf__wrap">
+    <p class="bp-pf__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+    <h1>{{ section.settings.heading | escape }}</h1>
+    <p class="bp-pf__lead">{{ section.settings.text | escape }}</p>
+    <div id="bp-profile-app"><noscript><p>{{ section.settings.noscript | escape }}</p></noscript></div>
+    <p class="bp-pf__motto">{{ section.settings.motto | escape }}</p>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "My Beauty Profile",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Small label", "default": "My Beauty Profile" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Your skin. Your preferences. Your beauty experience." },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Tell us a little about your skin and what you prefer. We use it to highlight products that fit, pre-fill your routine and warn you about ingredients you want to avoid. Tap to choose; every answer saves by itself." },
+    { "type": "text", "id": "motto", "label": "Closing line", "default": "Beauty Planner matches are based on product data and your own choices. They are not medical advice." },
+    { "type": "text", "id": "noscript", "label": "Message without JavaScript", "default": "Please turn on JavaScript to set up your beauty profile." }
+  ]
+}
+{% endschema %}

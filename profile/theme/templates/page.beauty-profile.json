@@ -1,0 +1,4 @@
+{
+  "sections": { "main": { "type": "bp-profile", "settings": {} } },
+  "order": ["main"]
+}
