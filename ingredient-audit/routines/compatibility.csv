@@ -1,0 +1,400 @@
+product_id,handle,title,slot,retinoid,aha_bha,pha,vitamin_c,ingredient_source,note
+gid://shopify/Product/9181266903111,anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml,[Anua] HEARTLEAF QUERCETINOL PORE DEEP CLEANSING FOAM 150ML,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181267394631,mary-may-vitamin-c-bifida-lotion-120ml,[Mary&May] Vitamin C+Bifida Lotion 120ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9181270999111,hanskin-pha-pore-cleansing-oil-300ml,[Hanskin] PHA Pore Cleansing Oil 300ml,1 Cleanse,0,0,1,0,linked,
+gid://shopify/Product/9181271097415,neogen-dermalogy-calming-cica-tree-pad-150ml-90-pads,[NeoGen] DERMALOGY CALMING CICA TREE PAD 150ML (90 PADS),2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9181288366151,celimax-dual-barrier-mild-gel-cleanser-200ml,[celimax] Dual Barrier Mild Gel Cleanser 200ml,1 Cleanse,0,0,0,1,linked,
+gid://shopify/Product/9181300359239,vt-cosmetics-vita-light-reedle-shot-100-2step-hydrogel-mask-2type,[VT Cosmetics] VITA-LIGHT Reedle Shot 100 2STEP Hydrogel Mask - 2type,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181327982663,isntree-hyper-retinol-ex-1-0-serum-20ml,[Isntree] Hyper Retinol Ex 1.0 Serum 20ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181361012807,clinfinite-black-salt-charcoal-blackhead-deep-cleansing-oil-200ml,[Clinfinite] Black Salt & Charcoal Blackhead Deep Cleansing Oil 200ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181371334727,the-lab-by-blanc-doux-vitamin-c-niacin-deep-toning-ampoule-50ml,[THE LAB By BLANC DOUX] Vitamin C Niacin Deep Toning Ampoule 50ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9181379952711,vt-cosmetics-az-care-cleansing-oil-200ml,[VT Cosmetics] AZ Care Cleansing Oil 200ml,1 Cleanse,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181397647431,snp-glutathione-dark-zero-toning-patch-60-patches,[SNP] Glutathione Dark Zero Toning Patch 60 Patches,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181429923911,dr-jart-cryo-rubber-with-brightening-vitamin-c,[Dr.Jart+] Cryo Rubber with Brightening Vitamin C,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9181455253575,mamonde-pore-shrinker-bakuchiol-retinol-toner-200ml,[Mamonde] Pore Shrinker Bakuchiol Retinol Toner 200ml,2 Tone,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181465149511,ma-nyo-whitening-vita-serum-50ml,[Ma:nyo]  Whitening Vita Serum 50ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9181475602503,cosrx-the-vitamin-c-13-serum-20ml,[Cosrx] The Vitamin C 13 Serum 20ml,3 Treat,0,0,0,1,supplier text,
+gid://shopify/Product/9181807050823,sungboon-editor-green-tomato-deep-pore-clean-enzyme-powder-wash-50g,[SUNGBOON EDITOR] Green Tomato Deep Pore Clean Enzyme Powder Wash 50g,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9181822222407,centellian24-madeca-double-tightening-ampoule-pad-60pcs,[Centellian24] Madeca Double Tightening Ampoule Pad 60pcs,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181827268679,haruharuwonder-black-rice-night-knight-retinol-serum-20ml,[haruharuwonder] Black Rice Night Knight Retinol Serum 20ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181833429063,cellfusionc-1-1-toning-c-vita-shot-ampoule-20g-20g,[CellFusionC] 1+1 Toning C Vita Shot Ampoule 20g+20g,Sets and starter kits,0,0,0,1,linked,
+gid://shopify/Product/9181836771399,filflo-phyto-ac-infused-yulmu-trouble-serum-45ml,[filflo] Phyto ac infused yulmu trouble serum 45ml,3 Treat,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9181858988103,centellian24-madeca-medi-patch-special-color-36pcs,[Centellian24] Madeca Medi Patch Special Color 36pcs,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181886447687,celimax-the-vita-a-retinal-shot-tightening-booster-15ml,[celimax] The Vita-A Retinal Shot Tightening Booster 15ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181888708679,celimax-ji-woo-gae-baking-soda-deep-pore-foam-cleansing-150ml,[celimax] Ji Woo Gae Baking Soda Deep Pore Foam Cleansing 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181910270023,haruharuwonder-centella-phyto-5-peptide-concentrate-cream-3size,[haruharuwonder] Centella Phyto & 5 Peptide Concentrate Cream - 3Size,4 Moisturise,0,0,1,0,linked,
+gid://shopify/Product/9181951950919,tocobo-aha-bha-lemon-toner-150ml,[Tocobo] AHA BHA Lemon Toner 150ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9181979902023,vt-cosmetics-reti-a-reedle-shot-100-2step-hydrogel-mask-2type,[VT Cosmetics] RETI-A Reedle Shot 100 2STEP Hydrogel Mask - 2type,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182043996231,pyunkangyul-calming-clear-spot-patch-slim-care-145ea,[PyunkangYul] Calming Clear Spot Patch (Slim Care) 145ea,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182052745287,centellian24-360º-shot-pdrn-lifting-eye-cream-30ml,[Centellian24] 360º Shot PDRN lifting Eye cream 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182109925447,holikaholika-gold-kiwi-vita-c-plus-brightening-cleansing-foam-150ml,[HolikaHolika] Gold Kiwi Vita C Plus Brightening Cleansing Foam 150ml,1 Cleanse,0,0,0,1,none,
+gid://shopify/Product/9182122377287,centellian24-madeca-azelaic-acid-10-calming-serum-30ml,[Centellian24] Madeca Azelaic Acid 10+ Calming Serum 30ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9182139678791,the-lab-by-blanc-doux-oligo-hyaluronic-acid-deep-glow-serum-85ml,[THE LAB by BLANC DOUX] Oligo Hyaluronic Acid Deep Glow Serum 85ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9182152523847,athe-melaser-programming-ampoule-10ml,[athe] Melaser Programming Ampoule 10ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9182162124871,aestura-atobarrier-365-capsule-toner-300ml,[Aestura] Atobarrier 365 Capsule Toner 300ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9182163763271,beautyofjoseon-revive-under-eye-patch-ginseng-retinal-60ea,[BeautyOfJoseon] Revive Under Eye Patch: Ginseng + Retinal 60ea,Weekly care,1,0,0,0,none,show sunscreen reminder
+gid://shopify/Product/9182179360839,bundle-protect-reverse-duo-5-off,[Bundle] Protect & Reverse Duo ― 5% OFF,Sets and starter kits,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182218780743,medicube-zero-pore-pad-mild-70-pads,[Medicube] Zero Pore Pad Mild 70 pads,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9182227202119,cosdebaha-vm-vitamin-c-msm-serum-30ml,[CosDeBaha] VM Vitamin C MSM Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9182248468551,abib-pdrn-volume-fill-it-booster-creme-2-5-tube-30ml,[Abib] PDRN Volume Fill-It Booster Crème 2.5 Tube 30ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182251581511,abib-pdrn-volume-fill-it-ampoule-5-1-drop-30ml,[Abib] PDRN Volume Fill-It Ampoule 5.1 Drop 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182294704199,numbuzin-no-5-vitamin-concentrated-serum-30ml,[Numbuzin] No.5 Vitamin Concentrated Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9182297260103,numbuzin-no-5-glutathione-vitamin-concentrated-toner-pads-180ml-70pads,[numbuzin] No.5+ Glutathione Vitamin Concentrated Toner Pads 180ml*70pads,2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9182318952519,tocobo-collagen-brightening-eye-gel-cream-30ml,[Tocobo] Collagen Brightening Eye Gel Cream 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182333894727,celimax-the-real-noni-acne-bubble-cleanser-155ml,[celimax] The Real Noni Acne Bubble Cleanser 155ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182341103687,belif-super-drops-pha-5-30-ml,[Belif] Super drops - PHA 5% 30 ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9182347886663,banilacoclean-it-zero-foam-cleanser-pore-clarifying-150ml,[BanilaCo]Clean it Zero Foam Cleanser Pore Clarifying 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182351851591,cnp-laboratory-invisible-peeling-cleansing-gel-170ml,[CNP Laboratory] Invisible Peeling Cleansing Gel 170ml,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9182355849287,somebymi-aha-bha-pha-30days-miracle-acne-clear-foam-100ml,[SomeByMi] AHA-BHA-PHA 30DAYS MIRACLE ACNE CLEAR FOAM 100ml,1 Cleanse,0,1,1,0,supplier text,show sunscreen reminder
+gid://shopify/Product/9182404182087,dear-klairs-freshly-juiced-vitamin-drop-35ml,[Dear Klairs] Freshly Juiced Vitamin Drop 35ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9182415028295,cosrx-aha-7-whitehead-power-liquid-100ml,[Cosrx] AHA 7 Whitehead Power Liquid 100ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182424629319,pyunkangyul-calming-acne-facial-cleanser-100ml,[PyunkangYul] Calming Acne Facial Cleanser 100ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182428037191,aromatica-vitalizing-rosemary-cleansing-oil-200ml,[Aromatica] Vitalizing Rosemary Cleansing Oil 200ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182428954695,dalba-white-truffle-return-oil-cream-cleanser-150ml,[d'Alba] White Truffle Return Oil Cream Cleanser 150ml,1 Cleanse,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182434164807,beautyofjoseon-green-plum-refreshing-toner-aha-bha-150ml,[BeautyOfJoseon] Green Plum Refreshing Toner : AHA + BHA 150ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182436065351,beautyofjoseon-revive-eye-serum-ginseng-retinal-30ml,[BeautyOfJoseon] Revive Eye Serum : Ginseng + Retinal 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182438948935,tiam-ac-fighting-aha-bha-pha-toner-180ml,[TIAM] AC Fighting AHA BHA PHA Toner - 180ml,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9182439604295,tiam-vita-a-anti-wrinkle-moisturizer-80ml,[TIAM] Vita A Anti-Wrinkle Moisturizer - 80ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182444159047,cellfusionc-tre-ac-ph-condition-toner-200ml,[CellFusionC] TRE.AC pH Condition Toner - 200ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182452154439,innisfree-black-tea-youth-enhancing-treatment-essence-145ml,[Innisfree] Black Tea Youth Enhancing Treatment Essence 145ml,2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9182452219975,laneige-perfect-renew-3x-signature-serum-40ml,[Laneige] Perfect Renew 3X Signature Serum 40ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182453334087,somebymi-aha-bha-pha-30-days-miracle-miracle-serum-light-50ml,[Somebymi] AHA BHA PHA 30 Days Miracle Miracle Serum Light 50ml,3 Treat,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9182480105543,aestura-theracne-hydro-active-toner-200ml,[aestura] Theracne Hydro Active Toner 200ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182506221639,cosrx-the-retinol-0-3-cream-20ml,[Cosrx] The Retinol 0.3 Cream 20ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182507204679,sungboon-editor-active-marine-astaxanthin-capsule-cream-50g,[SUNGBOON EDITOR] Active Marine Astaxanthin Capsule Cream 50g,4 Moisturise,0,0,1,0,linked,
+gid://shopify/Product/9182509957191,haruharuwonder-black-rice-triple-aha-gentle-cleansing-gel-unscented-100ml,[haruharuwonder] Black Rice Triple AHA Gentle Cleansing Gel Unscented 100ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182512185415,dewytree-pick-and-quick-makeup-boosting-double-pad-100ea,[Dewytree] Pick And Quick Makeup Boosting Double Pad 100ea,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9182513725511,mary-may-vegan-cica-tea-tree-aha-pha-blemish-toner-30ml-miniature,[Mary&May] Vegan CICA Tea Tree AHA PHA Blemish Toner - 30ml [Miniature],2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9182517624903,mary-may-rice-niacin-10-triple-vitamin-serum-80ml,[Mary&May] Rice niacin 10% Triple Vitamin Serum 80ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9182527750215,medicube-pdrn-pink-collagen-exosome-shot-ampoule-7500-30ml,[Medicube] PDRN Pink Collagen exosome shot ampoule 7500 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182527914055,dr-ceuracle-vegan-bha-matcha-ampoule-30ml,[Dr.Ceuracle] Vegan BHA Matcha Ampoule 30ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9182528766023,mommycare-mung-bean-melting-cleanser-200ml,[mommycare] Mung Bean Melting Cleanser 200ml,1 Cleanse,0,0,1,0,linked,
+gid://shopify/Product/9182556389447,skin1004-madagascar-centella-toning-toner-210ml,[Skin1004] Madagascar Centella Toning Toner 210ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9182558847047,sungboon-editor-green-tomato-pore-peeling-jumbo-pad-60-sheets,[SUNGBOON EDITOR] Green Tomato Pore Peeling Jumbo Pad 60 Sheets,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9182560682055,sungboon-editor-green-tomato-deep-pore-clean-enzyme-powder-wash-1-5gx10ea,[SUNGBOON EDITOR] Green Tomato Deep Pore Clean Enzyme Powder Wash 1.5gX10ea,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9182564220999,sungboon-editor-deep-collagen-niacin-vita-c-brightening-mask-37g-4ea,[SUNGBOON EDITOR] Deep Collagen Niacin Vita C Brightening Mask 37g*4ea,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9182566514759,sungboon-editor-deep-collagen-retinol-tension-boost-up-mask-set-4pcs,[SUNGBOON EDITOR] Deep Collagen Retinol Tension Boost Up Mask Set 4pcs,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183199428679,mary-may-idebenone-blackberry-complex-serum_80ml-mary-may-rice-niacin-10-triple-vitamin-serum-80ml-mary-may-retinol-0-1-bakuchiol-cica-serum-80ml,[Mary&May] Idebenone+Blackberry Complex Serum_80ml+[Mary&May] Rice niacin 10% Triple Vitamin Serum 80ml+[Mary&May] Retinol 0.1% Bakuchiol Cica Serum 80ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183199723591,centellian24-madeca-cream-time-reverse-zero-15ml,[Centellian24] Madeca Cream Time Reverse Zero 15ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183200772167,celimax-the-vita-a-retinol-shot-tightening-serum-30ml,[celimax] The Vita-A Retinol Shot Tightening Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183200968775,celimax-ji-woo-gae-cica-bha-acne-foam-cleansing-150ml,[celimax] Ji Woo Gae Cica BHA Acne Foam Cleansing 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183201558599,celimax-ji-woo-gae-cica-bha-blemish-toner-pad-60pad,[celimax] Ji Woo Gae Cica BHA Blemish Toner Pad 60pad,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9183201591367,celimax-ji-woo-gae-heartleaf-bha-peeling-pad-60pads,[celimax] Ji Woo Gae Heartleaf BHA Peeling Pad 60pads,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183209193543,madeca21-relief-spot-care-patch-68ea,[Madeca21] Relief Spot Care Patch 68ea,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183211356231,mixsoon-centella-cleansing-foam-150ml_brand,[MIXSOON] Centella Cleansing Foam 150ml_Brand,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183211487303,mixsoon-daily-mask-weekly-care-set-20ml-7ea_brand,[MIXSOON]  Daily Mask Weekly Care Set 20ml*7ea_Brand,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183327354951,vt-cosmetics-cica-reti-a-mask-30ea,[VT Cosmetics] CICA RETI-A Mask 30ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183328075847,vt-cosmetics-vita-light-reedle-shot-300-50ml,[VT Cosmetics] VITA-LIGHT Reedle Shot 300 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183328206919,vt-cosmetics-reti-a-reedle-shot-300-50ml,[VT Cosmetics] RETI-A Reedle Shot 300 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183329419335,vt-cosmetics-skin-pack-smooth-250g,[VT Cosmetics] Skin Pack (SMOOTH) 250g,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183330598983,vt-cosmetics-vita-light-reedle-shot-100-50ml,[VT Cosmetics] VITA-LIGHT Reedle Shot 100 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183330697287,vt-cosmetics-reti-a-reedle-shot-100-50ml,[VT Cosmetics] RETI-A Reedle Shot 100 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183331287111,vt-cosmetics-vita-light-reedle-shot-700-30ml,[VT Cosmetics] VITA-LIGHT Reedle Shot 700 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183331385415,vt-cosmetics-reti-a-reedle-shot-700-30ml,[VT Cosmetics] RETI-A Reedle Shot 700 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183332139079,vt-cosmetics-100-reti-a-reedle-shot-10ea,[VT Cosmetics] 100 RETI-A Reedle shot 10ea,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183332401223,vt-cosmetics-100-vita-light-reedle-shot-10ea,[VT Cosmetics] 100 VITA-LIGHT Reedle shot 10ea,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183334596679,vt-cosmetics-reti-a-reedle-shot-100-2step-hydrogel-mask-4ea,[VT Cosmetics] RETI-A Reedle Shot 100 2STEP Hydrogel Mask 4ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183335612487,vt-cosmetics-reti-a-reedle-shot-100-2step-hydrogel-mask-1ea,[VT Cosmetics] RETI-A Reedle Shot 100 2STEP Hydrogel Mask 1ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183335874631,vt-cosmetics-vita-light-reedle-shot-100-2step-hydrogel-mask-4ea,[VT Cosmetics] VITA-LIGHT Reedle Shot 100 2STEP Hydrogel Mask 4ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183335972935,vt-cosmetics-vita-light-reedle-shot-100-2step-hydrogel-mask-1ea,[VT Cosmetics] VITA-LIGHT Reedle Shot 100 2STEP Hydrogel Mask 1ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183337414727,dear-klairs-freshly-juiced-vitamin-skin-prep-pads-290-ml-80pads,"[Dear,Klairs] Freshly Juiced Vitamin Skin Prep Pads 290 mL 80Pads",2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183339315271,skin1004-madagascar-centella-niacinamide-10-boosting-shot-ampoule-30ml,[Skin1004] Madagascar Centella Niacinamide 10 Boosting Shot Ampoule 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183339511879,skin1004-madagascar-centella-retinol-0-2-boosting-shot-ampoule-30ml,[Skin1004] Madagascar Centella Retinol 0.2 Boosting Shot Ampoule 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183354978375,skin1004-madagascar-centella-toning-toner-30ml,[Skin1004] Madagascar Centella Toning Toner 30ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183384371271,skin1004-madagascar-centella-toning-toner-3-size,[Skin1004] Madagascar Centella Toning Toner - 3 Size,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183388500039,axis-y-dark-spot-correcting-glow-toner-125ml,[AXIS-Y] Dark Spot Correcting Glow Toner 125ml,2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9183388860487,axis-y-dark-spot-correcting-glow-cream-50ml,[AXIS-Y] Dark Spot Correcting Glow Cream 50ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9183390335047,axis-y-lha-peel-fill-pore-balancing-cream-50ml,[AXIS-Y] LHA Peel&Fill Pore Balancing Cream 50ml,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183392137287,iope-vitamin-c-expert-25-antioxidant-toning-serum-23ml,[IOPE] Vitamin C Expert 25% Antioxidant Toning serum 23ml,3 Treat,0,0,1,1,linked,
+gid://shopify/Product/9183444402247,isntree-hyper-vitamin-c-23-serum-20ml,[Isntree] Hyper Vitamin C 23 Serum 20ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183479529543,morandi-park-grain-enzyme-powder-cleanser-60g,[MORANDI PARK] Grain Enzyme Powder Cleanser 60g,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183481757767,mary-may-spicule-retinol-pdrn-cream-15g,[Mary&May] Spicule Retinol PDRN Cream 15g,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183486836807,mixsoon-vitamin-c-20-serum-10ml,[MIXSOON] Vitamin C 20 Serum 10ml,3 Treat,0,0,1,1,linked,
+gid://shopify/Product/9183487098951,mixsoon-vitamin-c-cream-30ml,[MIXSOON] Vitamin C Cream 30ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9183489327175,laundryou-clean-pore-ultra-liquid-50ml,[Laundryou] Clean Pore Ultra Liquid 50ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9183489720391,laundryou-hydro-purifying-wash-powder-50g,[Laundryou] Hydro purifying wash powder 50g,1 Cleanse,0,0,1,0,linked,
+gid://shopify/Product/9183491194951,laundryou-clean-face-moist-toner-pad-quick-60pcs,[Laundryou] Clean Face Moist Toner Pad Quick 60pcs,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183492997191,pyunkangyul-calming-clear-spot-patch-intensive-care-slim-care-124ea,[PyunkangYul] Calming Clear Spot Patch (Intensive Care+Slim Care) 124ea,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183497060423,pyunkangyul-calming-clear-spot-patch-intensive-care-165ea,[PyunkangYul] Calming Clear Spot Patch (Intensive Care) 165ea,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183500697671,pyunkangyul-calming-toner-pad-230ml-70ea,[PyunkangYul] Calming Toner Pad 230ml/70ea,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183513280583,p-calm-centella-trouble-spot-15ml,[P.CALM] Centella Trouble Spot 15ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183516524615,p-calm-retinol-collagen-overnight-mask-36g-4,[P.CALM] Retinol Collagen Overnight Mask 36g*4,Night extra,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183517671495,p-calm-retinolagen-ampoule-pad-85g,[P.CALM] Retinolagen Ampoule Pad 85g,2 Tone,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183518163015,p-calm-retinolagen-ampoule-30ml,[P.CALM] Retinolagen Ampoule 30ml,3 Treat,1,0,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9183518687303,p-calm-turmeric-bubble-deep-mask-90g,[P.CALM] TURMERIC Bubble Deep Mask 90g,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183522127943,mediheal-vitamin-c-brightening-serum-40ml,[Mediheal] Vitamin C Brightening Serum 40ml,3 Treat,0,0,0,1,supplier text,
+gid://shopify/Product/9183522750535,mediheal-vitamin-c-wrapping-serum-mask-brightening-10ea,[Mediheal] Vitamin C Wrapping Serum Mask Brightening 10ea,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183522979911,mediheal-collagen-wrapping-serum-mask-firming-volume-10ea,[Mediheal] Collagen Wrapping Serum Mask Firming Volume 10ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183523143751,mediheal-collagen-capsule-patch-vitamin-c-60pc,[Mediheal] Collagen Capsule Patch Vitamin C 60PC,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183523209287,mediheal-collagen-capsule-patch-retinol-60pc,[Mediheal] Collagen Capsule Patch Retinol 60PC,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183524782151,pyunkangyul-calming-deep-moisture-toner-2-size,[PyunkangYul] Calming Deep Moisture Toner - 2 Size,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183526977607,centellian24-360º-shot-pdrn-glowing-eye-patch-6-pairs,[Centellian24] 360º Shot PDRN glowing eye patch 6 pairs*,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183527338055,centellian24-360º-shot-pdrn-glowing-eye-patch-1pair,[Centellian24] 360º Shot PDRN glowing eye patch 1pair*,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183563251783,beautyofjoseon-light-on-serum-centella-vita-c-30ml,[BeautyOfJoseon] Light On Serum: Centella + Vita C 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183567347783,medicube-pdrn-pink-collagen-bubble-serum-95ml,[Medicube] PDRN Pink Collagen Bubble Serum 95ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183568625735,medicube-kojic-acid-turmeric-night-wrapping-mask-75ml,[Medicube] Kojic Acid Turmeric Night Wrapping Mask 75ml,Night extra,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183568953415,medicube-kojic-acid-tumeric-toner-pad-70pcs,[Medicube] Kojic Acid Tumeric Toner Pad 70pcs,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183569379399,medicube-zero-pore-pad-2-0-70pcs,[Medicube] Zero Pore Pad 2.0 70pcs,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183572492359,medicube-red-succinic-acid-peeling-pads-70pcs,[Medicube] Red Succinic Acid Peeling Pads 70pcs,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183573016647,medicube-kojic-acid-turmeric-toning-cleanser-120g,[Medicube] Kojic Acid Turmeric Toning Cleanser 120g,1 Cleanse,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183574196295,holikaholika-gold-kiwi-vita-c-plus-brightening-toner-pad-80pcs,[HolikaHolika] Gold Kiwi Vita C Plus Brightening Toner Pad 80pcs,2 Tone,0,0,0,1,none,
+gid://shopify/Product/9183574327367,holikaholika-gold-kiwi-vita-c-plus-brightening-toner-150ml,[HolikaHolika] Gold Kiwi Vita C Plus Brightening Toner 150ml,2 Tone,0,0,0,1,none,
+gid://shopify/Product/9183574491207,holikaholika-gold-kiwi-vita-c-plus-brightening-serum-45ml,[HolikaHolika] Gold Kiwi Vita C Plus Brightening Serum 45ml,3 Treat,0,0,0,1,none,
+gid://shopify/Product/9183574851655,holikaholika-gold-kiwi-vita-c-plus-brightening-cream-50ml,[HolikaHolika] Gold Kiwi Vita C Plus Brightening Cream 50ml,4 Moisturise,0,0,0,1,none,
+gid://shopify/Product/9183575048263,holikaholika-gold-kiwi-vita-c-plus-brightening-cleansing-oil-200ml,[HolikaHolika] Gold Kiwi Vita C Plus Brightening Cleansing Oil 200ml,1 Cleanse,0,0,0,1,none,
+gid://shopify/Product/9183580651591,celimax-ji-woo-gae-cica-pha-peel-2-step-gel-mask-1ea,[celimax] Ji Woo Gae Cica PHA Peel 2-Step Gel Mask 1ea,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9183581044807,celimax-ji-woo-gae-cica-pha-peel-2-step-gel-mask-4ea,[celimax] Ji Woo Gae Cica PHA Peel 2-Step Gel Mask 4ea,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9183581438023,celimax-ji-woo-gae-cica-pha-peel-2-step-gel-mask-2-size,[celimax] Ji Woo Gae Cica PHA Peel 2-Step Gel Mask - 2 Size,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9183585271879,medicube-pdrn-pink-peptide-eye-cream-30ml,[Medicube] PDRN Pink Peptide Eye Cream 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183585534023,medicube-kojic-acid-turmeric-vita-eye-gel-serum-30ml,[Medicube] Kojic Acid Turmeric Vita Eye Gel Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183586025543,medicube-kojic-acid-turmeric-brightening-gel-mask-4ea,[Medicube] Kojic Acid Turmeric Brightening Gel Mask 4EA,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183586320455,medicube-pdrn-pink-vita-coating-mask-10ea,[Medicube] PDRN Pink Vita coating Mask 10EA,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183586975815,medicube-pdrn-pink-vita-coating-mask-1ea,[Medicube] PDRN Pink Vita Coating Mask 1EA,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183608504391,centellian24-madeca-teca-retinolsom-0-2-firming-serum-30ml,[Centellian24] Madeca TECA RETINOLSOM 0.2 Firming Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183609290823,centellian24-madeca-vitamin-15-glowing-serum-30ml,[Centellian24] Madeca Vitamin 15+ Glowing Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183611027527,centellian24-expert-madeca-mela-capture-ampoule-max-30ml,[Centellian24] Expert Madeca Mela Capture Ampoule Max 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183615025223,medicube-pdrn-pink-vita-coating-mask-2-size,[Medicube] PDRN Pink Vita Coating Mask - 2 Size,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183622824007,isntree-gim-pdrn-boosting-glow-pad-200ml70ea,[Isntree] GIM PDRN Boosting Glow Pad (200ml)70ea,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183623020615,belif-problem-solution-vegan-pha-clearing-toner-150ml,[Belif] Problem Solution Vegan PHA Clearing Toner 150ml,2 Tone,0,0,1,0,supplier text,
+gid://shopify/Product/9183624298567,celimax-the-real-noni-acne-bubble-cleanser-155ml_mx,[celimax] The Real Noni Acne Bubble Cleanser 155ml_MX,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183627051079,celimax-the-vita-a-retinol-shot-tightening-serum-30ml_mx,[celimax] The Vita-A Retinol Shot Tightening Serum 30ml_MX,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183630491719,hyggee-own-vegan-calming-pad-70ea,[HYGGEE] Own Vegan Calming Pad 70ea,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183630721095,hyggee-relief-chamomile-gel-toner-200ml,[HYGGEE] Relief Chamomile Gel Toner 200ml,2 Tone,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183635079239,pyunkangyul-calming-acne-cleansing-foam-100ml,[PyunkangYul] Calming Acne Cleansing Foam 100ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183636553799,tiam-glow-333-capsule-cream-50ml,[TIAM] Glow 333 Capsule Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183644745799,tage-cica-tree-cooling-jelly-to-foam-cleanser-120ml,[Tage] Cica-Tree Cooling Jelly to Foam Cleanser 120ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183666864199,the-lab-by-blanc-doux-green-flavonoid™-5-0-serum-30ml,[THE LAB By BLANC DOUX] Green Flavonoid™ 5.0 Serum 30ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183672795207,athe-vitalc-some™-toning-concentrate-20ml,[athe] VitalC-Some™ Toning Concentrate 20ml,3 Treat,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9183684165703,omitted-vita-c-niacinamide-5-bubble-shot-ampoule-90ml,[Omitted] Vita C Niacinamide 5% Bubble-Shot Ampoule 90ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183692652615,athe-acnesol-programming-ampoule-10ml,[athe] Acnesol Programming Ampoule 10ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183726600263,banilaco-overnight-firming-retinol-sleeping-mask-100ml,[Banilaco] Overnight Firming Retinol Sleeping Mask 100ml,Night extra,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183728173127,anuaretinol-0-1-caffeine-revitalizing-eye-cream-30g,[ANUA]Retinol 0.1 Caffeine Revitalizing Eye Cream 30g,3 Treat,1,0,0,0,none,show sunscreen reminder
+gid://shopify/Product/9183730827335,sungboon-editorsilk-peptide-egf-intensive-gold-mask-37g-4ea,[SUNGBOON EDITOR]Silk Peptide EGF Intensive Gold Mask 37g*4ea,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9183731679303,sungboon-editor-silk-peptide-egf-intensive-eye-cream-30ml,[SUNGBOON EDITOR] Silk Peptide EGF Intensive Eye Cream 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183733678151,sungboon-editor-kojic-acid-niacinamide-brightening-ampoule-40ml,[SUNGBOON EDITOR] Kojic Acid Niacinamide Brightening Ampoule 40ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9183768805447,sungboon-editor-kojic-acid-niacinamide-radiance-soothing-gel-cleanser-120g,[SUNGBOON EDITOR] Kojic Acid Niacinamide Radiance Soothing Gel Cleanser 120g,1 Cleanse,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183769591879,sungboon-editor-pdrn-pink-vitamin-glow-boosting-multi-balm-10g,[SUNGBOON EDITOR] PDRN Pink Vitamin Glow Boosting Multi Balm 10g,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183770312775,sungboon-editor-deep-collagen-7gf-korean-night-cream-50ml,[SUNGBOON EDITOR] Deep Collagen 7GF Korean Night Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183771099207,sungboon-editor-deep-collagen-retinol-power-boosting-pad-150ml-100-pcs,[SUNGBOON EDITOR] Deep Collagen Retinol Power Boosting Pad 150ml 100 pcs,2 Tone,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183771623495,skin1004-madagascar-centella-hyalu-cica-jelly-fit-ampoule-pad-60pads,[SKIN1004] Madagascar Centella Hyalu-Cica Jelly-Fit Ampoule Pad 60pads,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183785189447,beautyofjoseon-revive-firming-moisturizer-ginseng-retinol-60ml,[BeautyOfJoseon] Revive Firming Moisturizer : Ginseng + Retinol 60ml,4 Moisturise,1,0,0,0,none,show sunscreen reminder
+gid://shopify/Product/9183789809735,aestura-derma-uv-365-vita-c-radiance-sunscreen-40ml,[Aestura] Derma UV 365 VITA-C Radiance Sunscreen 40ml,5 Protect,0,0,0,1,none,
+gid://shopify/Product/9183800524871,vt-cosmetics-retinal-peptide-hyaluronic-capsule-cream-50ml,[VT Cosmetics] Retinal Peptide Hyaluronic Capsule Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183802490951,vt-cosmetics-vitamin-c-astaxanthin-capsule-cream-50ml,[VT Cosmetics] Vitamin C Astaxanthin Capsule Cream 50ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9183803801671,vt-cosmetics-pdrn-hydrogel-eye-patch-72g,[VT Cosmetics] PDRN Hydrogel Eye Patch 72g,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183809273927,vt-cosmetics-vitamin-c-astaxanthin-mask-320g-30ea,[VT Cosmetics] Vitamin C Astaxanthin Mask 320g*30ea,Weekly care,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9183813926983,vt-cosmetics-caffeine-eye-patch-110ml-60ea,[VT Cosmetics] CAFFEINE Eye Patch 110ml*60ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183814647879,vt-cosmetics-pdrn-hyaluronic-acid-micro-bubble-serum-70ml,[VT Cosmetics] PDRN Hyaluronic Acid Micro Bubble Serum 70ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183817269319,vt-cosmetics-retinol-collagen-pink-micro-bubble-serum-70ml,[VT Cosmetics] Retinol Collagen Pink Micro Bubble Serum 70ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183817859143,vt-cosmetics-pdrn-grinding-cleansing-balm-50ml,[VT Cosmetics] PDRN Grinding Cleansing Balm 50ml,1 Cleanse,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9183818383431,vt-cosmetics-vitamin-c-astaxanthin-serum-30ml,[VT Cosmetics] Vitamin C+ Astaxanthin Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183834964039,skin1004-madagascar-centella-tea-trica-mild-peeling-gel-125ml,[SKIN1004] Madagascar Centella Tea-Trica Mild Peeling Gel 125ml,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183835226183,medicube-kojic-acid-turmeric-gel-to-foam-cleanser-500ml,[Medicube] Kojic Acid Turmeric Gel to Foam Cleanser 500ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183836078151,medicube-pdrn-pink-collagen-volume-multi-balm-10glimited-qty,[Medicube] PDRN Pink Collagen Volume Multi Balm 10g(Limited QTY),4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183837782087,medicube-kojic-acid-turmeric-vita-capsule-cream-53g,[Medicube] Kojic Acid Turmeric Vita Capsule Cream 53g,4 Moisturise,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9183839158343,medicube-pdrn-pink-caffeine-collagen-eye-patch-60pcs,[Medicube] PDRN Pink Caffeine Collagen Eye Patch 60pcs,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183839518791,medicube-deep-vita-c-capsule-serum-30ml,[Medicube] Deep Vita C Capsule Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183841124423,jumiso-d-panthenol-barrier-soothing-serum-70ml,[Jumiso] D-Panthenol Barrier Soothing Serum 70ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183842369607,laneige-water-bank-aqua-facial-30ml,[Laneige] Water Bank Aqua Facial 30ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9183844368455,illiyoon-gentle-facial-deep-cleansing-oil-250ml,[Illiyoon] Gentle Facial Deep Cleansing Oil 250ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183845515335,laneige-radian-c-double-active-brightening-essence-30g,[Laneige] Radian-C Double Active Brightening Essence 30g,2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9183846727751,skin1004-madagascar-centella-tea-trica-travel-kit,[SKIN1004] Madagascar Centella Tea-Trica Travel Kit,Sets and starter kits,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183850102855,fully-green-tomato-acid-20-wash-off-peeling-serum-50ml,[FULLY] Green Tomato Acid 20 Wash Off Peeling Serum 50ml,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183851413575,abib-glutathiosome-dark-spot-toner-skin-booster-200ml,[Abib] Glutathiosome Dark Spot Toner Skin Booster 200ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183854788679,abib-pdrn-retinal-eye-patch-glow-jelly-84g-60ea,[Abib] PDRN Retinal Eye Patch Glow Jelly 84g (60ea),Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183856427079,bundle-dark-spot-correcting-clinic-5-off,[Bundle] Dark Spot Correcting Clinic ― 5% OFF,Sets and starter kits,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183857311815,imfrom-fig-gelato-pack-cleanser-120g,[ImFrom] Fig Gelato Pack Cleanser 120g,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183858491463,numbuzin-no-5-glutathione-vitamin-concentrated-mask-10ea,[Numbuzin] No.5+ Glutathione Vitamin Concentrated Mask 10ea,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9183859048519,arencia-vitamin-c-booster-shot-30ml,[Arencia] Vitamin C Booster Shot 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183859933255,bundle-cosrx-blemish-duo-50-off,[Bundle] Cosrx Blemish Duo ― 50% OFF,Sets and starter kits,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183860654151,the-lab-by-blanc-doux-oligo-hyaluronic-acid-deep-glow-serum-85ml-15ml,[THE LAB by BLANC DOUX] Oligo Hyaluronic Acid Deep Glow Serum 85ml+15ml,Sets and starter kits,0,0,1,0,linked,
+gid://shopify/Product/9183861178439,vt-cosmetics-v-mode-gua-sha-cream-120ml,[VT Cosmetics] V-Mode Gua Sha Cream 120ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183861342279,vt-cosmetics-az-care-toner-pad-60pcs,[VT Cosmetics] AZ Care Toner Pad 60pcs,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9183861506119,vt-cosmetics-az-aha-red-micro-bubble-serum-70ml,[VT Cosmetics] AZ AHA Red Micro Bubble Serum 70ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183861669959,anua-collagen-retinol-refining-gua-sha-cream-80ml,[Anua] Collagen Retinol Refining Gua Sha Cream 80ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183862095943,medicube-pdrn-collagen-gua-sha-neck-wrinkle-cream-90ml,[Medicube] PDRN Collagen Gua Sha Neck Wrinkle Cream 90ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183862620231,medicube-pdrn-pink-collagen-toning-gel-pad-70pcs,[Medicube] PDRN Pink Collagen Toning Gel Pad 70pcs,2 Tone,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183862980679,medicube-deep-vita-a-retinol-serum-30ml,[Medicube] Deep Vita A Retinol Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183863144519,medicube-retinol-boosting-serum-30ml,[Medicube] Retinol Boosting Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183864389703,medicube-pdrn-pink-collagen-jelly-eye-mask-6pairs,[Medicube] PDRN Pink Collagen Jelly Eye Mask 6Pairs,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183864815687,celimax-the-vita-a-retinal-shot-tightening-2-step-gel-mask-4ea,[celimax] The Vita-A Retinal Shot Tightening 2-Step Gel Mask 4ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183864913991,celimax-the-vita-a-retinal-shot-tightening-dual-cream-50ml,[celimax] The Vita-A Retinal Shot Tightening Dual Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183866290247,cellfusionc-toning-c-vita-retinal-eye-cream-20ml,[CellFusionC] Toning C Vita Retinal Eye Cream 20ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183867994183,dr-ceuracle-pure-vc-mellight-boosting-essence-145ml,[Dr.Ceuracle] Pure VC Mellight Boosting Essence 145ml,2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9183868584007,dr-ceuracle-pdrn-retinol-shot-ampoule-30ml,[Dr.Ceuracle] PDRN & Retinol Shot Ampoule 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183869042759,dr-ceuracle-pure-vc-mellight-a-tinol-cream-70g,[Dr.Ceuracle] Pure VC Mellight A-tinol Cream 70g,4 Moisturise,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9183869665351,sungboon-editor-kojic-acid-niacinamide-brightening-ampoule-35ml,[SUNGBOON EDITOR] Kojic Acid Niacinamide Brightening Ampoule 35ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9183870779463,dr-althea-vitamin-c-boosting-serum-30ml,[Dr.Althea] Vitamin C Boosting Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183875727431,cosdebaha-l2-bakuchiol-2-retinol-0-5-serum-30ml,[CosDeBaha] L2 Bakuchiol 2% Retinol 0.5% Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183876284487,cosdebaha-g-glycolic-acid-10-aha-serum-30ml,[CosDeBaha] G Glycolic Acid 10% AHA Serum 30ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183877824583,isntree-yam-root-vegan-ph-balancing-cleanser-120ml,[Isntree] Yam Root Vegan pH-Balancing Cleanser 120ml,1 Cleanse,0,0,1,0,linked,
+gid://shopify/Product/9183878479943,delere-caviar-pdrn-vita-boost-shot-serum-15ml,[DELERE] CAVIAR PDRN VITA Boost Shot Serum 15ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183879823431,centellian24-madeca-cream-time-reverse-zero-80ml-2ea_mx,[Centellian24] Madeca Cream Time Reverse Zero 80ml*2ea_MX,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183880380487,belif-super-drops-peptide-firming-serum-30ml,[Belif] Super Drops Peptide Firming Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183881363527,delere-caviar-glow-skin-smoothing-serum-50ml,[DELERE] CAVIAR GLOW Skin Smoothing Serum 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183881592903,celimax-the-vita-a-retinal-shot-tightening-booster-15ml-2ea_mx,[celimax] The Vita-A Retinal Shot Tightening Booster 15ml*2ea_MX,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183881855047,centellian24-360º-shot-pdrn-lifting-eye-cream-30ml-2ea_mx,[Centellian24] 360º Shot PDRN lifting Eye cream 30ml*2ea_MX,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183886344263,cosdebaha-rt-retinol-tranexamic-serum-30ml,[CosDeBaha] RT Retinol Tranexamic Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183887392839,cosdebaha-ls-lactic-acid-12-5-serum-30ml,[CosDeBaha] LS Lactic Acid 12.5 Serum 30ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183887491143,cosdebaha-va-vitamin-c-15-serum-30ml,[CosDeBaha] VA Vitamin C 15 Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9183887884359,pyunkangyul-barrier-shield-gel-mask-50ml,[PyunkangYul] Barrier Shield Gel Mask 50ml,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183888343111,dr-jart-dermaclear-daily-exfoliating-cleanser-100ml,[Dr.Jart+] Dermaclear Daily Exfoliating Cleanser 100ml,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9183888605255,delere-caviar-pdrn-vita-boost-shot-serum-double-set-15ml-2ea,[DELERE] CAVIAR PDRN VITA Boost Shot Serum (Double Set) 15ml*2ea,Sets and starter kits,0,0,0,1,linked,
+gid://shopify/Product/9183888801863,delere-caviar-glow-aha-3-toner-250ml,[DELERE] CAVIAR GLOW AHA 3% Toner 250ml,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9183906758727,centellian24-madeca-cream-time-reverse-50ml-2ea_mx,[Centellian24] Madeca Cream Time Reverse 50ml*2ea_MX,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184207405127,snp-collagen-bounce-up-mist-serum-100ml,[SNP] Collagen Bounce Up Mist Serum 100ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184208814151,abib-pdrn-volume-fill-it-lip-serum-5-1-jelly-10ml,[Abib] PDRN Volume Fill-It Lip Serum 5.1 Jelly 10ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184209567815,tage-retinal-dual-volume-vita-multi-balm-9g,[Tage] Retinal Dual Volume Vita Multi Balm 9g,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184210780231,purito-retinol-retinal-2000-nad-serum-30ml,[Purito] Retinol Retinal 2000 NAD+ Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184214548551,numbuzin-no-5-glutathione-vitamin-concentrated-mask-5ea,[numbuzin] No.5+ Glutathione Vitamin Concentrated Mask 5ea,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9184304267335,snp-collagen-bounce-up-dual-cream-60ml,[SNP] Collagen Bounce Up Dual Cream 60ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184304791623,snp-collagen-bounce-up-barrier-cream-50ml,[SNP] Collagen Bounce Up Barrier Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184304857159,snp-collagen-bounce-up-hyperactive-gel-mask-28g-x-4ea,[SNP] Collagen Bounce Up Hyperactive Gel Mask 28g x 4ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184305053767,numbuzin-no-9-nad-retinal-volumetox-eye-cream-20ml,[numbuzin] No.9 NAD+ Retinal Volumetox Eye Cream 20ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184305152071,numbuzin-zero-blemish-clarifying-2-sulfur-cleansing-foam-150ml,[numbuzin] Zero Blemish Clarifying 2% Sulfur Cleansing Foam 150ml,1 Cleanse,0,0,1,0,linked,
+gid://shopify/Product/9184305414215,abib-retinal-eye-serum-lifting-roller-15ml,[Abib] Retinal Eye Serum Lifting Roller 15ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184306167879,tage-panthenol-99-relief-vita-cream-50ml,[Tage] Panthenol 99 Relief Vita Cream 50ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9184306364487,tage-retinal-pdrn-pore-vita-cream-50ml,[Tage] Retinal PDRN Pore Vita Cream 50ml,4 Moisturise,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9184307511367,purito-txa-6-niacinamide-10-retinal-serum-30ml,[Purito] TXA 6 Niacinamide 10 Retinal Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184323797063,numbuzin-no-9-nad-retinal-volumetox-eye-cream-duo-20ml-2ea,[numbuzin] No.9 NAD+ Retinal Volumetox Eye Cream Duo 20ml*2ea,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9184398835783,numbuzin-zero-blemish-azela-cica-balancing-dual-pads-210ml-60-pads,[numbuzin] Zero Blemish Azela Cica Balancing Dual Pads 210ml/60 Pads,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9184402145351,numbuzin-no-5-glutathione-vitamin-concentrated-toner-200ml,[numbuzin] No.5+ Glutathione Vitamin Concentrated Toner 200ml,2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9184412794951,banilaco-clean-it-zero-cleansing-balm-pore-clarifying-100ml,[BanilaCo] Clean It Zero Cleansing Balm Pore Clarifying 100ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9185465794631,cnp-laboratory-cnp-invisible-peeling-booster-essence-100ml,[CNP Laboratory] CNP Invisible Peeling Booster Essence 100ml,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9185600077895,somebymi-aha-bha-pha-30days-miracle-serum-50ml,[SomeByMi] AHA-BHA-PHA 30DAYS MIRACLE SERUM 50ml,3 Treat,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9185774731335,somebymi-galactomyces-pure-vitamin-c-glow-serum-30ml,[SomeByMi] GALACTOMYCES PURE VITAMIN C GLOW SERUM 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9185774862407,somebymi-aha-bha-pha-30days-miracle-toner-150ml,[SomeByMi] AHA-BHA-PHA 30DAYS MIRACLE TONER 150ml,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9185774993479,somebymi-aha-bha-pha-super-miracle-spot-all-kill-cream-30ml,[SomeByMi] AHA-BHA-PHA SUPER MIRACLE SPOT ALL KILL CREAM 30ml,3 Treat,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9185784037447,somebymi-aha-bha-pha-30days-miracle-cream-60g,[SomeByMi] AHA-BHA-PHA 30DAYS MIRACLE CREAM 60g,4 Moisturise,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186010628167,illiyoon-probiotics-skin-barrier-gentle-cleanser-300ml,[illiyoon] Probiotics Skin Barrier Gentle Cleanser 300ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186014330951,innisfree-pore-clearing-facial-foam-with-volcanic-clusters-150ml,[Innisfree] Pore clearing facial foam - with volcanic clusters 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186078294087,su-m37-losecsumma-lumiere-sun-protector-spf50-pa-50ml,[Su:m37] LosecSumma Lumière Sun Protector SPF50+/PA++++ 50ml,5 Protect,0,0,0,1,linked,
+gid://shopify/Product/9186081800263,etudehouse-ac-clean-up-cleansing-foam-150ml,[EtudeHouse] AC Clean Up Cleansing Foam 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186083078215,roundlab-1025-dokdo-sleeping-pack-100ml,[ROUNDLAB] 1025 Dokdo Sleeping pack 100ml,Night extra,0,0,1,0,linked,
+gid://shopify/Product/9186083962951,cosrx-hydrium-triple-hyaluronic-moisture-ampoule-40ml,[Cosrx] Hydrium Triple Hyaluronic Moisture Ampoule 40ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9186106179655,dr-g-a-clear-balancing-toner-200ml,[Dr.G] A-CLEAR Balancing Toner 200ml,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186107457607,cosrx-ac-collection-calming-foam-cleanser-150ml,[Cosrx] AC Collection Calming Foam Cleanser 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186108014663,cosrx-salicylic-acid-daily-gentle-cleanser-150ml,[Cosrx] Salicylic Acid Daily Gentle Cleanser 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186108735559,cosrx-aha-bha-clarifying-treatment-toner-150ml,[Cosrx] AHA/BHA Clarifying Treatment Toner 150ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186127937607,isoi-bulgarian-rose-pore-tightening-tonic-essence-130ml,[ISOI] Bulgarian Rose Pore Tightening Tonic Essence 130ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186130460743,hera-refreshing-cleansing-foam-160g,[Hera] Refreshing Cleansing Foam 160g,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186131378247,isntree-c-niacin-toning-cream-50ml,[Isntree] C-Niacin Toning Cream 50ml,4 Moisturise,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9186132557895,hanskin-bha-pore-cleansing-oil-300ml,[Hanskin] BHA Pore Cleansing Oil 300ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186133049415,innisfree-retinol-cica-repair-ampoule-50ml,[Innisfree] Retinol Cica Repair Ampoule 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186133737543,hera-refreshing-cleansing-foam-160g-1,[Hera] Refreshing Cleansing Foam 160g,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186134851655,sulwhasoo-concentrated-ginseng-rejuvenating-eye-cream-15ml,[Sulwhasoo] Concentrated Ginseng Rejuvenating Eye Cream 15ml,3 Treat,1,0,0,0,supplier text,show sunscreen reminder
+gid://shopify/Product/9186134982727,cosrx-two-in-one-poreless-power-liquid-100ml,[Cosrx] Two in One Poreless Power Liquid 100ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186135146567,farmstay-cica-farm-regenerating-solution-toner-200ml,[Farmstay] Cica Farm Regenerating Solution Toner 200ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186135375943,laneige-radian-c-cream-30ml,[Laneige] Radian-C Cream 30ml,4 Moisturise,0,0,0,1,supplier text,
+gid://shopify/Product/9186136195143,hanskin-aha-pore-cleansing-oil-300ml,[Hanskin] AHA Pore Cleansing Oil 300ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186146091079,holikaholika-gold-kiwi-vita-c-brightening-serum-45ml,[HolikaHolika] Gold Kiwi Vita C+ Brightening Serum 45ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186146680903,somebymi-retinol-intense-advanced-triple-action-eye-cream-30ml,[SomeByMi] Retinol Intense Advanced Triple Action Eye Cream 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186147172423,mamonde-pore-shrinker-bakuchiol-retinol-cream-60ml,[Mamonde] Pore Shrinker Bakuchiol Retinol Cream 60ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186149171271,neogen-dermalogy-poreraser-clear-bha-pad-160ml-90-pads,[NeoGen] DERMALOGY PORERASER CLEAR BHA PAD 160ML (90 PADS),2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186157396039,neogen-dermalogy-lemon-bright-pha-gauze-peeling-190ml-30-pads,[NeoGen] DERMALOGY LEMON BRIGHT PHA GAUZE PEELING 190ML (30 PADS),Weekly care,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186159984711,mary-may-vegan-cica-tea-tree-aha-pha-blemish-toner-200ml,[Mary&May] Vegan CICA Tea Tree AHA PHA Blemish Toner - 200ml,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186161623111,dr-jart-pore-remedy-pha-exfoliating-serum-30ml,[Dr.Jart+] PORE REMEDY PHA EXFOLIATING SERUM 30ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9186162671687,benton-aloe-bha-skin-toner-200ml-renewal,[Benton] Aloe BHA Skin Toner 200ml - Renewal,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186167259207,axis-y-daily-purifying-treatment-toner-200ml,[AXIS-Y] Daily Purifying Treatment Toner 200ml,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186167324743,cellfusionc-laser-rejuvenation-cream-50ml,[CellFusionC] Laser Rejuvenation cream - 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186167717959,tiam-vita-a-bakuchiol-youth-serum-40ml,[TIAM] Vita A Bakuchiol Youth Serum - 40ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186169159751,cellfusionc-toning-c-dark-spot-serum-30ml,[CellFusionC] Toning C Dark Spot Serum - 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186170863687,beautyofjoseon-hanbang-serum-discovery-kit-10ml-4ea,[BeautyOfJoseon] Hanbang Serum Discovery Kit (10ml*4ea),Sets and starter kits,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186172436551,cellfusionc-pore-tox-pad-60-pads,[CellFusionC] Pore Tox Pad - 60 pads,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186173288519,tiam-vita-a-bakuchiol-firming-eye-cream-30ml,[TIAM] Vita A Bakuchiol Firming Eye Cream - 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186174107719,abib-acne-foam-cleanser-heartleaf-foam-150ml,[Abib] Acne Foam Cleanser Heartleaf Foam 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186174468167,laneige-radian-c-suncream-50mlspf50,[Laneige] RADIAN-C SUNCREAM 50ml(SPF50+),5 Protect,0,0,0,1,linked,
+gid://shopify/Product/9186174599239,innisfree-retinol-cica-repair-ampoule-30ml,[Innisfree] Retinol Cica Repair Ampoule 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186174697543,somebymi-retinol-intense-reactivating-serum-30ml,[SomeByMi] Retinol Intense Reactivating Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186175680583,cellfusionc-tre-ac-daily-trouble-care-foam-cleanser-130ml,[CellFusionC] TRE.AC Daily Trouble Care Foam Cleanser - 130ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186176041031,suiskin-soy-barrier-powder-wash-50g,[Suiskin] Soy barrier powder wash 50g,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9186177712199,cosrx-the-retinol-0-1-cream-20ml,[Cosrx] The Retinol 0.1 Cream 20ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186180759623,cosrx-the-retinol-0-5-oil-20ml,[Cosrx] The Retinol 0.5 Oil 20ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186181611591,banilaco-clean-it-zero-cleansing-balm-brightening-100ml,[Banilaco] Clean it Zero Cleansing Balm Brightening 100ml,1 Cleanse,0,0,0,1,linked,
+gid://shopify/Product/9186182660167,cellfusionc-low-ph-pharrier-toner-300ml,[CellFusionC] Low pH pHarrier Toner - 300ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186182824007,cosrx-the-vitamin-c-23-serum-20ml,[Cosrx] The Vitamin C 23 serum 20ml,3 Treat,0,0,0,1,supplier text,
+gid://shopify/Product/9186183118919,tiam-vitamin-c-24-surprise-serum-30ml,[TIAM] Vitamin C 24 Surprise Serum - 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186183315527,cosrx-refresh-aha-bha-vitamin-c-booster-serum-30ml,[Cosrx] Refresh AHA BHA Vitamin C Booster Serum 30ml,3 Treat,0,1,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9186187542599,innisfree-green-tea-hyaluronic-skin-170ml,[Innisfree] Green Tea Hyaluronic Skin 170ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186192392263,laneige-radian-c-advanced-effector-150ml,[Laneige] Radian-C Advanced Effector 150ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186215854151,innisfree-vitamin-c-green-tea-enzyme-brightning-serum-30ml,[Innisfree] Vitamin C Green Tea Enzyme Brightning Serum 30ml,3 Treat,0,0,1,1,linked,
+gid://shopify/Product/9186221555783,mamonde-rose-pha-liquid-mask-80ml,[Mamonde] Rose PHA Liquid Mask 80ml,Weekly care,0,0,1,0,linked,
+gid://shopify/Product/9186221981767,laneige-perfect-renew-3x-emulsion-130ml,[Laneige] Perfect Renew 3X Emulsion 130ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186222407751,laneige-perfect-renew-3x-cream-50ml,[Laneige] Perfect Renew 3X Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186224537671,mediheal-the-e-g-t-nourishing-ampoule-mask-10ea,[Mediheal] The E.G.T Nourishing Ampoule Mask 10ea,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186228994119,sulwhasoo-concentrated-ginseng-renewing-serum-ex-50ml,[Sulwhasoo] Concentrated Ginseng Renewing Serum EX 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186285518919,primera-organience-watery-essence-250ml,[Primera] Organience Watery Essence 250ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186286043207,somebymi-aha-bha-pha-30-days-miracle-truecica-clear-pad-70ea,[Somebymi] AHA BHA PHA 30 Days Miracle Truecica Clear Pad 70ea,2 Tone,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186297086023,aestura-theracne365-active-serum-30ml,[aestura] Theracne365 Active Serum 30ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186300854343,innisfree-bija-trouble-toner-170ml,[Innisfree] Bija Trouble Toner 170ml,2 Tone,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186302820423,benton-ac-bha-foam-cleansing-120ml,[benton] AC BHA Foam Cleansing 120ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186303082567,aestura-theracne365-soothing-active-moisturizer-60ml,[aestura] Theracne365 Soothing Active Moisturizer 60ml,4 Moisturise,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186303508551,torriden-balanceful-cica-toner-pad-60pcs,[Torriden] Balanceful Cica Toner Pad 60pcs,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186304655431,neogen-dermalogy-real-retinol-serum-30ml,[neogen] Dermalogy Real Retinol Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186309177415,anua-heartleaf-77-clear-pad-70ea,[Anua] Heartleaf 77% Clear Pad 70ea,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186309308487,axis-y-biome-resetting-moringa-cleansing-oil-200ml,[AXIS-Y] Biome Resetting Moringa Cleansing Oil 200ml,1 Cleanse,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186349875271,benton-ac-bha-gel-100ml,[benton] AC BHA Gel 100ml,4 Moisturise,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186352562247,isntree-c-niacin-toning-ampoule-50ml,[Isntree] C-Niacin Toning Ampoule 50ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186353578055,innisfree-volcanic-pha-pore-refining-toner-170ml,[Innisfree] Volcanic PHA Pore Refining Toner 170ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186356822087,paparecipe-eggplant-clearing-peeling-pad-toner-255ml-70ea,[Paparecipe] Eggplant Clearing Peeling Pad Toner 255ml / 70ea,Weekly care,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186361737287,tonymoly-master-lab-vitamin-c-sheet-mask-1pc,[TONYMOLY] Master Lab Vitamin C Sheet Mask 1pc,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9186362982471,dr-ceuracle-pure-vc-mellight-ampoule-set-4pcs,[Dr.Ceuracle] Pure VC Mellight Ampoule set (4pcs),Sets and starter kits,0,0,0,1,linked,
+gid://shopify/Product/9186363048007,goodal-green-tangerine-vita-c-dark-spot-care-cream-75ml,[GOODAL] Green Tangerine Vita C Dark Spot Care Cream 75ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9186363113543,goodal-green-tangerine-vitamin-c-eye-cream-30ml,[Goodal] Green Tangerine Vitamin C Eye Cream 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186366357575,dr-ceuracle-ac-cure-solution-pink-gel-50ml,[Dr.Ceuracle] AC Cure Solution Pink Gel 50ml,4 Moisturise,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186367963207,medi-peel-phyto-cica-nol-calming-pad-70ea,[Medi-Peel] Phyto Cica-Nol Calming Pad 70ea,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186368815175,dr-ceuracle-royal-vita-propolis-33-ampoule-15ml,[Dr.Ceuracle] Royal Vita Propolis 33 Ampoule 15ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186368880711,dr-ceuracle-royal-vita-propolis-33-ampoule-30ml,[Dr.Ceuracle] Royal Vita Propolis 33 Ampoule 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186368946247,dr-ceuracle-royal-vita-propolis-33-cream-50ml,[Dr.Ceuracle] Royal Vita Propolis 33 Cream 50ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9186369306695,dr-ceuracle-5α-control-clearing-cleansing-foam-200ml,[Dr.Ceuracle] 5α Control Clearing Cleansing Foam 200ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186369503303,dr-ceuracle-ac-cure-solution-blue-one-50ml,[Dr.Ceuracle] AC Cure Solution Blue One 50ml,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186375696455,onething-houttuynia-cordata-clarifying-facial-cleanser-150ml,[Onething] Houttuynia Cordata Clarifying Facial Cleanser 150ml,1 Cleanse,0,0,1,0,linked,
+gid://shopify/Product/9186403614791,paparecipe-tea-tree-control-cleansing-foam-120ml,[PapaRecipe] Tea Tree Control Cleansing Foam 120ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186408136775,cellfusionc-pore-sun-cleansing-foam-150ml,[CellfusionC] Pore Sun Cleansing Foam - 150ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186408890439,iope-retinol-expert-0-1-30ml,[Iope] Retinol Expert 0.1% 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186408923207,mediheal-vitamide-brightening-pad-100ea,[Mediheal] Vitamide Brightening Pad 100ea,2 Tone,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186410266695,dr-g-black-snail-retinol-ampoule-50ml,[Dr.G] Black Snail Retinol Ampoule 50ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186411085895,tiam-vita-c-source-15ml,[TIAM] Vita C Source - 15ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186411446343,anua-nano-retinol-0-3-niacin-renewing-serum-30ml,[Anua] Nano Retinol 0.3% Niacin Renewing Serum 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186412527687,needly-daily-toner-mask-pack-30-sheets,[Needly] Daily Toner Mask Pack 30 Sheets,Weekly care,0,1,1,0,linked,show sunscreen reminder
+gid://shopify/Product/9186413019207,mediheal-phyto-enzyme-peeling-pad-90ea,[Mediheal] Phyto-Enzyme Peeling Pad 90ea,Weekly care,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186433564743,mary-may-niacinamide-vitamin-c-brightening-mask-30ea-400g,[Mary&May] Niacinamide Vitamin C Brightening Mask 30EA/400g,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9186466398279,mamond-amazing-deep-mint-cleansing-foam-120ml,[Mamond] Amazing Deep Mint Cleansing Foam 120ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186468986951,cellfusionc-radiance-vita-cleansing-gel-200ml,[CellFusionC] Radiance Vita Cleansing Gel 200ml,1 Cleanse,0,0,0,1,linked,
+gid://shopify/Product/9186469576775,haruharu-wonder-centella-3-pha-gentle-liquid-exfoliating-serum-120ml,[haruharu wonder] Centella 3% PHA Gentle Liquid Exfoliating Serum 120ml,3 Treat,0,0,1,0,linked,
+gid://shopify/Product/9186469609543,haruharuwonder-centella-phyto-5-peptide-concentrate-cream-30ml,[haruharuwonder] Centella Phyto & 5 Peptide Concentrate Cream 30ml,4 Moisturise,0,0,1,0,linked,
+gid://shopify/Product/9186475737159,cellfusionc-red-ultimate-cream-50ml,[CellFusionC] Red Ultimate Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186482323527,haruharuwonder-centella-4-txa-dark-spot-go-away-serum-30ml,[haruharuwonder] Centella 4% TXA Dark Spot Go Away Serum 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186485174343,laneige-bouncy-firm-sleeping-mask-60ml,[Laneige] Bouncy & Firm Sleeping Mask 60ml,Night extra,0,0,0,1,linked,
+gid://shopify/Product/9186495332423,haruharuwonder-centella-phyto-5-peptide-concentrate-cream-30ml-refill-30ml,[haruharuwonder] Centella Phyto & 5 Peptide Concentrate Cream 30ml + Refill 30ml,4 Moisturise,0,0,1,0,linked,
+gid://shopify/Product/9186497658951,mary-may-retinol-0-1-bakuchiol-cica-serum-80ml,[Mary&May] Retinol 0.1% Bakuchiol Cica Serum 80ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186498445383,sulwhasoo-concentrated-ginseng-rejuvenating-cream-rich-50ml,[Sulwhasoo] Concentrated Ginseng Rejuvenating Cream Rich 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186503458887,centellian24-aha-aqua-peeling-boosting-ampoule-30ml,[Centellian24] AHA Aqua Peeling Boosting ampoule 30ml,Weekly care,1,1,0,0,linked,retinoid and AHA/BHA in one product; show sunscreen reminder
+gid://shopify/Product/9186505293895,slowpure-brightening-tone-serum-50ml,[slowpure] brightening tone serum 50ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186518401095,coeur-ghost-repair-cream-50ml,[Coeur] Ghost Repair Cream 50ml,4 Moisturise,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186521808967,anua-azelaic-hyaluron-soothing-serum-30ml,[Anua] AZELAIC HYALURON SOOTHING SERUM 30ML,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186525675591,cellfusionc-toning-c-vita-shot-ampoule-20g,[CellFusionC] Toning C Vita Shot Ampoule 20g,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186526789703,medicube-deep-vita-c-pad-150g,[Medicube] Deep Vita C Pad 150g,2 Tone,0,0,1,1,linked,
+gid://shopify/Product/9186527412295,medicube-pdrn-pink-cica-soothing-toner-250ml,[Medicube] PDRN Pink Cica Soothing Toner 250ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186528198727,medicube-pdrn-pink-collagen-exosome-shot-ampoule-2000-30ml,[Medicube] PDRN Pink Collagen exosome shot ampoule 2000 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186529935431,dr-ceuracle-5α-control-melting-cleansing-gel-200ml,[Dr.Ceuracle] 5α CONTROL MELTING CLEANSING GEL 200ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186531868743,dr-ceuracle-vegan-niacin-rice-ampoule-30ml,[Dr.Ceuracle] VEGAN NIACIN&RICE AMPOULE 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186534948935,filflo-quick-calming-spot-patch-12ea,[filflo] Quick calming spot patch 12EA,3 Treat,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186540191815,by-juccy-gooseberry-aha-jelly-cleanser-120ml,[By juccy] Gooseberry AHA Jelly Cleanser 120ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186542026823,filflo-dark-spot-brightening-patch-6ea,[filflo] Dark spot brightening patch 6EA,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186542288967,filflo-peptide-micro-eye-patch-2ea,[filflo] Peptide micro eye patch 2EA,Weekly care,1,0,0,1,linked,show sunscreen reminder
+gid://shopify/Product/9186544287815,medicube-deep-vita-c-capsule-cream-55g,[Medicube] Deep Vita C Capsule Cream 55g,4 Moisturise,0,0,0,1,supplier text,
+gid://shopify/Product/9186566635591,mommycare-abc-collagen-brightening-ampoule-30ml,[mommycare] ABC Collagen Brightening Ampoule 30ml,3 Treat,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186567225415,mommycare-sea-grape-cream-50ml,[mommycare] Sea Grape Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186589278279,mary-may-rice-glutathione-lha-cleansing-oil-200ml,[Mary&May] Rice Glutathione LHA Cleansing Oil 200ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186590294087,mommycare-abc-collagen-gel-mask-36g-4pcs,[mommycare] ABC Collagen Gel Mask 36g*4pcs,Weekly care,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186590490695,mommycare-green-collagen-boosting-gel-100ml,[mommycare] Green Collagen Boosting Gel 100ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186592489543,mommycare-sea-grape-cleansing-foam-120ml,[mommycare] Sea Grape Cleansing Foam 120ml,1 Cleanse,0,1,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186616672327,sungboon-editor-deep-collagen-retinol-power-boosting-capsule-cream-50ml,[SUNGBOON EDITOR] Deep Collagen Retinol Power Boosting Capsule Cream 50ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9186621096007,bywishtrend-by-wishtrend-green-tea-enzyme-powder-wash-110-g,[ByWishtrend] By Wishtrend Green Tea & Enzyme Powder Wash 110 g,Weekly care,0,0,0,1,linked,
+gid://shopify/Product/9186633711687,sungboon-editor-green-tomato-pore-lifting-ampoule-toner-350ml,[SUNGBOON EDITOR] Green Tomato Pore Lifting Ampoule Toner 350ml,2 Tone,0,0,1,0,linked,
+gid://shopify/Product/9186634596423,sungboon-editor-meoru-podo-vitac-dark-spot-cream-50ml,[SUNGBOON EDITOR] Meoru Podo VitaC Dark Spot Cream 50ml,4 Moisturise,0,0,0,1,linked,
+gid://shopify/Product/9186634956871,sungboon-editor-meoru-podo-vita-c-turn-over-dark-spot-pad-60pcs-140ml,"[SUNGBOON EDITOR] Meoru Podo Vita C Turn-over Dark Spot Pad 60pcs, 140ml",2 Tone,0,0,0,1,linked,
+gid://shopify/Product/9186635644999,sungboon-editor-meoru-podo-vitac-dark-spot-ampoule-30ml,[SUNGBOON EDITOR] Meoru Podo VitaC Dark Spot Ampoule 30ml,3 Treat,0,0,0,1,linked,
+gid://shopify/Product/9186640986183,centellian24-madeca-cream-time-reverse-zero-80ml,[Centellian24] Madeca Cream Time Reverse Zero 80ml,4 Moisturise,1,0,0,0,linked,show sunscreen reminder
+gid://shopify/Product/9187956719687,medicube-deep-vita-c-daily-quick-mask-30pcs,[Medicube] Deep Vita C Daily Quick Mask 30pcs,Weekly care,1,0,0,1,linked,show sunscreen reminder

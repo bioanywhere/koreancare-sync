@@ -1,0 +1,803 @@
+{
+ "products": 3401,
+ "after_cutoff": {
+  "total": 952,
+  "by_group": {
+   "skincare": 676,
+   "makeup": 243,
+   "body-hair": 17,
+   "set": 6,
+   "other": 10
+  },
+  "by_current_step": {
+   "2": 87,
+   "1": 79,
+   "3": 261,
+   "0": 278,
+   "5": 80,
+   "4": 167
+  },
+  "skincare_no_step": 6,
+  "by_day": {
+   "2026-11-18": 775,
+   "2026-11-19": 177
+  }
+ },
+ "by_group": {
+  "skincare": 2504,
+  "makeup": 632,
+  "other": 152,
+  "set": 41,
+  "body-hair": 72
+ },
+ "current_step_all": {
+  "4": 594,
+  "0": 898,
+  "2": 330,
+  "5": 209,
+  "1": 309,
+  "3": 1061
+ },
+ "current_step_skincare": {
+  "4": 589,
+  "2": 329,
+  "5": 207,
+  "1": 309,
+  "3": 1058,
+  "0": 53
+ },
+ "in_any_step_collection_skincare": 1708,
+ "in_menu_step_list_skincare": 2492,
+ "pill_but_not_in_linked_collection": {
+  "2": 132,
+  "4": 171,
+  "3": 488
+ },
+ "types": {
+  "makeup": {
+   "n": 532,
+   "after_cutoff": 215,
+   "current_step": {
+    "0": 527,
+    "4": 3,
+    "3": 1,
+    "5": 1
+   },
+   "in_step_collection": 1,
+   "proposed": "Makeup (not in the routine)"
+  },
+  "serum/ampoule": {
+   "n": 478,
+   "after_cutoff": 125,
+   "current_step": {
+    "3": 474,
+    "0": 1,
+    "1": 2,
+    "4": 1
+   },
+   "in_step_collection": 474,
+   "proposed": "3 Treat (serums, ampoules)"
+  },
+  "cream/gel/balm": {
+   "n": 408,
+   "after_cutoff": 127,
+   "current_step": {
+    "4": 400,
+    "3": 5,
+    "0": 3
+   },
+   "in_step_collection": 402,
+   "proposed": "4 Moisturise (creams, gels, balms)"
+  },
+  "sheet mask": {
+   "n": 278,
+   "after_cutoff": 58,
+   "current_step": {
+    "3": 277,
+    "0": 1
+   },
+   "in_step_collection": 0,
+   "proposed": "Weekly care: masks and patches"
+  },
+  "toner": {
+   "n": 188,
+   "after_cutoff": 47,
+   "current_step": {
+    "2": 181,
+    "3": 5,
+    "0": 1,
+    "4": 1
+   },
+   "in_step_collection": 185,
+   "proposed": "2 Tone"
+  },
+  "foam/gel cleanser": {
+   "n": 174,
+   "after_cutoff": 45,
+   "current_step": {
+    "1": 170,
+    "0": 1,
+    "3": 3
+   },
+   "in_step_collection": 170,
+   "proposed": "1b Second cleanse (foam, gel, powder)"
+  },
+  "sun cream": {
+   "n": 126,
+   "after_cutoff": 50,
+   "current_step": {
+    "5": 122,
+    "4": 2,
+    "0": 2
+   },
+   "in_step_collection": 124,
+   "proposed": "5 Protect (sun cream)"
+  },
+  "lotion/emulsion": {
+   "n": 109,
+   "after_cutoff": 30,
+   "current_step": {
+    "4": 108,
+    "3": 1
+   },
+   "in_step_collection": 2,
+   "proposed": "4 Moisturise (lotions, emulsions)"
+  },
+  "makeup with SPF": {
+   "n": 100,
+   "after_cutoff": 28,
+   "current_step": {
+    "0": 99,
+    "5": 1
+   },
+   "in_step_collection": 1,
+   "proposed": "Makeup (has SPF; not a sunscreen step)"
+  },
+  "oil/balm/water cleanser": {
+   "n": 93,
+   "after_cutoff": 23,
+   "current_step": {
+    "1": 93
+   },
+   "in_step_collection": 93,
+   "proposed": "1a First cleanse (oil, balm, water, milk)"
+  },
+  "toner pad": {
+   "n": 90,
+   "after_cutoff": 26,
+   "current_step": {
+    "2": 89,
+    "3": 1
+   },
+   "in_step_collection": 0,
+   "proposed": "2 Tone (pads)"
+  },
+  "eye care": {
+   "n": 74,
+   "after_cutoff": 15,
+   "current_step": {
+    "3": 68,
+    "4": 4,
+    "0": 2
+   },
+   "in_step_collection": 6,
+   "proposed": "3 Treat (eye care)"
+  },
+  "essence": {
+   "n": 73,
+   "after_cutoff": 23,
+   "current_step": {
+    "3": 68,
+    "2": 5
+   },
+   "in_step_collection": 73,
+   "proposed": "2b Essence"
+  },
+  "wash-off mask": {
+   "n": 60,
+   "after_cutoff": 21,
+   "current_step": {
+    "3": 57,
+    "0": 3
+   },
+   "in_step_collection": 0,
+   "proposed": "Weekly care: masks and patches"
+  },
+  "lip care": {
+   "n": 50,
+   "after_cutoff": 1,
+   "current_step": {
+    "4": 45,
+    "0": 4,
+    "1": 1
+   },
+   "in_step_collection": 1,
+   "proposed": "4 Moisturise (lip care)"
+  },
+  "exfoliator/peel": {
+   "n": 49,
+   "after_cutoff": 14,
+   "current_step": {
+    "1": 39,
+    "3": 4,
+    "4": 3,
+    "2": 3
+   },
+   "in_step_collection": 47,
+   "proposed": "Weekly care: exfoliate"
+  },
+  "sun serum/fluid": {
+   "n": 45,
+   "after_cutoff": 15,
+   "current_step": {
+    "5": 42,
+    "4": 1,
+    "0": 2
+   },
+   "in_step_collection": 42,
+   "proposed": "5 Protect (sun serum, fluid)"
+  },
+  "set/kit": {
+   "n": 41,
+   "after_cutoff": 6,
+   "current_step": {
+    "0": 31,
+    "3": 4,
+    "5": 4,
+    "1": 2
+   },
+   "in_step_collection": 8,
+   "proposed": "Sets and starter kits"
+  },
+  "nail": {
+   "n": 40,
+   "after_cutoff": 0,
+   "current_step": {
+    "0": 40
+   },
+   "in_step_collection": 0,
+   "proposed": "Not skincare"
+  },
+  "hair": {
+   "n": 37,
+   "after_cutoff": 8,
+   "current_step": {
+    "0": 37
+   },
+   "in_step_collection": 0,
+   "proposed": "Body and hair routine"
+  },
+  "sun stick": {
+   "n": 35,
+   "after_cutoff": 18,
+   "current_step": {
+    "5": 33,
+    "0": 2
+   },
+   "in_step_collection": 33,
+   "proposed": "5 Protect (sun stick, top-up)"
+  },
+  "contact lens": {
+   "n": 35,
+   "after_cutoff": 0,
+   "current_step": {
+    "0": 35
+   },
+   "in_step_collection": 0,
+   "proposed": "Not skincare"
+  },
+  "body/hand": {
+   "n": 35,
+   "after_cutoff": 9,
+   "current_step": {
+    "0": 33,
+    "4": 1,
+    "2": 1
+   },
+   "in_step_collection": 1,
+   "proposed": "Body and hair routine"
+  },
+  "mist": {
+   "n": 34,
+   "after_cutoff": 8,
+   "current_step": {
+    "2": 34
+   },
+   "in_step_collection": 0,
+   "proposed": "2 Tone (mists)"
+  },
+  "tool/accessory": {
+   "n": 32,
+   "after_cutoff": 9,
+   "current_step": {
+    "0": 29,
+    "3": 2,
+    "4": 1
+   },
+   "in_step_collection": 1,
+   "proposed": "Not skincare"
+  },
+  "sleeping/overnight mask": {
+   "n": 29,
+   "after_cutoff": 4,
+   "current_step": {
+    "3": 28,
+    "4": 1
+   },
+   "in_step_collection": 1,
+   "proposed": "4 Moisturise (night: sleeping masks)"
+  },
+  "k-pop album/goods": {
+   "n": 25,
+   "after_cutoff": 0,
+   "current_step": {
+    "0": 25
+   },
+   "in_step_collection": 0,
+   "proposed": "Not skincare"
+  },
+  "spot care": {
+   "n": 22,
+   "after_cutoff": 3,
+   "current_step": {
+    "3": 11,
+    "4": 10,
+    "2": 1
+   },
+   "in_step_collection": 20,
+   "proposed": "3 Treat (spot care)"
+  },
+  "eye patch": {
+   "n": 18,
+   "after_cutoff": 5,
+   "current_step": {
+    "3": 18
+   },
+   "in_step_collection": 0,
+   "proposed": "Weekly care: masks and patches"
+  },
+  "exfoliating toner/pad": {
+   "n": 16,
+   "after_cutoff": 2,
+   "current_step": {
+    "2": 16
+   },
+   "in_step_collection": 11,
+   "proposed": "2 Tone (exfoliating toners and pads)"
+  },
+  "spot patch": {
+   "n": 16,
+   "after_cutoff": 4,
+   "current_step": {
+    "3": 16
+   },
+   "in_step_collection": 0,
+   "proposed": "3 Treat (spot care)"
+  },
+  "face oil": {
+   "n": 13,
+   "after_cutoff": 6,
+   "current_step": {
+    "4": 13
+   },
+   "in_step_collection": 0,
+   "proposed": "4 Moisturise (face oils)"
+  },
+  "patch": {
+   "n": 10,
+   "after_cutoff": 2,
+   "current_step": {
+    "3": 10
+   },
+   "in_step_collection": 0,
+   "proposed": "Weekly care: masks and patches"
+  },
+  "exfoliating serum": {
+   "n": 10,
+   "after_cutoff": 2,
+   "current_step": {
+    "3": 8,
+    "1": 2
+   },
+   "in_step_collection": 10,
+   "proposed": "3 Treat (exfoliating serums)"
+  },
+  "supplement": {
+   "n": 9,
+   "after_cutoff": 0,
+   "current_step": {
+    "0": 9
+   },
+   "in_step_collection": 0,
+   "proposed": "Not skincare"
+  },
+  "oral care": {
+   "n": 8,
+   "after_cutoff": 1,
+   "current_step": {
+    "0": 8
+   },
+   "in_step_collection": 0,
+   "proposed": "Not skincare"
+  },
+  "sun cushion": {
+   "n": 6,
+   "after_cutoff": 2,
+   "current_step": {
+    "5": 6
+   },
+   "in_step_collection": 6,
+   "proposed": "5 Protect (sun cushion, top-up)"
+  },
+  "fragrance": {
+   "n": 3,
+   "after_cutoff": 0,
+   "current_step": {
+    "0": 3
+   },
+   "in_step_collection": 0,
+   "proposed": "Not skincare"
+  }
+ },
+ "flags": {
+  "multipack": 125,
+  "aha/bha": 123,
+  "makeup-with-spf": 100,
+  "move-to-extras": 411,
+  "exfoliating": 60,
+  "wrong-step": 136,
+  "essence": 73,
+  "retinoid": 148,
+  "set/kit": 41,
+  "baby/kids/mum": 61,
+  "skincare-no-step": 22,
+  "tagged-as-set": 14,
+  "mask-set": 6,
+  "two-steps:1+3": 1,
+  "non-skincare-in-step": 11,
+  "no-category-tag": 10,
+  "missing-from-routine": 18,
+  "men": 15,
+  "skincare-tagged-as-makeup": 8,
+  "status:DRAFT": 1
+ },
+ "flags_after_cutoff": {
+  "aha/bha": 29,
+  "wrong-step": 30,
+  "essence": 23,
+  "retinoid": 28,
+  "move-to-extras": 100,
+  "exfoliating": 13,
+  "multipack": 26,
+  "men": 7,
+  "makeup-with-spf": 28,
+  "non-skincare-in-step": 4,
+  "set/kit": 6,
+  "status:DRAFT": 1,
+  "baby/kids/mum": 23,
+  "mask-set": 1,
+  "skincare-no-step": 6,
+  "no-category-tag": 6,
+  "missing-from-routine": 6
+ },
+ "proposed_slots": {
+  "4 Moisturise (creams, gels, balms)": 408,
+  "Makeup (not in the routine)": 532,
+  "2 Tone (pads)": 90,
+  "5 Protect (sun cream)": 126,
+  "1b Second cleanse (foam, gel, powder)": 174,
+  "Makeup (has SPF; not a sunscreen step)": 100,
+  "4 Moisturise (lotions, emulsions)": 109,
+  "Weekly care: masks and patches": 366,
+  "3 Treat (spot care)": 38,
+  "Weekly care: exfoliate": 49,
+  "2 Tone": 188,
+  "2b Essence": 73,
+  "3 Treat (serums, ampoules)": 478,
+  "1a First cleanse (oil, balm, water, milk)": 93,
+  "Not skincare": 152,
+  "5 Protect (sun stick, top-up)": 35,
+  "Sets and starter kits": 41,
+  "4 Moisturise (lip care)": 50,
+  "5 Protect (sun serum, fluid)": 45,
+  "Body and hair routine": 72,
+  "4 Moisturise (night: sleeping masks)": 29,
+  "3 Treat (eye care)": 74,
+  "2 Tone (mists)": 34,
+  "2 Tone (exfoliating toners and pads)": 16,
+  "3 Treat (exfoliating serums)": 10,
+  "4 Moisturise (face oils)": 13,
+  "5 Protect (sun cushion, top-up)": 6
+ },
+ "matrix": [
+  {
+   "slot": "1 Cleanse",
+   "products": 267,
+   "no_label": 100,
+   "concern:dryness": 30,
+   "concern:redness-and-sensitivity": 54,
+   "concern:dullness-and-uneven-tone": 9,
+   "concern:fine-lines-and-loss-of-firmness": 6,
+   "concern:excess-oil-and-visible-pores": 33,
+   "concern:weakened-skin-barrier": 12,
+   "concern:blemish-prone-skin": 24,
+   "concern:rough-texture": 21,
+   "concern:dark-spots": 0,
+   "skin:sensitive": 65,
+   "skin:dry": 7,
+   "skin:oily": 16,
+   "skin:combination": 5,
+   "skin:normal": 2
+  },
+  {
+   "slot": "2 Tone",
+   "products": 401,
+   "no_label": 60,
+   "concern:dryness": 183,
+   "concern:redness-and-sensitivity": 108,
+   "concern:dullness-and-uneven-tone": 63,
+   "concern:fine-lines-and-loss-of-firmness": 36,
+   "concern:excess-oil-and-visible-pores": 25,
+   "concern:weakened-skin-barrier": 34,
+   "concern:blemish-prone-skin": 17,
+   "concern:rough-texture": 27,
+   "concern:dark-spots": 12,
+   "skin:sensitive": 96,
+   "skin:dry": 39,
+   "skin:oily": 10,
+   "skin:combination": 3,
+   "skin:normal": 4
+  },
+  {
+   "slot": "3 Treat",
+   "products": 600,
+   "no_label": 79,
+   "concern:dryness": 258,
+   "concern:redness-and-sensitivity": 196,
+   "concern:dullness-and-uneven-tone": 143,
+   "concern:fine-lines-and-loss-of-firmness": 141,
+   "concern:excess-oil-and-visible-pores": 36,
+   "concern:weakened-skin-barrier": 17,
+   "concern:blemish-prone-skin": 38,
+   "concern:rough-texture": 18,
+   "concern:dark-spots": 52,
+   "skin:sensitive": 148,
+   "skin:dry": 26,
+   "skin:oily": 9,
+   "skin:combination": 5,
+   "skin:normal": 0
+  },
+  {
+   "slot": "4 Moisturise",
+   "products": 580,
+   "no_label": 81,
+   "concern:dryness": 335,
+   "concern:redness-and-sensitivity": 138,
+   "concern:dullness-and-uneven-tone": 73,
+   "concern:fine-lines-and-loss-of-firmness": 83,
+   "concern:excess-oil-and-visible-pores": 16,
+   "concern:weakened-skin-barrier": 67,
+   "concern:blemish-prone-skin": 19,
+   "concern:rough-texture": 6,
+   "concern:dark-spots": 10,
+   "skin:sensitive": 118,
+   "skin:dry": 71,
+   "skin:oily": 18,
+   "skin:combination": 9,
+   "skin:normal": 2
+  },
+  {
+   "slot": "5 Protect",
+   "products": 212,
+   "no_label": 64,
+   "concern:dryness": 33,
+   "concern:redness-and-sensitivity": 58,
+   "concern:dullness-and-uneven-tone": 38,
+   "concern:fine-lines-and-loss-of-firmness": 5,
+   "concern:excess-oil-and-visible-pores": 9,
+   "concern:weakened-skin-barrier": 7,
+   "concern:blemish-prone-skin": 4,
+   "concern:rough-texture": 0,
+   "concern:dark-spots": 1,
+   "skin:sensitive": 46,
+   "skin:dry": 8,
+   "skin:oily": 11,
+   "skin:combination": 5,
+   "skin:normal": 1
+  },
+  {
+   "slot": "Weekly care",
+   "products": 415,
+   "no_label": 54,
+   "concern:dryness": 147,
+   "concern:redness-and-sensitivity": 134,
+   "concern:dullness-and-uneven-tone": 86,
+   "concern:fine-lines-and-loss-of-firmness": 79,
+   "concern:excess-oil-and-visible-pores": 30,
+   "concern:weakened-skin-barrier": 12,
+   "concern:blemish-prone-skin": 15,
+   "concern:rough-texture": 39,
+   "concern:dark-spots": 12,
+   "skin:sensitive": 92,
+   "skin:dry": 37,
+   "skin:oily": 2,
+   "skin:combination": 1,
+   "skin:normal": 2
+  },
+  {
+   "slot": "Night extra",
+   "products": 29,
+   "no_label": 5,
+   "concern:dryness": 14,
+   "concern:redness-and-sensitivity": 7,
+   "concern:dullness-and-uneven-tone": 4,
+   "concern:fine-lines-and-loss-of-firmness": 9,
+   "concern:excess-oil-and-visible-pores": 0,
+   "concern:weakened-skin-barrier": 2,
+   "concern:blemish-prone-skin": 1,
+   "concern:rough-texture": 0,
+   "concern:dark-spots": 1,
+   "skin:sensitive": 3,
+   "skin:dry": 2,
+   "skin:oily": 0,
+   "skin:combination": 0,
+   "skin:normal": 0
+  }
+ ],
+ "compat_any_position": {
+  "vitamin_c_pure_anywhere": 169,
+  "aha_anywhere": 87,
+  "bha_anywhere": 205
+ },
+ "compat": {
+  "retinoid_any": 147,
+  "retinoid_named_in_title": 55,
+  "retinoid_leave_on": 110,
+  "aha_bha_early_or_title": 110,
+  "aha_bha_leave_on": 54,
+  "pha_early_or_title": 82,
+  "vitamin_c_any": 96,
+  "vitamin_c_pure_ascorbic": 23,
+  "retinoid_and_aha_bha_same_product": 1,
+  "vitc_pure_and_aha_bha_same_product": 0,
+  "needs_spf_reminder": 256,
+  "retinoid_by_slot": {
+   "Weekly care": 30,
+   "3 Treat": 64,
+   "1 Cleanse": 5,
+   "2 Tone": 6,
+   "Sets and starter kits": 2,
+   "4 Moisturise": 37,
+   "Night extra": 3
+  },
+  "acid_by_slot": {
+   "1 Cleanse": 39,
+   "2 Tone": 26,
+   "3 Treat": 23,
+   "Weekly care": 14,
+   "Sets and starter kits": 3,
+   "4 Moisturise": 5
+  },
+  "vitc_by_slot": {
+   "4 Moisturise": 15,
+   "1 Cleanse": 5,
+   "3 Treat": 43,
+   "Weekly care": 16,
+   "Sets and starter kits": 3,
+   "2 Tone": 10,
+   "5 Protect": 3,
+   "Night extra": 1
+  },
+  "linked_ingredients": {
+   "linked": 2378,
+   "supplier text": 92,
+   "none": 75
+  }
+ },
+ "near_duplicate_groups": 125,
+ "near_duplicate_products": 324,
+ "in_two_or_more_step_collections": 0,
+ "use_note_by_slot": {
+  "1 Cleanse": {
+   "night": 21,
+   "-": 230,
+   "both": 7,
+   "morning": 9
+  },
+  "2 Tone": {
+   "-": 337,
+   "both": 30,
+   "night": 19,
+   "morning": 15
+  },
+  "3 Treat": {
+   "night": 55,
+   "-": 462,
+   "morning": 33,
+   "both": 50
+  },
+  "4 Moisturise": {
+   "night": 44,
+   "-": 426,
+   "both": 79,
+   "morning": 31
+  },
+  "5 Protect": {
+   "morning": 15,
+   "-": 185,
+   "night": 11,
+   "both": 1
+  },
+  "Weekly care": {
+   "-": 330,
+   "night": 64,
+   "both": 13,
+   "morning": 8
+  },
+  "Night extra": {
+   "night": 11,
+   "both": 9,
+   "morning": 4,
+   "-": 5
+  }
+ },
+ "after_cutoff_types": {
+  "makeup": 215,
+  "cream/gel/balm": 127,
+  "serum/ampoule": 125,
+  "sheet mask": 58,
+  "sun cream": 50,
+  "toner": 47,
+  "foam/gel cleanser": 45,
+  "lotion/emulsion": 30,
+  "makeup with SPF": 28,
+  "toner pad": 26,
+  "essence": 23,
+  "oil/balm/water cleanser": 23,
+  "wash-off mask": 21,
+  "sun stick": 18,
+  "eye care": 15,
+  "sun serum/fluid": 15,
+  "exfoliator/peel": 14,
+  "body/hand": 9,
+  "tool/accessory": 9,
+  "mist": 8,
+  "hair": 8,
+  "face oil": 6,
+  "set/kit": 6,
+  "eye patch": 5,
+  "spot patch": 4,
+  "sleeping/overnight mask": 4,
+  "spot care": 3,
+  "exfoliating serum": 2,
+  "exfoliating toner/pad": 2,
+  "sun cushion": 2,
+  "patch": 2,
+  "lip care": 1,
+  "oral care": 1
+ },
+ "candidates": {
+  "Double cleanse | 1 Oil, balm, water or milk": 93,
+  "Double cleanse | 2 Foam, gel or powder": 174,
+  "Essence step | Essence": 73,
+  "Weekly care | Exfoliate (peels, scrubs, peeling pads)": 49,
+  "Weekly care | Wash-off masks": 60,
+  "Weekly care | Sheet and gel masks": 278,
+  "Weekly care | Patches": 28,
+  "Night | Sleeping masks": 29,
+  "Night | Retinoid products (leave-on)": 110,
+  "Eye and lip | Eye care": 92,
+  "Eye and lip | Lip care": 50,
+  "Body and hair | Body and hand": 35,
+  "Body and hair | Hair": 37,
+  "Men | All steps": 15,
+  "Baby, kids and mum | All steps": 45,
+  "Starter sets | Sets and kits": 41,
+  "Sensitive skin | 1 Cleanse": 90,
+  "Sensitive skin | 2 Tone": 158,
+  "Sensitive skin | 3 Treat": 261,
+  "Sensitive skin | 4 Moisturise": 197,
+  "Sensitive skin | 5 Protect": 90
+ },
+ "unresolved_ingredient_ids": 0
+}
