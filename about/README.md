@@ -2,7 +2,7 @@
 
 Built 20 Nov 2026. Facts only: the store has no public history yet, so the page states what is true today
 (founded 2026 in Armenia, Colombia; 3,300+ products; 150+ brands; 3,000+ ingredient entries; delivery within
-Colombia). Mission and vision are proposals, editable in the theme editor (section "BP about page").
+Colombia at first; since 20 Nov 2026 31 countries, DDP). Mission and vision are proposals, editable in the theme editor (section "BP about page").
 
 ## Pieces
 - Theme files (copied in `theme/`): `sections/bp-about.liquid`, `assets/bp-about.css`, `templates/page.about.json`,

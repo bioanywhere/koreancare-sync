@@ -13,8 +13,8 @@
         "fact2_label": "brands from Korea",
         "fact3_figure": "3,000+",
         "fact3_label": "ingredients explained",
-        "fact4_figure": "5 steps",
-        "fact4_label": "to a complete routine",
+        "fact4_figure": "31",
+        "fact4_label": "countries we deliver to, duties included",
         "mv_heading": "Why we exist",
         "mission_label": "Our mission",
         "mission": "To make Korean skincare easy to understand and easy to get right: the right product, in the right step, for your skin.",
@@ -28,14 +28,14 @@
         "brands_note": "Brand names and logos are trademarks of their respective owners and are shown to identify the brands we sell. Beauty Planner is an independent retailer and is not affiliated with or endorsed by these brands.",
         "values_heading": "What we stand for",
         "diff_heading": "What makes us different",
-        "reach_heading": "From Korea to your door",
+        "reach_heading": "From Korea to 31 countries",
         "reach_text": "<p>Our products come from Korea, where the brands make them. Our home base is Armenia, in Colombia's coffee region, and today we deliver within Colombia.</p>",
         "reach1_title": "Sourced in Korea",
         "reach1_text": "Authentic products from Korean brands, sourced through an established Korean wholesale partner.",
         "reach2_title": "Shipped from Korea",
         "reach2_text": "Your order is packed and shipped from Korea.",
-        "reach3_title": "Delivered in Colombia",
-        "reach3_text": "We currently deliver to addresses in Colombia, run from our base in Armenia, Quindío.",
+        "reach3_title": "Delivered in 31 countries",
+        "reach3_text": "Colombia, Chile and Mexico; 26 countries of the European Union; Switzerland and Norway. Duties and taxes included.",
         "cta_heading": "Start your routine",
         "cta_text": "Explore the brands, plan your routine step by step, or get in touch. We read every message.",
         "cta1_label": "Build your routine",
@@ -46,23 +46,150 @@
         "cta3_link": "/pages/contact"
       },
       "blocks": {
-        "ms1": { "type": "milestone", "settings": { "when": "2026", "title": "Founded in Armenia, Colombia", "text": "Beauty Planner opens as an independent online store dedicated to Korean beauty." } },
-        "ms2": { "type": "milestone", "settings": { "when": "November 2026", "title": "3,300+ products from 150+ brands", "text": "Our catalogue grows to more than 3,300 products from over 150 Korean brands, sourced from Korea through our wholesale partner." } },
-        "ms3": { "type": "milestone", "settings": { "when": "November 2026", "title": "An ingredient library of 3,000+ entries", "text": "Every ingredient list is matched against the EU CosIng cosmetic ingredient inventory, and each ingredient gets its own page, linked to the products that contain it." } },
-        "ms4": { "type": "milestone", "settings": { "when": "November 2026", "title": "The routine planner", "text": "Every skincare product is sorted into a routine step, from double cleanse to SPF, with morning and evening routines and filters for your skin's needs." } },
-        "ms5": { "type": "milestone", "settings": { "when": "Next", "title": "Growing with our customers", "text": "More brands, more ingredient explanations, and more ways to plan your routine, shaped by what you ask us for." } },
-        "v1": { "type": "value", "settings": { "title": "Clarity over hype", "text": "We explain what a product does and where it fits in a routine, in plain words, instead of chasing trends." } },
-        "v2": { "type": "value", "settings": { "title": "Ingredients in the open", "text": "Full ingredient lists, matched to an official cosmetic ingredient inventory, with a page for each ingredient." } },
-        "v3": { "type": "value", "settings": { "title": "Authentic products", "text": "We sell products from Korean brands, sourced from Korea through an established wholesale partner." } },
-        "v4": { "type": "value", "settings": { "title": "Your skin, your routine", "text": "No single routine fits everyone. We help you choose by step and by skin need, and you decide." } },
-        "v5": { "type": "value", "settings": { "title": "Honest information", "text": "Our ingredient notes are information, not medical advice. When something is uncertain, we say so." } },
-        "d1": { "type": "difference", "settings": { "figure": "1 → 5", "title": "Shop by routine step", "text": "Every skincare product sits in a step: cleanse, tone, treat, moisturise, protect, plus weekly care. Build a morning or evening routine in minutes.", "link": "/pages/routine", "link_label": "Build your routine" } },
-        "d2": { "type": "difference", "settings": { "figure": "3,000+", "title": "An ingredient library", "text": "Look up any ingredient, see what it does, and find the products that contain it, from Centella to Niacinamide.", "link": "/pages/ingredients-a-z", "link_label": "Browse ingredients A–Z" } },
-        "d3": { "type": "difference", "settings": { "figure": "150+", "title": "One store, many brands", "text": "Heritage houses and young labs side by side, so you can compare products across brands in one place.", "link": "/collections", "link_label": "Explore all brands" } },
-        "d4": { "type": "difference", "settings": { "figure": "9", "title": "Filters for your skin", "text": "Shop by skin concern, such as dryness, dark spots or redness, and by skin type, from oily to sensitive.", "link": "/collections/skin-concern-dryness", "link_label": "Shop by skin concern" } }
+        "ms1": {
+          "type": "milestone",
+          "settings": {
+            "when": "2026",
+            "title": "Founded in Armenia, Colombia",
+            "text": "Beauty Planner opens as an independent online store dedicated to Korean beauty."
+          }
+        },
+        "ms2": {
+          "type": "milestone",
+          "settings": {
+            "when": "November 2026",
+            "title": "3,300+ products from 150+ brands",
+            "text": "Our catalogue grows to more than 3,300 products from over 150 Korean brands, sourced from Korea through our wholesale partner."
+          }
+        },
+        "ms3": {
+          "type": "milestone",
+          "settings": {
+            "when": "November 2026",
+            "title": "An ingredient library of 3,000+ entries",
+            "text": "Every ingredient list is matched against the EU CosIng cosmetic ingredient inventory, and each ingredient gets its own page, linked to the products that contain it."
+          }
+        },
+        "ms4": {
+          "type": "milestone",
+          "settings": {
+            "when": "November 2026",
+            "title": "The routine planner",
+            "text": "Every skincare product is sorted into a routine step, from double cleanse to SPF, with morning and evening routines and filters for your skin's needs."
+          }
+        },
+        "ms5": {
+          "type": "milestone",
+          "settings": {
+            "when": "Next",
+            "title": "Growing with our customers",
+            "text": "More brands, more ingredient explanations, and more ways to plan your routine, shaped by what you ask us for."
+          }
+        },
+        "v1": {
+          "type": "value",
+          "settings": {
+            "title": "Clarity over hype",
+            "text": "We explain what a product does and where it fits in a routine, in plain words, instead of chasing trends."
+          }
+        },
+        "v2": {
+          "type": "value",
+          "settings": {
+            "title": "Ingredients in the open",
+            "text": "Full ingredient lists, matched to an official cosmetic ingredient inventory, with a page for each ingredient."
+          }
+        },
+        "v3": {
+          "type": "value",
+          "settings": {
+            "title": "Authentic products",
+            "text": "We sell products from Korean brands, sourced from Korea through an established wholesale partner."
+          }
+        },
+        "v4": {
+          "type": "value",
+          "settings": {
+            "title": "Your skin, your routine",
+            "text": "No single routine fits everyone. We help you choose by step and by skin need, and you decide."
+          }
+        },
+        "v5": {
+          "type": "value",
+          "settings": {
+            "title": "Honest information",
+            "text": "Our ingredient notes are information, not medical advice. When something is uncertain, we say so."
+          }
+        },
+        "d1": {
+          "type": "difference",
+          "settings": {
+            "figure": "1 → 5",
+            "title": "Shop by routine step",
+            "text": "Every skincare product sits in a step: cleanse, tone, treat, moisturise, protect, plus weekly care. Build a morning or evening routine in minutes.",
+            "link": "/pages/routine",
+            "link_label": "Build your routine"
+          }
+        },
+        "d2": {
+          "type": "difference",
+          "settings": {
+            "figure": "3,000+",
+            "title": "An ingredient library",
+            "text": "Look up any ingredient, see what it does, and find the products that contain it, from Centella to Niacinamide.",
+            "link": "/pages/ingredients-a-z",
+            "link_label": "Browse ingredients A–Z"
+          }
+        },
+        "d3": {
+          "type": "difference",
+          "settings": {
+            "figure": "150+",
+            "title": "One store, many brands",
+            "text": "Heritage houses and young labs side by side, so you can compare products across brands in one place.",
+            "link": "/collections",
+            "link_label": "Explore all brands"
+          }
+        },
+        "d4": {
+          "type": "difference",
+          "settings": {
+            "figure": "9",
+            "title": "Filters for your skin",
+            "text": "Shop by skin concern, such as dryness, dark spots or redness, and by skin type, from oily to sensitive.",
+            "link": "/collections/skin-concern-dryness",
+            "link_label": "Shop by skin concern"
+          }
+        },
+        "ms6": {
+          "type": "milestone",
+          "settings": {
+            "when": "November 2026",
+            "title": "Delivering to 31 countries",
+            "text": "Shipping opens to Colombia, Chile, Mexico, 26 countries of the European Union, Switzerland and Norway, with duties and taxes included at checkout."
+          }
+        }
       },
-      "block_order": ["ms1", "ms2", "ms3", "ms4", "ms5", "v1", "v2", "v3", "v4", "v5", "d1", "d2", "d3", "d4"]
+      "block_order": [
+        "ms1",
+        "ms2",
+        "ms3",
+        "ms4",
+        "ms6",
+        "ms5",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ]
     }
   },
-  "order": ["main"]
+  "order": [
+    "main"
+  ]
 }
