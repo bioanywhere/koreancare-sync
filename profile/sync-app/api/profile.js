@@ -1,0 +1,95 @@
+// Beauty Planner profile sync. Reached ONLY through the Shopify app proxy (/apps/beauty-profile on the store).
+// Shopify signs every proxied request and adds logged_in_customer_id, so a customer can read and write only
+// their own profile. The profile is stored as an app-owned customer metafield ($app:beauty_profile.data, json).
+// Nothing is stored on this server and request bodies are never logged.
+// Env: SHOPIFY_SHOP (xxx.myshopify.com), SHOPIFY_CLIENT_ID, SHOPIFY_CLIENT_SECRET.
+const crypto = require('crypto');
+const API = '2025-10';
+const NS = '$app:beauty_profile', KEY = 'data';
+const SHAPE = { skin_type: 's', sensitivity: 's', concerns: 'a', groups: 'a', avoid: 'a', brands: 'a', types: 'a', budget: 'n', time: 's', complexity: 's' };
+let token = null, tokenUntil = 0;
+
+function verify(query, secret) {
+  const sig = query.signature;
+  if (typeof sig !== 'string' || !/^[0-9a-f]{64}$/.test(sig)) return false;
+  const msg = Object.keys(query).filter((k) => k !== 'signature').sort()
+    .map((k) => k + '=' + (Array.isArray(query[k]) ? query[k].join(',') : query[k])).join('');
+  const want = crypto.createHmac('sha256', secret).update(msg).digest('hex');
+  if (!crypto.timingSafeEqual(Buffer.from(want), Buffer.from(sig))) return false;
+  return Math.abs(Date.now() / 1000 - Number(query.timestamp)) < 300;
+}
+async function getToken(shop) {
+  if (token && Date.now() < tokenUntil) return token;
+  const r = await fetch(`https://${shop}/admin/oauth/access_token`, {
+    method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ grant_type: 'client_credentials', client_id: process.env.SHOPIFY_CLIENT_ID, client_secret: process.env.SHOPIFY_CLIENT_SECRET }),
+  });
+  if (!r.ok) throw new Error('token ' + r.status);
+  const j = await r.json();
+  token = j.access_token; tokenUntil = Date.now() + Math.max(60, (j.expires_in || 3600) - 300) * 1000;
+  return token;
+}
+async function gql(shop, query, variables) {
+  const r = await fetch(`https://${shop}/admin/api/${API}/graphql.json`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Shopify-Access-Token': await getToken(shop) },
+    body: JSON.stringify({ query, variables }),
+  });
+  if (r.status === 401) token = null;
+  if (!r.ok) throw new Error('admin ' + r.status);
+  const j = await r.json();
+  if (j.errors) throw new Error('graphql');
+  return j.data;
+}
+function clean(p) {
+  const out = { v: 1 };
+  if (!p || typeof p !== 'object') return out;
+  for (const k of Object.keys(SHAPE)) {
+    const v = p[k];
+    if (SHAPE[k] === 's') out[k] = typeof v === 'string' ? v.slice(0, 40) : '';
+    else if (SHAPE[k] === 'n') out[k] = Number.isFinite(v) && v >= 0 && v <= 100000 ? v : 0;
+    else out[k] = Array.isArray(v) ? v.filter((x) => typeof x === 'string').slice(0, 200).map((x) => x.slice(0, 120)) : [];
+  }
+  return out;
+}
+
+module.exports = async (req, res) => {
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-store, private');
+  const send = (code, body) => res.status(code).end(JSON.stringify(body));
+  try {
+    const shop = process.env.SHOPIFY_SHOP, secret = process.env.SHOPIFY_CLIENT_SECRET;
+    if (!shop || !secret || !process.env.SHOPIFY_CLIENT_ID) return send(503, { error: 'not_configured' });
+    const q = req.query || {};
+    if (!verify(q, secret) || q.shop !== shop) return send(401, { error: 'bad_signature' });
+    const id = q.logged_in_customer_id;
+    if (!id || !/^\d+$/.test(String(id))) return send(200, { signedIn: false });
+    const owner = 'gid://shopify/Customer/' + id;
+
+    if (req.method === 'GET') {
+      const d = await gql(shop, 'query($id:ID!,$ns:String!,$key:String!){customer(id:$id){metafield(namespace:$ns,key:$key){value}}}', { id: owner, ns: NS, key: KEY });
+      let saved = null;
+      try { saved = d.customer && d.customer.metafield ? JSON.parse(d.customer.metafield.value) : null; } catch (e) { saved = null; }
+      return send(200, { signedIn: true, profile: saved ? saved.profile : null, ts: saved ? saved.ts : 0 });
+    }
+    if (req.method === 'POST') {
+      let body = req.body;
+      if (typeof body === 'string') { try { body = JSON.parse(body); } catch (e) { body = null; } }
+      if (!body || typeof body !== 'object') return send(400, { error: 'bad_body' });
+      if (body.action === 'delete') {
+        await gql(shop, 'mutation($m:[MetafieldIdentifierInput!]!){metafieldsDelete(metafields:$m){userErrors{message}}}', { m: [{ ownerId: owner, namespace: NS, key: KEY }] });
+        return send(200, { signedIn: true, deleted: true });
+      }
+      if (body.consent !== true) return send(400, { error: 'consent_required' });
+      const ts = Date.now();
+      const value = JSON.stringify({ profile: clean(body.profile), ts, consent: new Date(ts).toISOString() });
+      if (value.length > 30000) return send(413, { error: 'too_large' });
+      const d = await gql(shop, 'mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}', { m: [{ ownerId: owner, namespace: NS, key: KEY, type: 'json', value }] });
+      if (d.metafieldsSet.userErrors.length) return send(502, { error: 'save_failed' });
+      return send(200, { signedIn: true, saved: true, ts });
+    }
+    return send(405, { error: 'method' });
+  } catch (e) {
+    console.error('profile sync error:', e && e.message);
+    return send(502, { error: 'upstream' });
+  }
+};

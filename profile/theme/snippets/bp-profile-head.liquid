@@ -13,3 +13,4 @@
 {{ 'bp-profile.css' | asset_url | stylesheet_tag }}
 <script>window.BPProfileCfg = { v: {{ shop.metafields.bp_profile.version.value | default: '0' | json }}, data: {{ routes.root_url | append: 'pages/my-beauty-profile?view=bp-match-data' | replace: '//pages', '/pages' | json }}, page: {{ routes.root_url | append: 'pages/my-beauty-profile' | replace: '//pages', '/pages' | json }}, signedIn: {% if customer %}true{% else %}false{% endif %}, cosmetic: {{ bp_cosmetic }} };</script>
 <script src="{{ 'bp-profile.js' | asset_url }}" defer></script>
+{%- if customer -%}<script src="{{ 'bp-profile-sync.js' | asset_url }}" defer></script>{%- endif -%}
