@@ -1,0 +1,388 @@
+{% comment %}
+  Section contract: "Seoul & Soul" editorial page (templates/page.seoul-soul.json, page handle "seoul-and-soul").
+  Copy lives in the shop metafield bp_seoul.content (json), written by seoul-soul/build_content.py in the repo
+  from researched, sourced content. Photos are Shopify Files (CC-licensed, credited at the bottom of the page),
+  referenced by file name. Products come from existing collections (no duplicate catalogue).
+  Colours: --bp-* tokens only (assets/bp-theme.css). Styles: assets/bp-seoul.css.
+{% endcomment %}
+{{ 'bp-home.css' | asset_url | stylesheet_tag }}
+{{ 'bp-seoul.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign c = shop.metafields.bp_seoul.content.value
+-%}
+
+<div class="bp-ss" data-bp-ss>
+
+  {%- comment -%} HERO {%- endcomment -%}
+  {%- assign hero_img = images[c.hero.photo] -%}
+  <header class="bp-ss-hero">
+    {%- if hero_img != blank -%}
+      {{ hero_img | image_url: width: 2400 | image_tag: class: 'bp-ss-hero__img', alt: c.hero.alt, loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '800,1200,1600,2000,2400' }}
+    {%- endif -%}
+    <div class="bp-ss-hero__shade" aria-hidden="true"></div>
+    <div class="bp-wrap bp-ss-hero__inner">
+      <p class="bp-ss-eyebrow">{{ c.hero.eyebrow | escape }}</p>
+      <h1 class="bp-ss-hero__title">{{ c.hero.title | escape | replace: '&amp;', '<span class="bp-ss-amp">&amp;</span>' }}</h1>
+      <p class="bp-ss-hero__sub">{{ c.hero.sub | escape }}</p>
+      <p class="bp-ss-hero__msg">{{ c.hero.message | escape }}</p>
+      <nav class="bp-ss-chapters" aria-label="Chapters">
+        {%- for ch in c.chapters -%}
+          <a href="#{{ ch.id }}"><span>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ ch.label | escape }}</a>
+        {%- endfor -%}
+      </nav>
+    </div>
+  </header>
+
+  {%- comment -%} 1. THE ART OF HAPPINESS {%- endcomment -%}
+  <section class="bp-ss-sec bp-ss-happy" id="happiness" aria-labelledby="happiness-h">
+    <div class="bp-wrap">
+      <div class="bp-ss-head" data-bp-reveal>
+        <p class="bp-ss-kicker">{{ c.happiness.kicker | escape }}</p>
+        <h2 class="bp-ss-h2" id="happiness-h">{{ c.happiness.title | escape }}</h2>
+        <p class="bp-ss-lede">{{ c.happiness.intro | escape }}</p>
+      </div>
+      <ul class="bp-ss-concepts">
+        {%- for k in c.happiness.concepts -%}
+          <li class="bp-ss-concept" data-bp-reveal>
+            <span class="bp-ss-concept__hangul" lang="ko">{{ k.hangul | escape }}</span>
+            <span class="bp-ss-concept__roman">{{ k.roman | escape }}</span>
+            <h3>{{ k.title | escape }}</h3>
+            <p>{{ k.copy | escape }}</p>
+          </li>
+        {%- endfor -%}
+      </ul>
+      {%- assign r = c.happiness.ritual -%}
+      <div class="bp-ss-feature" data-bp-reveal>
+        {%- assign rimg = images[r.photo] -%}
+        {%- if rimg != blank -%}
+          <div class="bp-ss-feature__media">{{ rimg | image_url: width: 1400 | image_tag: alt: r.alt, loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600,900,1200,1400' }}</div>
+        {%- endif -%}
+        <div class="bp-ss-feature__body">
+          <h3 class="bp-ss-h3">{{ r.title | escape }}</h3>
+          <p>{{ r.copy | escape }}</p>
+          <p class="bp-ss-note">{{ r.note | escape }}</p>
+          <div class="bp-ss-actions">
+            <a class="bp-btn" href="{{ r.cta_url }}">{{ r.cta_label | escape }}</a>
+            {%- if r.cta2_label != blank -%}<a class="bp-btn bp-btn--ghost" href="{{ r.cta2_url }}">{{ r.cta2_label | escape }}</a>{%- endif -%}
+          </div>
+        </div>
+      </div>
+      {%- render 'bp-ss-shelf', handle: r.collection, title: r.shelf_title, limit: 8 -%}
+    </div>
+  </section>
+
+  {%- comment -%} QUOTE {%- endcomment -%}
+  {%- assign q = c.quotes[0] -%}
+  {%- if q -%}
+    <figure class="bp-ss-quote" data-bp-reveal>
+      <div class="bp-wrap">
+        {%- if q.hangul != blank -%}<p class="bp-ss-quote__ko" lang="ko">{{ q.hangul | escape }}</p>{%- endif -%}
+        <blockquote>{{ q.text | escape }}</blockquote>
+        {%- if q.source != blank -%}<figcaption>{{ q.source | escape }}</figcaption>{%- endif -%}
+      </div>
+    </figure>
+  {%- endif -%}
+
+  {%- comment -%} 2. K-POP {%- endcomment -%}
+  <section class="bp-ss-sec bp-ss-kpop" id="kpop" aria-labelledby="kpop-h" data-bp-ss-kpop>
+    <div class="bp-wrap">
+      <div class="bp-ss-head" data-bp-reveal>
+        <p class="bp-ss-kicker">{{ c.kpop.kicker | escape }}</p>
+        <h2 class="bp-ss-h2" id="kpop-h">{{ c.kpop.title | escape }}</h2>
+        <p class="bp-ss-lede">{{ c.kpop.intro | escape }}</p>
+      </div>
+      <div class="bp-ss-filter" role="group" aria-label="{{ c.kpop.filter_label | escape }}">
+        <button type="button" aria-pressed="true" data-artist="">{{ c.kpop.all_label | escape }}</button>
+        {%- for a in c.kpop.artists -%}
+          <button type="button" aria-pressed="false" data-artist="{{ a.prefix | escape }}">{{ a.name | escape }}</button>
+        {%- endfor -%}
+      </div>
+      <div class="bp-ss-rail" data-bp-ss-rail>
+        <button type="button" class="bp-ss-rail__btn" data-dir="-1" aria-label="Previous albums">‹</button>
+        <ul class="bp-ss-rail__track" tabindex="0" aria-label="{{ c.kpop.title | escape }}">
+          {%- for p in collections[c.kpop.collection].products limit: 50 -%}
+            {%- assign pre = p.title | split: ']' | first | remove: '[' -%}
+            <li class="bp-ss-album" data-artist="{{ pre | escape }}">
+              <a href="{{ p.url }}">
+                <span class="bp-ss-album__img">{{ p.featured_image | image_url: width: 600 | image_tag: alt: p.featured_image.alt, loading: 'lazy', sizes: '(min-width: 990px) 20vw, 60vw', widths: '300,450,600' }}</span>
+                <span class="bp-ss-album__artist">{{ pre | escape }}</span>
+                <span class="bp-ss-album__title">{{ p.title | split: '] ' | last | escape }}</span>
+                <span class="bp-ss-album__price">{{ p.price | money }}</span>
+              </a>
+            </li>
+          {%- endfor -%}
+        </ul>
+        <button type="button" class="bp-ss-rail__btn" data-dir="1" aria-label="Next albums">›</button>
+      </div>
+      <ul class="bp-ss-stories">
+        {%- for s in c.kpop.stories -%}
+          <li class="bp-ss-story" data-bp-reveal>
+            <h3>{{ s.title | escape }}</h3>
+            <p>{{ s.copy | escape }}</p>
+            {%- if s.url != blank -%}<a class="bp-ss-link" href="{{ s.url }}">{{ s.label | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
+          </li>
+        {%- endfor -%}
+      </ul>
+    </div>
+  </section>
+
+  {%- comment -%} 3. WELLNESS {%- endcomment -%}
+  <section class="bp-ss-sec bp-ss-well" id="wellness" aria-labelledby="wellness-h">
+    <div class="bp-wrap">
+      <div class="bp-ss-head" data-bp-reveal>
+        <p class="bp-ss-kicker">{{ c.wellness.kicker | escape }}</p>
+        <h2 class="bp-ss-h2" id="wellness-h">{{ c.wellness.title | escape }}</h2>
+        <p class="bp-ss-lede">{{ c.wellness.intro | escape }}</p>
+      </div>
+      <ul class="bp-ss-mosaic">
+        {%- for w in c.wellness.cards -%}
+          {%- assign wimg = images[w.photo] -%}
+          <li class="bp-ss-tile{% if wimg != blank %} has-img{% endif %}" data-bp-reveal>
+            {%- if wimg != blank -%}<span class="bp-ss-tile__img">{{ wimg | image_url: width: 1000 | image_tag: alt: w.alt, loading: 'lazy', sizes: '(min-width: 990px) 33vw, 100vw', widths: '500,750,1000' }}</span>{%- endif -%}
+            <span class="bp-ss-tile__body">
+              {%- if w.hangul != blank -%}<span class="bp-ss-tile__ko" lang="ko">{{ w.hangul | escape }}</span>{%- endif -%}
+              <h3>{{ w.title | escape }}</h3>
+              <p>{{ w.copy | escape }}</p>
+              {%- if w.url != blank -%}<a class="bp-ss-link" href="{{ w.url }}">{{ w.label | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
+            </span>
+          </li>
+        {%- endfor -%}
+      </ul>
+      <p class="bp-ss-disclaimer">{{ c.wellness.disclaimer | escape }}</p>
+      {%- render 'bp-ss-shelf', handle: c.wellness.collection, title: c.wellness.shelf_title, limit: 8 -%}
+    </div>
+  </section>
+
+  {%- comment -%} 4. DISCOVER KOREA {%- endcomment -%}
+  <section class="bp-ss-sec bp-ss-korea" id="korea" aria-labelledby="korea-h" data-bp-ss-korea>
+    <div class="bp-wrap">
+      <div class="bp-ss-head" data-bp-reveal>
+        <p class="bp-ss-kicker">{{ c.discover.kicker | escape }}</p>
+        <h2 class="bp-ss-h2" id="korea-h">{{ c.discover.title | escape }}</h2>
+        <p class="bp-ss-lede">{{ c.discover.intro | escape }}</p>
+      </div>
+      <div class="bp-ss-places">
+        <div class="bp-ss-places__list" role="tablist" aria-label="{{ c.discover.title | escape }}">
+          {%- for pl in c.discover.places -%}
+            <button type="button" role="tab" id="pl-tab-{{ forloop.index }}" aria-controls="pl-{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">
+              <span class="bp-ss-places__n">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+              <span class="bp-ss-places__t">{{ pl.title | escape }}<small>{{ pl.area | escape }}</small></span>
+            </button>
+          {%- endfor -%}
+        </div>
+        <div class="bp-ss-places__panels">
+          {%- for pl in c.discover.places -%}
+            {%- assign pimg = images[pl.photo] -%}
+            <article class="bp-ss-place" role="tabpanel" id="pl-{{ forloop.index }}" aria-labelledby="pl-tab-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}>
+              {%- if pimg != blank -%}<div class="bp-ss-place__img">{{ pimg | image_url: width: 1600 | image_tag: alt: pl.alt, loading: 'lazy', sizes: '(min-width: 990px) 60vw, 100vw', widths: '600,900,1200,1600' }}</div>{%- endif -%}
+              <div class="bp-ss-place__body">
+                <p class="bp-ss-place__ko" lang="ko">{{ pl.hangul | escape }}</p>
+                <h3>{{ pl.title | escape }}</h3>
+                <p>{{ pl.copy | escape }}</p>
+                {%- if pl.tags.size > 0 -%}<ul class="bp-ss-tags">{%- for t in pl.tags -%}<li>{{ t | escape }}</li>{%- endfor -%}</ul>{%- endif -%}
+              </div>
+            </article>
+          {%- endfor -%}
+        </div>
+      </div>
+
+      <h3 class="bp-ss-h3 bp-ss-sub">{{ c.discover.culture_title | escape }}</h3>
+      <ul class="bp-ss-culture">
+        {%- for cu in c.discover.culture -%}
+          <li data-bp-reveal>
+            <span class="bp-ss-culture__ko" lang="ko">{{ cu.hangul | escape }}</span>
+            <h4>{{ cu.title | escape }}</h4>
+            <p>{{ cu.copy | escape }}</p>
+          </li>
+        {%- endfor -%}
+      </ul>
+
+      <h3 class="bp-ss-h3 bp-ss-sub">{{ c.discover.timeline_title | escape }}</h3>
+      <ol class="bp-ss-timeline">
+        {%- for t in c.discover.timeline -%}
+          <li data-bp-reveal><span class="bp-ss-timeline__y">{{ t.year | escape }}</span><h4>{{ t.title | escape }}</h4><p>{{ t.copy | escape }}</p></li>
+        {%- endfor -%}
+      </ol>
+    </div>
+  </section>
+
+  {%- comment -%} QUOTE 2 {%- endcomment -%}
+  {%- assign q = c.quotes[1] -%}
+  {%- if q -%}
+    <figure class="bp-ss-quote bp-ss-quote--alt" data-bp-reveal>
+      <div class="bp-wrap">
+        {%- if q.hangul != blank -%}<p class="bp-ss-quote__ko" lang="ko">{{ q.hangul | escape }}</p>{%- endif -%}
+        <blockquote>{{ q.text | escape }}</blockquote>
+        {%- if q.source != blank -%}<figcaption>{{ q.source | escape }}</figcaption>{%- endif -%}
+      </div>
+    </figure>
+  {%- endif -%}
+
+  {%- comment -%} 5. INSPIRATION & SEASONS {%- endcomment -%}
+  <section class="bp-ss-sec bp-ss-insp" id="inspiration" aria-labelledby="insp-h">
+    <div class="bp-wrap">
+      <div class="bp-ss-head" data-bp-reveal>
+        <p class="bp-ss-kicker">{{ c.inspiration.kicker | escape }}</p>
+        <h2 class="bp-ss-h2" id="insp-h">{{ c.inspiration.title | escape }}</h2>
+        <p class="bp-ss-lede">{{ c.inspiration.intro | escape }}</p>
+      </div>
+      <div class="bp-ss-rail" data-bp-ss-rail>
+        <button type="button" class="bp-ss-rail__btn" data-dir="-1" aria-label="Previous ideas">‹</button>
+        <ul class="bp-ss-rail__track bp-ss-trends" tabindex="0" aria-label="{{ c.inspiration.title | escape }}">
+          {%- for t in c.inspiration.cards -%}
+            {%- assign col = collections[t.collection] -%}
+            {%- assign timg = images[t.photo] -%}
+            <li class="bp-ss-trend">
+              <span class="bp-ss-trend__img">
+                {%- if timg != blank -%}
+                  {{ timg | image_url: width: 800 | image_tag: alt: t.alt, loading: 'lazy', sizes: '(min-width: 990px) 25vw, 75vw', widths: '400,600,800' }}
+                {%- elsif col.products.first.featured_image -%}
+                  {{ col.products.first.featured_image | image_url: width: 600 | image_tag: alt: '', loading: 'lazy', class: 'is-product' }}
+                {%- endif -%}
+              </span>
+              <span class="bp-ss-trend__body">
+                <h3>{{ t.title | escape }}</h3>
+                <p>{{ t.copy | escape }}</p>
+                {%- if col.url != blank -%}<a class="bp-ss-link" href="{{ col.url }}">{{ t.label | escape }}{% if col.products_count > 0 %} · {{ col.products_count }}{% endif %} <span aria-hidden="true">→</span></a>{%- endif -%}
+              </span>
+            </li>
+          {%- endfor -%}
+        </ul>
+        <button type="button" class="bp-ss-rail__btn" data-dir="1" aria-label="Next ideas">›</button>
+      </div>
+
+      <h3 class="bp-ss-h3 bp-ss-sub">{{ c.inspiration.seasons_title | escape }}</h3>
+      <div class="bp-ss-seasons" data-bp-ss-seasons>
+        <div class="bp-ss-seasons__tabs" role="tablist" aria-label="{{ c.inspiration.seasons_title | escape }}">
+          {%- for s in c.inspiration.seasons -%}
+            <button type="button" role="tab" id="se-tab-{{ forloop.index }}" aria-controls="se-{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}"><span lang="ko">{{ s.hangul | escape }}</span> {{ s.name | escape }}</button>
+          {%- endfor -%}
+        </div>
+        {%- for s in c.inspiration.seasons -%}
+          {%- assign simg = images[s.photo] -%}
+          {%- assign scol = collections[s.collection] -%}
+          <article class="bp-ss-season" role="tabpanel" id="se-{{ forloop.index }}" aria-labelledby="se-tab-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}>
+            {%- if simg != blank -%}<div class="bp-ss-season__img">{{ simg | image_url: width: 1600 | image_tag: alt: s.alt, loading: 'lazy', sizes: '100vw', widths: '600,900,1200,1600' }}</div>{%- endif -%}
+            <div class="bp-ss-season__body">
+              <h4>{{ s.title | escape }}</h4>
+              <p>{{ s.copy | escape }}</p>
+              {%- if scol.url != blank -%}<a class="bp-btn" href="{{ scol.url }}">{{ s.label | escape }}</a>{%- endif -%}
+            </div>
+          </article>
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} CLOSING {%- endcomment -%}
+  <section class="bp-ss-close" aria-labelledby="close-h">
+    <div class="bp-wrap">
+      <h2 class="bp-ss-close__title" id="close-h">{{ c.closing.title | escape }}</h2>
+      <p class="bp-ss-lede">{{ c.closing.text | escape }}</p>
+      <div class="bp-ss-actions">
+        {%- for a in c.closing.ctas -%}
+          <a class="bp-btn{% unless forloop.first %} bp-btn--ghost{% endunless %}" href="{{ a.url }}">{{ a.label | escape }}</a>
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+
+  {%- comment -%} SOURCES & CREDITS {%- endcomment -%}
+  <section class="bp-ss-credits" aria-labelledby="credits-h">
+    <div class="bp-wrap">
+      <details>
+        <summary id="credits-h">{{ c.credits_title | escape }}</summary>
+        <div class="bp-ss-credits__cols">
+          <div>
+            <h4>{{ c.sources_label | escape }}</h4>
+            <ul>{%- for s in c.sources -%}<li><a href="{{ s.url }}" rel="nofollow noopener" target="_blank">{{ s.name | escape }}</a></li>{%- endfor -%}</ul>
+          </div>
+          <div>
+            <h4>{{ c.photos_label | escape }}</h4>
+            <ul>{%- for p in c.credits -%}<li>{{ p.title | escape }}: <a href="{{ p.source }}" rel="nofollow noopener" target="_blank">{{ p.creator | escape }}</a>, <a href="{{ p.license_url }}" rel="license nofollow noopener" target="_blank">{{ p.license | escape }}</a></li>{%- endfor -%}</ul>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ c.seo.h1 | default: c.hero.title | json }},
+  "description": {{ c.seo.description | json }},
+  "inLanguage": "en",
+  "publisher": { "@type": "Organization", "name": {{ shop.name | json }}, "url": {{ shop.url | json }} },
+  "mainEntityOfPage": {{ canonical_url | json }}
+}
+</script>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-bp-ss]');
+  if (!root) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Reveal on scroll (content visible without JS). */
+  if (!reduce && 'IntersectionObserver' in window) {
+    root.classList.add('bp-ss-anim');
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    root.querySelectorAll('[data-bp-reveal]').forEach(function (el) { io.observe(el); });
+  }
+  /* Rails: arrow buttons scroll one view; buttons disable at the ends. */
+  root.querySelectorAll('[data-bp-ss-rail]').forEach(function (rail) {
+    var track = rail.querySelector('.bp-ss-rail__track');
+    var btns = rail.querySelectorAll('.bp-ss-rail__btn');
+    function upd() {
+      btns[0].disabled = track.scrollLeft <= 2;
+      btns[1].disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { track.scrollBy({ left: +b.dataset.dir * track.clientWidth * 0.85, behavior: reduce ? 'auto' : 'smooth' }); }); });
+    track.addEventListener('scroll', function () { requestAnimationFrame(upd); }, { passive: true });
+    window.addEventListener('resize', upd); upd();
+    rail._upd = upd;
+  });
+  /* K-pop artist filter. */
+  var k = root.querySelector('[data-bp-ss-kpop]');
+  if (k) {
+    var fb = k.querySelectorAll('.bp-ss-filter button');
+    fb.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var a = b.dataset.artist.toLowerCase();
+        fb.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        k.querySelectorAll('.bp-ss-album').forEach(function (li) { li.hidden = !!a && li.dataset.artist.toLowerCase() !== a; });
+        var rail = k.querySelector('[data-bp-ss-rail]'); rail.querySelector('.bp-ss-rail__track').scrollLeft = 0; if (rail._upd) rail._upd();
+      });
+    });
+  }
+  /* Tabs (Discover Korea places, seasons): arrow keys move between tabs. */
+  root.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = [].slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t; x.setAttribute('aria-selected', on ? 'true' : 'false'); x.tabIndex = on ? 0 : -1;
+        var p = document.getElementById(x.getAttribute('aria-controls')); if (p) p.hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(t); });
+      t.addEventListener('keydown', function (e) {
+        var d = (e.key === 'ArrowDown' || e.key === 'ArrowRight') ? 1 : (e.key === 'ArrowUp' || e.key === 'ArrowLeft') ? -1 : 0;
+        if (!d) return; e.preventDefault(); var n = tabs[(i + d + tabs.length) % tabs.length]; show(n); n.focus();
+      });
+    });
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "BP Seoul & Soul",
+  "settings": [
+    { "type": "paragraph", "content": "Copy, photos and links come from the shop metafield bp_seoul.content (Settings > Custom data > Shop). Products come from the collections named there. Colours follow the site Light / Dark theme." }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,33 @@
+{% comment %}
+  Shoppable shelf for the Seoul & Soul page: up to `limit` products of collection `handle`, with a link to the
+  whole collection. Uses the store's own products; nothing is duplicated.
+  @param {string} handle - collection handle
+  @param {string} [title] - shelf heading
+  @param {number} [limit] - default 8
+{% endcomment %}
+{%- assign col = collections[handle] -%}
+{%- if col.products_count > 0 -%}
+  {%- assign lim = limit | default: 8 -%}
+  <div class="bp-ss-shelf" data-bp-ss-rail>
+    <div class="bp-ss-shelf__head">
+      <h3 class="bp-ss-shelf__title">{{ title | default: col.title | escape }}</h3>
+      <a class="bp-ss-link" href="{{ col.url }}">Shop all {{ col.products_count }} <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="bp-ss-rail">
+      <button type="button" class="bp-ss-rail__btn" data-dir="-1" aria-label="Previous products">‹</button>
+      <ul class="bp-ss-rail__track bp-ss-shelf__track" tabindex="0" aria-label="{{ title | default: col.title | escape }}">
+        {%- for p in col.products limit: lim -%}
+          <li class="bp-ss-prod">
+            <a href="{{ p.url }}">
+              <span class="bp-ss-prod__img">{{ p.featured_image | image_url: width: 500 | image_tag: alt: p.featured_image.alt, loading: 'lazy', sizes: '(min-width: 990px) 15vw, 45vw', widths: '250,400,500' }}</span>
+              <span class="bp-ss-prod__brand">{{ p.title | split: ']' | first | remove: '[' | escape }}</span>
+              <span class="bp-ss-prod__title">{{ p.title | split: '] ' | last | escape }}</span>
+              <span class="bp-ss-prod__price">{{ p.price | money }}</span>
+            </a>
+          </li>
+        {%- endfor -%}
+      </ul>
+      <button type="button" class="bp-ss-rail__btn" data-dir="1" aria-label="Next products">›</button>
+    </div>
+  </div>
+{%- endif -%}
