@@ -153,17 +153,17 @@
    {
     "title": "Skin health basics",
     "copy": "Behind every routine sit two habits dermatologists agree on. The American Academy of Dermatology recommends a broad-spectrum sunscreen with SPF 30 or higher, and washing your face with a gentle, non-abrasive cleanser and lukewarm water, no more than twice a day and after sweating. Everything else is personal preference.",
-    "photo": "",
-    "alt": "",
-    "url": "",
-    "label": "",
-    "hangul": ""
+    "photo": "ss2-skin-basics.jpg",
+    "alt": "Two hands holding an open amber glass jar of cream and its lid, against a soft blurred background",
+    "url": "/collections/routine-sun-cream",
+    "label": "Shop daily sunscreen",
+    "hangul": "피부"
    },
    {
     "title": "Fermented foods & the seasonal table",
     "copy": "Kimchi and doenjang, a paste of fermented soybeans, are everyday staples, and Kimjang, the late-autumn custom of making and sharing kimchi with family and neighbours, is on UNESCO's intangible heritage list. Scientists are studying these fermented foods, but much of the research is still in animals or the lab. Enjoy them as part of a varied diet, for flavour and tradition rather than as a cure.",
-    "photo": "ss-food-banchan.jpg",
-    "alt": "A traditional Korean table set with rice, soups and many small side dishes (banchan)",
+    "photo": "ss-kimchi.jpg",
+    "alt": "A bowl of baek-kimchi (white kimchi) with napa cabbage and fine strips of red pepper",
     "url": "/collections/inner-beauty",
     "label": "Inner beauty",
     "hangul": "밥상"
@@ -180,8 +180,8 @@
    {
     "title": "Sleep & hydration",
     "copy": "Busy schedules show up in the data: OECD time-use figures cited in 2019 put average sleep in South Korea at 471 minutes a day, among the lowest of the countries compared. The US CDC recommends at least seven hours of sleep for adults, and the UK's NHS suggests six to eight cups or glasses of fluid a day as a general guide. An evening routine that ends with lights out is one of the simplest kinds of self-care.",
-    "photo": "",
-    "alt": "",
+    "photo": "ss2-sleep-hydration.jpg",
+    "alt": "A clear glass mug of amber Korean roasted barley tea (boricha) on a wooden table with a few roasted barley grains",
     "url": "/collections/routine-sleeping-masks",
     "label": "Sleeping masks",
     "hangul": "잠"
@@ -198,8 +198,8 @@
    {
     "title": "Looks and mental health in balance",
     "copy": "The WHO describes mental health as a state of wellbeing that helps people cope with the stresses of life. A study of young adults in South Korea found that those who felt discriminated against for their appearance were more likely to rate their own health as poor. Care for your skin because it feels good, and keep comparison out of the routine.",
-    "photo": "",
-    "alt": "",
+    "photo": "ss2-balance.jpg",
+    "alt": "A wooden-railed walking path winding through a tall green bamboo forest in Damyang, South Jeolla",
     "url": "/pages/routine",
     "label": "Build a calm routine",
     "hangul": "균형"
@@ -239,8 +239,8 @@
      "design",
      "Seoul"
     ],
-    "photo": "ss-seongsu-seoul-forest.jpg",
-    "alt": "People picnicking on the lawn of Seoul Forest beside Seongsu-dong, with high-rise towers behind"
+    "photo": "ss2-seongsu-cafe.jpg",
+    "alt": "The open front of a converted red-brick warehouse café in Seongsu-dong, Seoul, with potted plants and a chalkboard sign"
    },
    {
     "title": "Gyeongbokgung Palace",
@@ -404,24 +404,24 @@
     "copy": "Korean beauty voices have pushed back against long routines, arguing for a few products chosen for what your skin needs. Former Elle Korea beauty director Pi Hyun-jung popularised a '333' approach built on three core products. Start with a cleanser, a moisturiser and sunscreen, then add only what earns its place.",
     "collection": "routine-moisturise",
     "label": "Shop moisturisers",
-    "photo": "",
-    "alt": ""
+    "photo": "ss2-skip-care.jpg",
+    "alt": "A few plain skincare bottles and a pink glass cream jar on a light wooden shelf against a white wall"
    },
    {
     "title": "Glass skin, the gentle way",
     "copy": "Glass skin describes a smooth, well-hydrated complexion with an even sheen. Read it as a mood, not a target: thin layers of hydration and a moisturiser that suits you get you closer than piling on products.",
     "collection": "routine-essence",
     "label": "Shop essences",
-    "photo": "",
-    "alt": ""
+    "photo": "ss2-glass-skin.jpg",
+    "alt": "Clear round water droplets beaded on a smooth bright-green leaf"
    },
    {
     "title": "Hanbang: herbal heritage",
     "copy": "Hanbang refers to traditional Korean herbal medicine, and it has shaped Korean cosmetics since the 1960s, when ginseng first appeared in a cream. Look for formulas built around botanicals like ginseng and enjoy them for their texture and scent.",
     "collection": "ginseng",
     "label": "Shop ginseng skincare",
-    "photo": "",
-    "alt": ""
+    "photo": "ss2-hanbang.jpg",
+    "alt": "Bundles of fresh Korean ginseng (insam) roots stacked for sale at a market in Punggi"
    },
    {
     "title": "Glossy, tinted lips",
@@ -436,8 +436,8 @@
     "copy": "In Korea, sunscreen is treated as a normal daily skincare step, and Korean formulas are known for light textures that layer well. Dermatologists recommend broad-spectrum SPF 30 or higher.",
     "collection": "routine-sun-cream",
     "label": "Shop sun care",
-    "photo": "",
-    "alt": ""
+    "photo": "ss2-sun-care.jpg",
+    "alt": "Golden sand and blue water at Haeundae Beach in Busan on a sunny day, with high-rise towers along the shore"
    },
    {
     "title": "A routine for four seasons",
@@ -499,8 +499,8 @@
    {
     "name": "Winter",
     "hangul": "겨울",
-    "photo": "ss-gyeongju.jpg",
-    "alt": "Pavilions of Donggung Palace lit up at blue hour and reflected in the still water of Wolji Pond, Gyeongju",
+    "photo": "ss2-winter.jpg",
+    "alt": "Snow-covered tiled roofs of Gyeonghuigung Palace in Seoul seen through snowy branches",
     "title": "Cold, dry and cosy",
     "copy": "Korean winters are cold and dry, a time for warm floors, hot tea and slower evenings. Richer creams and an overnight sleeping mask keep the routine comforting.",
     "collection": "routine-creams",
@@ -753,6 +753,7 @@
  ],
  "credits": [
   {
+   "file": "ss-hero.jpg",
    "title": "Seoul skyline at dusk",
    "creator": "Takipoint123",
    "source": "https://commons.wikimedia.org/w/index.php?curid=107807416",
@@ -760,6 +761,7 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
+   "file": "ss-bukchon.jpg",
    "title": "Bukchon Hanok Village lane",
    "creator": "S h y numis",
    "source": "https://commons.wikimedia.org/w/index.php?curid=94734577",
@@ -767,6 +769,7 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
+   "file": "ss-gyeongbokgung-hanbok.jpg",
    "title": "Hanbok at Gyeongbokgung",
    "creator": "Republic of Korea from Seoul, Republic of Korea",
    "source": "https://commons.wikimedia.org/w/index.php?curid=109086702",
@@ -774,13 +777,7 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   {
-   "title": "Spring afternoon in Seoul Forest",
-   "creator": "WANGYIFAN2024",
-   "source": "https://commons.wikimedia.org/w/index.php?curid=148216796",
-   "license": "CC0 1.0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
-  },
-  {
+   "file": "ss-jeju.jpg",
    "title": "Seongsan Ilchulbong, Jeju",
    "creator": "Korea.net / Korean Culture and Information Service",
    "source": "https://commons.wikimedia.org/w/index.php?curid=31717273",
@@ -788,6 +785,7 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   {
+   "file": "ss-busan-gamcheon.jpg",
    "title": "Gamcheon Culture Village, Busan",
    "creator": "cezzie901",
    "source": "https://commons.wikimedia.org/w/index.php?curid=46144192",
@@ -795,6 +793,7 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   },
   {
+   "file": "ss-gyeongju.jpg",
    "title": "Donggung Palace and Wolji Pond, Gyeongju",
    "creator": "rawpixel.com (public domain, no attribution required)",
    "source": "https://www.rawpixel.com/image/5908955/image-public-domain-tree-blue",
@@ -802,6 +801,7 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
+   "file": "ss-han-river.jpg",
    "title": "Evening by the Han River",
    "creator": "Bryan Dorrough",
    "source": "https://commons.wikimedia.org/w/index.php?curid=23216460",
@@ -809,6 +809,7 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   },
   {
+   "file": "ss-jjimjilbang.jpg",
    "title": "Jjimjilbang lounge",
    "creator": "Choikwangmo9",
    "source": "https://commons.wikimedia.org/w/index.php?curid=88749391",
@@ -816,13 +817,7 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
   },
   {
-   "title": "A Korean table of banchan",
-   "creator": "rawpixel.com (public domain, no attribution required)",
-   "source": "https://www.rawpixel.com/image/5921703/photo-image-public-domain-food-free",
-   "license": "CC0 1.0",
-   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },
-  {
+   "file": "ss-kimchi.jpg",
    "title": "White kimchi",
    "creator": "korea.net",
    "source": "https://commons.wikimedia.org/w/index.php?curid=82804019",
@@ -830,6 +825,7 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   },
   {
+   "file": "ss-temple.jpg",
    "title": "Haeinsa Temple",
    "creator": "Bernard Gagnon",
    "source": "https://commons.wikimedia.org/w/index.php?curid=145079972",
@@ -837,6 +833,7 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
   },
   {
+   "file": "ss-cherry-blossom.jpg",
    "title": "Cherry blossoms in Yeouido",
    "creator": "Alexey Komarov",
    "source": "https://commons.wikimedia.org/w/index.php?curid=60617312",
@@ -844,6 +841,7 @@
    "license_url": "https://creativecommons.org/licenses/by/3.0/"
   },
   {
+   "file": "ss-autumn.jpg",
    "title": "Autumn at Naejangsan",
    "creator": "Tung Thanh Dang",
    "source": "https://commons.wikimedia.org/w/index.php?curid=59409845",
@@ -851,6 +849,7 @@
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   },
   {
+   "file": "ss-tea-house.jpg",
    "title": "Inside an Insadong tea house",
    "creator": "by LWY at flickr",
    "source": "https://commons.wikimedia.org/w/index.php?curid=3335619",
@@ -858,9 +857,82 @@
    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   },
   {
+   "file": "ss-insadong.jpg",
    "title": "Hanji paper in Insadong",
    "creator": "jared",
    "source": "https://commons.wikimedia.org/w/index.php?curid=2661886",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "file": "ss2-skin-basics.jpg",
+   "title": "Skincare in the palm of your hand",
+   "creator": "Shixart1985",
+   "source": "https://commons.wikimedia.org/wiki/File:Person_holding_an_open_jar_of_natural_skincare_product_in_a_cozy_setting_during_daylight.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "ss2-sleep-hydration.jpg",
+   "title": "A glass of boricha",
+   "creator": "국립국어원",
+   "source": "https://commons.wikimedia.org/wiki/File:Boricha_%28barley_tea%29.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+  },
+  {
+   "file": "ss2-balance.jpg",
+   "title": "Bamboo path in Damyang",
+   "creator": "UNC - CFC - USFK from Seoul, Republic of Korea",
+   "source": "https://commons.wikimedia.org/wiki/File:Korea-Damyang-Bamboo_Forest_near_Soswaewon-05.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+   "file": "ss2-hanbang.jpg",
+   "title": "Punggi ginseng at the market",
+   "creator": "Eugene Kim",
+   "source": "https://commons.wikimedia.org/wiki/File:Punggi-insam.jpg",
+   "license": "CC BY 2.5",
+   "license_url": "https://creativecommons.org/licenses/by/2.5"
+  },
+  {
+   "file": "ss2-skip-care.jpg",
+   "title": "A few simple jars",
+   "creator": "Digna Aisya",
+   "source": "https://www.flickr.com/photos/199090088@N08/53145443465",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "file": "ss2-glass-skin.jpg",
+   "title": "Morning water droplets",
+   "creator": "Bhaskar Pyakurel",
+   "source": "https://www.flickr.com/photos/57227563@N00/2963134371",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "file": "ss2-sun-care.jpg",
+   "title": "Haeundae Beach, Busan",
+   "creator": "Brit in Seoul",
+   "source": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_May_2024.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+   "file": "ss2-winter.jpg",
+   "title": "Gyeonghuigung in snow",
+   "creator": "travel oriented",
+   "source": "https://www.flickr.com/photos/99958070@N02/12068845065",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "file": "ss2-seongsu-cafe.jpg",
+   "title": "A red-brick café in Seongsu",
+   "creator": "lazy fri13th",
+   "source": "https://www.flickr.com/photos/73479994@N00/53690005202",
    "license": "CC BY 2.0",
    "license_url": "https://creativecommons.org/licenses/by/2.0/"
   }

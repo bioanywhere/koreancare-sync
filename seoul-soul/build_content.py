@@ -10,8 +10,10 @@ from brands_list import gql
 
 C = json.load(open(os.path.join(HERE, "content.json")))
 PH = {p["slot"]: p for p in json.load(open(os.path.join(HERE, "photos.json"))) if p["slot"] != "street_myeongdong"}
-def f(slot): return "ss-" + slot.replace("_", "-") + ".jpg"
-def alt(slot): return PH[slot]["alt"]
+USE2 = ["skin_basics", "sleep_hydration", "balance", "hanbang", "skip_care", "glass_skin", "sun_care", "winter", "seongsu_cafe"]
+PH2 = {p["slot"]: p for p in json.load(open(os.path.join(HERE, "photos2.json"))) if p["slot"] in USE2}
+def f(slot): return ("ss2-" if slot in PH2 else "ss-") + slot.replace("_", "-") + ".jpg"
+def alt(slot): return (PH2.get(slot) or PH[slot])["alt"]
 A, K, W, D, I, Q = C["art_of_happiness"], C["kpop"], C["wellness"], C["discover_korea"], C["inspiration"], C["quotes"]
 
 concepts = []
@@ -26,19 +28,19 @@ for c in concepts:
     c["title"] = SHORT.get(c["roman"], c["title"])
 
 wl_links = [
-    ("", "", "", ""),
-    ("food_banchan", "/collections/inner-beauty", "Inner beauty", "밥상"),
+    ("skin_basics", "/collections/routine-sun-cream", "Shop daily sunscreen", "피부"),
+    ("kimchi", "/collections/inner-beauty", "Inner beauty", "밥상"),
     ("temple", "", "", "템플스테이"),
-    ("", "/collections/routine-sleeping-masks", "Sleeping masks", "잠"),
+    ("sleep_hydration", "/collections/routine-sleeping-masks", "Sleeping masks", "잠"),
     ("jjimjilbang", "/collections/hair-body-body-hands", "Body & hands care", "찜질방"),
-    ("", "/pages/routine", "Build a calm routine", "균형"),
+    ("balance", "/pages/routine", "Build a calm routine", "균형"),
 ]
 wcards = []
 for card, (ph, url, label, ko) in zip(W["cards"], wl_links):
     wcards.append({"title": card["title"], "copy": card["copy"], "photo": f(ph) if ph else "", "alt": alt(ph) if ph else "",
                    "url": url, "label": label, "hangul": ko})
 
-place_photo = ["bukchon", "seongsu_seoul_forest", "gyeongbokgung_hanbok", "jeju", "busan_gamcheon", "gyeongju", "han_river", "insadong"]
+place_photo = ["bukchon", "seongsu_cafe", "gyeongbokgung_hanbok", "jeju", "busan_gamcheon", "gyeongju", "han_river", "insadong"]
 places = [{"title": p["title"], "area": p.get("area", ""), "hangul": p.get("hangul", ""), "copy": p["copy"], "tags": p.get("tags", []),
            "photo": f(s), "alt": alt(s)} for p, s in zip(D["places"], place_photo)]
 
@@ -46,7 +48,8 @@ insp_cols = ["routine-moisturise", "routine-essence", "ginseng", "makeup-lips", 
 insp_labels = ["Shop moisturisers", "Shop essences", "Shop ginseng skincare", "Shop lip tints", "Shop sun care", "Shop creams"]
 cards = [{"title": c["title"], "copy": c["copy"], "collection": col, "label": lab, "photo": "", "alt": ""}
          for c, col, lab in zip(I["cards"], insp_cols, insp_labels)]
-cards[5].update({"photo": f("autumn"), "alt": alt("autumn")})
+for i, ph in [(0, "skip_care"), (1, "glass_skin"), (2, "hanbang"), (4, "sun_care"), (5, "autumn")]:
+    cards[i].update({"photo": f(ph), "alt": alt(ph)})
 for r, col, lab, ph in zip(I["rituals"], ["routine-second-cleanse", "weekly-sheet-masks"], ["Shop gentle cleansers", "Shop sheet masks"], ["tea_house", ""]):
     cards.append({"title": r["title"], "copy": r["copy"], "collection": col, "label": lab, "photo": f(ph) if ph else "", "alt": alt(ph) if ph else ""})
 
@@ -60,7 +63,7 @@ seasons = [
     {"name": "Autumn", "hangul": "가을", "photo": f("autumn"), "alt": alt("autumn"), "title": "Maple red and the first dry air",
      "copy": "Autumn brings the famous foliage, and with it cooler, drier days. It is a natural moment to add a richer moisturiser and a weekly sheet mask.",
      "collection": "weekly-sheet-masks", "label": "Shop sheet masks"},
-    {"name": "Winter", "hangul": "겨울", "photo": f("gyeongju"), "alt": alt("gyeongju"), "title": "Cold, dry and cosy",
+    {"name": "Winter", "hangul": "겨울", "photo": f("winter"), "alt": alt("winter"), "title": "Cold, dry and cosy",
      "copy": "Korean winters are cold and dry, a time for warm floors, hot tea and slower evenings. Richer creams and an overnight sleeping mask keep the routine comforting.",
      "collection": "routine-creams", "label": "Shop rich creams"},
 ]
@@ -79,9 +82,10 @@ def walk(o):
         for x in o: walk(x)
 walk(C)
 LIC = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Public domain"}
-credits = [{"title": p["title"], "creator": p["creator"], "source": p["source_page"],
+credits = [{"file": f(p["slot"]), "title": p["title"], "creator": p["creator"], "source": p["source_page"],
             "license": (LIC.get(p["license"], p["license"].upper()) + " " + (p.get("license_version") or "")).strip(),
-            "license_url": p.get("license_url") or "https://creativecommons.org/publicdomain/zero/1.0/"} for p in PH.values()]
+            "license_url": p.get("license_url") or "https://creativecommons.org/publicdomain/zero/1.0/"} for p in list(PH.values()) + list(PH2.values())]
+USED = None
 
 data = {
     "hero": {"eyebrow": "Beauty Planner · Inspired by Korea", "title": "Seoul & Soul", "sub": "Beauty, happiness and Korean culture",
@@ -122,6 +126,16 @@ data = {
     "sources": srcs, "credits": credits,
     "seo": {"h1": C["seo"]["h1"], "title": C["seo"]["title"], "description": C["seo"]["meta_description"]},
 }
+used = set()
+def collect(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == "photo" and v: used.add(v)
+            else: collect(v)
+    elif isinstance(o, list):
+        for x in o: collect(x)
+collect({k: v for k, v in data.items() if k != "credits"})
+data["credits"] = [c for c in data["credits"] if c["file"] in used]
 s = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(HERE, "page_data.json"), "w").write(json.dumps(data, ensure_ascii=False, indent=1))
 print(len(s), "chars;", len(srcs), "sources;", len(credits), "photos")
