@@ -11,17 +11,20 @@ def thumb_url(u, w=500):
         if name.lower().endswith((".tif", ".tiff")): t += ".jpg"
         return t
     return u
-def fetch(u, tries=4, delay=1.2):
+import subprocess, tempfile
+def fetch(u, tries=4, delay=1.0):
+    """Download with curl (honours the session proxy/CA); returns (bytes, content_type, status, final_url)."""
     for k in range(tries):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60) as r:
-                b = r.read(); time.sleep(delay); return b, r.headers.get("Content-Type"), r.status, r.geturl()
-        except urllib.error.HTTPError as e:
-            if e.code == 429: time.sleep(8 * (k + 1)); continue
-            return None, None, e.code, u
-        except Exception:
-            time.sleep(3)
-    return None, None, 429, u
+        with tempfile.NamedTemporaryFile(delete=False) as tf: path = tf.name
+        out = subprocess.run(["curl", "-sL", "--max-time", "90", "-A", UA, "-o", path, "-w", "%{http_code} %{content_type} %{url_effective}", u], capture_output=True, text=True).stdout.split(" ", 2)
+        code = int(out[0]) if out and out[0].isdigit() else 0
+        data = open(path, "rb").read(); os.unlink(path)
+        if code == 200:
+            time.sleep(delay); return data, out[1] if len(out) > 1 else None, code, out[2] if len(out) > 2 else u
+        if code == 429: time.sleep(6 * (k + 1)); continue
+        if code in (404, 403, 410): return None, None, code, u
+        time.sleep(2)
+    return None, None, code, u
 def get_thumb(item, w=500):
     key = os.path.join(CACHE, hashlib.md5((item["url"] + str(w)).encode()).hexdigest() + ".jpg")
     if os.path.exists(key):

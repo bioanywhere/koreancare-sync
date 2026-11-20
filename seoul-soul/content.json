@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "page": "Seoul & Soul",
+    "store": "Beauty Planner",
+    "central_message": "K-Beauty is more than how you look. It's how you feel, how you live, and what inspires you.",
+    "language": "en",
+    "researched_on": "2026-11-20",
+    "notes": "Every factual sentence is backed by the URLs in its item's 'sources' list (pages actually read). Cultural practices are described as culture, never as treatments. Items marked own:true are the store's original words. See 'removed_unverified' at the end for claims that were dropped."
+  },
+  "seo": {
+    "title": "Seoul & Soul: K-Beauty, Culture & Calm | Beauty Planner",
+    "meta_description": "Korean ideas of everyday happiness, K-pop style, wellness rituals and places to discover, from Bukchon to Jeju. K-beauty as a way of living.",
+    "h1": "Seoul & Soul",
+    "intro": "K-Beauty is more than how you look. It's how you feel, how you live, and what inspires you."
+  },
+  "art_of_happiness": {
+    "heading": "The Art of Happiness",
+    "intro": "Korean has words for kinds of contentment that English needs a whole sentence to explain. Some name a small pleasure you can count on, others the room to breathe in a busy day, or the warmth that builds between people over time. None of them is a beauty secret. But they explain why so many people treat a few quiet minutes with their skincare as part of a good day rather than a chore.",
+    "cards": [
+      {
+        "term": "소확행",
+        "romanisation": "sohwakhaeng",
+        "meaning": "small but certain happiness",
+        "copy": "Sohwakhaeng, 'small but certain happiness', took off among young Koreans around 2018. It borrows an idea from a Haruki Murakami essay: the dependable joy of fresh bread or a shirt that smells of clean cotton. In a self-care routine, it is the cream you love the feel of, or the five minutes that belong only to you.",
+        "self_care_link": "Choose one step in your routine purely because you enjoy it.",
+        "sources": [
+          "https://www.koreatimes.co.kr/amp/lifestyle/trends/20180325/young-generation-chasing-small-but-certain-happiness",
+          "https://www.koreatimes.co.kr/lifestyle/books/20240925/young-koreans-shift-from-small-joys-to-happiness-fatigue-trend-report"
+        ]
+      },
+      {
+        "term": "여유",
+        "romanisation": "yeoyu",
+        "meaning": "room to spare; an unhurried, easy state of mind",
+        "copy": "Yeoyu means having enough time, space or calm to spare, and the relaxed state of mind that comes with it. Writer David A. Tizzard describes it as 'something like space, but also hints at abundance, freedom and contentment'. Applying a serum slowly instead of rushing out the door is a small, practical way to make room for it.",
+        "self_care_link": "Leave a little time around your routine, not just for it.",
+        "sources": [
+          "https://www.koreatimes.co.kr/amp/opinion/20230917/korea-in-ten-words-3-yeoyu"
+        ]
+      },
+      {
+        "term": "정",
+        "romanisation": "jeong",
+        "meaning": "a warm bond of affection and care built over time",
+        "copy": "Jeong is often described as a warm feeling of love, sympathy and attachment between people who share a bond. It is said to be far easier felt than defined, and it grows through time together, small kindnesses and sharing. Self-care has a jeong side too: the face mask shared with a sister, the sunscreen slipped into a friend's bag.",
+        "self_care_link": "Make a ritual for two: a shared mask night or a tea after a long week.",
+        "sources": [
+          "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=198727"
+        ]
+      },
+      {
+        "term": "힐링",
+        "romanisation": "hilling",
+        "meaning": "'healing': Korean shorthand for rest and recovery from everyday stress",
+        "copy": "Borrowed from English, 힐링 became a Korean buzzword around 2012 for anything that promised to restore mind and body, from travel to snacks. Korean commentators have also warned that rest can turn into one more thing to buy. The useful part is simple: real rest is often unremarkable and needs time, not a bigger basket.",
+        "self_care_link": "Treat your routine as a pause, not a purchase.",
+        "sources": [
+          "https://www.koreatimes.co.kr/opinion/20120820/what-is-the-next-it-after-well-being",
+          "https://www.koreatimes.co.kr/amp/opinion/20260611/when-healing-becomes-a-product"
+        ]
+      },
+      {
+        "term": "Skincare as a daily ritual",
+        "romanisation": null,
+        "meaning": "a moment of slowing down",
+        "copy": "Cleansing, patting in a toner, smoothing on moisturiser: the gestures are small and repetitive, which is exactly what makes them calming to many people. Think of your routine as a bookend to the day, a few minutes where your hands and attention are in the same place. It does not need ten steps or a perfect result to be worth doing.",
+        "own": true,
+        "sources": []
+      }
+    ],
+    "beauty_journey_line": {
+      "copy": "Beauty is a personal journey, not a standard to meet. Korea itself talks openly about appearance pressure, and research there links feeling judged on looks to poorer self-rated health, so we would rather you enjoy your skin than chase perfection.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5702199/"
+      ]
+    }
+  },
+  "kpop": {
+    "heading": "K-Pop & Style",
+    "intro": {
+      "copy": "Hallyu, the Korean Wave, now reaches an estimated 225 million fans worldwide, according to a 2023 report by the Korea Foundation and Korea's Ministry of Foreign Affairs. In a 2025 government survey across 28 countries, K-pop was the first thing people named when they thought of Korea, with beauty products also in the top five. Music, drama and beauty travel together: a look seen on stage or screen today becomes a tutorial and a shopping list tomorrow. The Korean idea of 흥 (heung), described as collective energy and joy, is part of what fans respond to.",
+      "sources": [
+        "https://view.asiae.co.kr/en/article/2024031222251006310",
+        "https://www.koreajoongangdaily.com/entertainment/k-pop-most-popular-aspect-of-korea-globally-survey-finds/12077455",
+        "https://www.koreatimes.co.kr/amp/lifestyle/people-events/20230109/korean-culture-has-shifted-from-han-to-heung-cici-founder"
+      ]
+    },
+    "stories": [
+      {
+        "title": "From the stage to your mirror",
+        "copy": "TikTok tutorials recreate the signature looks of each K-pop generation, and fans follow up by buying the tints and products behind them. Some visitors to Seoul now book a makeover at the studios that style idols. The looks lean on natural-looking skin and subtle enhancement, such as glossy, tinted lips and the soft under-eye highlight called aegyosal. 'Glass skin', a very smooth, hydrated look named after the Korean 유리 피부 (yuri pibu), became a global beauty term around 2017.",
+        "sources": [
+          "https://www.koreatimes.co.kr/amp/lifestyle/trends/20241113/inside-korean-makeup-studios-that-craft-k-pop-idols-iconic-looks",
+          "https://www.refinery29.com/2017/09/171750/glass-skin-korean-beauty-trend"
+        ]
+      },
+      {
+        "title": "Fashion, styled for the spotlight",
+        "copy": "Luxury houses increasingly sign K-pop artists as global ambassadors, from Dior and Chanel to Gucci and Burberry, and what idols wear at fashion weeks quickly becomes a reference for young fans. Korean commentators have also raised concerns about teenagers feeling pressure to keep up. The style lesson worth keeping is the confidence, not the price tag.",
+        "sources": [
+          "https://www.koreatimes.co.kr/www/culture/2023/11/135_344743.html"
+        ]
+      },
+      {
+        "title": "Albums you collect, not just play",
+        "copy": "K-pop albums often come as books with photos, stickers and a random photocard of one group member, and the same album is sold in several versions. Fans trade duplicate cards online and at concerts to complete a set, and rare cards can change hands for high prices. For many collectors, unboxing and swapping is a way to meet other fans as much as to own something.",
+        "sources": [
+          "https://www.vice.com/en/article/what-kpop-photocard-why-collect-price-expensive"
+        ]
+      }
+    ]
+  },
+  "wellness": {
+    "heading": "Korean Wellness",
+    "disclaimer": "This page shares culture and general wellbeing information, not medical advice. For skin or health concerns, please talk to a qualified professional.",
+    "cards": [
+      {
+        "title": "Skin health basics",
+        "copy": "Behind every routine sit two habits dermatologists agree on. The American Academy of Dermatology recommends a broad-spectrum sunscreen with SPF 30 or higher, and washing your face with a gentle, non-abrasive cleanser and lukewarm water, no more than twice a day and after sweating. Everything else is personal preference.",
+        "sources": [
+          "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen",
+          "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101"
+        ]
+      },
+      {
+        "title": "Fermented foods & the seasonal table",
+        "copy": "Kimchi and doenjang, a paste of fermented soybeans, are everyday staples, and Kimjang, the late-autumn custom of making and sharing kimchi with family and neighbours, is on UNESCO's intangible heritage list. Scientists are studying these fermented foods, but much of the research is still in animals or the lab. Enjoy them as part of a varied diet, for flavour and tradition rather than as a cure.",
+        "sources": [
+          "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5039233"
+        ]
+      },
+      {
+        "title": "Mindfulness & Templestay",
+        "copy": "Since 2002, Buddhist temples across Korea have welcomed visitors to stay overnight through the Templestay programme, run with the Jogye Order. A day can start with the pre-dawn service, followed by seated meditation, a mindful meal where nothing is wasted, and green tea with the monks. About six million people took part in its first 20 years.",
+        "sources": [
+          "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=271680"
+        ]
+      },
+      {
+        "title": "Sleep & hydration",
+        "copy": "Busy schedules show up in the data: OECD time-use figures cited in 2019 put average sleep in South Korea at 471 minutes a day, among the lowest of the countries compared. The US CDC recommends at least seven hours of sleep for adults, and the UK's NHS suggests six to eight cups or glasses of fluid a day as a general guide. An evening routine that ends with lights out is one of the simplest kinds of self-care.",
+        "sources": [
+          "https://www.nippon.com/en/japan-data/h00424/",
+          "https://www.cdc.gov/sleep/data-and-statistics/adults.html",
+          "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/"
+        ]
+      },
+      {
+        "title": "Jjimjilbang: Korea's bathhouse culture",
+        "copy": "A jjimjilbang is a Korean bathhouse complex with gender-separated baths, heated rooms, communal lounges and even places to nap. Shoes come off at the entrance, everyone showers before entering the baths, and you change into the cotton outfit provided for the sauna rooms (gama) and warm-floored lounge. The classic snack is baked eggs with cold sikhye, a sweet rice drink, and you may spot towels folded into a 'sheep's head' (양머리, yangmeori). Enjoy it as culture and company, not as a treatment.",
+        "sources": [
+          "https://m.koreaherald.com/article/1864232",
+          "https://www.koreajoongangdaily.com/kjd-special/hot-naked-fun-why-young-koreans-flock-to-saunas-in-search-of-digital-detox/12787460",
+          "https://thesmartlocal.kr/jimjilbang-guide"
+        ]
+      },
+      {
+        "title": "Looks and mental health in balance",
+        "copy": "The WHO describes mental health as a state of wellbeing that helps people cope with the stresses of life. A study of young adults in South Korea found that those who felt discriminated against for their appearance were more likely to rate their own health as poor. Care for your skin because it feels good, and keep comparison out of the routine.",
+        "sources": [
+          "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5702199/"
+        ]
+      }
+    ]
+  },
+  "discover_korea": {
+    "heading": "Discover Korea",
+    "places": [
+      {
+        "title": "Bukchon Hanok Village",
+        "area": "Jongno-gu, Seoul",
+        "hangul": "북촌한옥마을",
+        "copy": "Rows of tiled hanok houses where about 6,000 people still live. To protect residents, tourists may visit the busiest lanes around Bukchon-ro 11-gil only between 10 a.m. and 5 p.m., and fines have applied since March 2025. Come in the morning, speak softly and leave the doorsteps to the people who live there.",
+        "tags": [
+          "hanok",
+          "architecture",
+          "respectful travel",
+          "Seoul"
+        ],
+        "sources": [
+          "https://www.koreajoongangdaily.com/korea/seouls-bukchon-hanok-village-to-enforce-tourism-curfew-from-saturday/12106893",
+          "https://www.koreatimes.co.kr/amp/southkorea/society/20241030/seouls-bukchon-hanok-village-to-restrict-visits-to-resolve-overtourism"
+        ]
+      },
+      {
+        "title": "Seongsu-dong",
+        "area": "Seongdong-gu, Seoul",
+        "hangul": "성수동",
+        "copy": "Once a district of shoe workshops and small factories, Seongsu turned its old warehouses into cafés and creative spaces in the 2010s. Today it is where brands open pop-up stores, handmade shoe showrooms sit next to coffee bars, and Seoul Forest is a short walk away.",
+        "tags": [
+          "cafés",
+          "pop-ups",
+          "design",
+          "Seoul"
+        ],
+        "sources": [
+          "https://www.timeout.com/seoul/things-to-do/eclectic-industrial-seongsu",
+          "https://www.koreatimes.co.kr/lifestyle/travel-food/20231012/k-pop-industry-enriches-seongsu-brooklyn-of-seoul"
+        ]
+      },
+      {
+        "title": "Gyeongbokgung Palace",
+        "area": "Jongno-gu, Seoul",
+        "hangul": "경복궁",
+        "copy": "At Gyeongbokgung and Seoul's other royal palaces, wearing hanbok, traditional or modern, gets you in free, as long as you wear both an upper garment (jeogori) and a skirt or trousers. Ribbons and buttons should be fastened, and T-shirt-style hanbok does not count. Check the official site for current hours and fees before you go.",
+        "tags": [
+          "palace",
+          "hanbok",
+          "history",
+          "Seoul"
+        ],
+        "sources": [
+          "https://royal.khs.go.kr/ENG/contents/E701000000.do"
+        ]
+      },
+      {
+        "title": "Jeju Island & the haenyeo",
+        "area": "Jeju-do",
+        "hangul": "제주 해녀",
+        "copy": "On Jeju's volcanic coast, the haenyeo, women divers, gather shellfish such as abalone and sea urchin about 10 metres down on a single breath, without oxygen equipment. Some still dive in their eighties. Their culture was added to UNESCO's list of intangible heritage in 2016.",
+        "tags": [
+          "island",
+          "sea",
+          "UNESCO",
+          "women"
+        ],
+        "sources": [
+          "https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068"
+        ]
+      },
+      {
+        "title": "Busan: Gamcheon & Haeundae",
+        "area": "Busan",
+        "hangul": "감천문화마을 · 해운대",
+        "copy": "Gamcheon began as a hillside shelter for refugees during the Korean War and became a maze of pastel houses, murals and staircases after an art project revived it. Down by the sea, Haeundae is one of Korea's best-known beaches, wide, sandy and free to enter.",
+        "tags": [
+          "coast",
+          "street art",
+          "beach",
+          "history"
+        ],
+        "sources": [
+          "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=181210",
+          "https://www.busan.go.kr/eng/beaches/1325815"
+        ]
+      },
+      {
+        "title": "Gyeongju",
+        "area": "Gyeongsangbuk-do",
+        "hangul": "경주",
+        "copy": "For almost a thousand years (57 BCE to 935 CE) Gyeongju was the capital of the Silla kingdom. Bulguksa Temple and Seokguram Grotto were listed by UNESCO in 1995 and the Gyeongju Historic Areas in 2000. At dusk, the pavilions of Donggung Palace reflect in Wolji Pond.",
+        "tags": [
+          "Silla",
+          "UNESCO",
+          "temples",
+          "history"
+        ],
+        "sources": [
+          "https://www.mcst.go.kr/english/policy/kocis/newsView.jsp?pSeq=128"
+        ]
+      },
+      {
+        "title": "Han River parks",
+        "area": "Seoul",
+        "hangul": "한강공원",
+        "copy": "Seoul's riverside parks are its shared backyard. Rent a picnic mat, order fried chicken delivered to a pick-up point, and cook instant ramyeon at a riverside convenience store. Yeouido is the liveliest of the parks.",
+        "tags": [
+          "picnic",
+          "river",
+          "food",
+          "Seoul"
+        ],
+        "sources": [
+          "https://korea.stripes.com/travel/han-river-experience-yeouido-hangang-park-seoul.html",
+          "https://www.koreajoongangdaily.com/lifestyle/is-seafood-coming-for-fried-chickens-han-river-picnic-crown/12704440"
+        ]
+      },
+      {
+        "title": "Insadong & Ikseon-dong",
+        "area": "Jongno-gu, Seoul",
+        "hangul": "인사동 · 익선동",
+        "copy": "Ikseon-dong's small hanok were built in the 1920s by developer Jeong Se-gweon to keep Korean architecture alive under colonial rule; since around 2015 its lanes have filled with cafés and shops. Neighbouring Insadong is known for traditional tea houses, galleries, antiques and the Ssamziegil craft complex.",
+        "tags": [
+          "hanok",
+          "tea",
+          "crafts",
+          "Seoul"
+        ],
+        "sources": [
+          "https://www.koreaherald.com/view.php?ud=20170320000682",
+          "https://english.seoul.go.kr/first-time-visitors-hoping-explore-insa-dong-first-visit-tourist-information-center-cultural-tour-gu/"
+        ]
+      }
+    ],
+    "culture_strip": [
+      {
+        "title": "Seollal",
+        "hangul": "설날",
+        "copy": "Lunar New Year, the start of the lunar calendar, traditionally marked with tteokguk, a soup of sliced rice cakes.",
+        "sources": [
+          "https://www.korea.net/NewsFocus/Culture/view?articleId=244035"
+        ]
+      },
+      {
+        "title": "Chuseok",
+        "hangul": "추석",
+        "copy": "The harvest festival on the full moon of the eighth lunar month, a time to honour ancestors and share half-moon songpyeon rice cakes.",
+        "sources": [
+          "https://www.korea.net/NewsFocus/Culture/view?articleId=244035"
+        ]
+      },
+      {
+        "title": "Dano",
+        "hangul": "단오",
+        "copy": "On the fifth day of the fifth lunar month, women traditionally washed their hair in water boiled with changpo (sweet flag, often translated as iris). Museums and festivals still demonstrate the custom today.",
+        "sources": [
+          "https://view.asiae.co.kr/en/article/2025052615200191594",
+          "https://www.asiae.co.kr/en/article/2025052306414248031"
+        ]
+      },
+      {
+        "title": "Hanbok",
+        "hangul": "한복",
+        "copy": "Korea's traditional dress, a jeogori jacket over a full skirt or trousers, now also reimagined as 'everyday hanbok' worn with denim or office wear.",
+        "sources": [
+          "https://www.korea.net/NewsFocus/Culture/view?articleId=183296"
+        ]
+      },
+      {
+        "title": "K-dramas",
+        "hangul": "드라마",
+        "copy": "Streaming took Korean series worldwide. 'Squid Game' logged 1.65 billion viewing hours on Netflix in its first four weeks in 2021.",
+        "sources": [
+          "https://www.koreatimes.co.kr/amp/entertainment/shows-dramas/20211117/squid-game-becomes-most-watched-netflix-show-with-record-165-billion-hours"
+        ]
+      },
+      {
+        "title": "Café culture",
+        "hangul": "카페",
+        "copy": "Korea had more than 100,000 coffee shops by the end of 2022, from tiny hanok cafés to converted factories.",
+        "sources": [
+          "https://www.koreatimes.co.kr/www/tech/2025/03/129_377739.html"
+        ]
+      }
+    ],
+    "kbeauty_timeline": [
+      {
+        "year": "1945",
+        "title": "From camellia hair oil to a cosmetics house",
+        "copy": "Suh Sung-whan founds Pacific Chemical, today Amorepacific, building on the camellia-oil hair products his mother Yun Dok-jeong began making in Gaeseong in 1932.",
+        "sources": [
+          "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html"
+        ]
+      },
+      {
+        "year": "1966",
+        "title": "Hanbang goes into a jar",
+        "copy": "ABC Ginseng Cream brings ginseng, an ingredient of traditional Korean herbal medicine (hanbang), into modern cosmetics.",
+        "sources": [
+          "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html"
+        ]
+      },
+      {
+        "year": "2008",
+        "title": "The first cushion compact",
+        "copy": "Amorepacific launches the IOPE Air Cushion, its first cushion compact: liquid base held in a sponge, applied with a puff. The format is now a K-beauty signature.",
+        "sources": [
+          "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html"
+        ]
+      },
+      {
+        "year": "2011",
+        "title": "BB cream reaches the US",
+        "copy": "After years of popularity in Korea, BB creams hit US shelves in 2011; within a few years nearly every major brand carried one.",
+        "sources": [
+          "https://fortune.com/2015/03/02/korean-beauty-products/",
+          "https://www.koreatimes.co.kr/business/companies/20101020/why-is-bb-cream-so-popular"
+        ]
+      },
+      {
+        "year": "2017",
+        "title": "'Glass skin' goes global",
+        "copy": "The phrase, from the Korean 유리 피부, spreads through Western beauty media to describe smooth, deeply hydrated skin.",
+        "sources": [
+          "https://www.refinery29.com/2017/09/171750/glass-skin-korean-beauty-trend"
+        ]
+      },
+      {
+        "year": "2019",
+        "title": "From ten steps to fewer",
+        "copy": "After the multi-step routine became K-beauty shorthand in the West, a Korean 'skincare diet' movement (#화장품다이어트) urged people to use fewer, better-chosen products. It is now often called skip-care.",
+        "sources": [
+          "https://www.dazeddigital.com/beauty/article/42842/1/korea-viral-skincarediet-10-step-routine",
+          "https://sokoglam.com/blogs/theklog/charlotte-chos-skincare-routine"
+        ]
+      }
+    ]
+  },
+  "inspiration": {
+    "heading": "Inspiration",
+    "cards": [
+      {
+        "title": "Skip-care: fewer, better steps",
+        "copy": "Korean beauty voices have pushed back against long routines, arguing for a few products chosen for what your skin needs. Former Elle Korea beauty director Pi Hyun-jung popularised a '333' approach built on three core products. Start with a cleanser, a moisturiser and sunscreen, then add only what earns its place.",
+        "shop_hint": "multi-tasking essences & moisturisers",
+        "sources": [
+          "https://www.dazeddigital.com/beauty/article/42842/1/korea-viral-skincarediet-10-step-routine"
+        ]
+      },
+      {
+        "title": "Glass skin, the gentle way",
+        "copy": "Glass skin describes a smooth, well-hydrated complexion with an even sheen. Read it as a mood, not a target: thin layers of hydration and a moisturiser that suits you get you closer than piling on products.",
+        "shop_hint": "hydrating toners & essences",
+        "sources": [
+          "https://www.refinery29.com/2017/09/171750/glass-skin-korean-beauty-trend"
+        ]
+      },
+      {
+        "title": "Hanbang: herbal heritage",
+        "copy": "Hanbang refers to traditional Korean herbal medicine, and it has shaped Korean cosmetics since the 1960s, when ginseng first appeared in a cream. Look for formulas built around botanicals like ginseng and enjoy them for their texture and scent.",
+        "shop_hint": "ginseng / hanbang skincare",
+        "sources": [
+          "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html"
+        ]
+      },
+      {
+        "title": "Glossy, tinted lips",
+        "copy": "Idol-inspired looks lean on sheer, glossy, tinted lips rather than heavy matte colour. An easy way to wear it: tap a tint onto the centre of your lips and blend outwards with a fingertip.",
+        "shop_hint": "lip tints",
+        "sources": [
+          "https://www.koreatimes.co.kr/amp/lifestyle/trends/20241113/inside-korean-makeup-studios-that-craft-k-pop-idols-iconic-looks"
+        ]
+      },
+      {
+        "title": "Sun care, every day",
+        "copy": "In Korea, sunscreen is treated as a normal daily skincare step, and Korean formulas are known for light textures that layer well. Dermatologists recommend broad-spectrum SPF 30 or higher.",
+        "shop_hint": "sunscreen",
+        "sources": [
+          "https://www.nationalgeographic.com/health/article/how-south-korea-reinvented-sunscreen",
+          "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
+        ]
+      },
+      {
+        "title": "A routine for four seasons",
+        "copy": "Korea's climate swings from humid, rainy summers (more than half the year's rain falls in the Changma season) to cold, dry winters. A practical way to follow the seasons: lighter gel textures when the air is sticky, richer creams when it turns dry. Let your own climate guide you the same way.",
+        "shop_hint": "gel moisturisers for summer, rich creams for winter",
+        "sources": [
+          "https://www.kma.go.kr/neng/biz/climate/climate-of-korea.do"
+        ]
+      }
+    ],
+    "rituals": [
+      {
+        "title": "The ten-minute evening reset",
+        "copy": "Phone in another room, warm (not hot) water, a gentle cleanse, then moisturiser pressed in with both palms. Finish with a cup of barley or herbal tea and an early night.",
+        "shop_hint": "gentle cleansers",
+        "own": true,
+        "sources": []
+      },
+      {
+        "title": "Sunday sheet-mask hour",
+        "copy": "Pick a slow moment, put on a sheet mask, and do something that is just for you: a drama episode, a playlist, a page of a book. Invite a friend if you like; it counts as jeong.",
+        "shop_hint": "sheet masks",
+        "own": true,
+        "sources": []
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "hangul": "시작이 반이다",
+      "romanisation": "sijagi banida",
+      "translation": "The beginning is half. (Well begun is half done.)",
+      "note": "Korean proverb (속담): once you start, you are already halfway there.",
+      "own": false,
+      "sources": [
+        "https://elon.io/grammar/korean/texts/proverb-sijagi-bani-da",
+        "https://www.90daykorean.com/?p=67669"
+      ]
+    },
+    {
+      "hangul": "티끌 모아 태산",
+      "romanisation": "tikkeul moa taesan",
+      "translation": "Gather specks of dust and you make a great mountain.",
+      "note": "Korean proverb (속담): small, steady efforts add up over time.",
+      "own": false,
+      "sources": [
+        "https://www.koreanwikiproject.com/wiki/티끌모아_태산"
+      ]
+    },
+    {
+      "text": "Your skin is not a project to finish. It is a place to come home to.",
+      "own": true,
+      "sources": []
+    },
+    {
+      "text": "Five quiet minutes, every day, add up to a different kind of glow.",
+      "own": true,
+      "sources": []
+    }
+  ],
+  "removed_unverified": [
+    "Gradient lips as a trend specifically popularised by K-pop idols: only blogs/community posts found; the K-pop card now refers to glossy, tinted lips and aegyosal, which the Korea Times documents.",
+    "Exact year the '10-step routine' was coined: sources conflict (Charlotte Cho says 2012 in The Klog; secondary sources say 2014 on Elle.com). The timeline gives no specific year for it.",
+    "Origin/credit for the term 'glass skin' (various influencers are named in low-quality sources); only the 2017 Refinery29 coverage and the Korean phrase are kept.",
+    "Templestay activities such as '108 prostrations' and the barugongyang meal name: not in the source read, so they were described generically.",
+    "Gamcheon's art project date (2009) and project name: dates differ between sources; copy says only that an art project revived it.",
+    "Bukchon daily visitor figure: sources differ (10,000 vs about 17,500 a day); omitted.",
+    "Health effects of kimchi, doenjang or other fermented foods, of jjimjilbang heat rooms, or of minerals in sauna rooms: not stated; no cure or benefit claims made.",
+    "OECD average sleep figure and Korea's exact rank: not found in a primary OECD page; copy cites only Korea's 471 minutes as reported by Nippon.com (OECD Gender Data Portal 2019).",
+    "Chimaek origin (2002 World Cup) and the 'Brooklyn of Seoul' nickname: only travel-blog sources; omitted.",
+    "Seollal ancestral rites (charye) and New Year bows (sebae): not in the korea.net page read; omitted."
+  ]
+}
