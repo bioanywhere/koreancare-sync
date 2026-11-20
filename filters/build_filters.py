@@ -161,10 +161,11 @@ for p in P:
         for x in (v if isinstance(v, list) else [v]):
             stats[k][x or "(none)"] += 1
         typ = "list.single_line_text_field" if isinstance(v, list) else "single_line_text_field"
-        val = json.dumps(v, ensure_ascii=False) if isinstance(v, list) else v
+        val = json.dumps(v, ensure_ascii=False, separators=(",", ":")) if isinstance(v, list) else v
         cur = p["mf"].get(k)
+        same = cur is not None and (json.loads(cur) == v if isinstance(v, list) else cur == v)
         if v:
-            if cur != val:
+            if not same:
                 sets.append({"ownerId": p["id"], "namespace": "beauty", "key": k, "type": typ, "value": val})
         elif cur is not None:
             deletes.append({"ownerId": p["id"], "namespace": "beauty", "key": k})
