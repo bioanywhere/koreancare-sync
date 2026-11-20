@@ -10,7 +10,7 @@ Reads  WORK_DIR/picks.json (from fetch_logos.py) and overrides.json (manual revi
 import csv, json, os, shutil, sys, re
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fetch_logos import is_white_only_svg, recolour, raster_stats  # noqa: E402
+from fetch_logos import is_white_only_svg, recolour, raster_stats, save_candidate  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGOS = os.path.join(HERE, "logos")
@@ -44,6 +44,10 @@ def main():
         chosen = None
         if o.get("status") == "not_found":
             pass
+        elif "url" in o:  # logo file located manually on the official site
+            ch = save_candidate({"kind": "img", "src": o["url"]}, o.get("site") or o["url"], os.path.join(work, h, "ov"))
+            chosen = {**ch, "source": o.get("source", o["url"])}
+            if chosen["format"] == "png": chosen["stats"] = raster_stats(Image.open(chosen["file"]))
         elif "file" in o:
             chosen = {"file": o["file"], "format": "svg" if o["file"].endswith(".svg") else "png", "source": o["source"]}
         else:
@@ -63,8 +67,13 @@ def main():
                     svg = recolour(svg); status = "recoloured"; note = "white-only SVG recoloured to #0E1A2B"
                 open(dest, "w").write(svg)
             else:
-                shutil.copy(chosen["file"], dest)
-                if whiteish(chosen) and not o.get("status"):
+                if o.get("recolour"):  # single-colour white raster wordmark -> recolour, keep alpha
+                    im = Image.open(chosen["file"]).convert("RGBA")
+                    solid = Image.new("RGBA", im.size, (0x0E, 0x1A, 0x2B, 255)); solid.putalpha(im.getchannel("A"))
+                    solid.save(dest, optimize=True); status = "recoloured"; note = "white-only PNG wordmark recoloured to #0E1A2B (alpha kept)"
+                else:
+                    shutil.copy(chosen["file"], dest)
+                if whiteish(chosen) and not o.get("status") and not o.get("recolour"):
                     status = "doubtful"; note = "logo appears white/very light"
         if o.get("status"): status = o["status"]
         if o.get("note"): note = (note + "; " if note else "") + o["note"]

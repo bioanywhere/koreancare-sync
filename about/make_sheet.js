@@ -22,7 +22,7 @@ body{margin:0;padding:16px;background:#1b2330;font-family:Arial,sans-serif}
 .sub{color:#9fb0c8;font-size:10px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style></head><body><div class="grid">${tiles}</div></body></html>`;
 (async () => {
-  const tmp = out.replace(/\.png$/, '') + '.html';
+  const tmp = require('path').resolve(out).replace(/\.png$/, '') + '.html';
   fs.writeFileSync(tmp, html);
   const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });
   const p = await b.newPage({ viewport: { width: cols * 202 + 32, height: 400 } });

@@ -2427,5 +2427,33 @@
    "https://us.oliveyoung.com/brands/B00009"
   ],
   "confidence": "medium"
+ },
+ {
+  "handle": "haruharu-wonder",
+  "brand": "haruharu WONDER",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Fermented black rice skincare",
+  "tagline": "Black rice skincare",
+  "description": "Korean skincare brand known for its Black Rice line, made with fermented black rice for hydrating, gentle formulas.",
+  "sources": [
+   "https://haruharuwonder.com"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "mamonde",
+  "brand": "Mamonde",
+  "founded": "1991",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Flower-based skincare",
+  "tagline": "Flower skincare",
+  "description": "Amorepacific skincare brand built around flower extracts, such as its Rose Water Toner and Pore Clean line.",
+  "sources": [
+   "https://www.apgroup.com"
+  ],
+  "confidence": "medium"
  }
 ]

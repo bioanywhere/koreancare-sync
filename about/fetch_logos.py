@@ -19,10 +19,12 @@ def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 def curl(url, referer=None, maxtime=40):
     cmd = ["curl", "-s", "-L", "--max-time", str(maxtime), "-A", UA, "-w", "\n@@%{http_code}"]
     if referer: cmd += ["-e", referer]
-    p = subprocess.run(cmd + [url], capture_output=True)
-    out = p.stdout; i = out.rfind(b"\n@@")
-    if i < 0: return 0, b""
-    return int(out[i + 3:] or 0), out[:i]
+    for _ in range(3):  # the egress proxy occasionally drops tunnels; retry
+        p = subprocess.run(cmd + [url], capture_output=True)
+        out = p.stdout; i = out.rfind(b"\n@@")
+        if i >= 0 and int(out[i + 3:] or 0):
+            return int(out[i + 3:]), out[:i]
+    return 0, b""
 
 def score(c, brand, handle):
     ctx = (c.get("ctx") or "") + " " + (c.get("src") or "")
