@@ -2,7 +2,7 @@
 Usage: python3 -I build_photos.py"""
 import json, os, sys, time, subprocess, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from thumbs import get_thumb, UA
+from thumbs import get_thumb, UA, thumb_url
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -22,7 +22,7 @@ PICKS = [  # slot, openverse id prefix, title, alt
  ("cherry_blossom", "c6085025", "Cherry blossoms in Yeouido", "Branches heavy with pale pink cherry blossoms in Yeouido Park, Seoul, in spring"),
  ("autumn", "d16cb3ea", "Autumn at Naejangsan", "A small pavilion on a pond framed by bright red and orange maple leaves at Naejangsan in autumn"),
  ("street_myeongdong", "b09abd46", "Myeongdong shopping street", "A pedestrian shopping street in Myeongdong, Seoul, lined with shops and digital billboards"),
- ("tea_house", "1e3ba60c", "Tea in a Korean tea house", "Traditional tea served in ceramic cups with rice cakes on a wooden tray in a Korean tea house"),
+ ("tea_house", "1392553b", "Inside an Insadong tea house", "A softly lit corner of a traditional tea house in Insadong, with a carved wooden chest, a lamp and floor cushions"),
  ("insadong", "157c55cb", "Hanji paper in Insadong", "Stacks of colourful hanji, traditional Korean mulberry paper, for sale in Insadong"),
 ]
 
@@ -39,8 +39,12 @@ def verify(url):
         if code in (200, 206):
             magic = head.startswith(b"\xff\xd8") or head.startswith(b"\x89PNG") or head[8:12] == b"WEBP"
             return code, out[1], out[2], magic, size
-        time.sleep(6 * (k + 1))
+        time.sleep(10 * (k + 1))
     return code, None, url, False, 0
+
+def verify_once(url):
+    out = curl(["-L", "--max-time", "60", "-r", "0-1023", "-o", "/dev/null", "-w", "%{http_code}", url])
+    return int(out) if out.isdigit() else 0
 
 def main():
     merged = json.load(open(os.path.join(HERE, "candidates_merged.json")))
@@ -50,19 +54,31 @@ def main():
         cid = next(k for k in allc if k.startswith(pid))
         det = json.loads(curl(["--max-time", "40", f"https://api.openverse.org/v1/images/{cid}/"]))
         assert det["license"] in ("cc0", "pdm", "by", "by-sa"), (slot, det["license"])
-        code, ctype, final, magic, size = verify(det["url"])
+        orig = det["url"]
+        # Wikimedia throttles full-size originals from this environment (HTTP 429), so the delivered URL is
+        # the standard 1920px rendition (a direct, cacheable JPEG); the original is kept as original_url.
+        if "upload.wikimedia.org" in orig and det["width"] > 1920:
+            deliver = thumb_url(orig, 1920); dw = 1920; dh = round(det["height"] * 1920 / det["width"])
+        else:
+            deliver = orig; dw, dh = det["width"], det["height"]
+        code, ctype, final, magic, size = verify(deliver)
+        ocode = None
+        if deliver != orig:
+            ocode = verify_once(orig)
         print(slot, det["license"], det["width"], det["height"], code, ctype, magic, file=sys.stderr)
         rows.append({
             "slot": slot, "title": title, "url": final,
-            "width": det["width"], "height": det["height"],
-            "creator": det.get("creator"), "creator_url": det.get("creator_url"),
+            "width": dw, "height": dh,
+            "original_url": orig, "original_width": det["width"], "original_height": det["height"],
+            "creator": det.get("creator") or ("rawpixel.com (public domain, no attribution required)" if "rawpixel" in (det.get("foreign_landing_url") or "") else None),
+            "creator_url": det.get("creator_url") or ("https://www.rawpixel.com/" if "rawpixel" in (det.get("foreign_landing_url") or "") else None),
             "license": det["license"], "license_version": det.get("license_version"),
             "license_url": det.get("license_url"),
             "source_page": det.get("foreign_landing_url"),
             "provider": det.get("provider") or det.get("source"),
             "original_title": det.get("title"),
             "alt": alt,
-            "verified": {"http_status": code, "content_type": ctype, "image_magic_ok": magic, "checked_on": time.strftime("%Y-%m-%d")},
+            "verified": {"http_status": code, "content_type": ctype, "image_magic_ok": magic, "original_http_status": ocode, "checked_on": time.strftime("%Y-%m-%d")},
             "openverse_id": cid,
         })
         time.sleep(1.5)
