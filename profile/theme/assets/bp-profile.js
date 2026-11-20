@@ -49,15 +49,16 @@
     if (dataP) return dataP;
     var url = CFG.data + (CFG.data.indexOf('?') > -1 ? '&' : '?') + 'v=' + CFG.v;
     function net() { return fetch(url, { credentials: 'omit' }); }
+    function parse(r) { return r.text().then(function (s) { var a = s.split('/*BPDATA*/'); return JSON.parse(a.length > 2 ? a[1] : s); }); }
     var j = window.caches ? caches.open('bp-profile-1').then(function (c) {
       return c.match(url).then(function (hit) {
-        if (hit) return hit.json();
+        if (hit) return parse(hit);
         return net().then(function (res) {
           if (res.ok) { c.put(url, res.clone()); c.keys().then(function (ks) { ks.forEach(function (k) { if (k.url.indexOf('v=' + CFG.v) < 0) c.delete(k); }); }); }
-          return res.json();
+          return parse(res);
         });
       });
-    }).catch(function () { return net().then(function (r) { return r.json(); }); }) : net().then(function (r) { return r.json(); });
+    }).catch(function () { return net().then(parse); }) : net().then(parse);
     dataP = j.then(prep);
     return dataP;
   }
