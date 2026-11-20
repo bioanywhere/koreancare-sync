@@ -1,0 +1,1226 @@
+{
+ "id": "gid://shopify/Menu/258200502343",
+ "handle": "beauty-planner-main",
+ "title": "Beauty Planner main",
+ "items": [
+  {
+   "id": "gid://shopify/MenuItem/653280739399",
+   "title": "Shop",
+   "type": "CATALOG",
+   "url": "/collections/all",
+   "resourceId": null,
+   "tags": [],
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/653642399815",
+     "title": "Start here",
+     "type": "PAGE",
+     "url": "/pages/routine",
+     "resourceId": "gid://shopify/Page/138301603911",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653642432583",
+       "title": "Morning routine",
+       "type": "HTTP",
+       "url": "/pages/routine?time=am",
+       "resourceId": null,
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642465351",
+       "title": "Evening routine",
+       "type": "HTTP",
+       "url": "/pages/routine?time=pm",
+       "resourceId": null,
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642498119",
+       "title": "Double cleanse",
+       "type": "COLLECTION",
+       "url": "/collections/routine-first-cleanse",
+       "resourceId": "gid://shopify/Collection/354075770951",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642530887",
+       "title": "Sensitive skin routine",
+       "type": "HTTP",
+       "url": "/pages/routine?need=sensitive",
+       "resourceId": null,
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642563655",
+       "title": "Starter sets",
+       "type": "COLLECTION",
+       "url": "/collections/routine-starter-sets",
+       "resourceId": "gid://shopify/Collection/354076590151",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653642596423",
+     "title": "1. Cleanse",
+     "type": "COLLECTION",
+     "url": "/collections/routine-cleanse",
+     "resourceId": "gid://shopify/Collection/354075738183",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653642629191",
+       "title": "First cleanse",
+       "type": "COLLECTION",
+       "url": "/collections/routine-first-cleanse",
+       "resourceId": "gid://shopify/Collection/354075770951",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642661959",
+       "title": "Second cleanse",
+       "type": "COLLECTION",
+       "url": "/collections/routine-second-cleanse",
+       "resourceId": "gid://shopify/Collection/354075803719",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642694727",
+       "title": "Shop all Cleanse",
+       "type": "COLLECTION",
+       "url": "/collections/routine-cleanse",
+       "resourceId": "gid://shopify/Collection/354075738183",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653642727495",
+     "title": "2. Tone",
+     "type": "COLLECTION",
+     "url": "/collections/routine-tone",
+     "resourceId": "gid://shopify/Collection/354075836487",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653642760263",
+       "title": "Toners",
+       "type": "COLLECTION",
+       "url": "/collections/routine-toners",
+       "resourceId": "gid://shopify/Collection/354075869255",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642793031",
+       "title": "Toner pads",
+       "type": "COLLECTION",
+       "url": "/collections/routine-toner-pads",
+       "resourceId": "gid://shopify/Collection/354075902023",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642825799",
+       "title": "Mists",
+       "type": "COLLECTION",
+       "url": "/collections/mists",
+       "resourceId": "gid://shopify/Collection/353951776839",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642858567",
+       "title": "Essences",
+       "type": "COLLECTION",
+       "url": "/collections/routine-essence",
+       "resourceId": "gid://shopify/Collection/354075934791",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642891335",
+       "title": "Shop all Tone",
+       "type": "COLLECTION",
+       "url": "/collections/routine-tone",
+       "resourceId": "gid://shopify/Collection/354075836487",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653642924103",
+     "title": "3. Treat",
+     "type": "COLLECTION",
+     "url": "/collections/routine-treat",
+     "resourceId": "gid://shopify/Collection/354075967559",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653642956871",
+       "title": "Serums & ampoules",
+       "type": "COLLECTION",
+       "url": "/collections/routine-serums",
+       "resourceId": "gid://shopify/Collection/354076000327",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653642989639",
+       "title": "Eye care",
+       "type": "COLLECTION",
+       "url": "/collections/routine-eye-care",
+       "resourceId": "gid://shopify/Collection/354076033095",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643022407",
+       "title": "Spot care",
+       "type": "COLLECTION",
+       "url": "/collections/routine-spot-care",
+       "resourceId": "gid://shopify/Collection/354076065863",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643055175",
+       "title": "Shop all Treat",
+       "type": "COLLECTION",
+       "url": "/collections/routine-treat",
+       "resourceId": "gid://shopify/Collection/354075967559",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653643087943",
+     "title": "4. Moisturise",
+     "type": "COLLECTION",
+     "url": "/collections/routine-moisturise",
+     "resourceId": "gid://shopify/Collection/354076098631",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653643120711",
+       "title": "Creams",
+       "type": "COLLECTION",
+       "url": "/collections/routine-creams",
+       "resourceId": "gid://shopify/Collection/354076131399",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643153479",
+       "title": "Lotions & emulsions",
+       "type": "COLLECTION",
+       "url": "/collections/routine-lotions",
+       "resourceId": "gid://shopify/Collection/354076164167",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643186247",
+       "title": "Lip care",
+       "type": "COLLECTION",
+       "url": "/collections/routine-lip-care",
+       "resourceId": "gid://shopify/Collection/354076229703",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643219015",
+       "title": "Sleeping masks (night)",
+       "type": "COLLECTION",
+       "url": "/collections/routine-sleeping-masks",
+       "resourceId": "gid://shopify/Collection/354076262471",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643251783",
+       "title": "Shop all Moisturise",
+       "type": "COLLECTION",
+       "url": "/collections/routine-moisturise",
+       "resourceId": "gid://shopify/Collection/354076098631",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653643284551",
+     "title": "5. Protect",
+     "type": "COLLECTION",
+     "url": "/collections/routine-protect",
+     "resourceId": "gid://shopify/Collection/354076295239",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653643317319",
+       "title": "Sun cream",
+       "type": "COLLECTION",
+       "url": "/collections/routine-sun-cream",
+       "resourceId": "gid://shopify/Collection/354076328007",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643350087",
+       "title": "Sun sticks",
+       "type": "COLLECTION",
+       "url": "/collections/routine-sun-sticks",
+       "resourceId": "gid://shopify/Collection/354076360775",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643382855",
+       "title": "Sun cushions",
+       "type": "COLLECTION",
+       "url": "/collections/sun-cushion",
+       "resourceId": "gid://shopify/Collection/353952301127",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643415623",
+       "title": "Makeup with SPF",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-with-spf",
+       "resourceId": "gid://shopify/Collection/354076393543",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643448391",
+       "title": "Shop all Protect",
+       "type": "COLLECTION",
+       "url": "/collections/routine-protect",
+       "resourceId": "gid://shopify/Collection/354076295239",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653643481159",
+     "title": "+ Weekly care",
+     "type": "COLLECTION",
+     "url": "/collections/weekly-care",
+     "resourceId": "gid://shopify/Collection/354076426311",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653643513927",
+       "title": "Sheet masks",
+       "type": "COLLECTION",
+       "url": "/collections/weekly-sheet-masks",
+       "resourceId": "gid://shopify/Collection/354076459079",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643546695",
+       "title": "Wash-off masks",
+       "type": "COLLECTION",
+       "url": "/collections/weekly-wash-off-masks",
+       "resourceId": "gid://shopify/Collection/354076491847",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643579463",
+       "title": "Peels & scrubs",
+       "type": "COLLECTION",
+       "url": "/collections/weekly-peels-scrubs",
+       "resourceId": "gid://shopify/Collection/354076524615",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643612231",
+       "title": "Patches",
+       "type": "COLLECTION",
+       "url": "/collections/weekly-patches",
+       "resourceId": "gid://shopify/Collection/354076557383",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643644999",
+       "title": "Shop all Weekly care",
+       "type": "COLLECTION",
+       "url": "/collections/weekly-care",
+       "resourceId": "gid://shopify/Collection/354076426311",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653643677767",
+     "title": "Makeup: face",
+     "type": "COLLECTION",
+     "url": "/collections/makeup-all",
+     "resourceId": "gid://shopify/Collection/354076622919",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653643710535",
+       "title": "Primers",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-prep",
+       "resourceId": "gid://shopify/Collection/354076655687",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643743303",
+       "title": "Cushions & foundations",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-base",
+       "resourceId": "gid://shopify/Collection/354076688455",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643776071",
+       "title": "Concealers & powders",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-conceal-set",
+       "resourceId": "gid://shopify/Collection/354076721223",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653643808839",
+     "title": "Makeup: colour",
+     "type": "COLLECTION",
+     "url": "/collections/makeup-all",
+     "resourceId": "gid://shopify/Collection/354076622919",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653643841607",
+       "title": "Cheeks",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-cheeks",
+       "resourceId": "gid://shopify/Collection/354076753991",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643874375",
+       "title": "Eyes & brows",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-eyes-brows",
+       "resourceId": "gid://shopify/Collection/354076786759",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643907143",
+       "title": "Lips",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-lips",
+       "resourceId": "gid://shopify/Collection/354076819527",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653643939911",
+       "title": "Shop all Makeup",
+       "type": "COLLECTION",
+       "url": "/collections/makeup-all",
+       "resourceId": "gid://shopify/Collection/354076622919",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653643972679",
+     "title": "Hair & body",
+     "type": "COLLECTION",
+     "url": "/collections/hair-body",
+     "resourceId": "gid://shopify/Collection/354076852295",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653644005447",
+       "title": "Hair care & styling",
+       "type": "COLLECTION",
+       "url": "/collections/hair-body-hair",
+       "resourceId": "gid://shopify/Collection/354076885063",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653644038215",
+       "title": "Body & hands",
+       "type": "COLLECTION",
+       "url": "/collections/hair-body-body-hands",
+       "resourceId": "gid://shopify/Collection/354076917831",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653644070983",
+       "title": "Fragrance",
+       "type": "COLLECTION",
+       "url": "/collections/fragrance",
+       "resourceId": "gid://shopify/Collection/353950335047",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653644103751",
+       "title": "Nails",
+       "type": "COLLECTION",
+       "url": "/collections/nails",
+       "resourceId": "gid://shopify/Collection/353950367815",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653644136519",
+     "title": "Also",
+     "type": "COLLECTIONS",
+     "url": "/collections",
+     "resourceId": null,
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653644169287",
+       "title": "Oral care",
+       "type": "COLLECTION",
+       "url": "/collections/oral-care",
+       "resourceId": "gid://shopify/Collection/353950498887",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653644202055",
+       "title": "Tools & accessories",
+       "type": "COLLECTION",
+       "url": "/collections/also-tools",
+       "resourceId": "gid://shopify/Collection/354076950599",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653644234823",
+       "title": "Inner beauty",
+       "type": "COLLECTION",
+       "url": "/collections/inner-beauty",
+       "resourceId": "gid://shopify/Collection/353950433351",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653644267591",
+       "title": "Colour lenses",
+       "type": "COLLECTION",
+       "url": "/collections/color-lenses",
+       "resourceId": "gid://shopify/Collection/353950564423",
+       "tags": [],
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/MenuItem/653644300359",
+   "title": "Routine",
+   "type": "PAGE",
+   "url": "/pages/routine",
+   "resourceId": "gid://shopify/Page/138301603911",
+   "tags": [],
+   "items": []
+  },
+  {
+   "id": "gid://shopify/MenuItem/653281886279",
+   "title": "Ingredients",
+   "type": "COLLECTIONS",
+   "url": "/collections",
+   "resourceId": null,
+   "tags": [],
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/653324910663",
+     "title": "Hydrate & Repair",
+     "type": "COLLECTION",
+     "url": "/collections/hyaluronic-acid",
+     "resourceId": "gid://shopify/Collection/353967538247",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653324943431",
+       "title": "Hyaluronic Acid",
+       "type": "COLLECTION",
+       "url": "/collections/hyaluronic-acid",
+       "resourceId": "gid://shopify/Collection/353967538247",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653324976199",
+       "title": "Ceramide",
+       "type": "COLLECTION",
+       "url": "/collections/ceramide",
+       "resourceId": "gid://shopify/Collection/353979400263",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325008967",
+       "title": "Panthenol",
+       "type": "COLLECTION",
+       "url": "/collections/panthenol",
+       "resourceId": "gid://shopify/Collection/353979727943",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325041735",
+       "title": "Snail Mucin",
+       "type": "COLLECTION",
+       "url": "/collections/snail-mucin",
+       "resourceId": "gid://shopify/Collection/353967669319",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325074503",
+       "title": "Probiotics & Ferments",
+       "type": "COLLECTION",
+       "url": "/collections/probiotics-ferments",
+       "resourceId": "gid://shopify/Collection/353979662407",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325107271",
+       "title": "Bean",
+       "type": "COLLECTION",
+       "url": "/collections/bean",
+       "resourceId": "gid://shopify/Collection/353979629639",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325140039",
+       "title": "Aloe",
+       "type": "COLLECTION",
+       "url": "/collections/aloe",
+       "resourceId": "gid://shopify/Collection/353979826247",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653325172807",
+     "title": "Soothe",
+     "type": "COLLECTION",
+     "url": "/collections/cica-centella",
+     "resourceId": "gid://shopify/Collection/353967407175",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653325205575",
+       "title": "Cica & Centella",
+       "type": "COLLECTION",
+       "url": "/collections/cica-centella",
+       "resourceId": "gid://shopify/Collection/353967407175",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325238343",
+       "title": "Heartleaf",
+       "type": "COLLECTION",
+       "url": "/collections/heartleaf",
+       "resourceId": "gid://shopify/Collection/353967636551",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325271111",
+       "title": "Tea Tree",
+       "type": "COLLECTION",
+       "url": "/collections/tea-tree",
+       "resourceId": "gid://shopify/Collection/353979465799",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325303879",
+       "title": "Mugwort",
+       "type": "COLLECTION",
+       "url": "/collections/mugwort",
+       "resourceId": "gid://shopify/Collection/353979859015",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325336647",
+       "title": "Green Tea & Matcha",
+       "type": "COLLECTION",
+       "url": "/collections/green-tea-matcha",
+       "resourceId": "gid://shopify/Collection/353979498567",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325369415",
+       "title": "Propolis & Honey",
+       "type": "COLLECTION",
+       "url": "/collections/propolis-honey",
+       "resourceId": "gid://shopify/Collection/353979564103",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653325402183",
+     "title": "Brighten & Exfoliate",
+     "type": "COLLECTION",
+     "url": "/collections/vitamin-c",
+     "resourceId": "gid://shopify/Collection/353967472711",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653325434951",
+       "title": "Vitamin C",
+       "type": "COLLECTION",
+       "url": "/collections/vitamin-c",
+       "resourceId": "gid://shopify/Collection/353967472711",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325467719",
+       "title": "Niacinamide",
+       "type": "COLLECTION",
+       "url": "/collections/niacinamide",
+       "resourceId": "gid://shopify/Collection/353967505479",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325500487",
+       "title": "Rice",
+       "type": "COLLECTION",
+       "url": "/collections/rice",
+       "resourceId": "gid://shopify/Collection/353979334727",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325533255",
+       "title": "Glutathione",
+       "type": "COLLECTION",
+       "url": "/collections/glutathione",
+       "resourceId": "gid://shopify/Collection/353979695175",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325566023",
+       "title": "Kojic Acid",
+       "type": "COLLECTION",
+       "url": "/collections/kojic-acid",
+       "resourceId": "gid://shopify/Collection/353979760711",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325598791",
+       "title": "Tranexamic Acid (TXA)",
+       "type": "COLLECTION",
+       "url": "/collections/tranexamic-acid-txa",
+       "resourceId": "gid://shopify/Collection/353979924551",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325631559",
+       "title": "AHA, BHA & PHA",
+       "type": "COLLECTION",
+       "url": "/collections/aha-bha-pha",
+       "resourceId": "gid://shopify/Collection/353980055623",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653325664327",
+     "title": "Firm & Renew",
+     "type": "COLLECTION",
+     "url": "/collections/pdrn",
+     "resourceId": "gid://shopify/Collection/353967374407",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653325697095",
+       "title": "PDRN",
+       "type": "COLLECTION",
+       "url": "/collections/pdrn",
+       "resourceId": "gid://shopify/Collection/353967374407",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325729863",
+       "title": "Collagen",
+       "type": "COLLECTION",
+       "url": "/collections/collagen",
+       "resourceId": "gid://shopify/Collection/353967571015",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325762631",
+       "title": "Peptides",
+       "type": "COLLECTION",
+       "url": "/collections/peptides",
+       "resourceId": "gid://shopify/Collection/353967603783",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325795399",
+       "title": "Retinol",
+       "type": "COLLECTION",
+       "url": "/collections/retinol",
+       "resourceId": "gid://shopify/Collection/353967439943",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325828167",
+       "title": "Bakuchiol",
+       "type": "COLLECTION",
+       "url": "/collections/bakuchiol",
+       "resourceId": "gid://shopify/Collection/353979596871",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325860935",
+       "title": "Ginseng",
+       "type": "COLLECTION",
+       "url": "/collections/ginseng",
+       "resourceId": "gid://shopify/Collection/353979531335",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325893703",
+       "title": "Reedle Shot & Spicule",
+       "type": "COLLECTION",
+       "url": "/collections/reedle-shot-spicule",
+       "resourceId": "gid://shopify/Collection/353979367495",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325926471",
+       "title": "Exosome",
+       "type": "COLLECTION",
+       "url": "/collections/exosome",
+       "resourceId": "gid://shopify/Collection/353979957319",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325959239",
+       "title": "Noni",
+       "type": "COLLECTION",
+       "url": "/collections/noni",
+       "resourceId": "gid://shopify/Collection/353979793479",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653325992007",
+       "title": "Black Tea & Kombucha",
+       "type": "COLLECTION",
+       "url": "/collections/black-tea-kombucha",
+       "resourceId": "gid://shopify/Collection/353979891783",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653434126407",
+     "title": "All ingredients A–Z",
+     "type": "PAGE",
+     "url": "/pages/ingredients-a-z",
+     "resourceId": "gid://shopify/Page/138253926471",
+     "tags": [],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/MenuItem/653470629959",
+   "title": "Skin",
+   "type": "COLLECTION",
+   "url": "/collections/skin-concern-dryness",
+   "resourceId": "gid://shopify/Collection/354032123975",
+   "tags": [],
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/653470662727",
+     "title": "By skin concern",
+     "type": "COLLECTION",
+     "url": "/collections/skin-concern-dryness",
+     "resourceId": "gid://shopify/Collection/354032123975",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653470695495",
+       "title": "Dryness",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-dryness",
+       "resourceId": "gid://shopify/Collection/354032123975",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470728263",
+       "title": "Dullness and uneven tone",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-dullness-and-uneven-tone",
+       "resourceId": "gid://shopify/Collection/354032156743",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470761031",
+       "title": "Dark spots",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-dark-spots",
+       "resourceId": "gid://shopify/Collection/354032189511",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470793799",
+       "title": "Fine lines and loss of firmness",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-fine-lines-and-loss-of-firmness",
+       "resourceId": "gid://shopify/Collection/354032222279",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470826567",
+       "title": "Blemish-prone skin",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-blemish-prone-skin",
+       "resourceId": "gid://shopify/Collection/354032255047",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470859335",
+       "title": "Excess oil and visible pores",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-excess-oil-and-visible-pores",
+       "resourceId": "gid://shopify/Collection/354032287815",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470892103",
+       "title": "Redness and sensitivity",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-redness-and-sensitivity",
+       "resourceId": "gid://shopify/Collection/354032320583",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470924871",
+       "title": "Rough texture",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-rough-texture",
+       "resourceId": "gid://shopify/Collection/354032353351",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653470957639",
+       "title": "Weakened skin barrier",
+       "type": "COLLECTION",
+       "url": "/collections/skin-concern-weakened-skin-barrier",
+       "resourceId": "gid://shopify/Collection/354032386119",
+       "tags": [],
+       "items": []
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/MenuItem/653470990407",
+     "title": "By skin type",
+     "type": "COLLECTION",
+     "url": "/collections/skin-type-dry",
+     "resourceId": "gid://shopify/Collection/354032418887",
+     "tags": [],
+     "items": [
+      {
+       "id": "gid://shopify/MenuItem/653471023175",
+       "title": "Dry skin",
+       "type": "COLLECTION",
+       "url": "/collections/skin-type-dry",
+       "resourceId": "gid://shopify/Collection/354032418887",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653471055943",
+       "title": "Oily skin",
+       "type": "COLLECTION",
+       "url": "/collections/skin-type-oily",
+       "resourceId": "gid://shopify/Collection/354032451655",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653471088711",
+       "title": "Combination skin",
+       "type": "COLLECTION",
+       "url": "/collections/skin-type-combination",
+       "resourceId": "gid://shopify/Collection/354032484423",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653471121479",
+       "title": "Sensitive skin",
+       "type": "COLLECTION",
+       "url": "/collections/skin-type-sensitive",
+       "resourceId": "gid://shopify/Collection/354032517191",
+       "tags": [],
+       "items": []
+      },
+      {
+       "id": "gid://shopify/MenuItem/653471154247",
+       "title": "Normal skin",
+       "type": "COLLECTION",
+       "url": "/collections/skin-type-normal",
+       "resourceId": "gid://shopify/Collection/354032549959",
+       "tags": [],
+       "items": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/MenuItem/653282246727",
+   "title": "Brands",
+   "type": "COLLECTIONS",
+   "url": "/collections",
+   "resourceId": null,
+   "tags": [],
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/653282279495",
+     "title": "COSRX",
+     "type": "COLLECTION",
+     "url": "/collections/cosrx",
+     "resourceId": "gid://shopify/Collection/353953742919",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282312263",
+     "title": "Beauty of Joseon",
+     "type": "COLLECTION",
+     "url": "/collections/beauty-of-joseon",
+     "resourceId": "gid://shopify/Collection/353953054791",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282345031",
+     "title": "Anua",
+     "type": "COLLECTION",
+     "url": "/collections/anua",
+     "resourceId": "gid://shopify/Collection/353952661575",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282377799",
+     "title": "Laneige",
+     "type": "COLLECTION",
+     "url": "/collections/laneige",
+     "resourceId": "gid://shopify/Collection/353955184711",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282410567",
+     "title": "Sulwhasoo",
+     "type": "COLLECTION",
+     "url": "/collections/sulwhasoo",
+     "resourceId": "gid://shopify/Collection/353956692039",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282443335",
+     "title": "Medicube",
+     "type": "COLLECTION",
+     "url": "/collections/medicube",
+     "resourceId": "gid://shopify/Collection/353955446855",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282476103",
+     "title": "Innisfree",
+     "type": "COLLECTION",
+     "url": "/collections/innisfree",
+     "resourceId": "gid://shopify/Collection/353954758727",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282508871",
+     "title": "Round Lab",
+     "type": "COLLECTION",
+     "url": "/collections/round-lab",
+     "resourceId": "gid://shopify/Collection/353956298823",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282541639",
+     "title": "Torriden",
+     "type": "COLLECTION",
+     "url": "/collections/torriden",
+     "resourceId": "gid://shopify/Collection/353957150791",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282574407",
+     "title": "SKIN1004",
+     "type": "COLLECTION",
+     "url": "/collections/skin1004",
+     "resourceId": "gid://shopify/Collection/353956397127",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282607175",
+     "title": "Etude House",
+     "type": "COLLECTION",
+     "url": "/collections/etude-house",
+     "resourceId": "gid://shopify/Collection/353954234439",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282639943",
+     "title": "Some By Mi",
+     "type": "COLLECTION",
+     "url": "/collections/some-by-mi",
+     "resourceId": "gid://shopify/Collection/353956560967",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282672711",
+     "title": "All brands",
+     "type": "COLLECTIONS",
+     "url": "/collections",
+     "resourceId": null,
+     "tags": [],
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/MenuItem/653282705479",
+   "title": "New",
+   "type": "COLLECTION",
+   "url": "/collections/new-arrivals",
+   "resourceId": "gid://shopify/Collection/353951842375",
+   "tags": [],
+   "items": []
+  },
+  {
+   "id": "gid://shopify/MenuItem/653282738247",
+   "title": "Sets & Deals",
+   "type": "COLLECTION",
+   "url": "/collections/sets",
+   "resourceId": "gid://shopify/Collection/353952071751",
+   "tags": [],
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/653282771015",
+     "title": "Sets",
+     "type": "COLLECTION",
+     "url": "/collections/sets",
+     "resourceId": "gid://shopify/Collection/353952071751",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282803783",
+     "title": "Skincare Sets",
+     "type": "COLLECTION",
+     "url": "/collections/skincare-sets",
+     "resourceId": "gid://shopify/Collection/353952170055",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282836551",
+     "title": "Bundles",
+     "type": "COLLECTION",
+     "url": "/collections/bundles",
+     "resourceId": "gid://shopify/Collection/353951088711",
+     "tags": [],
+     "items": []
+    },
+    {
+     "id": "gid://shopify/MenuItem/653282869319",
+     "title": "Promotions",
+     "type": "COLLECTION",
+     "url": "/collections/promotions",
+     "resourceId": "gid://shopify/Collection/353952006215",
+     "tags": [],
+     "items": []
+    }
+   ]
+  }
+ ]
+}
