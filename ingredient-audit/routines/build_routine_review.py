@@ -94,6 +94,8 @@ def detect_type(title, tags):
     """Return (type, group, extra_flags). group: skincare | makeup | body-hair | set | other."""
     tg = set(tags)
     t = strip_brand(title)
+    # "apple peel" is an ingredient (e.g. SUNGBOON EDITOR Apple Peel Glow Skin toner/cream/pad), not an exfoliating peel
+    t = re.sub(r"\bapple peel\b", "apple", t, flags=re.I)
     ex = []
     if "colorlens" in tg: return "contact lens", "other", ex
     if "kpopgoods" in tg: return "k-pop album/goods", "other", ex

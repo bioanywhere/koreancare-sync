@@ -75,13 +75,13 @@
   "sens": 54
  },
  "routine-creams": {
-  "all": 408,
+  "all": 409,
   "blem": 15,
-  "dry": 245,
-  "dull": 48,
+  "dry": 246,
+  "dull": 49,
   "lines": 66,
   "oily": 13,
-  "sens": 119
+  "sens": 120
  },
  "routine-essence": {
   "all": 73,
@@ -138,13 +138,13 @@
   "sens": 17
  },
  "routine-moisturise": {
-  "all": 609,
+  "all": 610,
   "blem": 20,
-  "dry": 349,
-  "dull": 77,
+  "dry": 350,
+  "dull": 78,
   "lines": 92,
   "oily": 16,
-  "sens": 145
+  "sens": 146
  },
  "routine-protect": {
   "all": 212,
@@ -213,31 +213,31 @@
   "sens": 11
  },
  "routine-tone": {
-  "all": 401,
+  "all": 403,
   "blem": 17,
-  "dry": 183,
-  "dull": 63,
+  "dry": 185,
+  "dull": 65,
   "lines": 36,
   "oily": 25,
-  "sens": 108
+  "sens": 109
  },
  "routine-toner-pads": {
-  "all": 95,
+  "all": 96,
   "blem": 6,
-  "dry": 41,
-  "dull": 21,
+  "dry": 42,
+  "dull": 22,
   "lines": 9,
   "oily": 12,
   "sens": 39
  },
  "routine-toners": {
-  "all": 199,
+  "all": 200,
   "blem": 9,
-  "dry": 97,
-  "dull": 30,
+  "dry": 98,
+  "dull": 31,
   "lines": 13,
   "oily": 10,
-  "sens": 52
+  "sens": 53
  },
  "routine-treat": {
   "all": 600,
@@ -258,13 +258,13 @@
   "sens": 0
  },
  "weekly-care": {
-  "all": 415,
+  "all": 412,
   "blem": 15,
-  "dry": 147,
-  "dull": 86,
+  "dry": 144,
+  "dull": 83,
   "lines": 79,
   "oily": 30,
-  "sens": 134
+  "sens": 132
  },
  "weekly-patches": {
   "all": 28,
@@ -276,13 +276,13 @@
   "sens": 3
  },
  "weekly-peels-scrubs": {
-  "all": 49,
+  "all": 46,
   "blem": 2,
-  "dry": 3,
-  "dull": 8,
+  "dry": 0,
+  "dull": 5,
   "lines": 0,
   "oily": 8,
-  "sens": 10
+  "sens": 8
  },
  "weekly-sheet-masks": {
   "all": 278,
