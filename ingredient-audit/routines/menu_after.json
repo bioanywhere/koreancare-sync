@@ -558,9 +558,9 @@
   {
    "id": "gid://shopify/MenuItem/653281886279",
    "title": "Ingredients",
-   "type": "COLLECTIONS",
-   "url": "/collections",
-   "resourceId": null,
+   "type": "PAGE",
+   "url": "/pages/ingredients-a-z",
+   "resourceId": "gid://shopify/Page/138253926471",
    "tags": [],
    "items": [
     {
