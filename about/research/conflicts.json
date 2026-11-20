@@ -1,0 +1,236 @@
+[
+ {
+  "handle": "skin1004",
+  "brand": "SKIN1004",
+  "conflict": "",
+  "note": "Founding year 2016 appears only on a Lazada brand wiki; left empty."
+ },
+ {
+  "handle": "etude-house",
+  "brand": "Etude House",
+  "conflict": "Founding year: 1985 (brand guides), 1995 (Amorepacific history via Lazada wiki), 1966 (Wikipedia infobox, predecessor company). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "vt-cosmetics",
+  "brand": "VT Cosmetics",
+  "conflict": "Founding: 2010 (retailer brand pages) vs 22 July 2014 (Lazada brand wiki). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "cosrx",
+  "brand": "COSRX",
+  "conflict": "Ownership: one source says acquired by Kolmar Korea (2021), another says Amorepacific (May 2024). Amorepacific used (it took majority control in 2024).",
+  "note": ""
+ },
+ {
+  "handle": "dr-ceuracle",
+  "brand": "Dr.Ceuracle",
+  "conflict": "Founding: 2000 (as Leegeehaam/LJH) per several retailers vs 2012 (DermFND) vs 2019 (Skinsider, rebrand). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "mary-may",
+  "brand": "Mary&May",
+  "conflict": "Founding: 2018 (DermFND) vs 2020 (blog) vs 2021 Korean launch under AIDKOREA (retailer). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "banila-co",
+  "brand": "Banila Co",
+  "conflict": "Founding: 2005 (Lyko, Just My Look) vs 2006 (StyleVana). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "sulwhasoo",
+  "brand": "Sulwhasoo",
+  "conflict": "Founding: brand timeline starts in 1932 (camellia oil heritage); established as a brand in 1997 per press. Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "unleashia",
+  "brand": "Unleashia",
+  "conflict": "Founder: Yuna Lee (most sources) vs Ji-won Park (theskinfit.com). Not used.",
+  "note": ""
+ },
+ {
+  "handle": "mediheal",
+  "brand": "Mediheal",
+  "conflict": "",
+  "note": "Company founded 2009; some corporate materials give 2011 for brand launch."
+ },
+ {
+  "handle": "anua",
+  "brand": "Anua",
+  "conflict": "Founding: 2019 (most sources) vs 2018 (Ma Petite Coree). Used 2019.",
+  "note": ""
+ },
+ {
+  "handle": "dr-jart",
+  "brand": "Dr.Jart+",
+  "conflict": "Founding: 2004 (Wikipedia, Estée Lauder disclosures) vs 2005 (Bloomberg, brand history). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "isoi",
+  "brand": "ISOI",
+  "conflict": "Founding: 2009 (retailer) vs '12-year track record' implying ~2014. Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "dear-klairs",
+  "brand": "Dear Klairs",
+  "conflict": "Founding: 2010 (most sources) vs 2009 (DermFND); some say Wishcompany acquired Klairs in 2012 rather than founding it.",
+  "note": ""
+ },
+ {
+  "handle": "the-face-shop",
+  "brand": "The Face Shop",
+  "conflict": "Wikipedia infobox lists 1947 (likely LG's older cosmetics lineage); most sources say 2003. Used 2003.",
+  "note": ""
+ },
+ {
+  "handle": "tocobo",
+  "brand": "Tocobo",
+  "conflict": "Founding: 2018 vs 2021 across retailer sources. Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "cos-de-baha",
+  "brand": "Cos De BAHA",
+  "conflict": "Founding: 2017 vs 2019 across retailers. Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "ma-nyo",
+  "brand": "Ma:nyo",
+  "conflict": "",
+  "note": "Founded 2012 appears only on Sephora MY listing; left empty."
+ },
+ {
+  "handle": "neogen",
+  "brand": "Neogen",
+  "conflict": "Brand founded 2009 (DermFND, others); parent company Outin Futures founded 2000 per brand deck. Founded left empty as brand vs company dates differ.",
+  "note": ""
+ },
+ {
+  "handle": "cnp-laboratory",
+  "brand": "CNP Laboratory",
+  "conflict": "Founding: 2000 (DermFND, 'two dermatologists') vs 1996 first clinic (StyleVana). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "axis-y",
+  "brand": "AXIS-Y",
+  "conflict": "Founding: 2019 (most sources) vs 2018 (DermFND). Used 2019.",
+  "note": ""
+ },
+ {
+  "handle": "hyggee",
+  "brand": "Hyggee",
+  "conflict": "Founding: 2017 vs 2018. Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "farmstay",
+  "brand": "Farmstay",
+  "conflict": "Founding: 2002 vs 2010 (retailers) vs 2007 brand registration (Myungin history) vs 1999. Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "jumiso",
+  "brand": "Jumiso",
+  "conflict": "",
+  "note": "Parent company named as Helloskin in one source and Hana Company in another; left empty."
+ },
+ {
+  "handle": "medi-peel",
+  "brand": "Medi-Peel",
+  "conflict": "",
+  "note": "Founded 2013 from a single business database; left empty."
+ },
+ {
+  "handle": "bbia",
+  "brand": "BBIA",
+  "conflict": "Founding: 2004 (brand wiki) vs 'since 1997' (StyleVana, possibly parent). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "its-skin",
+  "brand": "It's Skin",
+  "conflict": "",
+  "note": "Founded 2006 from one source only; left empty."
+ },
+ {
+  "handle": "hanskin",
+  "brand": "Hanskin",
+  "conflict": "Founding: 1994 (retailer, 'founded by a dermatologist') vs 2001 (brand directory, parent Celltrion Skincure). Founded and parent left empty.",
+  "note": ""
+ },
+ {
+  "handle": "papa-recipe",
+  "brand": "Papa Recipe",
+  "conflict": "Founding: 2011 (YesStyle, AdLibrary) vs 2012 (StyleVana, La Cosmetique, SkinSeoul). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "dr-althea",
+  "brand": "Dr.Althea",
+  "conflict": "Founder: Evelyn Lee vs CEO Dong Hoon Lee in different sources (not used).",
+  "note": ""
+ },
+ {
+  "handle": "lilybyred",
+  "brand": "Lilybyred",
+  "conflict": "Parent: At Cosmetics (AdLibrary) vs DYD (Asia Economy). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "needly",
+  "brand": "Needly",
+  "conflict": "",
+  "note": "Founded 2019 only from DermFND; left empty."
+ },
+ {
+  "handle": "arencia",
+  "brand": "Arencia",
+  "conflict": "",
+  "note": "2017 founding from one brand wiki only; left empty."
+ },
+ {
+  "handle": "jayjun",
+  "brand": "JayJun",
+  "conflict": "Founding: 2014 (Notino, CB Insights) vs 2015 (StyleVana) vs 1972 (corporate entity, Yahoo Finance). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "by-wishtrend",
+  "brand": "By Wishtrend",
+  "conflict": "Brand founding: 2011 (Tira Beauty) vs 2013 launch (brand interview). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "moonshot",
+  "brand": "Moonshot",
+  "conflict": "Launch: October 2014 (press) vs 2015 (Inside Retail) vs 2016 (YG Plus Wikipedia). Left empty.",
+  "note": ""
+ },
+ {
+  "handle": "skinnlab",
+  "brand": "Skinnlab",
+  "conflict": "",
+  "note": "Store brand name 'Skinnlab' matched to SKIN&LAB via its BarrierDerm line."
+ },
+ {
+  "handle": "vdl",
+  "brand": "VDL",
+  "conflict": "",
+  "note": "Cosmetics Business says VDL came to market in Korea in 2012; single source, left empty."
+ },
+ {
+  "handle": "skinfood",
+  "brand": "Skinfood",
+  "conflict": "Founding: 2004 (most sources) vs 2003 launch with first store Dec 2004 vs 1957 (older parent company). Left empty. Goodai Global acquisition reported both as preferred bidder (Dec 2025) and completed (BeautyMatter).",
+  "note": ""
+ }
+]

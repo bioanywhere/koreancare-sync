@@ -1,0 +1,161 @@
+[
+ {
+  "handle": "beauty-of-joseon",
+  "founded": "",
+  "parent": "Goodai Global",
+  "specialization": "Hanbang (traditional Korean herbal) ingredients with modern formulas; Relief Sun rice sunscreen",
+  "tagline": "Modern hanbang",
+  "description": "Korean skincare inspired by Joseon-era beauty, pairing hanbang herbal ingredients with modern formulas; its Relief Sun rice sunscreen is the best known.",
+  "sources": [
+   "https://de.beautyofjoseon.com/blogs/news/beauty-of-joseon-brand-story",
+   "https://www.cultbeauty.co.uk/blog/guide-to-beauty-of-joseon/",
+   "https://beautymatter.com/articles/k-beauty-group-goodai-global-files-for-ipo",
+   "https://www.prnewswire.com/il/news-releases/beauty-of-joseon-named-global-no1-k-beauty-suncare-brand-in-online-sales-by-euromonitor-international-302793842.html"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "illiyoon",
+  "founded": "",
+  "parent": "Amorepacific",
+  "specialization": "Ceramide body and face care for dry, sensitive skin (Ceramide Ato Concentrate Cream)",
+  "tagline": "Ceramide moisture care",
+  "description": "Amorepacific's gentle moisture-care brand, best known for its Ceramide Ato Concentrate Cream and lotions for dry, sensitive skin.",
+  "sources": [
+   "https://nationaleczema.org/eczema-products/illiyoon-ceramide-ato-concentrate-cream/",
+   "https://bestreviews.com/articles/beauty-and-personal-care/skin-care/illiyoon-korean-skin-care-products",
+   "https://us.oliveyoung.com/products/UA39684183"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "neogen",
+  "founded": "",
+  "parent": "",
+  "specialization": "Bio-Peel Gauze Peeling pads and biotech-based skincare",
+  "tagline": "Gauze peeling pads",
+  "description": "Korean skincare brand from a biotech ingredients company, known for creating its Bio-Peel Gauze Peeling exfoliating pads.",
+  "sources": [
+   "https://cdn.shopify.com/s/files/1/1324/9403/files/NEOGEN_brand_deck_ENG.pdf",
+   "https://dermfnd.org/brands/neogen/",
+   "https://brandwiki.lazada.com.ph/neogen/"
+  ],
+  "confidence": "medium",
+  "conflict": "Brand founded 2009 (DermFND, others); parent company Outin Futures founded 2000 per brand deck. Founded left empty as brand vs company dates differ."
+ },
+ {
+  "handle": "snp",
+  "founded": "2008",
+  "parent": "SD Biotechnologies",
+  "specialization": "Sheet masks (Animal mask series) and the SNP Prep peptide skincare line",
+  "tagline": "Sheet masks",
+  "description": "Korean skincare brand from SD Biotechnologies, started in 2008, known for sheet masks such as its Animal series and the SNP Prep line.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/snp/",
+   "https://dermapproved.com/brands/snp/",
+   "https://incidecoder.com/brands/snp-prep"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "clio",
+  "founded": "1993",
+  "parent": "CLIO Cosmetics",
+  "specialization": "Professional colour makeup: Kill Cover base, Kill Lash, Kill Black",
+  "tagline": "Professional makeup",
+  "description": "Seoul makeup company founded in 1993 as a professional makeup brand; best known for its Kill Cover cushions and foundations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clio_Cosmetics",
+   "https://cliocosmetic.com/history_en.html",
+   "https://company.cliocosmetic.com/en/aboutus/story.asp"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "iope",
+  "founded": "1996",
+  "parent": "Amorepacific",
+  "specialization": "Bioscience skincare and the original Air Cushion (2008)",
+  "tagline": "Bioscience & cushions",
+  "description": "Amorepacific's bioscience skincare brand, launched in 1996, which introduced the first cushion compact, IOPE Air Cushion, in 2008.",
+  "sources": [
+   "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html",
+   "https://www.beautypackaging.com/exclusives/amorepacific-pioneered-the-original-cushion-compact/",
+   "https://www.koreajoongangdaily.com/business/iope-changing-the-face-of-makeup/10286884"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "aestura",
+  "founded": "",
+  "parent": "Amorepacific",
+  "specialization": "Dermocosmetic barrier care with ceramides (Atobarrier 365), plus Theracne 365 and A-Cica 365",
+  "tagline": "Ceramide derma care",
+  "description": "Amorepacific's dermocosmetic brand for sensitive skin, known for its ceramide-based Atobarrier 365 barrier-care line.",
+  "sources": [
+   "https://int.aestura.com/blogs/news/aestura-s-atobarrier-365-cream-ranks-1-in-olive-young-awards",
+   "https://www.sephora.sg/brands/aestura?q=Aestura",
+   "https://www.asiae.co.kr/en/article/2026052109052394623"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "cnp-laboratory",
+  "founded": "",
+  "parent": "LG H&H",
+  "specialization": "Dermocosmetic skincare, signature propolis line (Propolis Energy Active Ampoule)",
+  "tagline": "Propolis derma care",
+  "description": "Dermatology-clinic-born dermocosmetic brand now under LG H&H, best known for its propolis line, led by the Propolis Energy Active Ampoule.",
+  "sources": [
+   "https://www.asiae.co.kr/en/article/2023121010093493615",
+   "https://www.cosmeticsdesign-asia.com/Article/2024/03/25/lg-h-h-s-cnp-laboratory-targets-japan-with-launch-of-exclusive-products",
+   "https://dermfnd.org/brands/cnp-laboratory/",
+   "https://www.stylevana.com/en_EU/brands/cnp-laboratory.html"
+  ],
+  "confidence": "high",
+  "conflict": "Founding: 2000 (DermFND, 'two dermatologists') vs 1996 first clinic (StyleVana). Left empty."
+ },
+ {
+  "handle": "hanyul",
+  "founded": "",
+  "parent": "Amorepacific",
+  "specialization": "Korean native plants and seasonal ingredients (Pure Artemisia mugwort, Yuja, red rice)",
+  "tagline": "Korean native botanicals",
+  "description": "Amorepacific skincare brand built on Korean native plants such as mugwort from Ganghwa Island, yuja citrus and red rice.",
+  "sources": [
+   "https://www.apgroup.com/int/en/about-us/research-innovation/rni/beauty-research-innovation/beauty-research-innovation-19.html",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/hanyul-marque-coreenne-amorepacific-artemisia-yuja",
+   "https://www.trendhunter.com/trends/artemisia-line"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "hyggee",
+  "founded": "",
+  "parent": "",
+  "specialization": "Minimal 'Less is More' skincare with all-in-one formulas; vegan",
+  "tagline": "Minimal all-in-one",
+  "description": "Korean skincare brand named after the Danish idea of hygge, making simple, often all-in-one and vegan formulas under a 'Less is More' motto.",
+  "sources": [
+   "https://luxxcosmetic.com/pages/brand-profile/hyggee",
+   "https://www.hwahae.com/en/brand/HYGGEE",
+   "https://www.stylevana.com/en_US/brands/hyggee.html"
+  ],
+  "confidence": "medium",
+  "conflict": "Founding: 2017 vs 2018. Left empty."
+ },
+ {
+  "handle": "tonymoly",
+  "founded": "2006",
+  "parent": "",
+  "specialization": "Affordable skincare and makeup in playful, character-style packaging",
+  "tagline": "Playful packaging",
+  "description": "Seoul beauty brand founded in 2006 by a cosmetic packaging maker; known for affordable skincare and makeup in playful, colourful packaging.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tony_Moly",
+   "https://www.koreajoongangdaily.com/business/top-cosmetics-company-tony-moly-goes-global/10093004",
+   "https://brandwiki.lazada.sg/tonymoly/"
+  ],
+  "confidence": "high"
+ }
+]

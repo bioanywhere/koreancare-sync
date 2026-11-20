@@ -1,0 +1,2431 @@
+[
+ {
+  "handle": "skin1004",
+  "brand": "SKIN1004",
+  "founded": "",
+  "parent": "Craver Corporation",
+  "country": "Korea",
+  "specialization": "Madagascar Centella asiatica line, led by the Madagascar Centella Ampoule",
+  "tagline": "Madagascar centella",
+  "description": "Seoul skincare brand built around Centella asiatica sourced from Madagascar, best known for its Madagascar Centella Ampoule.",
+  "sources": [
+   "https://brandwiki.lazada.sg/skin1004/",
+   "https://www.dodoskin.com/en-de/blogs/brand-story/skin1004-pure-soothing-care-from-madagascar-nature",
+   "https://www.stylevana.com/en_US/blog/post/skin1004-korean-skincare-brand/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "etude-house",
+  "brand": "Etude House",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Colour makeup built on the culture of 'Makeup Play' (Play Color Eyes palettes, Dream Cushion)",
+  "tagline": "Playful colour makeup",
+  "description": "Amorepacific's playful makeup brand, centred on its idea of 'Makeup Play', with colourful eye palettes, cushions and lip products. Renamed ETUDE in 2020.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Etude_House",
+   "https://brandwiki.lazada.sg/etude/",
+   "https://www.koreatimes.co.kr/amp/business/companies/20160922/etude-house-cruising-in-global-cosmetics-market"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "pyunkang-yul",
+  "brand": "Pyunkang Yul",
+  "founded": "2016",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Minimal-ingredient skincare from a Korean medicine clinic known for atopic skin care",
+  "tagline": "Minimalist skincare",
+  "description": "Launched in 2016 by Seoul's Pyunkang Korean Medicine clinic, the brand follows a 'less is more' approach, using only the ingredients skin needs.",
+  "sources": [
+   "https://www.businesstoday.com.my/2026/04/26/k-beauty-cult-favourite-lands-in-malaysia-and-its-all-about-gentle-skin-healing/",
+   "https://cdn.shopify.com/s/files/1/0579/6338/0889/files/PYUNKANG_YUL_BRAND_INTRODUCTION_ENG.pdf",
+   "https://thesoulofseoul.net/where-korean-herbal-medicine-becomes-skincare-pyunkang-yuls-flagship-store-in-seoul/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "vt-cosmetics",
+  "brand": "VT Cosmetics",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "CICA skincare and the Reedle Shot spicule line; more recently PDRN",
+  "tagline": "Cica & Reedle Shot",
+  "description": "Korean brand that started in oral care and grew through cushions and its CICA line, now best known for the Reedle Shot microneedle-inspired essences.",
+  "sources": [
+   "https://globalvt-cosmetics.com",
+   "https://sungsinsa.com/blogs/brand-story/vt-brand-introduction",
+   "https://www.stylevana.com/en_AU/blog/vt-korean-skincare-brand",
+   "https://brandwiki.lazada.com.ph/vt/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "tiptoe",
+  "brand": "Tiptoe",
+  "founded": "",
+  "parent": "Fruitful",
+  "country": "Korea",
+  "specialization": "Colour cosmetics with a 'girl-core' sensibility (Glowit Sorbet Tint, Blurry Puree Blusher)",
+  "tagline": "Girl-core colour makeup",
+  "description": "Colour makeup brand from Seoul start-up Fruitful, with lip tints and blushes such as the Glowit Sorbet Tint and Blurry Puree Blusher.",
+  "sources": [
+   "https://www.beautymatter.com/articles/k-beauty-brand-tiptoe-lands-1-45-million-in-funding",
+   "https://www.stylekorean.com/brand/tiptoe/658"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "medicube",
+  "brand": "Medicube",
+  "founded": "2016",
+  "parent": "APR",
+  "country": "Korea",
+  "specialization": "Dermatology-inspired skincare plus the AGE-R home beauty devices",
+  "tagline": "Skincare & beauty devices",
+  "description": "APR's skincare brand, launched in 2016, known for targeted skincare lines and its AGE-R range of at-home beauty devices.",
+  "sources": [
+   "https://www.wipo.int/en/web/ip-advantage/w/stories/from-korean-skincare-to-beauty-tech-apr-global-trademark-strategy",
+   "https://www.koreatimes.co.kr/business/companies/20230920/apr-aims-to-become-leader-in-beauty-industry",
+   "https://brandwiki.lazada.sg/medicube/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "laneige",
+  "brand": "Laneige",
+  "founded": "1994",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Hydration via its Water Science research (Water Sleeping Mask, Lip Sleeping Mask, Water Bank)",
+  "tagline": "Water Science hydration",
+  "description": "Amorepacific skincare brand launched in 1994, focused on hydration through its Water Science research; known for the Water Sleeping Mask and Water Bank line.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Laneige",
+   "https://www.harrods.com/en-ao/designers/laneige"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "mixsoon",
+  "brand": "Mixsoon",
+  "founded": "2020",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Minimal formulas built on 'core ingredients'; fermented soybean Bean Essence",
+  "tagline": "Minimal core ingredients",
+  "description": "Korean skincare brand launched in 2020 that keeps formulas to a few core ingredients; its fermented-soybean Bean Essence is the best-known product.",
+  "sources": [
+   "https://mixsoon.us/pages/brandstory",
+   "https://skinsider.co.uk/blog/ecochic-beauty-interview-with-mixsoon-the-sustainable-kbeauty-brand-saving-the-environment/",
+   "https://www.koreanbeauty.com/collections/mixsoon"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "celimax",
+  "brand": "Celimax",
+  "founded": "2019",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Real Noni line (noni fruit extract) and Heartleaf BHA peeling pads",
+  "tagline": "Noni skincare",
+  "description": "Founded in 2019 with a single heartleaf peeling pad, celimax is now best known for its Real Noni line, including the Noni Energy Ampoule.",
+  "sources": [
+   "https://celimax.us/pages/brand-story",
+   "https://www.haveagood-holiday.com/en/articles/celimax-real-noni-series-offline-launch-october-2026"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "cosrx",
+  "brand": "COSRX",
+  "founded": "2013",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Solution-based skincare ('Cosmetics + Rx'): Advanced Snail 96 Mucin Power Essence, AC Collection for blemish-prone skin",
+  "tagline": "Solution-based skincare",
+  "description": "Founded in 2013, COSRX ('Cosmetics + Rx') makes solution-based skincare for specific skin concerns, including its snail mucin essence and AC Collection.",
+  "sources": [
+   "https://www.cosrx.com/pages/about-us",
+   "https://official.cosrx.com/aboutus",
+   "https://theindustry.beauty/brand-profile-cosrx-how-the-k-beauty-brand-set-itself-apart-with-its-solution-based-products/",
+   "https://everything-pr.com/cosrx-k-beauty-brand-profile"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "cell-fusion-c",
+  "brand": "Cell Fusion C",
+  "founded": "2001",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Clinic-born 'derma' skincare, especially sunscreens (Laser UV, Aquatica)",
+  "tagline": "Derma sun care",
+  "description": "Clinic-rooted Korean derma brand founded in 2001, especially known for its sunscreens such as Laser UV Sunscreen.",
+  "sources": [
+   "https://www.stylekorean.com/brands/361/cell-fusion-c/104010",
+   "https://www.ulta.com/brand/cell-fusion-c",
+   "https://api.sephora.sg/brands/cell-fusion-c"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "milk-touch",
+  "brand": "Milk Touch",
+  "founded": "2019",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Makeup and skincare (Marshmallow Foundation, Jelly Fit tint, Iconic Long Mascara)",
+  "tagline": "Makeup & skincare",
+  "description": "Korean beauty brand founded in 2019 by influencer Hong Young-gi, offering makeup like the Marshmallow Foundation alongside skincare.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/milktouch",
+   "https://www.stylevana.com/en_US/brands/milk-touch.html",
+   "https://miintrade.com/69_milk-touch"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "isntree",
+  "brand": "Isntree",
+  "founded": "2009",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Ingredient-focused skincare, notably multi-weight Hyaluronic Acid line and Jeju green tea",
+  "tagline": "Hyaluronic acid care",
+  "description": "Born in 2009 from a Korean blog on cosmetic ingredients, Isntree is known for its Hyaluronic Acid line made with several molecular weights.",
+  "sources": [
+   "https://brandwiki.lazada.sg/isntree/",
+   "https://stylevana.com/en_US/blog/isntree-best-korean-skincare-brand",
+   "https://skinsider.co.uk/blog/interview-nurturing-natural-beauty-with-isntree/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "dr-ceuracle",
+  "brand": "Dr.Ceuracle",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Dermatologist-developed cosmeceutical skincare (Vegan Kombucha, probiotic lines)",
+  "tagline": "Cosmeceutical skincare",
+  "description": "Korean cosmeceutical skincare brand developed with dermatologists, formerly Leegeehaam and renamed Dr.Ceuracle in 2019; lines include Vegan Kombucha.",
+  "sources": [
+   "https://www.skincupid.us/blogs/news/all-about-dr-ceuracle-unveil-the-korean-cosmeceutical-pioneer-brand",
+   "https://dermfnd.org/brands/dr-ceuracle/",
+   "https://skinsider.co.uk/dr-ceuracle"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "innisfree",
+  "brand": "Innisfree",
+  "founded": "2000",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Skincare made with natural ingredients from Jeju Island (green tea, volcanic clay, orchid)",
+  "tagline": "Jeju island ingredients",
+  "description": "Launched by Amorepacific in 2000, Innisfree builds its skincare around natural ingredients from South Korea's volcanic Jeju Island, such as green tea.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Innisfree_(brand)",
+   "https://my.innisfree.com/pages/about-brand-inni",
+   "https://au.innisfree.com/pages/ingredients-story"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "sungboon-editor",
+  "brand": "Sungboon Editor",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Streamlined, ingredient-led skincare under the motto 'Fine Ingredient, Definite Effect and Daily Usage'",
+  "tagline": "Ingredient-led skincare",
+  "description": "Korean skincare brand whose name refers to raw ingredients; it focuses on simple routines with clear ingredient information and everyday use.",
+  "sources": [
+   "https://well.ca/brand/sungboon-editor.html",
+   "https://www.look-beautiful.de/en/brands/sunboon-editor/",
+   "https://voi.id/en/economy/544399"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "centellian24",
+  "brand": "Centellian24",
+  "founded": "2015",
+  "parent": "Dongkook Pharmaceutical",
+  "country": "Korea",
+  "specialization": "Centella (TECA) skincare, led by the Madeca Cream",
+  "tagline": "Pharma centella care",
+  "description": "Derma-cosmetic brand from Dongkook Pharmaceutical, maker of Madecassol; its centella-based Madeca Cream line launched in 2015.",
+  "sources": [
+   "https://www.asiae.co.kr/en/article/2025063009294578313",
+   "https://www.ulta.com/brand/centellian24?category=k-beauty",
+   "https://www.hwahae.com/en/brand/centellian24"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "mary-may",
+  "brand": "Mary&May",
+  "founded": "",
+  "parent": "AIDKOREA",
+  "country": "Korea",
+  "specialization": "Functional, ingredient-transparent vegan skincare (masks, serums, sun care)",
+  "tagline": "Functional vegan skincare",
+  "description": "Korean skincare brand focused on functional, ingredient-transparent formulas, many of them vegan, from wash-off masks to serums.",
+  "sources": [
+   "https://skinsider.co.uk/blog/the-art-of-functional-skincare-sitting-down-with-kbeauty-brand-mary-may/",
+   "https://dermfnd.org/brands/mary-may/",
+   "https://cdn.shopify.com/s/files/1/0593/5015/5439/files/ENG_Mary_May_Brand_introduction__AUGST.pdf",
+   "https://www.sweetcare.com/gb/b/maryandmay"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "banila-co",
+  "brand": "Banila Co",
+  "founded": "",
+  "parent": "F&F",
+  "country": "Korea",
+  "specialization": "Clean It Zero cleansing balm, plus base makeup",
+  "tagline": "Cleansing balm icon",
+  "description": "Korean beauty brand best known for its Clean It Zero cleansing balm, alongside primers and base makeup.",
+  "sources": [
+   "https://www.ulta.com/brand/banila-co?category=skin-care",
+   "https://brandwiki.lazada.sg/banila-co/",
+   "https://skinsort.com/products/banila-co-cleansers",
+   "https://www.stylevana.com/en_US/brands/banila-co.html"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "sulwhasoo",
+  "brand": "Sulwhasoo",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Holistic, ginseng-based luxury skincare (First Care Activating Serum, Concentrated Ginseng); JAUM Activator",
+  "tagline": "Ginseng heritage",
+  "description": "Amorepacific's luxury skincare brand rooted in Korean herbal know-how, especially ginseng, which the company has researched since 1954. Known for First Care Activating Serum.",
+  "sources": [
+   "https://int.sulwhasoo.com/pages/brand-story",
+   "https://hk.sulwhasoo.com/en_s/brand-belief/brand-story.html",
+   "https://www.pressreader.com/singapore/singapore-tatler/20181101/282123522514753"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "unleashia",
+  "brand": "Unleashia",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan, cruelty-free makeup known for glitter and bold colour",
+  "tagline": "Vegan glitter makeup",
+  "description": "Seoul makeup brand whose name blends 'unleash' and 'utopia', known for vegan, cruelty-free glitter, lip and eye products.",
+  "sources": [
+   "https://koreanbeauty.com/pages/unleashia",
+   "https://m.shilladfs.com/estore/kr/en/b/unleashia",
+   "https://www.ongteprotejo.org/en/marcas-cruelty-free/unleashia"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "mediheal",
+  "brand": "Mediheal",
+  "founded": "2009",
+  "parent": "L&P Cosmetic",
+  "country": "Korea",
+  "specialization": "Sheet masks, expanding into pads and ampoules",
+  "tagline": "Sheet mask specialist",
+  "description": "Seoul sheet mask specialist from L&P Cosmetic, which began selling masks in 2009; its masks are sold in around 40 countries.",
+  "sources": [
+   "https://www.koreatimes.co.kr/business/companies/20261015/how-mediheal-is-evolving-beyond-sheet-masks",
+   "https://mediheal.com/pages/about-us",
+   "https://www.cosmeticsdesign-asia.com/Article/2019/07/31/Mediheal-goes-West-South-Korea-s-top-sheet-mask-brand-expands-to-the-US"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "hera",
+  "brand": "Hera",
+  "founded": "1995",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Seoul-inspired premium skincare and makeup, known for cushions and lip products",
+  "tagline": "Seoul luxury beauty",
+  "description": "Amorepacific's premium beauty brand founded in Seoul in 1995, inspired by Seoul style and known for its cushion foundations and lip colours.",
+  "sources": [
+   "https://hera.com/int/en/hera-story/brand-story/brand-story.html",
+   "https://brandwiki.lazada.sg/hera/",
+   "https://www.kedglobal.com/newsView/ked202309070006"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "the-history-of-whoo",
+  "brand": "The History of Whoo",
+  "founded": "2003",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Luxury skincare drawing on Korean royal-court herbal recipes",
+  "tagline": "Royal court hanbang",
+  "description": "LG Household & Health Care's luxury skincare brand, launched in 2003, with formulas inspired by herbal recipes from Korea's royal court records.",
+  "sources": [
+   "https://www.pressreader.com/singapore/tatler-singapore/20171101/283296047868458",
+   "https://bangkokpost.com/life/social-and-lifestyle/2689219/beauty-based-on-ancient-secrets",
+   "https://m.lg.co.kr/media/release/6309"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "o-hui",
+  "brand": "O HUI",
+  "founded": "1997",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Premium science-led skincare, often for mature skin",
+  "tagline": "Premium science skincare",
+  "description": "Premium skincare brand from LG Household & Health Care, launched in 1997, with science-led formulas often aimed at mature skin.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/LG_H%26H",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/ohui-marque-coreenne-dermatologique-lg",
+   "https://brandwiki.lazada.sg/ohui/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "espoir",
+  "brand": "Espoir",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Professional makeup, base-focused (Pro Tailor foundations and cushions)",
+  "tagline": "Pro base makeup",
+  "description": "Amorepacific's professional makeup brand, known for base products such as the Pro Tailor foundations and cushions.",
+  "sources": [
+   "https://www.apgroup.com/int/en/news/2019-01-23.html",
+   "https://insideretail.asia/2019/01/24/espoir-thailand-debuts-though-eveandboy/",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/espoir-marque-coreenne-maquillage-contemporain-prosweden"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "belif",
+  "brand": "Belif",
+  "founded": "2010",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Herbal, apothecary-inspired hydration (The True Cream Aqua Bomb and Moisturizing Bomb)",
+  "tagline": "Herbal hydration",
+  "description": "LG Household & Health Care launched belif in 2010 as an herbal skincare brand inspired by apothecary traditions; best known for The True Cream Aqua Bomb.",
+  "sources": [
+   "https://www.lghnh.co.uk/pages/belif-brand-story",
+   "https://brandwiki.lazada.sg/belif/",
+   "https://www.asiae.co.kr/en/article/2020070309372272088"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "anua",
+  "brand": "Anua",
+  "founded": "2019",
+  "parent": "The Founders",
+  "country": "Korea",
+  "specialization": "Heartleaf (Houttuynia cordata) soothing skincare, led by the Heartleaf 77% Soothing Toner",
+  "tagline": "Heartleaf soothing care",
+  "description": "Launched in 2019 by Seoul company The Founders, Anua is built around heartleaf, starting with its Heartleaf 77% Soothing Toner.",
+  "sources": [
+   "https://beautynewsdaily.com/anua-brand-history/",
+   "https://dermfnd.org/brands/anua/",
+   "https://www.newbeauty.com/nb100/skin/anua",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/anua-marque-coreenne-heartleaf-toner"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "numbuzin",
+  "brand": "Numbuzin",
+  "founded": "2019",
+  "parent": "Benow",
+  "country": "Korea",
+  "specialization": "Numbered skincare: each number (No.1 to No.9) is a product line for a specific skin goal",
+  "tagline": "Numbered skincare",
+  "description": "Launched in 2019 by Seoul company Benow, numbuzin names its lines by number, No.1 to No.9, each made for a different skin goal.",
+  "sources": [
+   "https://dermfnd.org/brands/numbuzin/",
+   "https://cew.org/people/connie-kim/",
+   "https://us.numbuzin.com/en-ca/pages/find-your-number",
+   "https://www.lookfantastic.com/c/brands/numbuzin/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "dr-jart",
+  "brand": "Dr.Jart+",
+  "founded": "",
+  "parent": "Have & Be (Estée Lauder Companies)",
+  "country": "Korea",
+  "specialization": "Dermatology-inspired skincare: Cicapair (centella) and Ceramidin (ceramide) lines",
+  "tagline": "Cicapair & Ceramidin",
+  "description": "Seoul skincare brand created with input from a dermatologist, known for its centella Cicapair and ceramide Ceramidin lines. Owned by Estée Lauder since 2019.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dr._Jart%2B",
+   "https://www.bloomberg.com/news/articles/2019-11-18/estee-lauder-to-buy-have-be-in-first-asian-brand-takeover",
+   "https://www.koreajoongangdaily.com/business/estee-lauder-to-buy-dr-jart-maker-have-be/10878081"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "romand",
+  "brand": "Romand",
+  "founded": "2016",
+  "parent": "iFamilySC",
+  "country": "Korea",
+  "specialization": "Colour makeup, especially lip tints (Juicy Lasting Tint, Glasting Water Tint)",
+  "tagline": "Lip tints & colour",
+  "description": "Colour makeup brand founded in 2016 by makeup creator Min Saerom, known for lip tints such as the Juicy Lasting Tint and Glasting Water Tint.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/rom-nd/",
+   "https://www.projectvanity.com/projectvanity/Romand",
+   "https://www.skincupid.us/collections/rom-nd"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "dr-g",
+  "brand": "Dr.G",
+  "founded": "2003",
+  "parent": "L'Oréal (Gowoonsesang Cosmetics)",
+  "country": "Korea",
+  "specialization": "Dermatologist-founded skincare (R.E.D Blemish Clear Soothing Cream)",
+  "tagline": "Dermatologist skincare",
+  "description": "Founded in 2003 by dermatologist Ahn Gun-young, Dr.G makes skincare for everyday skin concerns, such as its R.E.D Blemish line. Now part of L'Oréal.",
+  "sources": [
+   "https://www.loreal.com/en/press-release/group/loreal-groupe-acquires-dr-g/",
+   "https://www.koreaherald.com/article/10022495",
+   "https://www.cosmeticsdesign-europe.com/Article/2025/01/02/loreal-group-acquires-drg"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "entropy",
+  "brand": "Entropy",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Self-brow makeup, including a mascara-type brow perm; plus lip serums and base",
+  "tagline": "Brow makeup",
+  "description": "Korean makeup brand focused on easy-to-use brow products, including a mascara-type brow perm, along with lip serums and foundation.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/entropy",
+   "https://vogue.sg/k-beauty-in-2025/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "isoi",
+  "brand": "ISOI",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Bulgarian rose oil skincare",
+  "tagline": "Bulgarian rose skincare",
+  "description": "Korean skincare brand centred on Bulgarian rose oil, with a rose range spanning face, body, lip and hair care.",
+  "sources": [
+   "https://koreanbeauty.com/pages/isoi",
+   "https://www.cosmeticsdesign-asia.com/Article/2016/11/28/Korean-Isoi-natural-skin-care-product-expansion",
+   "https://www.hwahae.com/en/brand/isoi"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "the-lab-by-blanc-doux",
+  "brand": "The Lab by Blanc Doux",
+  "founded": "",
+  "parent": "Blanc Doux",
+  "country": "Korea",
+  "specialization": "Simple, research-led formulas for sensitive skin; Oligo Hyaluronic Acid line",
+  "tagline": "Hyaluronic sensitive care",
+  "description": "Skincare line from Blanc Doux with simple, research-led formulas for sensitive skin, centred on its Oligo Hyaluronic Acid range.",
+  "sources": [
+   "https://www.stylevana.com/en_US/brands/the-lab-by-blanc-doux.html",
+   "https://www.sephora.co.th/brands/the-lab-by-blanc-doux",
+   "https://us.oliveyoung.com/brands/B00119"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "tiam",
+  "brand": "TIAM",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vitamin-based actives, especially vitamin C serums (Vita C Source, Vitamin C24)",
+  "tagline": "Vitamin C skincare",
+  "description": "Korean skincare brand focused on vitamin-based formulas, best known for vitamin C serums such as Vita C Source.",
+  "sources": [
+   "https://www.koreanbeauty.com/collections/tiam",
+   "https://buybeautykorea.com/collections/tiam-1",
+   "https://www.stylekorean.com/brands/151/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "missha",
+  "brand": "Missha",
+  "founded": "2000",
+  "parent": "Able C&C",
+  "country": "Korea",
+  "specialization": "BB cream (M Perfect Cover) and the fermented Time Revolution skincare line",
+  "tagline": "BB cream pioneer",
+  "description": "Able C&C's beauty brand, started in 2000, known for its M Perfect Cover BB Cream and the fermented Time Revolution skincare line.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Missha",
+   "https://www.misshaus.com/pages/missha-brand",
+   "https://view.asiae.co.kr/en/article/2022091610072839548"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "some-by-mi",
+  "brand": "Some By Mi",
+  "founded": "2016",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "AHA BHA PHA 30 Days Miracle line of exfoliating skincare",
+  "tagline": "AHA BHA PHA care",
+  "description": "Korean skincare brand launched in 2016, best known for its AHA BHA PHA 30 Days Miracle line made for oily and blemish-prone skin.",
+  "sources": [
+   "https://www.ulta.com/brand/some-by-mi",
+   "https://www.stylevana.com/en_GB/brands/some-by-mi.html",
+   "https://www.adorebeauty.com.au/some-by-mi.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "dear-klairs",
+  "brand": "Dear Klairs",
+  "founded": "2010",
+  "parent": "Wishcompany",
+  "country": "Korea",
+  "specialization": "Gentle, sensitive-skin skincare under the motto 'Simple but Enough' (Supple Preparation toner, Freshly Juiced Vitamin Drop)",
+  "tagline": "Gentle sensitive care",
+  "description": "Korean skincare brand launched in 2010 with the motto 'Simple but Enough', making gentle, largely vegan and cruelty-free products for sensitive skin.",
+  "sources": [
+   "https://wishtrend.com/blogs/glam/learn-the-brand-dear-klairs-simple-but-enough",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/klairs-marque-coreenne-vitamin-drop-supple-preparation",
+   "https://dermfnd.org/brands/klairs/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "su-m37",
+  "brand": "su:m37",
+  "founded": "",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Naturally fermented skincare (Secret Essence, Losec Summa)",
+  "tagline": "Fermented skincare",
+  "description": "LG Household & Health Care's skincare brand built around natural fermentation, known for its Secret Essence and fermentation-based lines.",
+  "sources": [
+   "https://www.asiae.co.kr/en/article/2020121810332512081",
+   "https://sogo.com.hk/en/brand/sum37",
+   "https://www.asiae.co.kr/en/article/2020013109311445666"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "beauty-of-joseon",
+  "brand": "Beauty of Joseon",
+  "founded": "",
+  "parent": "Goodai Global",
+  "country": "Korea",
+  "specialization": "Hanbang (traditional Korean herbal) ingredients with modern formulas; Relief Sun rice sunscreen",
+  "tagline": "Modern hanbang",
+  "description": "Korean skincare inspired by Joseon-era beauty, pairing hanbang herbal ingredients with modern formulas; its Relief Sun rice sunscreen is the best known.",
+  "sources": [
+   "https://de.beautyofjoseon.com/blogs/news/beauty-of-joseon-brand-story",
+   "https://www.cultbeauty.co.uk/blog/guide-to-beauty-of-joseon/",
+   "https://beautymatter.com/articles/k-beauty-group-goodai-global-files-for-ipo",
+   "https://www.prnewswire.com/il/news-releases/beauty-of-joseon-named-global-no1-k-beauty-suncare-brand-in-online-sales-by-euromonitor-international-302793842.html"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "im-from",
+  "brand": "I'm From",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Single hero ingredients of known Korean origin (Yeoju rice, mugwort, honey, fig, ginseng)",
+  "tagline": "Origin-sourced ingredients",
+  "description": "Korean skincare brand built on ingredients of known origin, such as Yeoju rice in its Rice Toner, plus mugwort, honey and ginseng.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/im-from/",
+   "https://sokoglam.com/blogs/theklog/shop-im-from-best-products",
+   "https://www.ulta.com/p/rice-toner-pimprod2051769"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "the-face-shop",
+  "brand": "The Face Shop",
+  "founded": "2003",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Affordable skincare and body care inspired by natural ingredients",
+  "tagline": "Nature-inspired basics",
+  "description": "Founded in 2003 with a first store in Seoul's Myeongdong, The Face Shop makes affordable beauty inspired by natural ingredients. Owned by LG H&H.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Face_Shop",
+   "https://brandwiki.lazada.sg/the-face-shop/",
+   "https://www.happi.com/top-company-profile/lg-household-healthcare/?cyear=2010"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "tocobo",
+  "brand": "Tocobo",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan skincare, best known for sun care (Bio Watery Sun Cream, sun sticks)",
+  "tagline": "Vegan sun care",
+  "description": "Korean vegan, cruelty-free skincare brand best known for sun care such as the Bio Watery Sun Cream and its sun sticks.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/tocobo/",
+   "https://koreanbeauty.com/pages/tocobo",
+   "https://facethefuture.co.uk/blogs/products-brands/discover-tocobo-skincare-mindful-skincare-that-cares-for-your-skin-and-the-planet"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "mommy-care",
+  "brand": "Mommy Care",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Gentle family skincare built on grains and plants (Job's tears, perilla, rice)",
+  "tagline": "Gentle family care",
+  "description": "Korean family skincare brand with gentle formulas built on grains and plants such as perilla, Job's tears and rice.",
+  "sources": [
+   "https://buybeautykorea.com/collections/mommy-care",
+   "https://www.hwahae.com/en/brand/mommycare",
+   "https://www.stylekorean.com/brands/653/mommy-care"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "cos-de-baha",
+  "brand": "Cos De BAHA",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Simple single-active serums (niacinamide, vitamin C, retinol, azelaic acid) at affordable prices",
+  "tagline": "Affordable actives",
+  "description": "Korean skincare brand making simple, affordable serums around one active each, such as niacinamide, vitamin C or retinol.",
+  "sources": [
+   "https://kbeautyworld.com/pages/cos-de-baha",
+   "https://www.boozyshop.com/collections/cos-de-baha"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "ma-nyo",
+  "brand": "Ma:nyo",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Cleansing oils (Pure Cleansing Oil) and skincare",
+  "tagline": "Cleansing oil experts",
+  "description": "Korean skincare brand, also called Manyo Factory, whose name means 'witch'; it built its name on the plant-oil Pure Cleansing Oil.",
+  "sources": [
+   "https://www.sephora.my/brands/ma-nyo",
+   "https://sokoglam.com/products/manyo-factory-pure-cleansing-oil",
+   "https://thingtesting.com/brands/manyo-factory"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "po-dl",
+  "brand": "PO:DL",
+  "founded": "",
+  "parent": "Last Spring",
+  "country": "Korea",
+  "specialization": "Gentle, buffered high-active skincare (Rice PDRN sun serum, Chestnut Peptide serum)",
+  "tagline": "Gentle actives",
+  "description": "Skincare brand from Korean start-up Last Spring, pairing active ingredients with gentle, buffered formulas, such as its Rice PDRN sun serum.",
+  "sources": [
+   "https://cm.asiae.co.kr/en/article/2025060914552328137",
+   "https://www.hwahae.com/en/brand/PO:DL",
+   "https://boozyshop.com/collections/po-dl"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "holika-holika",
+  "brand": "Holika Holika",
+  "founded": "2010",
+  "parent": "Enprani",
+  "country": "Korea",
+  "specialization": "Playful skincare and makeup, notably the Aloe 99% Soothing Gel",
+  "tagline": "Aloe & playful beauty",
+  "description": "Launched by Enprani in 2010, Holika Holika makes playful skincare and makeup; its Aloe 99% Soothing Gel is among its best-known products.",
+  "sources": [
+   "https://www.koreanbeauty.com/pages/holika-holika",
+   "https://cyclowiki.org/wiki/Holika_Holika",
+   "https://skinsort.com/products/holika-holika-body-lotions"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "purito",
+  "brand": "Purito",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan skincare for sensitive skin; Wonder Releaf Centella line and sunscreens",
+  "tagline": "Centella sensitive care",
+  "description": "Vegan, cruelty-free Korean skincare for sensitive skin, known for its Wonder Releaf Centella line and daily sunscreens.",
+  "sources": [
+   "https://purito.com/product/wonder-releaf-centella-daily-sun-lotion-spf50-pa/",
+   "https://www.beautybay.com/p/purito-seoul/wonder-releaf-centella-daily-sun-lotion/",
+   "https://kbeautyworld.com/en-at/products/purito-seoul-wonder-releaf-centella-daily-sun-lotion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "illiyoon",
+  "brand": "Illiyoon",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Ceramide body and face care for dry, sensitive skin (Ceramide Ato Concentrate Cream)",
+  "tagline": "Ceramide moisture care",
+  "description": "Amorepacific's gentle moisture-care brand, best known for its Ceramide Ato Concentrate Cream and lotions for dry, sensitive skin.",
+  "sources": [
+   "https://nationaleczema.org/eczema-products/illiyoon-ceramide-ato-concentrate-cream/",
+   "https://bestreviews.com/articles/beauty-and-personal-care/skin-care/illiyoon-korean-skin-care-products",
+   "https://us.oliveyoung.com/products/UA39684183"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "neogen",
+  "brand": "Neogen",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Bio-Peel Gauze Peeling pads and biotech-based skincare",
+  "tagline": "Gauze peeling pads",
+  "description": "Korean skincare brand from a biotech ingredients company, known for creating its Bio-Peel Gauze Peeling exfoliating pads.",
+  "sources": [
+   "https://cdn.shopify.com/s/files/1/1324/9403/files/NEOGEN_brand_deck_ENG.pdf",
+   "https://dermfnd.org/brands/neogen/",
+   "https://brandwiki.lazada.com.ph/neogen/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "snp",
+  "brand": "SNP",
+  "founded": "2008",
+  "parent": "SD Biotechnologies",
+  "country": "Korea",
+  "specialization": "Sheet masks (Animal mask series) and the SNP Prep peptide skincare line",
+  "tagline": "Sheet masks",
+  "description": "Korean skincare brand from SD Biotechnologies, started in 2008, known for sheet masks such as its Animal series and the SNP Prep line.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/snp/",
+   "https://dermapproved.com/brands/snp/",
+   "https://incidecoder.com/brands/snp-prep"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "clio",
+  "brand": "Clio",
+  "founded": "1993",
+  "parent": "CLIO Cosmetics",
+  "country": "Korea",
+  "specialization": "Professional colour makeup: Kill Cover base, Kill Lash, Kill Black",
+  "tagline": "Professional makeup",
+  "description": "Seoul makeup company founded in 1993 as a professional makeup brand; best known for its Kill Cover cushions and foundations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clio_Cosmetics",
+   "https://cliocosmetic.com/history_en.html",
+   "https://company.cliocosmetic.com/en/aboutus/story.asp"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "iope",
+  "brand": "IOPE",
+  "founded": "1996",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Bioscience skincare and the original Air Cushion (2008)",
+  "tagline": "Bioscience & cushions",
+  "description": "Amorepacific's bioscience skincare brand, launched in 1996, which introduced the first cushion compact, IOPE Air Cushion, in 2008.",
+  "sources": [
+   "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html",
+   "https://www.beautypackaging.com/exclusives/amorepacific-pioneered-the-original-cushion-compact/",
+   "https://www.koreajoongangdaily.com/business/iope-changing-the-face-of-makeup/10286884"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "aestura",
+  "brand": "Aestura",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Dermocosmetic barrier care with ceramides (Atobarrier 365), plus Theracne 365 and A-Cica 365",
+  "tagline": "Ceramide derma care",
+  "description": "Amorepacific's dermocosmetic brand for sensitive skin, known for its ceramide-based Atobarrier 365 barrier-care line.",
+  "sources": [
+   "https://int.aestura.com/blogs/news/aestura-s-atobarrier-365-cream-ranks-1-in-olive-young-awards",
+   "https://www.sephora.sg/brands/aestura?q=Aestura",
+   "https://www.asiae.co.kr/en/article/2026052109052394623"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "cnp-laboratory",
+  "brand": "CNP Laboratory",
+  "founded": "",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Dermocosmetic skincare, signature propolis line (Propolis Energy Active Ampoule)",
+  "tagline": "Propolis derma care",
+  "description": "Dermatology-clinic-born dermocosmetic brand now under LG H&H, best known for its propolis line, led by the Propolis Energy Active Ampoule.",
+  "sources": [
+   "https://www.asiae.co.kr/en/article/2023121010093493615",
+   "https://www.cosmeticsdesign-asia.com/Article/2024/03/25/lg-h-h-s-cnp-laboratory-targets-japan-with-launch-of-exclusive-products",
+   "https://dermfnd.org/brands/cnp-laboratory/",
+   "https://www.stylevana.com/en_EU/brands/cnp-laboratory.html"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "axis-y",
+  "brand": "AXIS-Y",
+  "founded": "2019",
+  "parent": "Asia Master Trade",
+  "country": "Korea",
+  "specialization": "Vegan 'climate-inspired' skincare built on its Skin Climate idea (Dark Spot Correcting Glow Serum)",
+  "tagline": "Climate-inspired skincare",
+  "description": "Seoul vegan skincare brand launched in 2019, built on its 'Skin Climate' idea of balancing skin through changing conditions; known for its Dark Spot Correcting Glow Serum.",
+  "sources": [
+   "https://www.axis-y.com/pages/about-us",
+   "https://brandwiki.lazada.sg/axis-y/",
+   "https://www.ulta.com/p/dark-spot-correcting-glow-serum-mkt77003615"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "hanyul",
+  "brand": "Hanyul",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Korean native plants and seasonal ingredients (Pure Artemisia mugwort, Yuja, red rice)",
+  "tagline": "Korean native botanicals",
+  "description": "Amorepacific skincare brand built on Korean native plants such as mugwort from Ganghwa Island, yuja citrus and red rice.",
+  "sources": [
+   "https://www.apgroup.com/int/en/about-us/research-innovation/rni/beauty-research-innovation/beauty-research-innovation-19.html",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/hanyul-marque-coreenne-amorepacific-artemisia-yuja",
+   "https://www.trendhunter.com/trends/artemisia-line"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "hyggee",
+  "brand": "Hyggee",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Minimal 'Less is More' skincare with all-in-one formulas; vegan",
+  "tagline": "Minimal all-in-one",
+  "description": "Korean skincare brand named after the Danish idea of hygge, making simple, often all-in-one and vegan formulas under a 'Less is More' motto.",
+  "sources": [
+   "https://luxxcosmetic.com/pages/brand-profile/hyggee",
+   "https://www.hwahae.com/en/brand/HYGGEE",
+   "https://www.stylevana.com/en_US/brands/hyggee.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "tonymoly",
+  "brand": "Tonymoly",
+  "founded": "2006",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Affordable skincare and makeup in playful, character-style packaging",
+  "tagline": "Playful packaging",
+  "description": "Seoul beauty brand founded in 2006 by a cosmetic packaging maker; known for affordable skincare and makeup in playful, colourful packaging.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tony_Moly",
+   "https://www.koreajoongangdaily.com/business/top-cosmetics-company-tony-moly-goes-global/10093004",
+   "https://brandwiki.lazada.sg/tonymoly/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "benton",
+  "brand": "Benton",
+  "founded": "2011",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Snail Bee line pairing snail secretion filtrate and bee venom (Snail Bee High Content Essence)",
+  "tagline": "Snail & bee skincare",
+  "description": "Korean skincare brand founded in 2011 by brothers Lee Jang-won and Lee Chae-won; its first product, the Snail Bee High Content Essence, is still its signature.",
+  "sources": [
+   "https://www.koreatimes.co.kr/economy/20171206/interview-benton-makes-success-with-identity-products",
+   "https://skinsider.co.uk/interview-with-ceo-of-benton-jangwon-lee/",
+   "https://brandwiki.lazada.com.ph/benton/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "dalba",
+  "brand": "d'Alba",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Italian (Piedmont) white truffle skincare; White Truffle First Spray Serum",
+  "tagline": "White truffle skincare",
+  "description": "Korean vegan skincare brand built around Italian white truffle, best known for its White Truffle First Spray Serum mist.",
+  "sources": [
+   "https://www.sephora.com/ca/en/product/white-truffle-first-spray-serum-100ml-P526917",
+   "https://uk.iherb.com/pr/d-alba-first-spray-serum-3-38-fl-oz-100-ml/116015"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "beplain",
+  "brand": "Beplain",
+  "founded": "2018",
+  "parent": "Moments Company",
+  "country": "Korea",
+  "specialization": "Clean skincare led by the Mung Bean line (pH-balanced cleansing foam), plus Cicaterol",
+  "tagline": "Mung bean clean care",
+  "description": "Korean clean-beauty brand founded in 2018, best known for its Mung Bean line, including the pH-balanced Cleansing Foam.",
+  "sources": [
+   "https://www.sephora.com/brand/beplain/korean-beauty-products",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/beplain-marque-coreenne-mung-bean-clean-beauty",
+   "https://brandwiki.lazada.com.ph/beplain/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "blithe",
+  "brand": "Blithe",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Patting Splash Masks: liquid masks diluted in water and splashed on",
+  "tagline": "Splash masks",
+  "description": "Korean skincare brand known for its Patting Splash Masks, liquid masks you dilute in water and splash onto skin after cleansing. Made in Korea.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/blithe/",
+   "https://www.yesstyle.com/en/blithe-rejuvenating-purple-berry-splash-mask-200ml/info.html/pid.1070421854",
+   "https://www.brit.co/new-beauty-trend-splash-masks-products/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "fully",
+  "brand": "Fully",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan green tomato skincare (Green Tomato cream, clay pack cleanser)",
+  "tagline": "Green tomato skincare",
+  "description": "Vegan Korean skincare brand built around green tomato extract, with cleansers, toners and creams for hydration and pore care.",
+  "sources": [
+   "https://whiterabbitsocial.com/?p=6619",
+   "https://www.koreanbeauty.com/collections/fully",
+   "https://www.koolseoul.com/blogs/news/%F0%9F%8C%BF-meet-fully-the-new-korean-skincare-brand-your-routine-has-been-waiting-for"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "cocoview",
+  "brand": "Cocoview",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Colour contact lenses (1-day and 1-month), per store catalogue",
+  "tagline": "Colour contact lenses",
+  "description": "Colour contact lens brand; in our store it offers 1-day and 1-month lenses in grey, brown, blue and pink tones.",
+  "sources": [
+   "store catalogue: collection 'cocoview'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "farmstay",
+  "brand": "Farmstay",
+  "founded": "",
+  "parent": "Myungin Cosmetics",
+  "country": "Korea",
+  "specialization": "Skincare with farm and nature-derived ingredients (snail, honey, ginseng, cica)",
+  "tagline": "Farm-inspired skincare",
+  "description": "Korean skincare brand from Myungin Cosmetics, using ingredients drawn from nature and the farm, such as snail filtrate, honey and ginseng.",
+  "sources": [
+   "https://www.stylekorean.com/brands/394/farmstay/102030",
+   "https://myungincos1.quv.kr/8",
+   "https://www.stylevana.com/en_GB/brands/farm-stay.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "jumiso",
+  "brand": "Jumiso",
+  "founded": "2016",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "'K-Derma' skincare with playful packaging (vitamin and niacinamide serums)",
+  "tagline": "Playful K-derma",
+  "description": "Founded in 2016 by two brothers, JUMISO's name means 'to give a smile'; it pairs playful packaging with derma-style skincare.",
+  "sources": [
+   "https://koreanskincare.co.uk/blogs/skintalks/get-to-know-jumiso",
+   "https://dermfnd.org/brands/jumiso/",
+   "https://kbeautyworld.com/pages/jumiso"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "laundryou",
+  "brand": "Laundryou",
+  "founded": "",
+  "parent": "VBMT",
+  "country": "Korea",
+  "specialization": "'Skin laundry' cleansing and barrier care (Clean Face Gargle Gel-to-Foam Cleanser)",
+  "tagline": "Skin laundry care",
+  "description": "Korean skincare and body-care brand built on a 'skin laundry' idea, best known for its Clean Face Gargle gel-to-foam cleansers.",
+  "sources": [
+   "https://www.stylekorean.com/brands/865/laundryou",
+   "https://markets.financialcontent.com/whittierdailynews/article/abnewswire-2025-5-14-laundryou-redefining-clean-beauty-and-expanding-globally",
+   "https://www.cosinkorea.com/mobile/article.html?no=54947"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "madeca21",
+  "brand": "Madeca21",
+  "founded": "2018",
+  "parent": "Dongkook Pharmaceutical",
+  "country": "Korea",
+  "specialization": "Centella (TECA) soothing skincare for young and sensitive skin (Teca Solution, Teca Toning)",
+  "tagline": "TECA centella care",
+  "description": "Soothing skincare from Dongkook Pharmaceutical, established in 2018, built on its centella ingredient TECA in lines like Teca Solution and Teca Toning.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/Madeca21",
+   "https://skin-seoul.com/brand/madeca21",
+   "https://www.yesstyle.com/en/madeca21-teca-toning-cream-50ml/info.html/pid.1138029079"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "the-saem",
+  "brand": "The Saem",
+  "founded": "2010",
+  "parent": "Hankook Cosmetics",
+  "country": "Korea",
+  "specialization": "Cover Perfection concealers plus nature-derived skincare",
+  "tagline": "Concealer favourites",
+  "description": "Korean cosmetics brand founded in 2010 by Hankook Cosmetics, best known for its Cover Perfection Tip Concealer.",
+  "sources": [
+   "https://brandwiki.lazada.sg/the-saem/",
+   "https://www.hwahae.com/en/brand/theSAEM",
+   "https://skinsort.com/products/the-saem/cover-perfection-pen-concealer"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "torriden",
+  "brand": "Torriden",
+  "founded": "2015",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Hydration with multi-weight hyaluronic acid (DIVE-IN serum line)",
+  "tagline": "Hyaluronic hydration",
+  "description": "Korean skincare brand founded in 2015 with the motto 'Your Skin is Our Planet', best known for its DIVE-IN hyaluronic acid serum.",
+  "sources": [
+   "https://www.adorebeauty.com.au/b/torriden.html",
+   "https://www.sephora.com/product/dive-in-serum-P517680",
+   "https://us.oliveyoung.com/brands/B00298"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "medi-peel",
+  "brand": "Medi-Peel",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Aesthetic-clinic-inspired skincare, notably Peptide 9 firming line and neck care",
+  "tagline": "Peptide firming care",
+  "description": "Korean skincare brand inspired by professional aesthetic treatments, known for its Peptide 9 firming line and neck creams.",
+  "sources": [
+   "https://koreancare.net/blogs/news/medi-peel-korean-skincare-with-peptides-and-collagen",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/medipeel-marque-coreenne-peptide-9-derma-maison",
+   "https://www.hwahae.com/en/brand/medipeel"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "tage",
+  "brand": "Tage",
+  "founded": "",
+  "parent": "Benow",
+  "country": "Korea",
+  "specialization": "Vitamin-focused skincare and Cica-Tree sun care (per store catalogue)",
+  "tagline": "Vitamin & sun care",
+  "description": "Skincare brand from Benow, the company behind numbuzin; its range includes vitamin creams and serums and Cica-Tree sun care.",
+  "sources": [
+   "https://cew.org/people/connie-kim/",
+   "https://en.wikipedia.org/wiki/Benow_(company)",
+   "store catalogue: collection 'tage'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "round-lab",
+  "brand": "Round Lab",
+  "founded": "2017",
+  "parent": "Seorin Company",
+  "country": "Korea",
+  "specialization": "Skincare with ingredients from specific Korean regions (1025 Dokdo line with Ulleungdo deep-sea water)",
+  "tagline": "Korean regional ingredients",
+  "description": "Founded in 2017, Round Lab uses ingredients from specific regions of Korea, such as Ulleungdo deep-sea water in its 1025 Dokdo Toner.",
+  "sources": [
+   "https://roundlab.com/pages/our-story",
+   "https://www.bworldonline.com/?p=605059",
+   "https://lookfantastic.com/c/brands/round-lab/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "apieu",
+  "brand": "A'pieu",
+  "founded": "2008",
+  "parent": "Able C&C",
+  "country": "Korea",
+  "specialization": "Affordable, playful skincare and colour cosmetics; sister brand of Missha",
+  "tagline": "Fun affordable beauty",
+  "description": "Affordable skincare and makeup brand launched in 2008 by Able C&C, the company behind Missha.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/apieu/",
+   "https://asianbeautyessentials.com/pages/about-the-brand-apieu",
+   "https://www.cosmeticsdesign.com/Article/2023/03/22/K-beauty-brand-targets-Gen-Z-with-US-market-expansion"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "athe",
+  "brand": "athe",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan skincare and sun care (Vegan Relief line, Sun Essence)",
+  "tagline": "Vegan skincare",
+  "description": "Korean vegan skincare brand with no animal-derived ingredients, known for its Vegan Relief essences and lightweight sun care.",
+  "sources": [
+   "https://pureseoul.co.uk/blogs/k-beauty-catch-up/elevate-your-k-beauty-obsession-with-athe-the-hottest-luxury-vegan-brand",
+   "https://www.hwahae.com/en/brand/athe",
+   "https://www.kream.co.kr/brand-stores/ATHE"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "bbia",
+  "brand": "BBIA",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Colour makeup, especially the Last Velvet lip tint; slogan 'Be Brave As I Am'",
+  "tagline": "Lip tints & colour",
+  "description": "Korean makeup brand whose name stands for 'Be Brave As I Am', best known for its Last Velvet Lip Tint and long-wear eye products.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/bbia/",
+   "https://www.hwahae.com/en/brand/BBIA",
+   "https://www.stylevana.com/en_US/brands/bbia.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "by-juccy",
+  "brand": "By Juccy",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Fruit-themed skincare lines (Gooseberry, Vinoberry, Pomegranate)",
+  "tagline": "Fruit-powered skincare",
+  "description": "Fruit-themed Korean skincare brand with lines built around gooseberry, vinoberry and pomegranate, focused on hydration and glow.",
+  "sources": [
+   "https://ksisters.cz/en/brand/by-juccy",
+   "https://www.stylekorean.com/brands/696/by-juccy",
+   "https://skinsort.com/products/by-juccy/vinoberry-moisture-firming-cream"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "its-skin",
+  "brand": "It's Skin",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Power 10 Formula: single-active serums, each for one skin concern",
+  "tagline": "Power 10 serums",
+  "description": "Korean skincare brand known for its Power 10 Formula line, a set of serums that each centre on one active ingredient for a specific skin concern.",
+  "sources": [
+   "https://www.stylevana.com/en_AU/blog/unboxing-k-beauty-with-stylevana-4-glow-skin-secrets-behind-its-skin-power-10-formula-line",
+   "https://www.cosmeticsbusiness.com/it-s-skin-launches-new-power-10-formula-collections-146210",
+   "https://ifdesign.com/en/winner-ranking/project/its-skin-power10-formula/232164"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "ooha",
+  "brand": "OOHA",
+  "founded": "",
+  "parent": "ANW",
+  "country": "Korea",
+  "specialization": "Colour contact lenses (1-day and 1-month)",
+  "tagline": "Colour contact lenses",
+  "description": "Korean colour contact lens brand offering 1-day and 1-month lenses in natural and bold shades.",
+  "sources": [
+   "https://koubo.jp/article/52006",
+   "https://www.beautetrade.com/products/1-day-colored-soft-contact-lenses/83737/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "p-calm",
+  "brand": "P.CALM",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Gentle skincare for sensitive, blemish-prone skin; UnderPore pore care",
+  "tagline": "Sensitive pore care",
+  "description": "Seoul skincare brand making gentle products for sensitive and blemish-prone skin, known for its UnderPore cleanser and pore care.",
+  "sources": [
+   "https://www.koreanbeauty.com/collections/p-calm",
+   "https://dodoskin.com/products/p-calm-underpore-foam-cleanser",
+   "https://www.dodoskin.com/products/p-calm-underpore-mask-pack-30ml-x-5ea"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "suiskin",
+  "brand": "Suiskin",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan clean skincare for sensitive skin with botanical extracts",
+  "tagline": "Vegan clean skincare",
+  "description": "Korean clean-beauty brand making vegan skincare for sensitive skin with botanical extracts, such as its Pine Leaf Vegan Cream.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/suiskin",
+   "https://www.stylevana.com/en_EU/brands/suiskin.html",
+   "https://helloseoul.co.uk/products/suiskin-pine-leaf-vegan-cream-50ml"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "wakemake",
+  "brand": "Wakemake",
+  "founded": "2015",
+  "parent": "CJ Olive Young",
+  "country": "Korea",
+  "specialization": "Easy-to-use professional colour makeup (eye palettes, base)",
+  "tagline": "Colour makeup",
+  "description": "CJ Olive Young's own colour makeup brand, launched in 2015 as easy-to-use professional makeup for everyday looks.",
+  "sources": [
+   "https://corp.oliveyoung.com/en/business/brand/wakemake",
+   "https://www.asiae.co.kr/en/article/2021032208292247881",
+   "https://www.cosmeticsdesign-asia.com/Article/2023/03/15/olive-young-testing-the-waters-in-middle-east-with-makeup-brand-wakemake"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "b-ready",
+  "brand": "B.ready",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Men's base makeup and sun care (Blue Cushion, Blue Foundation, tone-up lotion) per store catalogue",
+  "tagline": "Men's base makeup",
+  "description": "Korean brand of base makeup and sun care made for men, including Blue cushions and foundations and tone-up sunscreen.",
+  "sources": [
+   "https://www.funliday.com/posts/olive-young-men-must-buy/",
+   "store catalogue: collection 'b-ready'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "delere",
+  "brand": "Delere",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Caviar-extract skincare (Caviar Glow mist, Caviar PDRN serums)",
+  "tagline": "Caviar skincare",
+  "description": "Korean skincare brand built around caviar extract, with lines such as Caviar Glow mists and creams and Caviar PDRN serums. Made in Korea.",
+  "sources": [
+   "https://www.yesstyle.com/de/delere-caviar-glow-dewy-cream-50ml/info.html/pid.1138024700",
+   "https://skinsort.com/products/delere",
+   "https://news.marketersmedia.com/beyond-retinol-delere-introduces-caviar-pdrn-routine-for-morning-anti-aging/89202669"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "dr-petit",
+  "brand": "Dr.petit",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Bakuchiol and exosome skincare (Reanhu line) and DermaComplete creams, per store catalogue",
+  "tagline": "Derma-style skincare",
+  "description": "Korean skincare brand whose range includes the Reanhu bakuchiol serums and masks, DermaComplete creams and gentle cleansers.",
+  "sources": [
+   "https://kbeauti.ca/products/dr-petit-reanhu-bakuchiol-repair-serum-50ml",
+   "store catalogue: collection 'dr-petit'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "hanskin",
+  "brand": "Hanskin",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Pore Cleansing Oils (AHA, BHA, PHA) and BB cushions",
+  "tagline": "Cleansing oil specialist",
+  "description": "Korean skincare brand that built its name on pore cleansing oils, offered in AHA, BHA and PHA versions, and on BB cushions.",
+  "sources": [
+   "https://sokoglam.com/blogs/theklog/hanskin-k-beauty-brand",
+   "https://sokoglam.com/products/hanskin-pore-cleansing-oil-aha",
+   "https://www.ulta.com/p/pore-cleansing-oil-aha-pimprod2007169?sku=2551557"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "pinate",
+  "brand": "Pinate",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Lip products inspired by traditional Korean culture (Glowing Bloom Lip Stain, peptide melting balm)",
+  "tagline": "Lip colour",
+  "description": "Korean lip-care and lip-colour brand inspired by traditional Korean culture, with lip stains, balms and lip oil serums.",
+  "sources": [
+   "https://thingtesting.com/brands/pinate",
+   "https://kbeauti.ca/products/pinate-glowing-bloom-lip-stain-5-colors",
+   "https://www.keautyworld.com/products/pinate-glowing-bloom-lip-stain-05-haze-mauve"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "papa-recipe",
+  "brand": "Papa Recipe",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Gentle skincare, led by the Bombee honey mask line",
+  "tagline": "Honey skincare",
+  "description": "Korean skincare brand said to have begun with recipes a father made for his daughter's sensitive skin; known for its Bombee honey masks.",
+  "sources": [
+   "https://lacosmetique.com.au/blogs/blogpost/the-story-behind-papa-recipe-a-fathers-love-for-his-daughter",
+   "https://www.yesstyle.com/pt/papa-recipe/list.html/bpt.299_bid.316069",
+   "https://www.stylevana.com/en_GB/brands/papa-recipe.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "aromatica",
+  "brand": "Aromatica",
+  "founded": "2004",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan, aromatherapy-based skin and hair care; Rosemary scalp line",
+  "tagline": "Vegan aromatherapy care",
+  "description": "Founded in 2004 by an aromatherapist, Aromatica makes vegan skin and hair care, led by its rosemary scalp line, with a focus on recycled packaging.",
+  "sources": [
+   "https://global.aromatica.co/pages/about-us",
+   "https://www.cosmeticsdesign-asia.com/Article/2023/05/04/aromatica-aims-to-expand-offline-in-promising-us-market-ceo",
+   "https://www.tatlerasia.com/style/beauty/aromatica-founder-jerry-kim-sustainability",
+   "https://www.bcorporation.net//find-a-b-corp/company/aromatica"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "dewytree",
+  "brand": "Dewytree",
+  "founded": "2010",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Gentle, low-irritation skincare and masks (AC Control Deep Mask, snail cream)",
+  "tagline": "Gentle masks & care",
+  "description": "Seoul skincare brand established in 2010, known for gentle, low-irritation formulas and masks such as the AC Control Deep Mask for blemish-prone skin.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/dewytree/",
+   "https://www.hwahae.com/en/brand/DEWYTREE",
+   "https://sokoglam.com/collections/dewytree"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "dr-althea",
+  "brand": "Dr.Althea",
+  "founded": "2014",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Soothing skincare for sensitive skin; 345 Relief Cream",
+  "tagline": "Sensitive skin relief",
+  "description": "Korean skincare brand dating to 2014 that focuses on sensitive skin, best known for its soothing 345 Relief Cream.",
+  "sources": [
+   "https://brandwiki.lazada.sg/dr-althea/",
+   "https://www.skincupid.co.uk/collections/dr-althea",
+   "https://www.ulta.com/p/345-relief-cream-pimprod2056740?sku=2651804"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "lilybyred",
+  "brand": "Lilybyred",
+  "founded": "2017",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Colour makeup (Mood Liar, Glitterzone, Luv Beam, Mood Keyboard palettes)",
+  "tagline": "Colour makeup",
+  "description": "Korean colour makeup brand founded in 2017, known for eye palettes like Mood Keyboard and lip and cheek ranges.",
+  "sources": [
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/lilybyred-kbeauty-starry-eyes-mood-keyboard-luv-beam",
+   "https://dailyvanity.sg/?p=238181",
+   "https://www.hwahae.com/en/brand/lilybyred"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "slowpure",
+  "brand": "Slowpure",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "'Slow aging' plant-based skincare (serums, gel creams, sun serums)",
+  "tagline": "Slow-aging skincare",
+  "description": "Korean skincare brand built around 'slow aging', with lightweight plant-based serums, gel creams and sun serums.",
+  "sources": [
+   "https://www.koreanbeauty.com/collections/slowpure",
+   "https://thingtesting.com/brands/slowpure",
+   "https://www.stylekorean.com/brands/631/slowpure/102030"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "too-cool-for-school",
+  "brand": "Too Cool For School",
+  "founded": "2009",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Art-led beauty: Artclass makeup (Artclass by Rodin Shading) and Egg skincare",
+  "tagline": "Art-inspired beauty",
+  "description": "Korean beauty brand founded in 2009 at the meeting point of beauty and art, known for its Artclass by Rodin contour palette and egg-based skincare.",
+  "sources": [
+   "https://wallpaper.com/lifestyle/too-cool-for-school-is-the-latest-korean-beauty-brand-making-the-grade",
+   "https://brandwiki.lazada.sg/too-cool-for-school/",
+   "https://www.stylevana.com/en_US/brands/too-cool-for-school.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "biblian",
+  "brand": "Biblian",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Scalp and hair care (Pokind root care, Olisilk hair essence and mask), per store catalogue",
+  "tagline": "Scalp & hair care",
+  "description": "Korean hair care brand; in our store its range covers scalp ampoules, root-care shampoos and treatments, and hair essences and masks.",
+  "sources": [
+   "store catalogue: collection 'biblian'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "goodal",
+  "brand": "Goodal",
+  "founded": "",
+  "parent": "CLIO Cosmetics",
+  "country": "Korea",
+  "specialization": "Green Tangerine Vita C brightening line (serum, cream)",
+  "tagline": "Green tangerine vitamin C",
+  "description": "Skincare brand from CLIO Cosmetics, best known for its Green Tangerine Vita C line made with green tangerine extract for a brighter-looking complexion.",
+  "sources": [
+   "https://www.yesstyle.com/it/goodal-green-tangerine/info.html/pid.1136653110",
+   "https://dermfnd.org/p/goodal-green-tangerine-vita-c-cream/",
+   "https://www.vitacost.com/products/goodal-green-tangerine-vita-c-dark-spot-care-cream-1-69-fl-oz-50-ml-137359"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "needly",
+  "brand": "Needly",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Minimal essential skincare; toner pads (Vita C Glow, PHA)",
+  "tagline": "Essential skincare",
+  "description": "Minimalist Korean skincare brand with the motto 'Essential skincare, essential to your skin', known for its toner pads such as Vita C Glow.",
+  "sources": [
+   "https://www.stylevana.com/en_US/brands/needly.html",
+   "https://dermfnd.org/brands/needly/",
+   "https://shilladfs.com/estore/kr/en/b/needly"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "romu",
+  "brand": "Rom'u",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "1-day colour contact lenses, per store catalogue",
+  "tagline": "Colour contact lenses",
+  "description": "Colour contact lens brand; in our store it offers 1-day lenses in soft shades such as Milky Tan and Gray Taupe.",
+  "sources": [
+   "store catalogue: collection 'romu'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "omitted",
+  "brand": "omitted.",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Nature-derived, lab-refined skincare (Fresh Lime line, Vita C and PDRN ampoules)",
+  "tagline": "Nature meets lab",
+  "description": "Korean skincare brand with the idea 'ingredients from nature, efficacy perfected in the lab', offering ampoules and its Fresh Lime cleansing and sun line.",
+  "sources": [
+   "https://kbeauti.ca/collections/omitted",
+   "https://www.hwahae.com/en/brand/omitted",
+   "https://skinsort.com/products/omitted/fresh-lime-glow-super-hydrating-moisturizer"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "filflo",
+  "brand": "Filflo",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Traditional Korean food-based ingredients with regional sourcing (Andong minari, Job's tears, Sangju persimmon)",
+  "tagline": "Korean food ingredients",
+  "description": "Korean skincare brand with the slogan 'Skincare in Flow with Nature', using regional Korean ingredients like Andong minari and Job's tears.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/FILFLO",
+   "https://www.stylevana.com/en_US/brands/filflo.html",
+   "https://kbeauti.ca/products/filflo-calm-clera-infused-minari-calming-serum-45ml"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "iunik",
+  "brand": "iUNIK",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Short, extract-rich formulas: Tea Tree Relief, Centella Calming, Propolis Vitamin lines",
+  "tagline": "Minimal extract skincare",
+  "description": "Seoul skincare brand with short, extract-rich formulas, known for its Tea Tree Relief serum and Centella Calming gel cream.",
+  "sources": [
+   "https://www.stylevana.com/en_US/blog/iunik-best-korean-skincare-brand",
+   "https://koreanskincare.com/blogs/skintalks/get-to-know-iunik",
+   "https://dermfnd.org/brands/iunik/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "kahi",
+  "brand": "KAHI",
+  "founded": "2020",
+  "parent": "Korea Tech",
+  "country": "Korea",
+  "specialization": "Balm sticks, led by the Wrinkle Bounce Multi Balm",
+  "tagline": "Multi balm sticks",
+  "description": "Korean beauty brand established in 2020, best known for its Wrinkle Bounce Multi Balm stick; the name joins the first and last letters of Hangul.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/kahi/",
+   "https://finance.yahoo.com/news/hit-k-beauty-brand-kahi-110000806.html",
+   "https://www.harpersbazaar.com.sg/gallery/kahi-wrinkle-bounce-multi-balm/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "primera",
+  "brand": "Primera",
+  "founded": "",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Seed and sprout-based skincare made with 'germination energy' technology",
+  "tagline": "Seed & sprout skincare",
+  "description": "Amorepacific skincare brand centred on seeds and sprouts, using extracts such as wheat, soybean and barley sprouts in lines like Miracle Seed Essence.",
+  "sources": [
+   "https://finance.yahoo.com/news/amorepacifics-primera-skin-care-brand-140000522.html",
+   "https://www.trendhunter.com/trends/primera",
+   "https://dermfnd.org/p/primera-moisture-seed-moisturizing-cream/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "redcookies",
+  "brand": "RedCookies",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Colour makeup: lip tints, powder lipstick, mascara, eyeliner",
+  "tagline": "Colour makeup",
+  "description": "Korean colour makeup brand with vivid lip tints, a marshmallow powder lipstick, mascara and eyeliner.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/REDCOOKIES",
+   "store catalogue: collection 'redcookies'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "unove",
+  "brand": "UNOVE",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Protein-rich hair care (Deep Damage Treatment EX with Keratin-PF)",
+  "tagline": "Damage hair care",
+  "description": "Korean hair care brand from the team behind Dr.FORHAIR, known for protein-rich formulas for damaged hair such as its Deep Damage Treatment EX.",
+  "sources": [
+   "https://www.sephora.com/product/deep-damage-repair-hydrating-hair-mask-P521520",
+   "https://www.johnlewis.com/brand/unove/_/N-q61r",
+   "https://www.stylekorean.com/product/deep-damage-treatment-ex-320ml/1721887419"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "wonjin-effect",
+  "brand": "Wonjin Effect",
+  "founded": "",
+  "parent": "Wonjin Beauty Medical Group",
+  "country": "Korea",
+  "specialization": "Clinic-developed dermo-cosmetics (Water Glow mask, Melaless line)",
+  "tagline": "Clinic-born skincare",
+  "description": "Dermo-cosmetic skincare line linked to Seoul's Wonjin Beauty Medical Group clinic, with masks, toners and creams such as the Melaless line.",
+  "sources": [
+   "https://dermapproved.com/brands/wonjin/",
+   "https://www.hwahae.com/en/brand/WONJINEFFECT",
+   "https://www.yesstyle.com/nl/wonjin-effect/list.html/bpt.299_bid.322333"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "mintree",
+  "brand": "MinTree",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Scalp-first hair care (scalp shampoo, scalers, scalp treatments) and styling",
+  "tagline": "Scalp & hair care",
+  "description": "Korean hair care brand focused on scalp routines, with scalp shampoo, scalers and treatments plus styling products.",
+  "sources": [
+   "https://daebak.co/pages/mintree",
+   "https://kbeauti.ca/products/mintree-scalp-shampoo-500ml",
+   "https://www.dodoskin.com/products/mintree-hair-balancing-scalpment-200ml"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "3ce",
+  "brand": "3CE",
+  "founded": "2009",
+  "parent": "L'Oréal",
+  "country": "Korea",
+  "specialization": "Trend-led colour makeup from Seoul (lips, eyes, cheeks)",
+  "tagline": "Seoul colour makeup",
+  "description": "Seoul colour makeup brand launched in 2009 by fashion label Stylenanda; part of L'Oréal since 2018.",
+  "sources": [
+   "https://www.loreal.com/en/news/finance/l%27or%C3%A9al-acquires-korean-stylenanda/",
+   "https://en.wikipedia.org/wiki/Stylenanda",
+   "https://brandwiki.lazada.sg/3ce/",
+   "https://www.koreaherald.com/article/10486121"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "colorgram",
+  "brand": "Colorgram",
+  "founded": "",
+  "parent": "CJ Olive Young",
+  "country": "Korea",
+  "specialization": "Affordable colour makeup for teens and young adults (lip tints, eye palettes, aegyo-sal makers)",
+  "tagline": "Youthful colour makeup",
+  "description": "Affordable colour makeup brand launched by CJ Olive Young for teens and young adults, known for lip tints and eye palettes.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/colorgram",
+   "https://us.oliveyoung.com/brands/B00088",
+   "https://www.marieclaire.com.tw/beauty/make-up/94081"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "foodology",
+  "brand": "Foodology",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Diet and wellness supplements, led by the Coleology line (tablets, jelly sticks)",
+  "tagline": "Wellness supplements",
+  "description": "Korean health-food brand known for its Coleology line of supplement tablets and jelly sticks for diet routines.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/FOODOLOGY",
+   "https://www.vitacost.com/products/foodology-coleology-cut-pro-for-women-60-tablets-161033",
+   "https://kbeautystore.com/collections/foodology"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "heimish",
+  "brand": "Heimish",
+  "founded": "2016",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Cleansing balm (All Clean Balm) plus base makeup and skincare",
+  "tagline": "Cleansing balm favourite",
+  "description": "Seoul brand founded in 2016 by cosmetics industry veterans, best known for its sherbet-textured All Clean Balm.",
+  "sources": [
+   "https://www.stylevana.com/en_US/blog/heimish-korean-skincare-brand",
+   "https://dermfnd.org/brands/heimish/",
+   "https://koreanbeauty.com/pages/heimish"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "menokin",
+  "brand": "Menokin",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "30 Seconds Quick Bubble Mask using micro bubble capsules",
+  "tagline": "Quick bubble masks",
+  "description": "Minimalist Korean brand whose name comes from 'meno' (to reduce), known for its 30 Seconds Quick Bubble Mask for fast routines.",
+  "sources": [
+   "https://kiokii.com/products/menokin-30-seconds-quick-bubble-mask",
+   "https://www.yesstyle.com/en/menokin-30-seconds-quick/info.html/pid.1136665738",
+   "https://www.sephora.com/product/30s-quick-bubble-mask-moist-P526640"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "onething",
+  "brand": "Onething",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Single-ingredient extract toners (centella, heartleaf, niacinamide)",
+  "tagline": "Single-ingredient toners",
+  "description": "Korean skincare brand making minimalist toners built around a single core ingredient, such as centella, heartleaf or niacinamide.",
+  "sources": [
+   "https://pureseoul.co.uk/blogs/k-beauty-catch-up/introducing-single-ingredient-brand-one-thing",
+   "https://www.hwahae.com/en/brand/%EC%9B%90%EC%94%BD",
+   "https://skinsort.com/products/one-thing/centella-asiatica-extract-toner"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "qrsessed",
+  "brand": "Qrsessed",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Gender-neutral colour contact lenses",
+  "tagline": "Colour contact lenses",
+  "description": "Colour contact lens brand built on 'the power of the gaze', with gender-neutral designs; ENHYPEN's Heeseung is its global ambassador.",
+  "sources": [
+   "https://helloseoul.co.uk/collections/qrsessed"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "rovectin",
+  "brand": "Rovectin",
+  "founded": "2011",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Barrier care for very dry and sensitive skin (Barrier Repair, Skin Essentials)",
+  "tagline": "Barrier repair care",
+  "description": "Founded in 2011 by Lee Sungsoo, whose first cream was made for his sister's skin during chemotherapy; Rovectin makes barrier care for sensitive skin.",
+  "sources": [
+   "https://help.skinsider.co.uk/support/solutions/articles/35000247867-rovectin-resilience-rooted-in-love-and-skincare",
+   "https://www.boozyshop.com/our-brands/rovectin/",
+   "https://dermfnd.org/brands/rovectin/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "3w8l",
+  "brand": "3W8L",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Skincare built around 'skin biorhythm': shot masks, Energy Active Serum, cleansing oil",
+  "tagline": "Masks & serums",
+  "description": "Korean skincare brand built around the idea of skin biorhythm, known for its shot sheet masks and Energy Active Serum.",
+  "sources": [
+   "https://coetas.jp/fp/3words8letters/review/10567",
+   "https://www.qoo10.jp/shop/3words8letters",
+   "https://kbeauti.ca/collections/3w8l.oembed"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "arencia",
+  "brand": "Arencia",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan fermented-rice skincare, led by the Rice Mochi Cleanser",
+  "tagline": "Rice mochi cleansers",
+  "description": "Seoul vegan skincare brand best known for its Rice Mochi Cleanser, made with fermented rice water and rice powder.",
+  "sources": [
+   "https://brandwiki.lazada.sg/arencia/",
+   "https://www.scotsman.com/recommended/arencia-cleanser-k-beauty-cleanser-rice-mochi-cleanser-korean-skincare-amazon-beauty-8802525",
+   "https://www.stylevana.com/en_US/brands/arencia.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "atopalm",
+  "brand": "Atopalm",
+  "founded": "2000",
+  "parent": "Neopharm",
+  "country": "Korea",
+  "specialization": "Sensitive-skin care with MLE (Multi Lamellar Emulsion) barrier technology",
+  "tagline": "MLE barrier care",
+  "description": "Launched by Neopharm in 2000 for sensitive skin, ATOPALM uses MLE technology that mimics the lipid structure of the skin barrier.",
+  "sources": [
+   "https://www.neopharm.co.kr/en/company.do",
+   "https://www.neopharm.co.kr/en/lab/skincare.do",
+   "https://www.cosmeticsdesign-asia.com/Article/2024/03/13/neopharm-outlines-china-expansion-plans-to-tap-into-thriving-baby-care-market"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "brmud",
+  "brand": "BRMUD",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Boryeong mud skincare (Recovery and Relief mud masks)",
+  "tagline": "Boryeong mud care",
+  "description": "Korean skincare brand built around mineral-rich mud from Boryeong, known for its Recovery and Relief mud masks.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/BRMUD",
+   "https://www.ulta.com/p/relief-mud-mask-mkt77002811",
+   "https://www.stylekorean.com/brands/563/brmud"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "clinfinite",
+  "brand": "Clinfinite",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Cleansers: fermented rice and black salt & charcoal lines, per store catalogue",
+  "tagline": "Cleansing care",
+  "description": "Korean cleansing brand; in our store its range covers fermented rice and black salt & charcoal cleansers, cleansing water and oil.",
+  "sources": [
+   "https://helloseoul.co.uk/ko/products/clinfinite-fermented-rice-mild-acidic-creamy-foam-cleanser-150ml",
+   "store catalogue: collection 'clinfinite'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "donginbi",
+  "brand": "Donginbi",
+  "founded": "",
+  "parent": "Korea Ginseng Corporation (KGC)",
+  "country": "Korea",
+  "specialization": "Premium red ginseng skincare (1899 Single Essence, Red Ginseng Power Repair)",
+  "tagline": "Red ginseng skincare",
+  "description": "Premium skincare from Korea Ginseng Corporation, maker of Cheong Kwan Jang, made with red ginseng oil, sap and concentrate; known for its 1899 Single Essence.",
+  "sources": [
+   "https://www.koreatimes.co.kr/business/companies/20200928/kgc-red-ginseng-cosmetics-donginbi-advances-onto-amazon",
+   "https://prnewswire.com/news-releases/korea-ginseng-corp-kgc-unveils-donginbi-functioning-premium-red-ginseng-skincare-solution-on-amazon-301138877.html",
+   "https://www.asiae.co.kr/en/article/2020042308553466749"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "dr-pepti",
+  "brand": "Dr.Pepti",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Peptide-based derma skincare (Peptide Volume Essence line)",
+  "tagline": "Peptide skincare",
+  "description": "Korean derma brand built on peptide research, best known for its Peptide Volume Essence and related serums and toners.",
+  "sources": [
+   "https://m.shilladfs.com/estore/kr/en/b/drpepti",
+   "https://www.yesstyle.com/en/dr-pepti/list.html/bpt.299_bid.331499",
+   "https://www.segye.com/newsView/20260210506582"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "im-meme",
+  "brand": "I'm Meme",
+  "founded": "",
+  "parent": "MBX (formerly Memebox)",
+  "country": "Korea",
+  "specialization": "Minimal, trend-led colour makeup (I'm Multi Stick, cushions)",
+  "tagline": "Easy colour makeup",
+  "description": "Colour makeup brand developed by Memebox (now MBX), known for simple, multi-use products like the I'm Multi Stick.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/im-meme/",
+   "https://www.stylevana.com/en_US/brands/i-m-meme.html",
+   "https://m.shilladfs.com/estore/kr/en/b/immeme"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "jayjun",
+  "brand": "JayJun",
+  "founded": "",
+  "parent": "Jayjun Cosmetic",
+  "country": "Korea",
+  "specialization": "Sheet masks (Real Water Brightening Black Mask, Rose Blossom, Honey Dew)",
+  "tagline": "Sheet mask specialist",
+  "description": "Korean skincare brand best known for sheet masks such as the Real Water Brightening Black Mask and Rose Blossom Mask.",
+  "sources": [
+   "https://brandwiki.lazada.com.ph/jayjun/",
+   "https://www.stylevana.com/en_US/brands/jayjun.html",
+   "https://au.finance.yahoo.com/quote/025620.KS/profile"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "jung-saem-mool",
+  "brand": "Jung Saem Mool",
+  "founded": "2015",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Artist-made base makeup (Essential Skin Nuder Cushion) and skincare",
+  "tagline": "Makeup artist base",
+  "description": "Founded in 2015 by Korean makeup artist Jung Saem Mool, the brand focuses on natural-looking base makeup such as its Essential Skin Nuder Cushion.",
+  "sources": [
+   "https://www.bangkokpost.com/life/social-and-lifestyle/1947032/through-thick-thin",
+   "https://www.tatlerasia.com/style/beauty/jung-saem-mool-make-up-tutorial-flawless-skin",
+   "https://www.sephora.com/product/essential-skin-nuder-long-lasting-hydrating-compact-cushion-foundation-P525159"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "morandi-park",
+  "brand": "Morandi Park",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Basic skincare inspired by painter Giorgio Morandi (Rice Lees Cleansing Balm, enzyme powder)",
+  "tagline": "Quiet basic skincare",
+  "description": "Korean skincare brand inspired by painter Giorgio Morandi, focused on basic skin needs, with cleansers like its Rice Lees Cleansing Balm.",
+  "sources": [
+   "https://kbeauti.ca/collections/morandi-park.oembed"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "ruminae",
+  "brand": "Ruminae",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Eye and eyelash care (eye serum, eye cream, eyelash serums), per store catalogue",
+  "tagline": "Eye & lash care",
+  "description": "Beauty brand focused on the eye area; in our store its range includes an eye serum, eye cream and eyelash serums.",
+  "sources": [
+   "store catalogue: collection 'ruminae'"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "vital-beautie",
+  "brand": "Vital Beautie",
+  "founded": "2002",
+  "parent": "Amorepacific",
+  "country": "Korea",
+  "specialization": "Inner-beauty health foods and supplements (Super Collagen, Meta Green, green tea probiotics)",
+  "tagline": "Inner beauty supplements",
+  "description": "Amorepacific's inner-beauty brand, launched in 2002, making health foods such as Super Collagen drinks and green tea probiotics.",
+  "sources": [
+   "https://www.apgroup.com/int/en/brands/vitalbeautie.html",
+   "https://www.foodnavigator.com/Article/2023/11/28/amorepacific-s-vital-beautie-launches-edible-retinol-to-gain-stronger-share-in-beauty-from-within-category/",
+   "https://view.asiae.co.kr/en/article/2021100510272564035"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "sioris",
+  "brand": "Sioris",
+  "founded": "2017",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Fresh, seasonal-ingredient clean skincare ('Fresh + Safe + Honest')",
+  "tagline": "Seasonal clean beauty",
+  "description": "Korean clean-beauty brand founded in 2017, using fresh, seasonal plant ingredients under its 'Fresh + Safe + Honest' ethos.",
+  "sources": [
+   "https://dailyvanity.sg/news/sioris-singapore-isaac-han-interview/",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/sioris-marque-coreenne-fresh-safe-honest-organic",
+   "https://beautytap.com/2020/4/natural-beauty-sioris"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "atrue",
+  "brand": "Atrue",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Low-additive skincare with tea, especially black tea; Origin line for sensitive skin",
+  "tagline": "Black tea skincare",
+  "description": "Korean skincare brand with low-additive formulas, many featuring black tea; its Origin line is made for sensitive skin.",
+  "sources": [
+   "https://www.hwahae.com/en/brand/ATRUE",
+   "https://skin-seoul.com/brand/atrue",
+   "https://incidecoder.com/brands/atrue"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "barulab",
+  "brand": "Barulab",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Low-irritation vegan skincare; Clean Vegan sheet masks",
+  "tagline": "Vegan lab skincare",
+  "description": "Korean skincare brand whose name blends 'to do correctly' and 'laboratory', known for low-irritation vegan formulas and Clean Vegan masks.",
+  "sources": [
+   "https://koreanbeauty.com/pages/barulab",
+   "https://www.hwahae.com/en/brand/barulab",
+   "https://arcstore.co.za/brands/barulab"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "by-wishtrend",
+  "brand": "By Wishtrend",
+  "founded": "",
+  "parent": "Wishcompany",
+  "country": "Korea",
+  "specialization": "Active-ingredient serums, notably Pure Vitamin C 21.5% Advanced Serum and mandelic acid",
+  "tagline": "Vitamin C actives",
+  "description": "Skincare brand from Wishcompany, the Seoul company behind Klairs, known for active serums such as its Pure Vitamin C 21.5% Advanced Serum.",
+  "sources": [
+   "https://skinsider.co.uk/blog/interview-by-wishtrend-you-asked-we-answered",
+   "https://sukoshi.com/blogs/mo-sukoshi/brand-spotlight-by-wishtrend",
+   "https://www.crunchbase.com/organization/wishcompany"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "skinego",
+  "brand": "Skinego",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Collagen hydrogel masks and serums (Super Glow Deep Collagen)",
+  "tagline": "Collagen hydrogel masks",
+  "description": "Korean skincare brand known for its Super Glow Deep Collagen hydrogel masks, made with hydrolysed collagen and hyaluronic acid.",
+  "sources": [
+   "https://kbeauti.ca/products/skinego-super-glow-deep-collagen-hydrogel-mask-4ea",
+   "https://helloseoul.co.uk/products/skinego-super-glow-deep-collagen-hydrogel-mask-2-size"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "tiny-wonder",
+  "brand": "Tiny Wonder",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Compact colour makeup (Hyper cushion, Hyper lip tints)",
+  "tagline": "Compact makeup",
+  "description": "Korean makeup brand of compact products, including its dewy Hyper Cushion and Hyper lip tints.",
+  "sources": [
+   "https://www.yesstyle.com/it/tiny-wonder-hyper-dewy-cushion-2-colors-17-hyper-porcelain/info.html/pid.1136772120",
+   "https://www.keautyworld.com/products/tiny-wonder-hyper-cushion-9g-2-colors"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "zipiel",
+  "brand": "Zipiel",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Barrier creams, film serums and clay masks (Tofu Wrinkle Shield cream)",
+  "tagline": "Barrier skincare",
+  "description": "Skincare brand known for its Tofu Wrinkle Shield barrier cream, with serums and clay masks in its range.",
+  "sources": [
+   "https://silverglass.co/products/zipiel-tofu-wrinkle-shield-shape-memory-triple-barrier-cream-50ml",
+   "https://thebaerry.com/collections/zipiel.oembed"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "reblocell",
+  "brand": "Reblocell",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Skincare and beauty devices (nocnoc Needle Shot, nocnoc Radial, Blossom line)",
+  "tagline": "Skincare & devices",
+  "description": "Korean brand offering skincare such as its Blossom creams and sunscreen, plus nocnoc at-home beauty tools.",
+  "sources": [
+   "https://kbeauti.ca/products/reblocell-nocnoc-needle-shot",
+   "https://helloseoul.co.uk/products/reblocell-blossom-tone-up-sunscreen-spf-50-pa-30ml",
+   "https://www.qoo10.jp/shop/reblocell"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "moonshot",
+  "brand": "Moonshot",
+  "founded": "",
+  "parent": "YG Plus (YG Entertainment)",
+  "country": "Korea",
+  "specialization": "Colour makeup and makeup-skincare hybrids (cushions, lip and cheek)",
+  "tagline": "K-pop label makeup",
+  "description": "Makeup brand launched by K-pop agency YG Entertainment, named after the 1969 Apollo 11 moon landing; known for cushions and lip and cheek colour.",
+  "sources": [
+   "https://www.cosmeticsbusiness.com/yg-shoots-for-the-moon-with-inaugural-cosmetics-range-102295",
+   "https://www.refinery29.com/moonshot-cosmetics-korean-beauty-brand",
+   "https://insideretail.asia/2018/01/18/moonshot-cosmetics-lands-at-t-galleria/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "skinnlab",
+  "brand": "Skinnlab",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Derm-science skin barrier care (BarrierDerm line)",
+  "tagline": "Barrier derm care",
+  "description": "Korean derm-science skincare brand (SKIN&LAB) focused on skin barrier research, known for its BarrierDerm creams and serums.",
+  "sources": [
+   "https://dermfnd.org/brands/skin-lab/",
+   "https://www.hwahae.com/en/brand/SKIN&LAB",
+   "https://skin-seoul.com/product/skin-lab-barrierderm-milky-serum"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "formalbeekids",
+  "brand": "FormalBeeKids",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Propolis-based mineral sun care for children (sun cream, stick, cushion)",
+  "tagline": "Kids propolis sun care",
+  "description": "Korean kids' line from Formal Bee, a propolis-focused brand, with mineral sun cream, sticks and cushions made for children's skin.",
+  "sources": [
+   "https://skinsli.com/collections/formal-bee",
+   "https://www.yesstyle.com/en/formal-bee-kids-propolis/info.html/pid.1125107727",
+   "https://kbeauti.ca/products/formalbeekids-propolis-soothing-sun-cream-spf50-pa-50ml"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "coeur",
+  "brand": "Coeur",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Barrier-focused creams and ampoules (Ghost Repair Cream)",
+  "tagline": "Repair skincare",
+  "description": "Korean skincare brand whose Ghost Repair Cream and Ghost Lifting Ampoule focus on barrier support and hydration.",
+  "sources": [
+   "https://kbeauti.ca/products/coeur-ghost-repair-cream-50ml",
+   "https://helloseoul.co.uk/products/coeur-ghost-repair-cream-50ml"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "calmf",
+  "brand": "Calmf",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Jeju green tangerine calming pads; perfumed hand cream",
+  "tagline": "Green tangerine pads",
+  "description": "Korean brand whose green tangerine calming pads use Jeju green tangerine extract; it also makes perfumed hand cream.",
+  "sources": [
+   "https://kbeauti.ca/products/calmf-green-tangerine-fluid-calming-pad-70pad-130ml",
+   "https://www.hwahae.com/en/products/2075987"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "abelty",
+  "brand": "Abelty",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Vegan rice and squalane skincare (Rice Squalane Glow Double Serum)",
+  "tagline": "Rice squalane glow",
+  "description": "Korean skincare brand named from the Latin for vitality, known for its two-phase Rice Squalane Glow Double Serum.",
+  "sources": [
+   "https://kbeauti.ca/products/abelty-rice-squalane-glow-double-serum-50ml",
+   "https://happyandpretty.de/en/blogs/k-beauty-brand-discovery/abelty-koreanische-hautpflege-reiswasser-squalan"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "ample-n",
+  "brand": "Ample:N",
+  "founded": "",
+  "parent": "Coreana Cosmetics",
+  "country": "Korea",
+  "specialization": "Ampoule-based derma skincare (Peptide Shot, Ceramide Shot)",
+  "tagline": "Ampoule skincare",
+  "description": "Ampoule-focused skincare line from Coreana Cosmetics; its name joins 'Ampoule' and 'N', and it is known for the Peptide Shot Ampoule.",
+  "sources": [
+   "https://www.stylekorean.com/brands/293/amplen/1020",
+   "https://www.stylevana.com/en_US/brands/ample-n.html",
+   "https://www.dodoskin.com/products/coreana-ample-n-peptide-shot-ampoule-100ml"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "kiztoz",
+  "brand": "Kiztoz",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Mild children's body care and sun care (Mild Cera body lotion)",
+  "tagline": "Gentle kids care",
+  "description": "Korean children's skincare line linked to sun care brand Cell Fusion C, with mild ceramide body lotions, body washes and sun lotion.",
+  "sources": [
+   "https://helloseoul.co.uk/collections/kiztoz",
+   "https://helloseoul.co.uk/products/kiztoz-the-mild-cera-body-lotion-500ml"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "vdl",
+  "brand": "VDL",
+  "founded": "",
+  "parent": "LG H&H",
+  "country": "Korea",
+  "specialization": "Colour makeup with Lumilayer light-layering technology (Lumilayer Primer)",
+  "tagline": "Lumilayer makeup",
+  "description": "LG Household & Health Care's colour makeup brand ('Violet Dream Luminous'), best known for its Lumilayer Primer.",
+  "sources": [
+   "https://cosmeticsbusiness.com/south-korea-s-lg-looks-to-export-vdl-brand-success-91208",
+   "https://www.asiae.co.kr/en/article/2020071609090165295",
+   "https://skinsort.com/products/vdl-cosmetics/lumilayer-primer"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "make-p-rem",
+  "brand": "Make P:rem",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Low-irritation skincare for sensitive skin ('Pragmatic Remedies'; Safe Me relief line)",
+  "tagline": "Sensitive skin basics",
+  "description": "Korean skincare brand whose name stands for 'Pragmatic Remedies', making low-irritation products for sensitive skin such as its Safe Me line.",
+  "sources": [
+   "https://www.stylevana.com/en_US/blog/post/make-prem-best-korean-skincare-brand/",
+   "https://www.sephora.com/brand/make-p-rem/korean-skincare-products",
+   "https://www.hwahae.com/en/brand/makep%3Arem"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "nature-republic",
+  "brand": "Nature Republic",
+  "founded": "2009",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Nature-inspired skincare; Soothing & Moisture Aloe Vera 92% Soothing Gel",
+  "tagline": "Aloe soothing gel",
+  "description": "Korean beauty brand that opened its first Seoul store in 2009, best known for its Aloe Vera 92% Soothing Gel.",
+  "sources": [
+   "https://brandwiki.lazada.sg/nature-republic/",
+   "https://www.scribd.com/document/459596964/Nature-Republic",
+   "https://incidecoder.com/products/nature-republic-soothing-moisture-aloe-vera-92-soothing-gel"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "handle": "skinfood",
+  "brand": "Skinfood",
+  "founded": "",
+  "parent": "Goodai Global",
+  "country": "Korea",
+  "specialization": "Skincare built on food ingredients (fruits, vegetables, grains)",
+  "tagline": "Food-based skincare",
+  "description": "Korean beauty brand that built its philosophy around food, making skincare with ingredients such as fruits, vegetables and grains.",
+  "sources": [
+   "https://www.beautymatter.com/articles/goodai-global-acquires-k-beauty-brand-skinfood",
+   "https://scmp.com/country-reports/business/topics/south-korea-business-report/article/2116056/delicious-cosmetics-made",
+   "https://en.wikipedia.org/wiki/Skin_Food"
+  ],
+  "confidence": "high"
+ },
+ {
+  "handle": "treecell",
+  "brand": "Treecell",
+  "founded": "",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Hair care (Recovery Oil Essence leave-in with plant oils and keratin)",
+  "tagline": "Hair repair care",
+  "description": "Korean hair care brand, described by retailers as part of the Mediheal group, known for its Recovery Oil Essence leave-in hair oil.",
+  "sources": [
+   "https://koreanskincare.co.uk/products/treecell-recovery-oil-essence",
+   "https://www.johnlewis.com/treecell-recovery-oil-essence-marine-bridge-100ml/p115411140",
+   "https://www.dodoskin.com/products/treecell-recovery-oil-essence-100ml"
+  ],
+  "confidence": "low"
+ },
+ {
+  "handle": "abib",
+  "brand": "Abib",
+  "founded": "2018",
+  "parent": "",
+  "country": "Korea",
+  "specialization": "Calming heartleaf skincare, plus Jericho Rose, Rice Probiotics and Sedum Hyaluron sun lines",
+  "tagline": "Heartleaf calming care",
+  "description": "Korean skincare brand started in 2018 with heartleaf for sensitive skin, since expanded into Jericho Rose firming care and Sedum Hyaluron sunscreens.",
+  "sources": [
+   "https://dermfnd.org/brands/abib/",
+   "https://mapetitecoree.com/en/blogs/le-blog-mpc/abib-marque-coreenne-heartleaf-calming-jirisan",
+   "https://www.ulta.com/brand/abib",
+   "https://us.oliveyoung.com/brands/B00009"
+  ],
+  "confidence": "medium"
+ }
+]
