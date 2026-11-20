@@ -1,0 +1,125 @@
+{% comment %}
+  Section contract: Brands A–Z page (templates/page.brands.json, page handle "brands").
+  Lists every brand from the shop metafield bp_about.brands (about/build_brand_data.py in the repo), sorted A–Z,
+  grouped by first letter, with the official logo from the sprite file bp-brand-logos.png when available.
+  A filter box narrows the list as you type. Colours: --bp-* tokens only.
+{% endcomment %}
+{{ 'bp-home.css' | asset_url | stylesheet_tag }}
+{{ 'bp-about.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign bdata = shop.metafields.bp_about.brands.value
+  assign sprite = 'bp-brand-logos.png' | file_url
+  assign sorted = bdata.brands | sort_natural: 'n'
+  assign letters = ''
+  for b in sorted
+    assign l = b.n | slice: 0 | upcase
+    unless 'ABCDEFGHIJKLMNOPQRSTUVWXYZ' contains l
+      assign l = '#'
+    endunless
+    unless letters contains l
+      assign letters = letters | append: l
+    endunless
+  endfor
+-%}
+<div class="bp-about bp-brandsp" data-bp-brandsp>
+  <div class="bp-wrap">
+    <header class="bp-brandsp__head">
+      <h1 class="bp-ab-hero__title bp-brandsp__title">{{ section.settings.heading | escape }}</h1>
+      <p class="bp-lede">{{ section.settings.text | escape | replace: '[count]', sorted.size }}</p>
+      <div class="bp-brandsp__tools">
+        <label class="visually-hidden" for="bp-brand-filter">{{ section.settings.filter_label | escape }}</label>
+        <input class="bp-search bp-brandsp__filter" id="bp-brand-filter" type="search" autocomplete="off" placeholder="{{ section.settings.filter_label | escape }}" data-bp-brand-filter>
+        <nav class="bp-brandsp__letters" aria-label="Brands A to Z">
+          {%- assign chars = letters | split: '' -%}
+          {%- for c in chars -%}
+            <a href="#brands-{% if c == '#' %}0{% else %}{{ c }}{% endif %}">{{ c }}</a>
+          {%- endfor -%}
+        </nav>
+      </div>
+      <p class="bp-brandsp__none" data-bp-brand-none hidden>{{ section.settings.none_text | escape }}</p>
+    </header>
+
+    {%- for c in chars -%}
+      {%- capture anchor -%}brands-{% if c == '#' %}0{% else %}{{ c }}{% endif %}{%- endcapture -%}
+      <section class="bp-brandsp__group" id="{{ anchor }}" aria-labelledby="{{ anchor }}-h" data-bp-brand-group>
+        <h2 class="bp-brandsp__letter" id="{{ anchor }}-h">{{ c }}</h2>
+        <ul class="bp-brandsp__grid" style="--bp-sprite:url('{{ sprite }}');--bp-cols:{{ bdata.cols }};--bp-rows:{{ bdata.rows }}">
+          {%- for b in sorted -%}
+            {%- liquid
+              assign l = b.n | slice: 0 | upcase
+              unless 'ABCDEFGHIJKLMNOPQRSTUVWXYZ' contains l
+                assign l = '#'
+              endunless
+              if l != c
+                continue
+              endif
+              assign col_ = collections[b.h]
+              assign url = '/collections/' | append: b.h
+              if col_.url != blank
+                assign url = col_.url
+              endif
+            -%}
+            <li class="bp-ab-brand bp-brandsp__item" data-name="{{ b.n | downcase | escape }} {{ b.t | downcase | escape }}">
+              <a href="{{ url }}">
+                <span class="bp-ab-brand__logo">
+                  {%- if b.i >= 0 -%}
+                    {%- assign sx = b.i | modulo: bdata.cols -%}
+                    {%- assign sy = b.i | divided_by: bdata.cols -%}
+                    <span class="bp-ab-brand__sprite" role="img" aria-label="{{ b.n | escape }} logo" style="--x:{{ sx }};--y:{{ sy }}"></span>
+                  {%- else -%}
+                    <span class="bp-ab-brand__name-tile" aria-hidden="true">{{ b.n | escape }}</span>
+                  {%- endif -%}
+                </span>
+                <span class="bp-ab-brand__body">
+                  <span class="bp-ab-brand__tag">{{ b.t | escape }}</span>
+                  <h3 class="bp-ab-brand__name">{{ b.n | escape }}</h3>
+                  <span class="bp-ab-brand__cta">{% if col_.products_count > 0 %}{{ col_.products_count }} products{% else %}Shop the brand{% endif %}<span class="visually-hidden"> from {{ b.n | escape }}</span></span>
+                </span>
+              </a>
+            </li>
+          {%- endfor -%}
+        </ul>
+      </section>
+    {%- endfor -%}
+    <p class="bp-ab-note bp-brandsp__note">{{ section.settings.note | escape }}</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-bp-brandsp]');
+  if (!root) return;
+  var input = root.querySelector('[data-bp-brand-filter]');
+  var none = root.querySelector('[data-bp-brand-none]');
+  var groups = root.querySelectorAll('[data-bp-brand-group]');
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    var any = false;
+    groups.forEach(function (g) {
+      var shown = 0;
+      g.querySelectorAll('.bp-brandsp__item').forEach(function (li) {
+        var ok = !q || li.getAttribute('data-name').indexOf(q) >= 0;
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      g.hidden = shown === 0;
+      if (shown) any = true;
+    });
+    none.hidden = any;
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "BP brands A–Z",
+  "settings": [
+    { "type": "paragraph", "content": "Brands come from the shop metafield bp_about.brands and logos from the file bp-brand-logos.png. Use [count] in the text for the number of brands." },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "All brands" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "[count] Korean beauty brands, from heritage houses to young labs. Pick a letter or type a name." },
+    { "type": "text", "id": "filter_label", "label": "Filter placeholder", "default": "Find a brand" },
+    { "type": "text", "id": "none_text", "label": "No results text", "default": "No brand matches that name. Try a shorter word." },
+    { "type": "textarea", "id": "note", "label": "Trademark note", "default": "Brand names and logos are trademarks of their respective owners and are shown to identify the brands we sell. Beauty Planner is an independent retailer and is not affiliated with or endorsed by these brands." }
+  ]
+}
+{% endschema %}

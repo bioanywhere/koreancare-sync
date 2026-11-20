@@ -22,3 +22,10 @@ Colombia at first; since 20 Nov 2026 31 countries, DDP). Mission and vision are 
 New brand: add its research to `brand_descriptions.json`, its logo to `logos/` + `logos.csv`, then
 `python3 build_sprite.py`, upload `sprite/bp-brand-logos.png` to Files under the same name (replace), and
 `python3 build_brand_data.py --write`.
+
+## Brands A–Z page (/pages/brands)
+Added 20 Nov 2026 because the default /collections page showed only 20 of 180 collections (no pagination, mixed
+with ingredient/step collections). Section `sections/bp-brands-page.liquid`, template `templates/page.brands.json`,
+styles appended to `assets/bp-about.css`. Same data as the About carousel (metafield `bp_about.brands`, sprite
+`bp-brand-logos.png`). Menus: main "Brands" and "All brands", footer "All brands", About page links all point here.
+`brand_audit.py` checks that every [Brand] prefix on active products has a brand collection.

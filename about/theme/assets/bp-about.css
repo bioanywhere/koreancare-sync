@@ -113,3 +113,20 @@ html[data-bp-theme="light"] .bp-ab-cta .bp-btn:not(.bp-btn--ghost),html:not([dat
 .bp-ab-anim [data-bp-reveal]{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
 .bp-ab-anim [data-bp-reveal].is-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.bp-ab-brand a,.bp-ab-diffcard,.bp-ab-car__btn{transition:none}.bp-ab-brand a:hover,.bp-ab-diffcard:hover{transform:none}}
+
+/* Brands A–Z page (sections/bp-brands-page.liquid): reuses the brand card styles above. */
+.bp-brandsp{padding-block:clamp(32px,5vw,72px) clamp(56px,8vw,112px)}
+.bp-brandsp__title{font-size:clamp(2.4rem,6vw,5rem)}
+.bp-brandsp__tools{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:clamp(20px,3vw,32px)}
+.bp-brandsp__filter{flex:0 1 320px;min-width:0;min-height:48px;padding:0 18px;border-radius:999px;font:inherit}
+.bp-brandsp__letters{display:flex;flex-wrap:wrap;gap:4px}
+.bp-brandsp__letters a{display:grid;place-items:center;min-width:36px;height:36px;padding:0 6px;border-radius:999px;color:var(--bp-ink);text-decoration:none;font-weight:700;font-size:.9375rem;border:1px solid var(--bp-line-soft)}
+.bp-brandsp__letters a:hover{background:var(--bp-ink);color:var(--bp-bg)}
+.bp-brandsp__letters a:focus-visible{outline:3px solid var(--bp-ink);outline-offset:2px}
+.bp-brandsp__none{margin:18px 0 0;font-weight:600}
+.bp-brandsp__group{margin-top:clamp(32px,4vw,52px);scroll-margin-top:140px}
+.bp-brandsp__letter{font-family:var(--font-heading--family);font-weight:700;font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:-.02em;margin:0 0 14px;padding-bottom:8px;border-bottom:1.5px solid var(--bp-ink)}
+.bp-brandsp__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}
+.bp-brandsp__grid .bp-ab-brand__logo{height:104px;padding:18px 20px}
+.bp-brandsp__note{color:var(--bp-ink-2);opacity:1;margin-top:clamp(36px,5vw,56px)}
+@media (max-width:749px){.bp-brandsp__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.bp-brandsp__grid .bp-ab-brand__logo{height:84px;padding:14px}.bp-brandsp__filter{flex-basis:100%}}
