@@ -7,7 +7,7 @@
 :root{
   --bg:#FFFFFF; --band:#EAF0FA; --tile:#F1F4F9; --surface:#FFFFFF;
   --ink:#0E1A2B; --ink2:#3B4657; --ink3:#6B7585; --line:rgb(14 26 43 / .14); --line2:rgb(14 26 43 / .35);
-  --accent:#FF5A36; --accent-ink:#0E1A2B; --skin:#F6DCCB; --skin2:#E9C2AA; --water:#5AA7E6; --milk:#FFF6E8; --ok:#1F7A4D; --warn:#9A6400; --warn-bg:#FFF1CC;
+  --accent:#FF5A36; --accent-ink:#0E1A2B; --skin:#F6DCCB; --skin2:#E9C2AA; --skinHi:#FFF1E8; --hair:#2A2230; --hairHi:#4A3C52; --cloth:#C9D8F0; --clothHi:#E4ECF9; --clayBg1:#FFFFFF; --clayBg2:#E6ECF6; --water:#5AA7E6; --milk:#FFF6E8; --ok:#1F7A4D; --warn:#9A6400; --warn-bg:#FFF1CC;
   --f-display:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
@@ -15,11 +15,11 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0E1A2B; --band:#16233A; --tile:#1C2B45; --surface:#16233A;
   --ink:#FFFFFF; --ink2:#C3CEDF; --ink3:#8E9BB0; --line:rgb(255 255 255 / .14); --line2:rgb(255 255 255 / .4);
-  --accent:#FF7A57; --accent-ink:#0E1A2B; --skin:#E8C9B5; --skin2:#CFA88F; --water:#7DBDF0; --milk:#F3E9D8; --ok:#6FD39E; --warn:#FFCF66; --warn-bg:#3A2E12; color-scheme:dark}}
+  --accent:#FF7A57; --accent-ink:#0E1A2B; --skin:#E8C9B5; --skin2:#CFA88F; --skinHi:#F7E2D4; --hair:#120E16; --hairHi:#2E2536; --cloth:#3A5378; --clothHi:#4E6A94; --clayBg1:#22324F; --clayBg2:#16233A; --water:#7DBDF0; --milk:#F3E9D8; --ok:#6FD39E; --warn:#FFCF66; --warn-bg:#3A2E12; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0E1A2B; --band:#16233A; --tile:#1C2B45; --surface:#16233A;
   --ink:#FFFFFF; --ink2:#C3CEDF; --ink3:#8E9BB0; --line:rgb(255 255 255 / .14); --line2:rgb(255 255 255 / .4);
-  --accent:#FF7A57; --accent-ink:#0E1A2B; --skin:#E8C9B5; --skin2:#CFA88F; --water:#7DBDF0; --milk:#F3E9D8; --ok:#6FD39E; --warn:#FFCF66; --warn-bg:#3A2E12; color-scheme:dark}
+  --accent:#FF7A57; --accent-ink:#0E1A2B; --skin:#E8C9B5; --skin2:#CFA88F; --skinHi:#F7E2D4; --hair:#120E16; --hairHi:#2E2536; --cloth:#3A5378; --clothHi:#4E6A94; --clayBg1:#22324F; --clayBg2:#16233A; --water:#7DBDF0; --milk:#F3E9D8; --ok:#6FD39E; --warn:#FFCF66; --warn-bg:#3A2E12; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5}
 .wrap{max-width:1240px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -223,7 +223,29 @@ td b{font-weight:700}
 .foot{padding-block:30px 50px;color:var(--ink3);font-size:.82rem}
 
 /* ---------- scene animations (SVG) ---------- */
-.sk{fill:var(--skin)} .sk2{fill:var(--skin2)} .ln{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sk{fill:var(--skin)} .sk2{fill:var(--skin2)} .cl{fill:var(--cloth)} .hr{fill:var(--hair)} .hb{fill:var(--accent);opacity:.9} .bl{fill:var(--accent);opacity:.16} .ln2{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round} .hd rect{fill:var(--skin2);stroke:var(--ink);stroke-width:1.4} .hdp{stroke:var(--ink);stroke-width:1.4} .pf{fill:var(--bg);stroke:var(--line)}
+/* Picture styles (kits) */
+.kit-soft{background:radial-gradient(120% 90% at 50% 15%,var(--bg),var(--tile))}
+.kit-line{background:var(--bg);box-shadow:inset 0 0 0 1px var(--line)}
+.kit-line .sk,.kit-line .sk2,.kit-line .cl,.kit-line .hd rect,.kit-line .hdp,.kit-line .mk{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+.kit-line .hr{fill:none;stroke:var(--ink);stroke-width:1.5}
+.kit-line .hb{fill:none;stroke:var(--accent);stroke-width:2;opacity:1}
+.kit-line .bl{fill:none}
+.kit-line .ln2,.kit-line .ln{stroke-width:1.5}
+.kit-picto{background:var(--tile)}
+.kit-picto .sk,.kit-picto .sk2,.kit-picto .hd rect,.kit-picto .hdp,.kit-picto .hr{fill:var(--ink);stroke:var(--tile);stroke-width:2}
+.kit-picto .cl{fill:var(--ink3)}
+.kit-picto .ln2,.kit-picto .ln{stroke:var(--tile);stroke-width:3.4}
+.kit-picto .bl{fill:none}
+.kit-picto .hb{opacity:1}
+.kit-picto .wts{stroke-width:5}.kit-picto .acs{stroke-width:5}
+.kit-picto text{font-weight:800!important}
+.kit-clay{background:radial-gradient(90% 80% at 50% 20%,var(--clayBg1),var(--clayBg2))}
+.kit-clay .sk{fill:url(#cSkin)} .kit-clay .sk2,.kit-clay .hd rect,.kit-clay .hdp{fill:url(#cSkin);stroke:none}
+.kit-clay .ac{fill:url(#cAcc)} .kit-clay .cl{fill:url(#cCloth)} .kit-clay .hr{fill:url(#cHair)}
+.kit-clay .ln2{stroke:var(--hair);stroke-width:2.4}
+.kit-clay svg>g,.kit-clay svg>path,.kit-clay svg>ellipse,.kit-clay svg>rect,.kit-clay svg>circle{filter:drop-shadow(0 3px 2.5px rgb(14 26 43 / .18))}
+.kit-photo{background:linear-gradient(160deg,var(--bg),var(--tile))} .ln{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .ac{fill:var(--accent)} .acs{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}
 .wt{fill:var(--water)} .wts{fill:none;stroke:var(--water);stroke-width:3;stroke-linecap:round}
 .mk{fill:var(--milk);stroke:var(--line2);stroke-width:1.5} .bg2{fill:var(--bg)} .ink{fill:var(--ink)} .ink3{fill:var(--ink3)}
@@ -287,6 +309,7 @@ td b{font-weight:700}
   <div class="wrap rail__in">
     <div class="rail__group" role="group" aria-label="Product"><span class="rail__label">Product</span><span id="prodChips" style="display:contents"></span></div>
     <div class="rail__group" role="group" aria-label="Style"><span class="rail__label">Style</span><span id="styleChips" style="display:contents"></span></div>
+    <div class="rail__group" role="group" aria-label="Picture style"><span class="rail__label">Pictures</span><span id="kitChips" style="display:contents"></span></div>
     <div class="rail__group" role="group" aria-label="Width"><span class="rail__label">Width</span>
       <button type="button" class="chip chip--sm" data-dev="phone" aria-pressed="true">Phone</button>
       <button type="button" class="chip chip--sm" data-dev="desk" aria-pressed="false">Desktop</button>
@@ -306,6 +329,13 @@ td b{font-weight:700}
   <section class="wrap sec" id="compare">
     <div class="sec__head"><span class="eyebrow">Side by side</span><h2>The same product in every style</h2><p class="muted">All six styles, playing at once for the selected product, each at phone width. This is the quickest way to feel the difference.</p></div>
     <div class="compare" id="compareGrid"></div>
+  </section>
+
+  <section class="wrap sec" id="pictures">
+    <div class="sec__head"><span class="eyebrow">Picture styles</span><h2>Choose the look of the animations</h2><p class="muted">The tutorial style decides how steps are shown. The picture style decides what they look like. Any picture style works with any tutorial style: pick one in the bar at the top and every preview on this page updates. Here are the selected product's steps in all five looks.</p></div>
+    <div id="kitGrid" style="display:grid;gap:14px"></div>
+    <div class="sec__head" style="margin-top:10px"><h3>More options, with real production costs</h3><p class="muted">These need outside work, so they aren't in the preview. Listed so you can weigh them.</p></div>
+    <div class="pipe" id="moreOpts"></div>
   </section>
 
   <section class="wrap sec" id="routine">
@@ -464,9 +494,10 @@ const ORDER = Object.keys(STORY);
 /* ------------------------------------------------------------------
    Scene library: one reusable SVG animation per action. 200x200 viewBox.
 ------------------------------------------------------------------- */
-const face = (extra="") => `<ellipse class="sk" cx="100" cy="104" rx="52" ry="62"/><path class="ln" d="M80 98q6-5 12 0M108 98q6-5 12 0M92 132q8 6 16 0"/><path class="ln" d="M48 104c0-42 24-62 52-62s52 20 52 62" />${extra}`;
-const palm = (x=100,y=150,cls="") => `<g class="${cls}"><path class="sk" d="M${x-34} ${y}c0-16 10-24 34-24s34 8 34 24c0 14-14 22-34 22s-34-8-34-22z"/><path class="ln" d="M${x-34} ${y}c0-16 10-24 34-24s34 8 34 24c0 14-14 22-34 22s-34-8-34-22z"/></g>`;
-const hand = (x,y,cls="",flip=false) => `<g class="${cls}" transform="translate(${x} ${y}) ${flip?'scale(-1 1)':''}"><path class="sk2" d="M-10 0c0-10 6-18 16-18 4 0 8 4 8 8v18c0 8-6 14-14 14h-6z"/><path class="ln" d="M-10 0c0-10 6-18 16-18 4 0 8 4 8 8v18c0 8-6 14-14 14h-6z"/></g>`;
+const DEFS = `<defs><radialGradient id="cSkin" cx=".38" cy=".3" r=".85"><stop offset="0" style="stop-color:var(--skinHi)"/><stop offset=".7" style="stop-color:var(--skin)"/><stop offset="1" style="stop-color:var(--skin2)"/></radialGradient><radialGradient id="cAcc" cx=".35" cy=".3" r=".8"><stop offset="0" style="stop-color:#FFB49F"/><stop offset="1" style="stop-color:var(--accent)"/></radialGradient><radialGradient id="cCloth" cx=".5" cy=".2" r=".9"><stop offset="0" style="stop-color:var(--clothHi)"/><stop offset="1" style="stop-color:var(--cloth)"/></radialGradient><linearGradient id="cHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--hairHi)"/><stop offset="1" style="stop-color:var(--hair)"/></linearGradient></defs>`;
+const face = (extra="") => `<path class="cl" d="M34 200c4-28 30-42 66-42s62 14 66 42z"/><path class="sk" d="M86 136h28v26c-8 7-20 7-28 0z"/><path class="hr" d="M50 96c0-42 22-62 50-62s50 20 50 62c0 12-3 22-6 28H56c-3-6-6-16-6-28z"/><ellipse class="sk" cx="55" cy="102" rx="7" ry="10"/><ellipse class="sk" cx="145" cy="102" rx="7" ry="10"/><path class="sk" d="M58 94c0-30 19-48 42-48s42 18 42 48c0 34-19 58-42 58s-42-24-42-58z"/><path class="hb" d="M60 76c10-20 70-20 80 0-8-6-22-11-40-11s-32 5-40 11z"/><path class="hb" d="M100 64c-6-14-24-16-22-3 1 6 12 7 22 3zM100 64c6-14 24-16 22-3-1 6-12 7-22 3z"/><ellipse class="bl" cx="78" cy="116" rx="9" ry="5"/><ellipse class="bl" cx="122" cy="116" rx="9" ry="5"/><path class="ln2" d="M76 99q8 6 16 0M108 99q8 6 16 0M78 103l-2 3M90 103l2 3M110 103l-2 3M122 103l2 3M100 106q-3 9 2 11M92 128q8 5 16 0"/>${extra}`;
+const palm = (x=100,y=150,cls="") => `<g class="${cls}"><path class="sk2 hdp" d="M${x-42} ${y-2}c0-12 18-18 42-18s42 6 42 18c0 18-18 28-42 28s-42-10-42-28z"/><path class="ln2" d="M${x-26} ${y+2}q26 10 52 0"/><path class="sk2 hdp" d="M${x+34} ${y-8}c10-10 18-8 18-2s-8 10-16 14z"/></g>`;
+const hand = (x,y,cls="",flip=false) => `<g class="${cls}"><g transform="translate(${x} ${y}) ${flip?'scale(-1 1)':''}" class="hd"><rect x="-12" y="-2" width="24" height="24" rx="10"/><rect x="-12" y="-15" width="6" height="18" rx="3"/><rect x="-6" y="-19" width="6" height="22" rx="3"/><rect x="0" y="-17" width="6" height="20" rx="3"/><rect x="6" y="-12" width="5.5" height="15" rx="2.75"/><rect x="-19" y="4" width="10" height="6" rx="3" transform="rotate(-35 -14 7)"/></g></g>`;
 const label = (t) => t ? `<text x="100" y="190" text-anchor="middle" class="ink3" style="font:600 11px var(--f-body)">${t}</text>` : "";
 const SCENES = {
  dryapply: () => `${face()}<g class="a-pulse"><circle class="ac" cx="74" cy="118" r="9" opacity=".5"/></g><g class="a-pulse" style="animation-delay:.6s"><circle class="ac" cx="126" cy="118" r="9" opacity=".5"/></g>${hand(56,124,"a-hand")}${hand(144,124,"a-handr",true)}${label("dry face, dry hands")}`,
@@ -484,9 +515,9 @@ const SCENES = {
  sun: () => `<g class="a-rays"><g stroke="var(--accent)" stroke-width="4" stroke-linecap="round"><path d="M100 20v16M100 164v16M20 100h16M164 100h16M43 43l11 11M146 146l11 11M43 157l11-11M146 54l11-11"/></g></g><circle class="ac" cx="100" cy="100" r="30"/><rect x="118" y="112" width="40" height="52" rx="10" class="ink"/><text x="138" y="144" text-anchor="middle" style="font:700 12px var(--f-body);fill:var(--bg)">SPF</text>${label("daytime: add sunscreen")}`,
  clock: () => `<circle cx="100" cy="96" r="54" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><circle cx="100" cy="96" r="45" fill="none" stroke="var(--accent)" stroke-width="7" class="a-ring" pathLength="283"/><path class="ln" d="M100 96V66M100 96l18 10"/><g class="a-rays" style="transform-origin:160px 40px"><circle class="ac" cx="160" cy="40" r="12"/></g>${label("30 min before sun")}`,
  reapply: () => `<g class="a-spin"><path class="acs" d="M60 96a40 40 0 1 1 12 28"/><path class="ac" d="M60 132l-2-16 14 6z"/></g><text x="100" y="104" text-anchor="middle" style="font:700 20px var(--f-body);fill:var(--ink)">2–3 h</text>${label("reapply outdoors")}`,
- sheet: () => `${face()}<g class="a-lower"><path d="M52 66c10-24 86-24 96 0v70c-10 34-86 34-96 0z" fill="var(--milk)" stroke="var(--line2)" stroke-width="1.5" opacity=".92"/><ellipse cx="86" cy="98" rx="7" ry="4" fill="var(--tile)"/><ellipse cx="114" cy="98" rx="7" ry="4" fill="var(--tile)"/><path d="M90 132q10 6 20 0" stroke="var(--line2)" stroke-width="2" fill="none"/></g>${label("smooth it on")}`,
+ sheet: () => `${face()}<g class="a-lower"><path class="mk" fill-rule="evenodd" d="M62 82c2-26 74-26 76 0v34c-2 34-74 34-76 0zM76 99q8 6 16 0q-8-5-16 0zM108 99q8 6 16 0q-8-5-16 0zM92 127q8 6 16 0q-8-4-16 0z" opacity=".95"/></g>${label("smooth it on")}`,
  wait: () => `<circle cx="100" cy="96" r="54" fill="var(--bg)" stroke="var(--line2)" stroke-width="2"/><circle cx="100" cy="96" r="45" fill="none" stroke="var(--accent)" stroke-width="8" class="a-ring" pathLength="283"/><text x="100" y="103" text-anchor="middle" class="tm" style="font:700 20px var(--f-mono);fill:var(--ink)">⏱</text>${label("leave it on")}`,
- remove: () => `${face()}<g class="a-lift"><path d="M52 66c10-24 86-24 96 0v70c-10 34-86 34-96 0z" fill="var(--milk)" stroke="var(--line2)" stroke-width="1.5" opacity=".9"/></g>${hand(66,122,"a-tap")}${hand(134,122,"a-tap2",true)}${label("pat in the rest")}`,
+ remove: () => `${face()}<g class="a-lift"><path class="mk" fill-rule="evenodd" d="M62 82c2-26 74-26 76 0v34c-2 34-74 34-76 0zM76 99q8 6 16 0q-8-5-16 0zM108 99q8 6 16 0q-8-5-16 0zM92 127q8 6 16 0q-8-4-16 0z" opacity=".9"/></g>${hand(66,122,"a-tap")}${hand(134,122,"a-tap2",true)}${label("pat in the rest")}`,
  puff: () => `<ellipse cx="100" cy="140" rx="52" ry="18" class="ink"/><ellipse cx="100" cy="134" rx="46" ry="14" fill="var(--skin2)"/><g class="a-tap"><ellipse cx="100" cy="96" rx="34" ry="12" fill="var(--milk)" stroke="var(--line2)" stroke-width="1.5"/><rect x="88" y="78" width="24" height="10" rx="5" class="ac"/></g>${label("moderate amount")}`,
  tap: () => `${face()}<g class="a-tap"><ellipse cx="72" cy="110" rx="16" ry="7" fill="var(--milk)" stroke="var(--line2)" stroke-width="1.5"/></g><g class="a-pulse"><circle cx="72" cy="118" r="12" fill="none" stroke="var(--accent)" stroke-width="2"/></g><g class="a-tap2"><ellipse cx="128" cy="110" rx="16" ry="7" fill="var(--milk)" stroke="var(--line2)" stroke-width="1.5"/></g>${label("tap, don't drag")}`,
  layer: () => `${face()}<circle cx="76" cy="120" r="12" class="ac" opacity=".25"/><g class="a-pulse"><circle cx="76" cy="120" r="12" class="ac" opacity=".55"/></g><circle cx="122" cy="88" r="9" class="ac" opacity=".25"/>${label("only where needed")}`,
@@ -498,7 +529,10 @@ const SCENES = {
  generic: () => `${face()}<g class="a-pulse"><circle cx="100" cy="104" r="40" fill="none" stroke="var(--accent)" stroke-width="3"/></g>${label("")}`,
  caution: () => `<path d="M100 36l66 116H34z" fill="var(--warn-bg)" stroke="var(--warn)" stroke-width="4" stroke-linejoin="round"/><path d="M100 80v36" stroke="var(--warn)" stroke-width="7" stroke-linecap="round"/><circle cx="100" cy="132" r="5" fill="var(--warn)"/>${label("read this")}`
 };
-const sceneSVG = (a) => `<div class="scene" aria-hidden="true"><svg viewBox="0 0 200 200" role="presentation">${(SCENES[a]||SCENES.generic)()}</svg></div>`;
+let KIT = "soft";
+const sceneSVG = (a, img) => { const k=KIT, im=img||(P[st&&st.p]||{}).img||"", body=(SCENES[a]||SCENES.generic)();
+  const inner = k==="photo" ? `<g transform="translate(-6 -4) scale(.78)">${body}</g><g transform="translate(116 112)"><rect width="78" height="82" rx="14" class="pf"/><clipPath id="pc"><rect x="5" y="5" width="68" height="60" rx="10"/></clipPath><image href="${im}" x="5" y="5" width="68" height="60" preserveAspectRatio="xMidYMid slice" clip-path="url(#pc)"/><text x="39" y="76" text-anchor="middle" style="font:700 8px var(--f-body);fill:var(--ink3);letter-spacing:.06em">THIS PRODUCT</text></g>` : body;
+  return `<div class="scene kit-${k}" aria-hidden="true"><svg viewBox="0 0 200 200" role="presentation">${DEFS}${inner}</svg></div>`; };
 const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const factsHTML = (s) => (s.facts||[]).length ? `<div class="facts">${s.facts.map(f=>`<span class="fact${s.warn?' fact--warn':''}">${esc(f)}</span>`).join("")}</div>` : "";
 const srcHTML = (s) => `<details class="fromtxt"><summary>From the brand</summary><p class="src">${esc(s.src)}</p></details>`;
@@ -586,12 +620,20 @@ const STYLES = {
   render(el,id){ const S=STORY[id]; el.innerHTML=`<div class="et"><details open><summary>How to use <span aria-hidden="true">–</span></summary><ol>${S.steps.map((s,i)=>`<li><span class="ic">${sceneSVG(s.a).replace('class="scene"','class="scene" style="border-radius:12px"')}</span><div><span class="stepnum">STEP ${i+1}</span><p style="font-weight:600">${esc(s.t)}</p>${factsHTML(s)}</div></li>`).join("")}</ol></details><details><summary>Full brand instructions <span aria-hidden="true">+</span></summary><p class="muted" style="margin-top:10px;white-space:pre-line">${esc(S.raw)}</p></details></div>`; }}
 };
 const SKEYS = Object.keys(STYLES);
+const KITS = {
+ soft:{name:"Soft illustration", look:"Friendly flat drawing with a K-beauty headband, blush and gentle shading.", best:"Default everywhere. Warm, clear at every size, on-brand in light and dark.", minus:"Generic person, not this exact product.", cost:"Code only. No per-product cost.", rec:true},
+ photo:{name:"Product + motion", look:"The same animation, with this product's own photo pinned beside it.", best:"Product pages, where trust matters: shoppers see the exact item they're buying.", minus:"Supplier photos vary (text overlays, odd crops), so some look busier.", cost:"Code only. Reuses existing product photos."},
+ line:{name:"Line art", look:"Thin single-weight lines, accent colour only where the product goes.", best:"A premium, editorial feel; Seoul & Soul and the About page style.", minus:"Less legible at small sizes (cart, routine lists).", cost:"Code only."},
+ clay:{name:"Soft 3D", look:"Rounded shapes with gradients and soft shadows, like a modern app.", best:"Hero moments, the homepage and the routine player.", minus:"Slightly heavier to draw on older phones.", cost:"Code only."},
+ picto:{name:"Pictogram", look:"Bold, high-contrast shapes, like airport or flat-pack instructions.", best:"Tiny spaces: cart warnings, routine list icons, accessibility.", minus:"Least 'beauty'; feels technical.", cost:"Code only."}
+};
 
 /* ------------------------------------------------------------------
    State + rendering
 ------------------------------------------------------------------- */
-let st = {p:ORDER[0], s:"motion", dev:"phone", rt:"pm", rs:"timeline"};
+let st = {p:ORDER[0], s:"motion", dev:"phone", rt:"pm", rs:"timeline", k:"soft"};
 try { const sv=JSON.parse(localStorage.getItem("howto-lab")||"null"); if(sv&&STORY[sv.p]&&STYLES[sv.s]) st={...st,...sv}; } catch(e){}
+if(!KITS[st.k]) st.k="soft"; KIT=st.k;
 const save=()=>{ try{localStorage.setItem("howto-lab",JSON.stringify(st))}catch(e){} };
 const meter=(n)=>`<span class="meter" aria-label="${n} of 5">${[1,2,3,4,5].map(k=>`<i class="${k<=n?'on':''}"></i>`).join("")}</span>`;
 
@@ -599,6 +641,7 @@ function chips(){
   document.getElementById("prodChips").innerHTML=ORDER.map(h=>`<button type="button" class="chip" data-p="${h}" aria-pressed="${h===st.p}"><img src="${P[h].img}" alt="">${esc(STORY[h].cat)}</button>`).join("");
   document.getElementById("styleChips").innerHTML=SKEYS.map(k=>`<button type="button" class="chip" data-s="${k}" aria-pressed="${k===st.s}">${STYLES[k].name}</button>`).join("");
   document.querySelectorAll("[data-dev]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.dev===st.dev));
+  document.getElementById("kitChips").innerHTML=Object.keys(KITS).map(k=>`<button type="button" class="chip chip--sm" data-k="${k}" aria-pressed="${k===st.k}">${KITS[k].name}</button>`).join("");
 }
 function renderMain(){
   clearTimers(); const S=STORY[st.p],p=P[st.p],Y=STYLES[st.s];
@@ -609,15 +652,31 @@ function renderMain(){
    <dl class="kv"><dt>Phone / desktop</dt><dd>${Y.pd}</dd><dt>Likely effect</dt><dd>${Y.effect}</dd><dt>Build effort</dt><dd>${meter(Y.effort)}</dd><dt>Content cost</dt><dd>${Y.cost}</dd><dt>Page weight</dt><dd>${Y.weight}</dd><dt>Accuracy risk</dt><dd>${Y.risk}</dd></dl></div>
    <div class="notes__card"><h3 style="font-size:1rem">Strengths</h3><ul class="pros">${Y.pros.map(x=>`<li>${x}</li>`).join("")}</ul><h3 style="font-size:1rem">Limits</h3><ul class="cons">${Y.cons.map(x=>`<li>${x}</li>`).join("")}</ul></div>
    <div class="notes__card"><h3 style="font-size:1rem">Brand text used</h3><p class="src" style="white-space:pre-line">${esc(S.raw)}</p></div>`;
-  renderCompare(); genReset();
+  renderCompare(); renderKits(); genReset();
 }
+function renderKits(){
+  const S=STORY[st.p], keep=KIT, steps=S.steps.slice(0,4);
+  document.getElementById("kitGrid").innerHTML=Object.keys(KITS).map(k=>{KIT=k; const K=KITS[k];
+    return `<div class="compare__cell" style="grid-template-columns:minmax(0,1fr)"><h3>${K.name}${K.rec?' <span class="fact">Recommended</span>':''}<button type="button" class="ctrl" style="min-height:30px;font-size:.78rem" data-k="${k}">Use this look</button></h3>
+     <div style="display:grid;grid-template-columns:repeat(${steps.length},minmax(0,1fr));gap:10px">${steps.map((s,i)=>`<div style="display:grid;gap:6px;min-width:0">${sceneSVG(s.a)}<span class="stepnum">STEP ${i+1}</span><p style="font-size:.82rem;font-weight:600;line-height:1.3">${esc(s.t)}</p></div>`).join("")}</div>
+     <dl class="kv"><dt>Looks like</dt><dd>${K.look}</dd><dt>Best for</dt><dd>${K.best}</dd><dt>Watch out</dt><dd>${K.minus}</dd><dt>Cost</dt><dd>${K.cost}</dd></dl></div>`;}).join("");
+  KIT=keep;
+}
+document.getElementById("moreOpts").innerHTML=[
+ ["Designer Lottie set","A motion designer animates the ~25 actions as Lottie files in your brand style. Smoothest, most polished motion; same reuse model as now.","About $1,500–4,000 once; ~5–15 KB per animation"],
+ ["AI illustration set","Generate one consistent illustrated still per action with an image model, then add the motion in code. Fast to iterate on look.","About $50–200 in generation plus design review; style drift needs care"],
+ ["Hand-model photo loops","Short real-hand clips (pump, pat, tap) filmed once per action and reused across products. Most realistic.","About $2,000–6,000 for a shoot; 300–800 KB per clip"],
+ ["Brand videos","Use manufacturer how-to videos where they exist (COSRX, Laneige and others publish them). Exact product, zero production.","Free, but rights must be confirmed and coverage is patchy"],
+ ["AI video per product","Text-to-video for each product from the checked steps. Impressive but costly and risky for accuracy.","About $1–3 per product plus review; 1–3 MB each"]
+].map(([t,d,c])=>`<div><b>${t}</b><span>${d}</span><span class="fact" style="width:fit-content;margin-top:6px">${c}</span></div>`).join("");
 function renderCompare(){
   const g=document.getElementById("compareGrid");
   g.innerHTML=SKEYS.map(k=>`<div class="compare__cell"><h3>${STYLES[k].name}<button type="button" class="ctrl" style="min-height:30px;font-size:.78rem" data-open="${k}">Open</button></h3><div class="device device--phone" data-cell="${k}"></div></div>`).join("");
   SKEYS.forEach(k=>STYLES[k].render(g.querySelector(`[data-cell="${k}"]`),st.p,{compact:true}));
 }
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-p],[data-s],[data-dev],[data-open],[data-rt],[data-rs]"); if(!t) return;
+  const t=e.target.closest("[data-p],[data-s],[data-dev],[data-open],[data-rt],[data-rs],[data-k]"); if(!t) return;
+  if(t.dataset.k){st.k=t.dataset.k; KIT=st.k; save(); chips(); renderMain(); renderRoutine(); return}
   if(t.dataset.p){st.p=t.dataset.p} else if(t.dataset.s){st.s=t.dataset.s} else if(t.dataset.dev){st.dev=t.dataset.dev} else if(t.dataset.open){st.s=t.dataset.open; window.scrollTo({top:0,behavior:"smooth"})}
   else if(t.dataset.rt){st.rt=t.dataset.rt; renderRoutine(); save(); return} else if(t.dataset.rs){st.rs=t.dataset.rs; renderRoutine(); save(); return}
   save(); chips(); renderMain(); renderRoutine();
@@ -651,7 +710,7 @@ function renderRoutine(){
   if(el._t){el._t.forEach(t=>{clearInterval(t)})} el._t=[];
   if(st.rs==="timeline"){
     el.innerHTML=`<div class="rt"><span class="eyebrow" style="margin-bottom:8px">${R.name} · ${R.items.length} products</span>${R.items.map(([h,idx],k)=>{const S=STORY[h],p=P[h]; const main=S.steps[idx[idx.length>2?1:0]]||S.steps[0];
-      return `<div class="rt__item">${sceneSVG(main.a)}<div class="rt__body"><span class="stepnum">${esc(S.step.toUpperCase())}</span><div class="rt__prod"><img src="${p.img}" alt=""><span>${esc(p.title.replace(/^\[[^\]]+\]\s*/,""))}</span></div><ol style="margin:0;padding-left:18px;display:grid;gap:4px;font-size:.88rem">${idx.map(j=>`<li>${esc(S.steps[j].t)}</li>`).join("")}</ol>${idx.map(j=>factsHTML(S.steps[j])).join("")}</div></div>${k<R.items.length-1?`<div class="rt__gap">${/^No waiting/.test(R.gaps[k])?R.gaps[k]:`<b>${esc(R.gaps[k])}</b>`}</div>`:""}`;}).join("")}<p class="src" style="margin-top:10px">${esc(R.note)}</p></div>`;
+      return `<div class="rt__item">${sceneSVG(main.a,p.img)}<div class="rt__body"><span class="stepnum">${esc(S.step.toUpperCase())}</span><div class="rt__prod"><img src="${p.img}" alt=""><span>${esc(p.title.replace(/^\[[^\]]+\]\s*/,""))}</span></div><ol style="margin:0;padding-left:18px;display:grid;gap:4px;font-size:.88rem">${idx.map(j=>`<li>${esc(S.steps[j].t)}</li>`).join("")}</ol>${idx.map(j=>factsHTML(S.steps[j])).join("")}</div></div>${k<R.items.length-1?`<div class="rt__gap">${/^No waiting/.test(R.gaps[k])?R.gaps[k]:`<b>${esc(R.gaps[k])}</b>`}</div>`:""}`;}).join("")}<p class="src" style="margin-top:10px">${esc(R.note)}</p></div>`;
   } else {
     const flat=R.items.flatMap(([h,idx],k)=>idx.map(j=>({h,k,s:STORY[h].steps[j]})));
     let i=0; const n=flat.length;
@@ -659,7 +718,7 @@ function renderRoutine(){
     const v=el.querySelector("[data-v]"),segs=[...el.querySelectorAll(".rp__seg b")]; let paused=false;
     const show=()=>{const f=flat[i],S=STORY[f.h],p=P[f.h]; const inP=flat.filter(x=>x.k===f.k),pos=inP.indexOf(f);
       segs.forEach((b,k)=>b.style.width=k<f.k?"100%":k===f.k?((pos+1)/inP.length*100)+"%":"0");
-      v.innerHTML=`<div class="rt__prod" style="font-size:.9rem"><img src="${p.img}" alt="" style="width:40px;height:40px"><span>${esc(S.step)} · ${esc(S.cat)}</span></div>${sceneSVG(f.s.a)}<span class="stepnum">PRODUCT ${f.k+1} OF ${R.items.length} · STEP ${pos+1} OF ${inP.length}</span><p class="steptxt">${esc(f.s.t)}</p>${factsHTML(f.s)}${pos===inP.length-1&&f.k<R.items.length-1?`<p class="fromtxt">Next: ${esc(R.gaps[f.k])}</p>`:""}`;};
+      v.innerHTML=`<div class="rt__prod" style="font-size:.9rem"><img src="${p.img}" alt="" style="width:40px;height:40px"><span>${esc(S.step)} · ${esc(S.cat)}</span></div>${sceneSVG(f.s.a,p.img)}<span class="stepnum">PRODUCT ${f.k+1} OF ${R.items.length} · STEP ${pos+1} OF ${inP.length}</span><p class="steptxt">${esc(f.s.t)}</p>${factsHTML(f.s)}${pos===inP.length-1&&f.k<R.items.length-1?`<p class="fromtxt">Next: ${esc(R.gaps[f.k])}</p>`:""}`;};
     const t=setInterval(()=>{ if(!paused){i=(i+1)%n;show();} },3600); el._t.push(t);
     el.querySelector("[data-b]").onclick=()=>{i=(i-1+n)%n;show()}; el.querySelector("[data-n]").onclick=()=>{i=(i+1)%n;show()};
     const pp=el.querySelector("[data-pp]"); pp.onclick=()=>{paused=!paused; el.classList.toggle("paused",paused); pp.textContent=paused?"▶ Play":"❚❚ Pause"};
