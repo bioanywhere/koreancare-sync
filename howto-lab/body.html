@@ -293,6 +293,51 @@ td b{font-weight:700}
 .a-bubble{transform-box:fill-box;transform-origin:center;animation:bub 2s ease-in-out infinite}
 .a-bubble2{transform-box:fill-box;transform-origin:center;animation:bub 2s ease-in-out .7s infinite}
 @keyframes bub{0%{transform:scale(0);opacity:0}40%{opacity:1}100%{transform:scale(1.15) translateY(-10px);opacity:0}}
+/* ---------- more ideas ---------- */
+.ideas{display:grid;gap:16px}
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start;border:1px solid var(--line);border-radius:20px;padding:20px}
+@media (max-width:860px){.idea{grid-template-columns:minmax(0,1fr)}}
+.idea__demo{background:var(--band);border-radius:16px;padding:16px;display:grid;gap:12px;justify-items:center;min-width:0}
+.idea__txt{display:grid;gap:10px;align-content:start}
+.idea__txt h3{font-size:1.3rem}
+.map svg{width:100%;max-width:260px;display:block}
+.z{fill:var(--tile);stroke:var(--line2);stroke-width:1.5;transition:fill .4s ease}
+.z.on{fill:var(--accent);fill-opacity:.55;animation:zpulse 2s ease-in-out infinite}
+@keyframes zpulse{50%{fill-opacity:.3}}
+.dose{display:grid;gap:10px;width:100%;max-width:320px}
+.dose__scale{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.dose__scale span{padding:8px 6px;border-radius:10px;text-align:center;font-size:.78rem;font-weight:700;background:var(--bg);color:var(--ink3);border:1.5px solid var(--line)}
+.dose__scale span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.order{display:grid;gap:8px;width:100%;max-width:360px}
+.order button{display:flex;gap:10px;align-items:center;text-align:left;padding:8px 10px;border-radius:12px;border:1.5px solid var(--line2);background:var(--bg);cursor:pointer;font-weight:600;font-size:.86rem}
+.order button img{width:36px;height:36px;border-radius:8px;object-fit:cover}
+.order button .n{margin-left:auto;font-family:var(--f-mono);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--tile)}
+.order button.picked .n{background:var(--ink);color:var(--bg)}
+.order button.good{border-color:var(--ok)} .order button.bad{border-color:#B3261E}
+.check{display:grid;gap:8px;width:100%;max-width:360px}
+.check label{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--bg);font-size:.86rem;font-weight:600;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--accent)}
+.check img{width:30px;height:30px;border-radius:8px;object-fit:cover}
+.streak{display:flex;gap:6px}
+.streak i{width:28px;height:28px;border-radius:8px;background:var(--bg);display:grid;place-items:center;font-size:.66rem;font-style:normal;font-weight:700;color:var(--ink3)}
+.streak i.on{background:var(--accent);color:var(--accent-ink)}
+.bath{position:fixed;inset:0;z-index:50;background:#0B1422;color:#fff;display:grid;grid-template-rows:auto 1fr auto;padding:calc(14px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));gap:14px}
+.bath__top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bath__mid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;max-width:1100px;margin-inline:auto;width:100%}
+@media (max-width:760px){.bath__mid{grid-template-columns:minmax(0,1fr);gap:16px;align-content:center}}
+.bath .scene{max-width:440px;margin-inline:auto}
+.bath__txt{font-size:clamp(1.6rem,4.4vw,3rem);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+.bath__bar{display:flex;gap:4px}.bath__bar i{flex:1;height:5px;border-radius:3px;background:rgb(255 255 255 / .2);overflow:hidden}.bath__bar b{display:block;height:100%;width:0;background:#FF7A57}
+.bath .ctrl{background:transparent;color:#fff;border-color:rgb(255 255 255 / .45)}
+.bath .ctrl--solid{background:#fff;color:#0B1422;border-color:#fff}
+.bath__clock{font-family:var(--f-mono);font-size:clamp(1.4rem,4vw,2.6rem);color:#FF7A57}
+#qr{background:#fff;padding:10px;border-radius:12px}
+#qr img,#qr canvas{display:block;width:180px;height:180px}
+.recs{display:grid;gap:10px;counter-reset:r}
+.recs li{list-style:none;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;padding:12px 14px;border:1px solid var(--line);border-radius:14px}
+.recs li::before{counter-increment:r;content:counter(r);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-weight:700;font-size:.85rem}
+.recs b{display:block}
+
 @media (prefers-reduced-motion: reduce){
   .scene *,.rl__bg,.rl__cap .t span{animation:none!important}
   .rl__cap .t span{opacity:1;transform:none}
@@ -351,7 +396,18 @@ td b{font-weight:700}
     <div id="charMode"></div>
   </section>
 
+  <section class="wrap sec" id="ideas">
+    <div class="sec__head"><span class="eyebrow">More designs</span><h2>Beyond the steps: six more ideas you can try</h2><p class="muted">Each one fixes a different moment: knowing where and how much, using it at the mirror, learning the order, keeping the habit, and moving from computer to phone. They use the product selected at the top and only what its brand states.</p></div>
+    <div class="ideas" id="ideaList"></div>
+  </section>
+
+  <section class="wrap sec" id="next">
+    <div class="sec__head"><span class="eyebrow">Recommendations</span><h2>What I'd do, in order</h2></div>
+    <ol class="recs" id="recList" style="margin:0;padding:0"></ol>
+  </section>
+
   <section class="wrap sec" id="routine">
+
     <div class="sec__head"><span class="eyebrow">Routine tutorials</span><h2>Teach the whole routine, in order</h2><p class="muted">Product pages explain one product. A routine tutorial explains the sequence: what comes first, how to apply each step, and any waiting time. Waits appear only where the brand states one. Where it doesn't, the gap says so instead of guessing.</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
       <button type="button" class="chip" data-rt="pm" aria-pressed="true">Evening routine</button>
@@ -432,6 +488,7 @@ td b{font-weight:700}
   <p class="wrap foot">Prototype built from Beauty Planner catalogue data (brand instructions as supplied by Hypercape), November 2026. Product photos belong to their brands. Animations are illustrations, not medical or dermatological advice.</p>
 </main>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 const P = __PRODUCTS__;
 /* ------------------------------------------------------------------
@@ -503,6 +560,19 @@ const STORY = {
    {a:"hairrinse",t:"Rinse thoroughly with lukewarm water",src:"before rinsing thoroughly with lukewarm water."}]}
 };
 const ORDER = Object.keys(STORY);
+/* Where and how much: only what each brand's text states. */
+const WHERE = {
+ "vt-cosmetics-az-care-cleansing-oil-200ml":{z:["face"],q:"“on a dry face”",dose:{lvl:2,word:"An appropriate amount"}},
+ "anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml":{z:["face"],q:"“apply the cleanser to your skin”",dose:null},
+ "dr-jart-ceramidin-skin-barrier-serum-toner-150ml":{z:["face"],q:"“on entire face”",dose:{lvl:3,word:"A generous amount"}},
+ "isntree-hyper-retinol-ex-1-0-serum-20ml":{z:["face"],q:"“pat it on your skin”",dose:{drops:[2,3],word:"2–3 drops"}},
+ "haruharuwonder-black-rice-5-ceramide-barrier-moisturizing-cream-50ml":{z:["face","neck","dry"],q:"“to face and neck … paying special attention to dry areas”",dose:{lvl:2,word:"An appropriate amount"}},
+ "pyunkangyul-calming-sun-cream-50ml":{z:["face","neck","body"],q:"“to the face, neck, and any areas exposed to sunlight”",dose:null},
+ "mediheal-derma-plus-camellia-mask-10ea":{z:["face"],q:"“apply the mask evenly”",dose:{word:"One sheet"}},
+ "sulwhasoo-perfecting-cushion-airy-15g-x-2ea-11c1-cool-porcelain":{z:["face","spot"],q:"“across the entire face … extra layer to targeted areas”",dose:{lvl:2,word:"A moderate amount on the puff"}},
+ "etudehouse-fixing-tint-03-mellow-peach":{z:["lips"],q:"“along the lip line … from the center”",dose:null},
+ "sungboon-editor-silk-peptide-egf-collagen-bond-repair-treatment-250ml":{z:["hair"],q:"“evenly throughout the hair”",dose:null}
+};
 
 /* ------------------------------------------------------------------
    Scene library: one reusable SVG animation per action. 200x200 viewBox.
@@ -551,7 +621,7 @@ const SCENES = {
  drops: () => `<rect x="86" y="22" width="28" height="44" rx="6" class="ac"/><rect x="92" y="10" width="16" height="14" rx="4" class="ink"/>${palm(100,150)}<g class="a-drop"><path class="ac" d="M100 70c4 7 6 10 6 13a6 6 0 0 1-12 0c0-3 2-6 6-13z"/></g><g class="a-drop2"><path class="ac" d="M100 70c4 7 6 10 6 13a6 6 0 0 1-12 0c0-3 2-6 6-13z"/></g><g class="a-drop3"><path class="ac" d="M100 70c4 7 6 10 6 13a6 6 0 0 1-12 0c0-3 2-6 6-13z"/></g>${label("2–3 drops")}`,
  pat: () => `${face()}${hand(60,118,"a-tap")}${hand(140,118,"a-tap2",true)}<g class="a-pulse"><circle cx="66" cy="120" r="14" fill="none" stroke="var(--accent)" stroke-width="2"/></g><g class="a-pulse" style="animation-delay:.45s"><circle cx="134" cy="120" r="14" fill="none" stroke="var(--accent)" stroke-width="2"/></g>${label("gentle pats")}`,
  press: () => `${face()}<g class="a-pulse"><circle class="ac" cx="76" cy="120" r="5"/><circle class="ac" cx="124" cy="120" r="5"/><circle class="ac" cx="100" cy="84" r="4"/></g>${hand(70,124,"a-tap")}${label("press in")}`,
- spread: () => `${face()}<g class="a-sweep"><rect x="70" y="96" width="60" height="44" rx="22" fill="var(--accent)" opacity=".28"/></g>${hand(100,150,"a-hand")}${label("even layer")}`,
+ spread: () => `${face()}<g class="a-fade"><ellipse cx="76" cy="118" rx="15" ry="10" class="ac" opacity=".22"/><ellipse cx="124" cy="118" rx="15" ry="10" class="ac" opacity=".22"/><ellipse cx="100" cy="74" rx="20" ry="7" class="ac" opacity=".18"/></g><g class="a-fade" style="animation-delay:.4s"><path class="acs" d="M92 118h-24M108 118h24M100 80v-12" style="stroke-width:2.4"/><path class="ac" d="M66 118l7-4v8zM134 118l-7-4v8zM100 64l-4 7h8z"/></g>${hand(100,152,"a-bob")}${label("even layer")}`,
  pad: () => `${face()}<g class="a-wipe"><rect x="84" y="102" width="32" height="32" rx="8" class="mk"/><path d="M90 110h20M90 118h20M90 126h20" stroke="var(--line2)" stroke-width="1.5"/></g>${label("hands or cotton pad")}`,
  afterclean: () => `${face()}<g class="a-pulse"><circle cx="100" cy="104" r="60" fill="none" stroke="var(--water)" stroke-width="3"/></g><path class="ac" d="M150 46l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>${label("clean skin")}`,
  next: () => `<rect x="30" y="80" width="30" height="50" rx="8" class="mk"/><rect x="85" y="80" width="30" height="50" rx="8" class="ac"/><rect x="140" y="80" width="30" height="50" rx="8" class="mk"/><g class="a-bob"><path class="acs" d="M62 70q38-30 76 0"/><path class="ac" d="M136 62l6 10-11 1z"/></g>${label("then your next step")}`,
@@ -696,7 +766,7 @@ function renderMain(){
    <dl class="kv"><dt>Phone / desktop</dt><dd>${Y.pd}</dd><dt>Likely effect</dt><dd>${Y.effect}</dd><dt>Build effort</dt><dd>${meter(Y.effort)}</dd><dt>Content cost</dt><dd>${Y.cost}</dd><dt>Page weight</dt><dd>${Y.weight}</dd><dt>Accuracy risk</dt><dd>${Y.risk}</dd></dl></div>
    <div class="notes__card"><h3 style="font-size:1rem">Strengths</h3><ul class="pros">${Y.pros.map(x=>`<li>${x}</li>`).join("")}</ul><h3 style="font-size:1rem">Limits</h3><ul class="cons">${Y.cons.map(x=>`<li>${x}</li>`).join("")}</ul></div>
    <div class="notes__card"><h3 style="font-size:1rem">Brand text used</h3><p class="src" style="white-space:pre-line">${esc(S.raw)}</p></div>`;
-  renderCompare(); renderKits(); renderChars(); genReset();
+  renderCompare(); renderKits(); renderChars(); renderIdeas(); genReset();
 }
 function renderKits(){
   const S=STORY[st.p], keep=KIT, steps=S.steps.slice(0,4);
@@ -835,7 +905,88 @@ document.getElementById("genUse").onclick=()=>{ const steps=genRender(); if(!ste
   STORY.__gen={...STORY[st.p],cat:"Generated from your text",raw:document.getElementById("genIn").value,steps}; P.__gen=P[st.p];
   clearTimers(); STYLES[st.s].render(document.getElementById("frame"),"__gen"); window.scrollTo({top:0,behavior:"smooth"}); };
 
-/* table */
+/* ------------------------------------------------------------------
+   More designs
+------------------------------------------------------------------- */
+const MAPSVG = (zones) => { const has=z=>zones.includes(z), on=z=>has(z)?" on":"", extra=has("dry")||has("spot");
+ return `<svg viewBox="0 0 200 240" role="img" aria-label="Where to apply: ${zones.join(", ")}"><path class="z${on("body")}" d="M20 240c6-36 40-52 80-52s74 16 80 52z"/><path class="z${has("neck")||has("body")?" on":""}" d="M84 150h32v40c-10 8-22 8-32 0z"/><path class="z${on("hair")}" d="M46 96c0-50 24-74 54-74s54 24 54 74c0 16-4 30-8 38H54c-4-8-8-22-8-38z"/><path class="z${on("face")}" d="M56 98c0-34 20-54 44-54s44 20 44 54c0 38-20 64-44 64s-44-26-44-64z"/>${extra?`<ellipse class="z on" cx="76" cy="118" rx="12" ry="9" style="fill-opacity:.85"/><ellipse class="z on" cx="124" cy="118" rx="12" ry="9" style="fill-opacity:.85"/>`:""}<path class="z${on("lips")}" d="M86 136c6-5 10-5 14-2 4-3 8-3 14 2-6 10-22 10-28 0z"/><path d="M78 100q7 5 14 0M108 100q7 5 14 0M100 108q-3 8 1 10" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round"/></svg>`; };
+const ZLAB={face:"Face",neck:"Neck",body:"Exposed skin",dry:"Dry areas (extra)",spot:"Targeted areas (extra layer)",lips:"Lips",hair:"Hair"};
+let bathT=[], wake=null;
+function openBath(){
+  const S=STORY[st.p], n=S.steps.length; let i=0, paused=false, speak=false, left=0, total=1;
+  const ov=document.createElement("div"); ov.className="bath"; ov.setAttribute("role","dialog"); ov.setAttribute("aria-label","Mirror mode");
+  ov.innerHTML=`<div class="bath__top"><div class="bath__bar" style="flex:1">${S.steps.map(()=>"<i><b></b></i>").join("")}</div><button type="button" class="ctrl" data-x>Close</button></div><div class="bath__mid"><div data-sc></div><div style="display:grid;gap:14px"><span class="stepnum" style="color:#8E9BB0" data-c></span><p class="bath__txt" data-t></p><div class="bath__clock" data-k></div></div></div><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><button type="button" class="ctrl" data-b>← Back</button><button type="button" class="ctrl" data-p>❚❚ Pause</button><button type="button" class="ctrl" data-v>Read aloud: off</button><button type="button" class="ctrl ctrl--solid" data-n>Next →</button></div>`;
+  document.body.appendChild(ov); document.body.style.overflow="hidden";
+  try{ if(navigator.wakeLock) navigator.wakeLock.request("screen").then(w=>{wake=w}).catch(()=>{}); }catch(e){}
+  const $=q=>ov.querySelector(q), bars=[...ov.querySelectorAll(".bath__bar b")];
+  const say=t=>{ if(!speak) return; try{ speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t)); }catch(e){} };
+  const show=()=>{ const s=S.steps[i]; $("[data-sc]").innerHTML=sceneSVG(s.a); $("[data-t]").textContent=s.t; $("[data-c]").textContent=`STEP ${i+1} OF ${n}`; bars.forEach((b,k)=>b.style.width=k<i?"100%":"0");
+    total = s.time ? Math.min(s.time,600) : Math.max(5, Math.round(s.t.length/10)); left=total; $("[data-k]").textContent = s.time ? `⏱ ${fmtT(left)}` : ""; say(s.t); };
+  const t=setInterval(()=>{ if(paused) return; const s=S.steps[i]; left--; bars[i].style.width=((total-left)/total*100)+"%"; if(s.time) $("[data-k]").textContent=`⏱ ${fmtT(Math.max(0,left))}`;
+    if(left<=0){ if(i<n-1){i++;show();} else {paused=true; $("[data-t]").textContent="All done. Nice work."; say("All done.");} } },1000); bathT.push(t);
+  const close=()=>{ bathT.forEach(clearInterval); bathT=[]; try{speechSynthesis.cancel()}catch(e){} try{ if(wake) wake.release(); }catch(e){} ov.remove(); document.body.style.overflow=""; document.getElementById("bathOpen").focus(); };
+  $("[data-x]").onclick=close; ov.addEventListener("keydown",e=>{ if(e.key==="Escape") close(); if(e.key==="ArrowRight"&&i<n-1){i++;show()} if(e.key==="ArrowLeft"&&i>0){i--;show()} });
+  $("[data-n]").onclick=()=>{ if(i<n-1){i++;show();} }; $("[data-b]").onclick=()=>{ if(i>0){i--;show();} };
+  $("[data-p]").onclick=e=>{ paused=!paused; ov.classList.toggle("paused",paused); e.currentTarget.textContent=paused?"▶ Resume":"❚❚ Pause"; };
+  $("[data-v]").onclick=e=>{ speak=!speak; e.currentTarget.textContent=speak?"Read aloud: on":"Read aloud: off"; if(speak) say(S.steps[i].t); else { try{speechSynthesis.cancel()}catch(x){} } };
+  show(); $("[data-n]").focus();
+}
+function renderIdeas(){
+  const S=STORY[st.p], p=P[st.p], W=WHERE[st.p]||{z:["face"],q:"",dose:null}, R=ROUTINES.pm, d=W.dose;
+  const doseHTML = !d ? `<p class="muted" style="text-align:center;max-width:280px">This brand doesn't state an amount, so no dose guide is shown.</p>`
+   : d.drops ? `<svg viewBox="0 0 200 150" style="width:100%;max-width:280px" role="img" aria-label="${d.word}">${palm(100,108)}${[0,1,2].map(k=>`<path class="ac" style="opacity:${k<d.drops[0]?1:.35}" d="M${76+k*24} 64c5 9 8 13 8 17a8 8 0 0 1-16 0c0-4 3-8 8-17z"/>`).join("")}</svg><p style="font-weight:700;font-size:1.1rem">${d.word}</p><p class="muted" style="font-size:.8rem">Solid drops: the minimum. Faded drop: up to the maximum.</p>`
+   : d.lvl ? `<div class="dose"><div class="dose__scale">${["A little","Moderate","Generous"].map((x,k)=>`<span class="${k+1===d.lvl?'on':''}">${x}</span>`).join("")}</div><p style="font-weight:700;text-align:center">Brand says: ${esc(d.word.toLowerCase())}</p><p class="muted" style="font-size:.8rem;text-align:center">A relative scale, because the brand gives no exact quantity.</p></div>`
+   : `<p style="font-weight:700;font-size:1.1rem">${esc(d.word)}</p>`;
+  const correct=R.items.map(([h])=>h), shuffled=[correct[3],correct[0],correct[4],correct[2],correct[1]];
+  let streak=[]; try{ streak=JSON.parse(localStorage.getItem("howto-streak")||"[]"); }catch(e){ streak=[]; }
+  const days=["M","T","W","T","F","S","S"];
+  const ideas=[
+   {k:"map",t:"Where to apply",sub:"A face map lights up the zones the brand names",
+    demo:`<div class="map">${MAPSVG(W.z)}</div><div class="facts" style="justify-content:center">${W.z.map(z=>`<span class="fact">${ZLAB[z]}</span>`).join("")}</div>`,
+    why:"Shoppers often forget the neck, or put toner only on their cheeks. A map answers “where?” in one glance and works next to any tutorial style.",
+    src:W.q, cost:"Low. Zones come from the same text parsing (face, neck, lips, hair, dry or targeted areas)."},
+   {k:"dose",t:"How much",sub:"A real dose guide when stated, a relative scale when the brand is vague",
+    demo:doseHTML, why:"“How much?” is the most common doubt with serums and sunscreens. Showing the stated amount stops waste and under-application.",
+    src:d?d.word:"No amount stated", cost:"Low. Amounts like “2–3 drops” or “1–2 pumps” come from the text; vague words map to the scale."},
+   {k:"bath",t:"Mirror mode",sub:"Full screen, big text, timers and read-aloud, for wet hands",
+    demo:`${sceneSVG(S.steps[0].a)}<button type="button" class="ctrl ctrl--solid" id="bathOpen">Open mirror mode</button><p class="muted" style="font-size:.8rem;text-align:center;max-width:300px">Steps advance by themselves. Read aloud uses your device's voice. The screen stays awake where your browser allows it.</p>`,
+    why:"People use products in the bathroom with wet hands, not while browsing. A dark, high-contrast, hands-free view is what they need at the mirror.",
+    src:"The same steps and stated times", cost:"Low. Front-end only; no new content."},
+   {k:"order",t:"Put it in order",sub:"A 20-second game that teaches the routine sequence",
+    demo:`<div class="order" id="orderBox">${shuffled.map(h=>`<button type="button" data-o="${h}"><img src="${P[h].img}" alt=""><span>${esc(STORY[h].cat)}</span><span class="n" data-n></span></button>`).join("")}</div><p class="muted" id="orderMsg" style="font-size:.86rem;text-align:center">Tap the products in the order you'd use them tonight.</p>`,
+    why:"Most K-beauty newcomers don't know the order. Learning by doing sticks better than reading, and it leads straight into the routine planner.",
+    src:"The routine steps already set for every product", cost:"Low. Uses existing routine-step data."},
+   {k:"check",t:"Routine check-off",sub:"Tick off tonight's steps and build a weekly streak",
+    demo:`<div class="check">${R.items.map(([h])=>`<label><input type="checkbox" data-ck="${h}"><img src="${P[h].img}" alt=""><span>${esc(STORY[h].cat)}</span></label>`).join("")}</div><div class="streak" aria-label="This week">${days.map((x,k)=>`<i class="${streak.includes(k)?'on':''}">${x}</i>`).join("")}</div><p class="muted" id="ckMsg" style="font-size:.8rem;text-align:center">Finish all steps to light up today.</p>`,
+    why:"The real result shoppers buy is the habit. A light check-off and streak brings people back daily, and the planner could suggest a reorder when a product runs low.",
+    src:"Saved only on this device in the prototype", cost:"Medium. Needs Beauty Profile account sync to follow shoppers across devices."},
+   {k:"qr",t:"Send to my phone",sub:"On a computer, scan to continue on your phone",
+    demo:`<div id="qr" aria-label="QR code for this product's page"></div><p class="muted" style="font-size:.8rem;text-align:center;max-width:260px">Scan with your phone camera to open this product. In the real version it opens straight into mirror mode.</p>`,
+    why:"Many shoppers browse on a laptop but use products in the bathroom. A QR code bridges the two in two seconds.",
+    src:p.url, cost:"Very low. One small library."}
+  ];
+  document.getElementById("ideaList").innerHTML=ideas.map(x=>`<article class="idea" id="idea-${x.k}"><div class="idea__demo">${x.demo}</div><div class="idea__txt"><span class="eyebrow">${x.sub}</span><h3>${x.t}</h3><p class="muted">${x.why}</p><dl class="kv"><dt>Based on</dt><dd>${esc(x.src)}</dd><dt>Effort</dt><dd>${x.cost}</dd></dl></div></article>`).join("");
+  document.getElementById("bathOpen").onclick=openBath;
+  const pick=[], ob=document.getElementById("orderBox"), om=document.getElementById("orderMsg");
+  ob.onclick=e=>{ const b=e.target.closest("[data-o]"); if(!b||b.classList.contains("picked")) return; pick.push(b.dataset.o); b.classList.add("picked"); b.querySelector("[data-n]").textContent=pick.length;
+    if(pick.length===correct.length){ let ok=0; ob.querySelectorAll("[data-o]").forEach(x=>{ const good=correct[pick.indexOf(x.dataset.o)]===x.dataset.o; ok+=good?1:0; x.classList.add(good?"good":"bad"); });
+      om.innerHTML = ok===correct.length ? "<b>Perfect.</b> Oil cleanser, foam, toner, serum, then cream: from thinnest to richest." : `<b>${ok} of ${correct.length} in place.</b> The order is ${correct.map(h=>esc(STORY[h].cat)).join(" → ")}. <button type="button" class="ctrl" id="orderAgain" style="min-height:30px;font-size:.78rem">Try again</button>`;
+      const ag=document.getElementById("orderAgain"); if(ag) ag.onclick=renderIdeas; } };
+  const cks=[...document.querySelectorAll("[data-ck]")];
+  cks.forEach(c=>c.onchange=()=>{ if(cks.every(x=>x.checked)){ const dd=(new Date().getDay()+6)%7; if(!streak.includes(dd)) streak.push(dd); try{localStorage.setItem("howto-streak",JSON.stringify(streak))}catch(e){} document.querySelectorAll(".streak i").forEach((x,k)=>x.classList.toggle("on",streak.includes(k))); document.getElementById("ckMsg").textContent="Routine done for today."; } });
+  const q=document.getElementById("qr"); try{ q.innerHTML=""; if(window.QRCode) new QRCode(q,{text:p.url,width:180,height:180,correctLevel:QRCode.CorrectLevel.M}); else q.textContent="QR code unavailable"; }catch(e){ q.textContent="QR code unavailable"; }
+}
+document.getElementById("recList").innerHTML=[
+ ["Ship Motion steps with the Soft illustration look","Product pages first, Mina and Sofía rotating, the brand's own text one tap away. The biggest gain for the least cost."],
+ ["Add “Where to apply” and “How much” beside it","Both come from the same text and answer the two questions shoppers ask most."],
+ ["Add Mirror mode as a “Use it now” button","Makes the product page useful in the bathroom, with timers and read-aloud."],
+ ["Bring tutorials into the routine page","The Timeline for the full order, “Put it in order” for newcomers, and the check-off to build the habit."],
+ ["Connect it all to the Beauty Profile","Ingredient alerts inside tutorials, the character matching the shopper's shade range, and steps that follow their saved routine."],
+ ["Fill the gaps in brand text","About 1 in 8 products has no instructions. A short, reviewed note per category can cover them without inventing product-specific claims."],
+ ["Measure, then invest in extras","Track tutorial plays and add-to-cart after viewing. If tutorials lift sales, fund a designer animation set or brand videos for best sellers."]
+].map(([b,t])=>`<li><div><b>${b}</b><span class="muted">${t}</span></div></li>`).join("");
+
+/* comparison table */
 document.getElementById("tblBody").innerHTML=SKEYS.map(k=>{const Y=STYLES[k];return `<tr><td><b>${Y.name}</b></td><td>${Y.feels}</td><td>${Y.pd}</td><td>${Y.effect}</td><td>${meter(Y.effort)}</td><td>${Y.cost}</td><td>${Y.weight}</td><td>${Y.risk}</td></tr>`}).join("")+
  `<tr><td><b>Routine timeline + player</b></td><td>Whole routine in order, with stated waits</td><td>Scroll on phones; two columns on desktop</td><td>High; unique to Beauty Planner</td><td>${meter(3)}</td><td>Reuses product storyboards</td><td>About 10 KB</td><td>Low: waits only when stated</td></tr>`;
 
