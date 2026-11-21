@@ -1,7 +1,7 @@
 # Beauty profile account sync
 
-Vercel project `beauty-planner-profile-sync` (team Horeca), production URL
-https://beauty-planner-profile-sync-horeca8.vercel.app. One function, `api/profile.js`, no database.
+Vercel project `beauty-planner-profile-sync` (team agarcia-g-forwardcos-projects), production URL
+https://beauty-planner-profile-sync-agarcia-g-forwardcos-projects.vercel.app. One function, `api/profile.js`, no database.
 
 Reached only through the Shopify app proxy `/apps/beauty-profile`. Shopify signs each request and adds
 `logged_in_customer_id`; the function verifies the signature (HMAC-SHA256 with the app's client secret, 5 minute
