@@ -128,12 +128,50 @@ def key_ings(p):
             out.append(label)
     return out
 
+# ---------- makeup / hair / body attributes (title-derived; only what the product name states) ----------
+BASE_TYPES = {"Base makeup", "Concealer & setting", "Primer"}
+MAKEUP_TYPES = BASE_TYPES | {"Lip makeup", "Blush & cheek", "Eye & brow makeup"}
+SHADE_RANGES = [(10, 17, "Fair (13–17)"), (18, 21, "Light (19–21)"), (22, 24, "Medium (22–23)"), (25, 28, "Tan (25–27)"), (29, 40, "Deep (29+)")]
+SHADE_RX = re.compile(r"(?<![\d.])(\d{2})(?:\.5)?\s?[NCWP]\d?\b|#\s?(\d{2})\b|\bNo\.?\s?(\d{2})\b|\b(\d{2})[ -]+(?:ivory|linen|ginger|sand|beige|vanilla|porcelain|lingerie|honey|natural|pink|peach|rosy)", re.I)
+
+def base_shades(p, typ):
+    if typ not in BASE_TYPES or typ == "Primer" or re.search(r"violet|purple|green|mint|veil base|make ?up base", p["title"], re.I): return []
+    out = []
+    for m in SHADE_RX.finditer(p["title"]):
+        n = int(next(g for g in m.groups() if g))
+        for lo, hi, label in SHADE_RANGES:
+            if lo <= n <= hi and label not in out: out.append(label)
+    return out
+
+def makeup_finish(p, typ):
+    if typ not in MAKEUP_TYPES: return []
+    t, out = p["title"], []
+    if re.search(r"matte|velvet|blur|powder|fixing|no[- ]sebum", t, re.I): out.append("Matte & velvet")
+    if re.search(r"glow|dewy|glass|radian|shine|gloss|water|juicy|glasting", t, re.I): out.append("Glow & dewy")
+    return out
+
+def care_focus(p, typ):
+    t, out = p["title"], []
+    if typ == "Hair care":
+        if re.search(r"scalp|scaler|tonic|root", t, re.I): out.append("Scalp care")
+        if re.search(r"hair loss|anti[- ]hair|thinning|root enhancer|peptide|pdrn|biotin", t, re.I): out.append("Hair loss & thinning")
+        if re.search(r"damage|repair|protein|bond|keratin|treatment", t, re.I): out.append("Damage repair")
+        if re.search(r"volume|curl|wave", t, re.I): out.append("Volume & curl")
+    elif typ == "Body care":
+        if re.search(r"hand", t, re.I): out.append("Hand care")
+        elif re.search(r"wash|cleanser|shower|scrub|soap", t, re.I): out.append("Body wash & scrub")
+        elif re.search(r"lotion|cream|butter|balm|oil|milk", t, re.I): out.append("Body moisturisers")
+    return out
+
 # ---------- definitions ----------
 DEFS = [("brand", "Brand", "single_line_text_field", "Real brand, from the [Brand] title prefix. Used as a storefront filter."),
         ("product_type", "Product type", "single_line_text_field", "Beauty Planner product type. Used as a storefront filter."),
         ("routine_step", "Routine step", "single_line_text_field", "Routine step. Used as a storefront filter."),
         ("key_ingredients", "Key ingredients", "list.single_line_text_field",
-         "Curated hero ingredients (title or first 15 INCI). Used as a storefront filter.")]
+         "Curated hero ingredients (title or first 15 INCI). Used as a storefront filter."),
+        ("base_shade", "Base shade", "list.single_line_text_field", "Shade range of base makeup, from the Korean shade number in the product name. Used as a storefront filter."),
+        ("makeup_finish", "Makeup finish", "list.single_line_text_field", "Matte or glow finish, from the product name. Used as a storefront filter."),
+        ("care_focus", "Hair & body focus", "list.single_line_text_field", "Hair and body care focus, from the product name. Used as a storefront filter.")]
 
 def ensure_definitions():
     have = {n["key"]: n for n in gql('{metafieldDefinitions(first:50,ownerType:PRODUCT,namespace:"beauty"){nodes{id key access{storefront}}}}')
@@ -153,9 +191,11 @@ def ensure_definitions():
 
 # ---------- build ----------
 sets, deletes, preview = [], [], []
-stats = {k: collections.Counter() for k in ["brand", "product_type", "routine_step", "key_ingredients"]}
+stats = {k: collections.Counter() for k in ["brand", "product_type", "routine_step", "key_ingredients", "base_shade", "makeup_finish", "care_focus"]}
 for p in P:
-    want = {"brand": brand(p), "product_type": ptype(p), "routine_step": step(p), "key_ingredients": key_ings(p)}
+    _t = ptype(p)
+    want = {"brand": brand(p), "product_type": _t, "routine_step": step(p), "key_ingredients": key_ings(p),
+            "base_shade": base_shades(p, _t), "makeup_finish": makeup_finish(p, _t), "care_focus": care_focus(p, _t)}
     preview.append({"title": p["title"], **want})
     for k, v in want.items():
         for x in (v if isinstance(v, list) else [v]):

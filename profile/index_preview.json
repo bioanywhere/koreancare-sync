@@ -3904,6 +3904,210 @@
 6,
 16
 ],
+"prefs": [
+{
+"k": "makeup",
+"title": "Makeup",
+"hint": "Used for cushions, foundations, tints and more. We only match what a product name states, so products without a stated shade or finish are never ruled out.",
+"groups": [
+{
+"k": "shade",
+"label": "Base shade range",
+"strict": true,
+"options": [
+{
+"v": "attr:shade:Fair (13–17)",
+"label": "Fair (13–17)",
+"i": 0
+},
+{
+"v": "attr:shade:Light (19–21)",
+"label": "Light (19–21)",
+"i": 1
+},
+{
+"v": "attr:shade:Medium (22–23)",
+"label": "Medium (22–23)",
+"i": 2
+},
+{
+"v": "attr:shade:Tan (25–27)",
+"label": "Tan (25–27)",
+"i": 3
+},
+{
+"v": "attr:shade:Deep (29+)",
+"label": "Deep (29+)",
+"i": 4
+}
+]
+},
+{
+"k": "tone",
+"label": "Undertone",
+"strict": true,
+"options": [
+{
+"v": "attr:tone:Cool",
+"label": "Cool",
+"i": 5
+},
+{
+"v": "attr:tone:Neutral",
+"label": "Neutral",
+"i": 6
+},
+{
+"v": "attr:tone:Warm",
+"label": "Warm",
+"i": 7
+}
+]
+},
+{
+"k": "finish",
+"label": "Finish you like",
+"strict": false,
+"options": [
+{
+"v": "attr:finish:Matte & velvet",
+"label": "Matte & velvet",
+"i": 8
+},
+{
+"v": "attr:finish:Glow & dewy",
+"label": "Glow & dewy",
+"i": 9
+}
+]
+},
+{
+"k": "base",
+"label": "Base format",
+"strict": false,
+"options": [
+{
+"v": "attr:base:Cushion",
+"label": "Cushion",
+"i": 10
+},
+{
+"v": "attr:base:Foundation",
+"label": "Foundation",
+"i": 11
+},
+{
+"v": "attr:base:BB & CC cream",
+"label": "BB & CC cream",
+"i": 12
+},
+{
+"v": "attr:base:Powder & pact",
+"label": "Powder & pact",
+"i": 13
+}
+]
+},
+{
+"k": "lip",
+"label": "Lip format",
+"strict": false,
+"options": [
+{
+"v": "attr:lip:Tint",
+"label": "Tint",
+"i": 14
+},
+{
+"v": "attr:lip:Gloss",
+"label": "Gloss",
+"i": 15
+},
+{
+"v": "attr:lip:Lipstick & stick",
+"label": "Lipstick & stick",
+"i": 16
+}
+]
+},
+{
+"k": "spf",
+"label": "Sun protection",
+"strict": false,
+"options": [
+{
+"v": "attr:spf:Base makeup with SPF",
+"label": "Base makeup with SPF",
+"i": 17
+}
+]
+}
+]
+},
+{
+"k": "hair",
+"title": "Hair",
+"hint": "What you look for in hair care.",
+"groups": [
+{
+"k": "hair",
+"label": "Hair goals",
+"strict": false,
+"options": [
+{
+"v": "attr:hair:Scalp care",
+"label": "Scalp care",
+"i": 18
+},
+{
+"v": "attr:hair:Hair loss & thinning",
+"label": "Hair loss & thinning",
+"i": 19
+},
+{
+"v": "attr:hair:Damage repair",
+"label": "Damage repair",
+"i": 20
+},
+{
+"v": "attr:hair:Volume & curl",
+"label": "Volume & curl",
+"i": 21
+}
+]
+}
+]
+},
+{
+"k": "body",
+"title": "Body",
+"hint": "What you look for in body care.",
+"groups": [
+{
+"k": "body",
+"label": "Body care",
+"strict": false,
+"options": [
+{
+"v": "attr:body:Hand care",
+"label": "Hand care",
+"i": 22
+},
+{
+"v": "attr:body:Body moisturisers",
+"label": "Body moisturisers",
+"i": 23
+},
+{
+"v": "attr:body:Body wash & scrub",
+"label": "Body wash & scrub",
+"i": 24
+}
+]
+}
+]
+}
+],
 "need": {
 "dry": "dryness",
 "sens": "redness-and-sensitivity",
@@ -3985,7 +4189,8 @@
 1797,
 1358,
 2860
-]
+],
+[]
 ],
 "thehistoryofwhoo-gongjinhyang-radiant-white-moisture-cushion-foundation-no-23-x-2ea": [
 141,
@@ -4075,6 +4280,11 @@
 2616,
 2878,
 2860
+],
+[
+2,
+9,
+10
 ]
 ],
 "cosrx-pure-fit-cica-cream-intense-50ml": [
@@ -4124,7 +4334,8 @@
 1162,
 3016,
 2128
-]
+],
+[]
 ]
 }
 }
