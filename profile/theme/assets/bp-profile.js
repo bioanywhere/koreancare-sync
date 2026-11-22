@@ -251,28 +251,85 @@
     }
   }
 
-  /* ---------- routine planner: "Use my beauty profile" on the existing chips ---------- */
+  /* ---------- routine planner: one "Match my profile" switch for the whole planner (Skin, Makeup, Hair & body) ----------
+     Same component and remembered state as the product listings' switch (bp-matchbar, sessionStorage MODE). */
+  var RP_LINKS = {
+    'makeup-base': ['finish', 'shade'], 'makeup-all': ['finish', 'shade'], 'makeup-prep': ['finish'], 'makeup-conceal-set': ['finish'],
+    'makeup-cheeks': ['finish'], 'makeup-eyes-brows': ['finish'], 'makeup-lips': ['finish'],
+    'hair-body-hair': ['hair'], 'hair-body-body-hands': ['body'], 'hair-body': ['hair', 'body']
+  };
+  var RP_FILTER = { finish: 'makeup_finish', shade: 'base_shade', hair: 'care_focus', body: 'care_focus' };
+  function rpPicks(pf, g) { return pf.types.filter(function (v) { return v.indexOf('attr:' + g + ':') === 0; }).map(function (v) { return v.slice(g.length + 6); }); }
+  function rpSkin(pf) {
+    var need = '', label = '', t = D.tax;
+    pf.concerns.some(function (h) { for (var k in t.need) if (t.need[k] === h) { need = k; label = t.conBy[h].label; return true; } });
+    if (!need && (pf.skin_type === 'sensitive' || pf.sensitivity === 'high')) { need = 'sens'; label = 'Sensitive skin'; }
+    if (!need && pf.skin_type === 'dry') { need = 'dry'; label = 'Dry skin'; }
+    if (!need && pf.skin_type === 'oily') { need = 'oily'; label = 'Oily skin'; }
+    return { need: need, label: label, time: pf.time === 'am' || pf.time === 'pm' ? pf.time : '' };
+  }
+  function rpLinks(root, pf, on) {
+    var links = root.querySelectorAll('[data-bp-rp-link]');
+    for (var i = 0; i < links.length; i++) {
+      var a = links[i], base = a.getAttribute('data-url') || '', h = base.split('/').pop(), groups = RP_LINKS[h];
+      if (!groups) continue;
+      var href = base;
+      if (on) {
+        var q = [];
+        groups.forEach(function (g) { rpPicks(pf, g).forEach(function (v) { q.push('filter.p.m.beauty.' + RP_FILTER[g] + '=' + encodeURIComponent(v)); }); });
+        if (q.length) href = base + '?' + q.join('&');
+      }
+      if (a.getAttribute('href') !== href) a.setAttribute('href', href);
+    }
+  }
+  function rpSummary(pf) {
+    var sk = rpSkin(pf), parts = [], mk = rpPicks(pf, 'shade').concat(rpPicks(pf, 'finish')), hb = rpPicks(pf, 'hair').concat(rpPicks(pf, 'body'));
+    var skin = [sk.label, sk.time === 'am' ? 'morning' : sk.time === 'pm' ? 'evening' : ''].filter(Boolean);
+    if (skin.length) parts.push('Skin: ' + skin.join(', '));
+    if (mk.length) parts.push('Makeup: ' + mk.join(', '));
+    if (hb.length) parts.push('Hair & body: ' + hb.join(', '));
+    return parts;
+  }
   function planner(pf) {
     var roots = document.querySelectorAll('[data-bp-rp]');
     for (var i = 0; i < roots.length; i++) (function (root) {
-      var needs = root.querySelector('.bp-rp__needs'); if (!needs) return;
-      var slot = root.querySelector('.bp-rp__profile');
-      if (!slot) { slot = document.createElement('div'); slot.className = 'bp-rp__profile'; needs.parentNode.insertBefore(slot, needs); }
-      if (!filled(pf)) { slot.innerHTML = '<a class="bp-matchbar__link" href="' + CFG.page + '">Create my beauty profile</a> <span class="bp-matchbar__txt">to fill these choices for you.</span>'; return; }
-      if (slot.querySelector('.bp-rp__use')) return;
-      slot.innerHTML = '<button type="button" class="bp-rp__chip bp-rp__use">Use my beauty profile</button><span class="bp-matchbar__txt" data-note></span>';
-      slot.querySelector('button').onclick = function () {
-        var need = '', label = '', t = D.tax;
-        pf.concerns.some(function (h) { for (var k in t.need) if (t.need[k] === h) { need = k; label = t.conBy[h].label; return true; } });
-        if (!need && (pf.skin_type === 'sensitive' || pf.sensitivity === 'high')) { need = 'sens'; label = 'Sensitive skin'; }
-        if (!need && pf.skin_type === 'dry') { need = 'dry'; label = 'Dry skin'; }
-        if (!need && pf.skin_type === 'oily') { need = 'oily'; label = 'Oily skin'; }
-        var said = [];
-        if (need) { var b = root.querySelector('[data-bp-rp-need="' + need + '"]'); if (b) { b.click(); said.push(label); } }
-        if (pf.time === 'am' || pf.time === 'pm') { var tb = root.querySelector('[data-bp-rp-time="' + pf.time + '"]'); if (tb) { tb.click(); said.push(pf.time === 'am' ? 'morning' : 'evening'); } }
-        setMode(true);
-        slot.querySelector('[data-note]').textContent = said.length ? 'Applied: ' + said.join(', ') + '. Tap any chip to change it for this visit; your saved profile stays the same.' : 'Your profile has no skin concern the planner can use yet. Product labels and ingredient alerts still follow your profile.';
-      };
+      var areas = root.querySelector('.bp-rp__areas'); if (!areas) return;
+      var old = root.querySelector('.bp-rp__profile'); if (old) old.remove();
+      var bar = root.querySelector('.bp-rp__match');
+      if (!bar) { bar = document.createElement('div'); bar.className = 'bp-matchbar bp-rp__match'; areas.parentNode.insertBefore(bar, areas); }
+      var html;
+      if (!filled(pf)) {
+        html = '<span class="bp-matchbar__txt">Personalise every routine (skin, makeup, hair and body) from your beauty profile.</span><a class="bp-matchbar__link" href="' + CFG.page + '">Create my beauty profile</a>';
+      } else {
+        var on = mode(), parts = rpSummary(pf);
+        html = '<div class="bp-matchbar__seg" role="group" aria-label="Personalisation">' +
+          '<button type="button" data-bp-rpm="0" aria-pressed="' + (!on) + '">All routines</button>' +
+          '<button type="button" data-bp-rpm="1" aria-pressed="' + on + '">Match my profile</button></div>' +
+          '<span class="bp-matchbar__txt">' + (on ? (parts.length ? 'Using ' + esc(parts.join(' · ')) + '. Tap any choice below to change it for this visit; your saved profile stays the same.' : 'Your profile has nothing the routines can use yet. Add skin goals, makeup or hair and body preferences.') : 'Turn on to set every routine (skin, makeup, hair and body) from your beauty profile.') + '</span>' +
+          '<a class="bp-matchbar__link" href="' + CFG.page + '">Edit profile</a>';
+      }
+      if (bar.getAttribute('data-h') !== html) { bar.innerHTML = html; bar.setAttribute('data-h', html); }
+      if (!filled(pf)) return;
+      var on2 = mode(), applied = root.getAttribute('data-bp-applied') === '1';
+      if (on2 && !applied) {
+        var sk = rpSkin(pf);
+        if (sk.need) { var nb = root.querySelector('[data-bp-rp-need="' + sk.need + '"]'); if (nb && nb.getAttribute('aria-pressed') !== 'true') nb.click(); }
+        if (sk.time) { var tb = root.querySelector('[data-bp-rp-time="' + sk.time + '"]'); if (tb && tb.getAttribute('aria-pressed') !== 'true') tb.click(); }
+        root.setAttribute('data-bp-applied', '1');
+      } else if (!on2 && applied) {
+        var all = root.querySelector('[data-bp-rp-need="all"]'); if (all && all.getAttribute('aria-pressed') !== 'true') all.click();
+        root.removeAttribute('data-bp-applied');
+      }
+      rpLinks(root, pf, on2);
+      if (!root._bpRpm) {
+        root._bpRpm = true;
+        bar.addEventListener('click', function (e) {
+          var b = e.target.closest('[data-bp-rpm]'); if (!b) return;
+          setMode(b.getAttribute('data-bp-rpm') === '1'); planner(load());
+        });
+        /* The planner rewrites link URLs when a chip changes; put the profile filters back afterwards. */
+        root.addEventListener('click', function (e) { if (e.target.closest('[data-bp-rp-area],[data-bp-rp-time],[data-bp-rp-need]')) setTimeout(function () { rpLinks(root, load() || blank(), mode()); }, 0); });
+      }
     })(roots[i]);
   }
 
@@ -358,9 +415,10 @@
       var box = document.createElement('section'); box.className = 'bp-pp';
       box.innerHTML = '<p class="bp-pp__cta">Will this suit your skin? ' + cta + ' to see matches and ingredient alerts.</p>'; buy.parentNode.insertBefore(box, buy);
     }
-    var needs = document.querySelectorAll('[data-bp-rp] .bp-rp__needs');
-    for (var i = 0; i < needs.length; i++) if (!needs[i].parentNode.querySelector('.bp-rp__profile')) {
-      var slot = document.createElement('div'); slot.className = 'bp-rp__profile'; slot.innerHTML = cta + ' <span class="bp-matchbar__txt">to fill these choices for you.</span>'; needs[i].parentNode.insertBefore(slot, needs[i]);
+    var areas = document.querySelectorAll('[data-bp-rp] .bp-rp__areas');
+    for (var i = 0; i < areas.length; i++) if (!areas[i].parentNode.querySelector('.bp-rp__match')) {
+      var bar = document.createElement('div'); bar.className = 'bp-matchbar bp-rp__match';
+      bar.innerHTML = '<span class="bp-matchbar__txt">Personalise every routine (skin, makeup, hair and body) from your beauty profile.</span>' + cta; areas[i].parentNode.insertBefore(bar, areas[i]);
     }
   }
 

@@ -94,3 +94,8 @@
 .bp-rib--alert{background:#B3261E;color:#FFFFFF;--rib:#FFFFFF}
 @media (min-width:750px){.bp-rib{top:10px;left:10px;font-size:.75rem;padding:5px 11px 5px 8px}}
 @media (max-width:420px){.bp-rib{top:6px;left:6px;font-size:.625rem;padding:3px 8px 3px 6px;gap:4px}.bp-rib i{width:7px;height:7px}}
+
+/* Routine planner: the same switch as product listings, above the area tabs. */
+.bp-rp .bp-rp__match{box-sizing:border-box;width:auto;max-width:none;margin:0 0 14px}
+.bp-rp--sheet .bp-rp__match{padding:8px 10px;gap:8px 10px}
+.bp-rp--sheet .bp-rp__match .bp-matchbar__txt{flex-basis:100%;font-size:.8125rem}
