@@ -1,4 +1,4 @@
-You are running the daily ingredient sync for the Shopify store "Beauty Planner" (vhy00t-a5.myshopify.com).
+You are running the daily ingredient sync for the Shopify store "beauty plan" (vhy00t-a5.myshopify.com).
 The repository is cloned in the current directory; work on the branch that is checked out. You have shell access
 only. Shopify is reached by the script through the Admin API; a network proxy injects the access token (the
 scripts send the header value `proxy-injected`). Never look for, read or print the token. There is no Shopify

@@ -5,7 +5,7 @@ proposal for the owner to approve or reject.
 
 Data: all 3,401 products read with the Shopify connector on 2026-11-20 (tags, dates, status, ingredient links,
 supplier ingredient text and how-to-use text), all 290 collections with their rules and creation times, both menus,
-and the live theme "Beauty Planner product page (draft)" (role MAIN). Products were sorted into kinds (cleanser,
+and the live theme "beauty plan product page (draft)" (role MAIN). Products were sorted into kinds (cleanser,
 toner, essence, sheet mask ...) by their title and tags with `build_routine_review.py` in this folder. That sorting
 is automatic; a sample of 45 was read by hand and looked right, but expect a few mistakes per hundred.
 
@@ -435,6 +435,6 @@ have no label) because the labelling rule asks them for their own text; skin typ
   products have no ingredient data at all.
 - The Liquid label logic was simulated assuming Shopify gives tags in alphabetical order (it does for stored tags);
   the storefront itself was not opened.
-- Only the live theme was read; the unpublished "Beauty Planner redesign (draft)" and "Horizon" themes may differ.
+- Only the live theme was read; the unpublished "beauty plan redesign (draft)" and "Horizon" themes may differ.
 - "Added since" uses each product's creation date, not its publish date.
 - Hypercape's own category feed was not re-read; the comparison uses the category list given in the brief.

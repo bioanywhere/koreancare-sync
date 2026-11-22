@@ -1,6 +1,6 @@
-# Beauty Planner logo files
+# beauty plan logo files
 
-Wordmark: "beauty planner" in lowercase, Instrument Sans Bold (SIL Open Font License), letter-spacing -0.03em,
+Wordmark: "beauty plan" in lowercase, Instrument Sans Bold (SIL Open Font License), letter-spacing -0.03em,
 ending in a full stop. The letters are converted to outlines, so the SVGs need no font installed.
 
 | File | Use |

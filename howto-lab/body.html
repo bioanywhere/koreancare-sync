@@ -345,7 +345,7 @@ td b{font-weight:700}
 </style>
 
 <header class="wrap top">
-  <span class="eyebrow">Beauty Planner · How to Use, reimagined</span>
+  <span class="eyebrow">beauty plan · How to Use, reimagined</span>
   <h1>How-to Motion Lab</h1>
   <p class="top__lead">Six ways to turn the plain "How to use" text on product pages into animated tutorials, plus two ways to teach a whole routine. Every example below uses a real product from the catalogue and only the steps its brand wrote. Pick a product, switch styles, and try phone and desktop widths.</p>
   <span class="flag"><i aria-hidden="true"></i>Preview only. Nothing on the store has changed.</span>
@@ -485,7 +485,7 @@ td b{font-weight:700}
       </div>
     </div>
   </section>
-  <p class="wrap foot">Prototype built from Beauty Planner catalogue data (brand instructions as supplied by Hypercape), November 2026. Product photos belong to their brands. Animations are illustrations, not medical or dermatological advice.</p>
+  <p class="wrap foot">Prototype built from beauty plan catalogue data (brand instructions as supplied by Hypercape), November 2026. Product photos belong to their brands. Animations are illustrations, not medical or dermatological advice.</p>
 </main>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -585,7 +585,7 @@ const CHARS = {
  amara:{name:"Amara", who:"Deep skin, afro puffs", tone:["#8A5A3C","#734A30","#A77252"], hair:["#1A1210","#33241E"], style:"puffs", band:false},
  grace:{name:"Grace", who:"Silver bob, fine lines. Speaks to anti-ageing shoppers", tone:["#F1D2BE","#DFB59C","#FBE6D8"], hair:["#B9BCC6","#D9DCE3"], style:"bob", band:false, lines:true},
  hana:{name:"Hana", who:"Top bun, fair skin, the classic K-beauty look", tone:["#FBE4D6","#F0CDB7","#FFF5EE"], hair:["#3A2A26","#5A4540"], style:"bun", band:true},
- moa:{name:"Moa (mascot)", who:"A round bunny mascot that could become the Beauty Planner character", tone:["#FFFFFF","#F2E6EA","#FFFFFF"], hair:["#F6B8C8","#FFD3DE"], style:"mascot", band:false},
+ moa:{name:"Moa (mascot)", who:"A round bunny mascot that could become the beauty plan character", tone:["#FFFFFF","#F2E6EA","#FFFFFF"], hair:["#F6B8C8","#FFD3DE"], style:"mascot", band:false},
  any:{name:"Silhouette", who:"No identity at all: neutral head shape, no skin tone or hair", tone:["#D8DEE9","#C6CEDC","#E9EDF4"], hair:["#AEB8C9","#C3CBD8"], style:"none", band:false}
 };
 let CHAR = "mina";
@@ -988,7 +988,7 @@ document.getElementById("recList").innerHTML=[
 
 /* comparison table */
 document.getElementById("tblBody").innerHTML=SKEYS.map(k=>{const Y=STYLES[k];return `<tr><td><b>${Y.name}</b></td><td>${Y.feels}</td><td>${Y.pd}</td><td>${Y.effect}</td><td>${meter(Y.effort)}</td><td>${Y.cost}</td><td>${Y.weight}</td><td>${Y.risk}</td></tr>`}).join("")+
- `<tr><td><b>Routine timeline + player</b></td><td>Whole routine in order, with stated waits</td><td>Scroll on phones; two columns on desktop</td><td>High; unique to Beauty Planner</td><td>${meter(3)}</td><td>Reuses product storyboards</td><td>About 10 KB</td><td>Low: waits only when stated</td></tr>`;
+ `<tr><td><b>Routine timeline + player</b></td><td>Whole routine in order, with stated waits</td><td>Scroll on phones; two columns on desktop</td><td>High; unique to beauty plan</td><td>${meter(3)}</td><td>Reuses product storyboards</td><td>About 10 KB</td><td>Low: waits only when stated</td></tr>`;
 
 chips(); renderMain(); renderRoutine();
 </script>

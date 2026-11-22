@@ -1,6 +1,6 @@
 # Ingredient audit: brief for one chunk
 
-You are running one chunk of a READ-ONLY ingredient audit for the Shopify store "Beauty Planner"
+You are running one chunk of a READ-ONLY ingredient audit for the Shopify store "beauty plan"
 (vhy00t-a5.myshopify.com), about 3,400 K-beauty products dropshipped from a supplier called Hypercape.
 This is step 1 toward a structured ingredient database. Progress lives in this repository
 (/home/user/hammockpreneur) under `ingredient-audit/`, on the branch that is already checked out.

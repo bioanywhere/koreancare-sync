@@ -165,7 +165,7 @@ def care_focus(p, typ):
 
 # ---------- definitions ----------
 DEFS = [("brand", "Brand", "single_line_text_field", "Real brand, from the [Brand] title prefix. Used as a storefront filter."),
-        ("product_type", "Product type", "single_line_text_field", "Beauty Planner product type. Used as a storefront filter."),
+        ("product_type", "Product type", "single_line_text_field", "beauty plan product type. Used as a storefront filter."),
         ("routine_step", "Routine step", "single_line_text_field", "Routine step. Used as a storefront filter."),
         ("key_ingredients", "Key ingredients", "list.single_line_text_field",
          "Curated hero ingredients (title or first 15 INCI). Used as a storefront filter."),

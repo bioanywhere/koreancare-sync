@@ -1,4 +1,4 @@
-// Beauty Planner profile sync. Reached ONLY through the Shopify app proxy (/apps/beauty-profile on the store).
+// beauty plan profile sync. Reached ONLY through the Shopify app proxy (/apps/beauty-profile on the store).
 // Shopify signs every proxied request and adds logged_in_customer_id, so a customer can read and write only
 // their own profile. The profile is stored as an app-owned customer metafield ($app:beauty_profile.data, json).
 // Nothing is stored on this server and request bodies are never logged.

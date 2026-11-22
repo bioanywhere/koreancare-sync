@@ -4,7 +4,7 @@ Date: 2026-11-20. Implements the two approved previews (phone "Build your routin
 and the decisions in the brief, on top of the review in `ROUTINE_REVIEW.md`.
 
 Status: **store data is live** (tags, collections, the shop metafield, the page, the menu). **The theme changes are
-committed to the live theme "Beauty Planner" (gid://shopify/OnlineStoreTheme/161928380487) but not published**:
+committed to the live theme "beauty plan" (gid://shopify/OnlineStoreTheme/161928380487) but not published**:
 until someone publishes it after a click-test, visitors keep seeing the old theme code, which still works with the
 new menu (see "Before the theme is published").
 

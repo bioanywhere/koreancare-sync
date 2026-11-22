@@ -14,7 +14,7 @@ for p in P:
     data = None
     for attempt in range(8):
         try:
-            req = urllib.request.Request(p["url"], headers={"User-Agent": "BeautyPlannerImageFetch/1.0 (one-off, low volume)"})
+            req = urllib.request.Request(p["url"], headers={"User-Agent": "beautyplanImageFetch/1.0 (one-off, low volume)"})
             data = urllib.request.urlopen(req, timeout=60).read(); break
         except urllib.error.HTTPError as e:
             if e.code != 429: raise

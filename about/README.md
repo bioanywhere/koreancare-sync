@@ -6,8 +6,8 @@ Colombia at first; since 20 Nov 2026 31 countries, DDP). Mission and vision are 
 
 ## Pieces
 - Theme files (copied in `theme/`): `sections/bp-about.liquid`, `assets/bp-about.css`, `templates/page.about.json`,
-  token `--bp-logo-tile` in `assets/bp-theme.css`, a "Beauty Planner" links block (footer menu) in
-  `sections/footer-group.json`. Live in theme "Beauty Planner (About page)" (gid://shopify/OnlineStoreTheme/162005712967),
+  token `--bp-logo-tile` in `assets/bp-theme.css`, a "beauty plan" links block (footer menu) in
+  `sections/footer-group.json`. Live in theme "beauty plan (About page)" (gid://shopify/OnlineStoreTheme/162005712967),
   a copy of the previous live theme made because the theme editor had changed footer/product files.
 - Page: "About us", handle `about`, template suffix `about`, SEO title/description set.
 - Menus: "About" added to `beauty-planner-main`; footer menu now has About us, Your routine, Ingredients A–Z,

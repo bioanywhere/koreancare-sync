@@ -88,7 +88,7 @@ credits = [{"file": f(p["slot"]), "title": p["title"], "creator": p["creator"], 
 USED = None
 
 data = {
-    "hero": {"eyebrow": "Beauty Planner · Inspired by Korea", "title": "Seoul & Soul", "sub": "Beauty, happiness and Korean culture",
+    "hero": {"eyebrow": "beauty plan · Inspired by Korea", "title": "Seoul & Soul", "sub": "Beauty, happiness and Korean culture",
              "message": "K-Beauty is more than how you look. It's how you feel, how you live, and what inspires you.",
              "photo": f("hero"), "alt": alt("hero")},
     "chapters": [{"id": "happiness", "label": "The art of happiness"}, {"id": "kpop", "label": "K-pop & style"},
