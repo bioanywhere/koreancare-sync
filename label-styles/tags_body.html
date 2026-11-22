@@ -1,0 +1,199 @@
+<title>Match Label Styles</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: a shelf of real product cards per label style; one control bar for width and theme. */
+:root{
+  --bg:#FFFFFF; --band:#EAF0FA; --tile:#F1F4F9; --ink:#0E1A2B; --ink2:#3B4657; --ink3:#6B7585; --line:rgb(14 26 43 / .14); --line2:rgb(14 26 43 / .35);
+  --accent:#FF5A36; --great:#0E1A2B; --great-ink:#FFFFFF; --good:#1F7A4D; --good-bg:#E3F3EA; --warn:#7A5300; --warn-bg:#FFD45C; --alert:#B3261E; --alert-bg:#FDE3E1; --muted:#3B4657; --muted-bg:#E6EAF1;
+  --f:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1A2B; --band:#16233A; --tile:#F1F4F9; --ink:#FFFFFF; --ink2:#C3CEDF; --ink3:#8E9BB0; --line:rgb(255 255 255 / .14); --line2:rgb(255 255 255 / .4);
+  --great:#FFFFFF; --great-ink:#0E1A2B; --good:#6FD39E; --good-bg:#173A2A; --alert-bg:#4A1B18; --muted:#DCE4F0; --muted-bg:#2A3A55; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1A2B; --band:#16233A; --tile:#F1F4F9; --ink:#FFFFFF; --ink2:#C3CEDF; --ink3:#8E9BB0; --line:rgb(255 255 255 / .14); --line2:rgb(255 255 255 / .4);
+  --great:#FFFFFF; --great-ink:#0E1A2B; --good:#6FD39E; --good-bg:#173A2A; --alert-bg:#4A1B18; --muted:#DCE4F0; --muted-bg:#2A3A55; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);font-size:15px;line-height:1.45}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2{margin:0;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1}
+h2{font-size:1.35rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+h2 small{font-size:.8rem;font-weight:600;color:var(--ink3);letter-spacing:0}
+p{margin:0}
+.top{padding-block:28px 16px;display:grid;gap:10px}
+.top p{max-width:70ch;color:var(--ink2)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding-block:10px}
+.grp{display:flex;gap:6px;align-items:center}
+.lbl{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.chip{min-height:36px;padding:0 13px;border:1.5px solid var(--line2);border-radius:999px;background:var(--bg);color:var(--ink);font:inherit;font-weight:600;font-size:.85rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt{padding-block:28px;border-bottom:1px solid var(--line);display:grid;gap:14px}
+.opt__head{display:grid;gap:6px}
+.opt__meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.84rem;color:var(--ink2)}
+.opt__meta b{color:var(--ink)}
+.shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.phone .shelf{grid-template-columns:repeat(2,minmax(0,1fr));max-width:390px;gap:8px}
+.phone .card:nth-child(n+5){display:none}
+@media (max-width:760px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+.pick{justify-self:start}
+.pick[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0E1A2B}
+
+/* product card (store-like) */
+.card{display:grid;gap:8px;align-content:start;min-width:0}
+.img{position:relative;aspect-ratio:1/1;background:var(--tile);overflow:hidden}
+.img img{width:100%;height:100%;object-fit:contain;display:block}
+.t{font-size:.92rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.phone .t{font-size:.84rem}
+.pr{font-size:.82rem;font-weight:600}
+.state{font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+
+/* level colours shared by styles */
+.L-great{--c:var(--great);--ci:var(--great-ink)} .L-good{--c:var(--good);--ci:#FFFFFF} .L-warn{--c:#FFD45C;--ci:#3D2C00} .L-alert{--c:var(--alert);--ci:#FFFFFF} .L-muted{--c:#8E9BB0;--ci:#0E1A2B}
+
+/* 1 diagonal ribbon (current) */
+.s-ribbon{position:absolute;top:22px;right:-36px;width:150px;padding:4px 0;transform:rotate(45deg);text-align:center;font:800 .62rem/1.15 var(--f);letter-spacing:.04em;text-transform:uppercase;background:var(--c);color:var(--ci);box-shadow:0 2px 6px rgb(14 26 43 / .22)}
+.phone .s-ribbon{top:18px;right:-40px;width:140px;font-size:.56rem}
+
+/* 2 pill top-left */
+.s-pill{position:absolute;top:8px;left:8px;display:inline-flex;gap:5px;align-items:center;padding:4px 9px 4px 7px;border-radius:999px;font:700 .7rem/1 var(--f);background:rgb(255 255 255 / .92);color:#0E1A2B;box-shadow:0 1px 4px rgb(14 26 43 / .15);max-width:calc(100% - 16px);white-space:nowrap}
+.s-pill i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none;font-style:normal}
+.L-great .s-pill i,.s-pill.L-great i{background:#0E1A2B}
+
+/* 3 bookmark (hanging tab) */
+.s-book{position:absolute;top:0;right:12px;width:30px;padding:7px 0 12px;background:var(--c);color:var(--ci);display:grid;justify-items:center;gap:2px;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);font:800 .55rem/1 var(--f);letter-spacing:.02em}
+.s-book svg{width:15px;height:15px}
+
+/* 4 bottom strip */
+.s-strip{position:absolute;left:0;right:0;bottom:0;display:flex;gap:6px;align-items:center;justify-content:center;padding:5px 8px;font:700 .7rem/1.1 var(--f);background:var(--c);color:var(--ci);letter-spacing:.02em}
+.s-strip svg{width:13px;height:13px;flex:none}
+
+/* 5 icon seal */
+.s-seal{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--ci);box-shadow:0 0 0 3px rgb(255 255 255 / .85),0 2px 6px rgb(14 26 43 / .2)}
+.s-seal svg{width:18px;height:18px}
+.phone .s-seal{width:30px;height:30px}
+
+/* 6 corner fold */
+.s-fold{position:absolute;top:0;right:0;width:64px;height:64px;background:linear-gradient(225deg,var(--c) 50%,transparent 50%);color:var(--ci)}
+.s-fold svg{position:absolute;top:9px;right:9px;width:17px;height:17px}
+
+/* 7 under-price text tag */
+.s-text{display:inline-flex;gap:5px;align-items:center;font:700 .74rem/1.2 var(--f);color:var(--c2,var(--ink))}
+.s-text svg{width:14px;height:14px;flex:none}
+.s-text.L-great{--c2:var(--ink)} .s-text.L-good{--c2:var(--good)} .s-text.L-warn{--c2:var(--warn)} .s-text.L-alert{--c2:var(--alert)} .s-text.L-muted{--c2:var(--ink3)}
+:root[data-theme="dark"] .s-text.L-warn{--c2:#FFCF66}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .s-text.L-warn{--c2:#FFCF66}}
+
+/* 8 edge tab (left, vertical) */
+.s-edge{position:absolute;top:10px;left:0;padding:4px 8px 4px 6px;border-radius:0 6px 6px 0;font:800 .62rem/1 var(--f);text-transform:uppercase;letter-spacing:.05em;background:var(--c);color:var(--ci)}
+
+/* 9 dot + expanding label */
+.s-dot{position:absolute;top:9px;right:9px;display:inline-flex;align-items:center;gap:0;height:22px;padding:0 7px;border-radius:999px;background:rgb(255 255 255 / .94);box-shadow:0 1px 4px rgb(14 26 43 / .18);font:700 .68rem/1 var(--f);color:#0E1A2B;overflow:hidden;max-width:22px;transition:max-width .3s ease,gap .3s ease;white-space:nowrap}
+.s-dot i{width:9px;height:9px;flex:none;border-radius:50%;background:var(--c);font-style:normal;margin-left:-0.5px}
+.L-great .s-dot i,.s-dot.L-great i{background:#0E1A2B}
+.card:hover .s-dot,.card:focus-within .s-dot,.reveal .s-dot{max-width:160px;gap:5px}
+
+/* 10 outline frame + caption */
+.s-frame{position:absolute;inset:0;border:3px solid var(--c);pointer-events:none}
+.s-frame b{position:absolute;left:-3px;top:-3px;padding:3px 8px 4px;font:800 .62rem/1 var(--f);letter-spacing:.05em;text-transform:uppercase;background:var(--c);color:var(--ci)}
+
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 20px;font-size:.84rem;color:var(--ink2)}
+.notes b{display:block;color:var(--ink)}
+.foot{padding-block:28px 48px;color:var(--ink3);font-size:.82rem}
+@media (prefers-reduced-motion: reduce){.s-dot{transition:none}}
+</style>
+
+<header class="wrap top">
+  <span class="lbl">Beauty Planner · Beauty Profile labels</span>
+  <h1>Match label styles</h1>
+  <p>Ten ways to show "Great match", "Good match", "Review ingredients", "Allergen" and "Ingredients not verified" on product cards. Each row uses real products from the catalogue, one card per state. Switch between phone and desktop width and between light and dark to compare. Tap "I like this one" to shortlist.</p>
+</header>
+
+<nav class="bar" aria-label="Preview controls"><div class="wrap">
+  <div class="grp" role="group" aria-label="Width"><span class="lbl">Width</span><button type="button" class="chip" data-w="phone" aria-pressed="true">Phone</button><button type="button" class="chip" data-w="desk" aria-pressed="false">Desktop</button></div>
+  <div class="grp" role="group" aria-label="Theme"><span class="lbl">Theme</span><button type="button" class="chip" data-t="light" aria-pressed="false">Light</button><button type="button" class="chip" data-t="dark" aria-pressed="false">Dark</button></div>
+  <div class="grp"><span class="lbl">Shortlist</span><span id="short" style="font-size:.85rem;font-weight:600">None yet</span></div>
+</div></nav>
+
+<main class="wrap" id="list"></main>
+<p class="wrap foot">Prototype only. The live store currently uses style 1. Product photos belong to their brands.</p>
+
+<script>
+const PRODS = __PRODS__;
+const STATES = [
+ {k:"great",cls:"L-great",long:"Great match",short:"Great match",icon:"star"},
+ {k:"good",cls:"L-good",long:"Good match",short:"Good match",icon:"check"},
+ {k:"warn",cls:"L-warn",long:"Review ingredients",short:"Review",icon:"warn"},
+ {k:"alert",cls:"L-alert",long:"Potential allergen",short:"Allergen",icon:"alert"},
+ {k:"muted",cls:"L-muted",long:"Ingredients not verified",short:"Unverified",icon:"q"}
+];
+const ICON = {
+ star:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg>',
+ check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.6v.2"/></svg>',
+ alert:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.5v.2"/></svg>',
+ q:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 9.2a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 1.9v.4M12 17.6v.2"/></svg>'
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STYLES = [
+ {n:"Diagonal corner ribbon", tag:"Live now", place:"img",
+  html:s=>`<span class="s-ribbon ${s.cls}">${s.short}</span>`,
+  pros:"Very visible; classic retail look; never overlaps text.", cons:"Covers a corner of the photo; short words only (\"Review\" instead of \"Review ingredients\").", best:"Strong merchandising feel; good if labels are a key selling point."},
+ {n:"Status pill", tag:"Most common in e-commerce", place:"img",
+  html:s=>`<span class="s-pill ${s.cls}"><i></i>${s.long}</span>`,
+  pros:"Full wording fits; familiar from Sephora, Olive Young, Amazon; calm look.", cons:"Sits on the photo; colour is only a dot, so it relies on the words.", best:"Clear, readable default that suits a beauty store."},
+ {n:"Hanging bookmark", tag:"Editorial", place:"img",
+  html:s=>`<span class="s-book ${s.cls}" title="${s.long}">${ICON[s.icon]}</span>`,
+  pros:"Elegant, small, very on-brand for a planner; icon reads at any size.", cons:"Icon-only, so first-time shoppers need the legend or a tap.", best:"Premium, minimal look."},
+ {n:"Bottom strip", tag:"Most readable", place:"img",
+  html:s=>`<span class="s-strip ${s.cls}">${ICON[s.icon]}${s.long}</span>`,
+  pros:"Full wording, high contrast, icon plus colour; impossible to miss.", cons:"Covers the bottom of the photo (usually empty background).", best:"Best for allergy safety: alerts can't be missed."},
+ {n:"Icon seal", tag:"Minimal", place:"img",
+  html:s=>`<span class="s-seal ${s.cls}" title="${s.long}">${ICON[s.icon]}</span>`,
+  pros:"Tiny footprint; clean grid; works at any width.", cons:"Icon-only; meaning must be learned (legend or tooltip).", best:"Busy grids where the photo must dominate."},
+ {n:"Corner fold", tag:"Subtle", place:"img",
+  html:s=>`<span class="s-fold ${s.cls}" title="${s.long}">${ICON[s.icon]}</span>`,
+  pros:"Feels like a page corner; very little photo covered.", cons:"Icon-only; the triangle can look like a sale marker.", best:"Pairs well with a text label under the price."},
+ {n:"Text under the price", tag:"Most accessible", place:"below",
+  html:s=>`<span class="s-text ${s.cls}">${ICON[s.icon]}${s.long}</span>`,
+  pros:"Never touches the photo; full wording; works with screen readers and zoom.", cons:"Less eye-catching; adds a line to each card.", best:"Cleanest product photos; pairs with an icon seal or fold."},
+ {n:"Edge tab", tag:"Compact", place:"img",
+  html:s=>`<span class="s-edge ${s.cls}">${s.short}</span>`,
+  pros:"Small, readable, stays out of the product's centre.", cons:"Left side can clash with brand logos in some photos.", best:"A lighter alternative to the ribbon."},
+ {n:"Dot that expands", tag:"Interactive", place:"img",
+  html:s=>`<span class="s-dot ${s.cls}" title="${s.long}"><i></i>${s.long}</span>`,
+  pros:"Almost invisible until wanted; full text on hover, focus or tap.", cons:"On phones the text only shows after a tap; easy to overlook.", best:"Very clean grids; shoppers who care can explore."},
+ {n:"Coloured frame", tag:"Bold", place:"img",
+  html:s=>`<span class="s-frame ${s.cls}"><b>${s.short}</b></span>`,
+  pros:"Whole card signals the state; strongest for allergens.", cons:"Many coloured frames make a busy grid; heavy look.", best:"Using it only for Allergen, with a lighter style for matches."}
+];
+let st={w:"phone",t:"",pick:[]};
+try{ const s=JSON.parse(localStorage.getItem("tag-styles")||"null"); if(s) st={...st,...s}; }catch(e){}
+const save=()=>{ try{localStorage.setItem("tag-styles",JSON.stringify(st))}catch(e){} };
+function render(){
+  document.getElementById("list").className = st.w==="phone" ? "wrap phone" : "wrap";
+  document.querySelectorAll("[data-w]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.w===st.w));
+  document.querySelectorAll("[data-t]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.t===st.t));
+  if(st.t) document.documentElement.setAttribute("data-theme",st.t); else document.documentElement.removeAttribute("data-theme");
+  document.getElementById("short").textContent = st.pick.length ? st.pick.map(i=>`${i+1}. ${STYLES[i].n}`).join(" · ") : "None yet";
+  document.getElementById("list").innerHTML = STYLES.map((S,i)=>`<section class="opt" id="style-${i+1}">
+    <div class="opt__head"><h2>${i+1}. ${S.n} <small>${S.tag}</small></h2>
+    <div class="notes"><span><b>Strengths</b>${S.pros}</span><span><b>Limits</b>${S.cons}</span><span><b>Best for</b>${S.best}</span></div></div>
+    <div class="shelf">${STATES.map((s,k)=>{const p=PRODS[k%PRODS.length];
+      return `<article class="card" aria-label="${esc(p.t)}, ${s.long}"><div class="img"><img src="${p.img}" alt="" loading="lazy">${S.place==="img"?S.html(s):""}</div><span class="t">${esc(p.t)}</span><span class="pr">${p.p}</span>${S.place==="below"?S.html(s):""}<span class="state">State: ${s.long}</span></article>`;}).join("")}</div>
+    <button type="button" class="chip pick" data-pick="${i}" aria-pressed="${st.pick.includes(i)}">${st.pick.includes(i)?"Shortlisted ✓":"I like this one"}</button>
+  </section>`).join("");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-w],[data-t],[data-pick]"); if(!b) return;
+  if(b.dataset.w) st.w=b.dataset.w;
+  else if(b.dataset.t) st.t = st.t===b.dataset.t ? "" : b.dataset.t;
+  else { const i=+b.dataset.pick, k=st.pick.indexOf(i); k>-1?st.pick.splice(k,1):st.pick.push(i); }
+  save(); render();
+});
+render();
+</script>
