@@ -91,12 +91,23 @@
     if (r[0] > -1 && pf.brands.indexOf(t.brands[r[0]]) > -1) { extra++; o.reasons.push('From ' + t.brands[r[0]] + ', one of your favourite brands'); }
     if (r[1] > -1 && pf.types.indexOf(t.types[r[1]]) > -1) { extra++; o.reasons.push('A category you like: ' + t.types[r[1]].toLowerCase()); }
     if (pf.budget) { if (r[3] <= pf.budget) { extra++; o.reasons.push('Within your budget (up to $' + pf.budget + ')'); } else o.notes.push('Above your budget of $' + pf.budget); }
+    var at = r[9] ? r[9] : [], am = 0, amiss = 0;
+    (t.prefs ? t.prefs : []).forEach(function (sec) { sec.groups.forEach(function (g) {
+      var want = g.options.filter(function (x) { return pf.types.indexOf(x.v) > -1; }); if (!want.length) return;
+      var has = g.options.filter(function (x) { return at.indexOf(x.i) > -1; }); if (!has.length) return;
+      var hit = want.filter(function (x) { return at.indexOf(x.i) > -1; });
+      if (hit.length) { am++; o.reasons.push(g.label + ': ' + hit.map(function (x) { return x.label.toLowerCase(); }).join(', ')); }
+      else if (g.strict) { amiss++; o.notes.push(g.label + ' stated: ' + has.map(function (x) { return x.label.toLowerCase(); }).join(', ')); }
+    }); });
     var c = o.alerts.some(function (a) { return a.kind === 'confirmed'; });
     if (c) o.level = 'allergen';
     else if (o.alerts.length) o.level = 'review';
     else if (care && r[4] === 2) o.level = 'unverified';
     else if (cm.length && core + extra >= 2) o.level = 'great';
+    else if (am >= 2) o.level = 'great';
     else if (core >= 1) o.level = 'good';
+    else if (am >= 1) o.level = 'good';
+    if (amiss) { if (o.level === 'great') o.level = ''; if (o.level === 'good') o.level = ''; }
     return o;
   }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -269,6 +280,7 @@
     var app = document.getElementById('bp-profile-app'); if (!app) return;
     var t = D.tax, pf = load() || blank(), focusKeep = null;
     function done() { return [pf.skin_type, pf.concerns.length, pf.groups.length || pf.avoid.length || pf.sensitivity, pf.brands.length || pf.types.length, pf.budget, pf.time || pf.complexity].filter(Boolean).length; }
+    function prefsHtml() { return (t.prefs ? t.prefs : []).map(function (sec) { return '<section class="bp-pf__sec"><h2>' + esc(sec.title) + '</h2><p class="bp-pf__hint">' + esc(sec.hint) + '</p>' + sec.groups.map(function (g) { return '<h3>' + esc(g.label) + '</h3>' + chips('types', g.options.map(function (x) { return { v: x.v, label: x.label }; }), pf.types, 1); }).join('') + '</section>'; }).join(''); }
     function render() {
       var n = done();
       app.innerHTML =
@@ -276,7 +288,7 @@
         '<section class="bp-pf__sec"><h2>Your skin</h2><h3>Skin type</h3>' + chips('skin_type', t.skin_types.map(function (s) { return { v: s.h, label: s.label, sub: SKIN_HINT[s.h] || '', card: 1 }; }), pf.skin_type) +
         '<h3>How easily does your skin react?</h3>' + chips('sensitivity', [{ v: 'low', label: 'Rarely' }, { v: 'medium', label: 'Sometimes' }, { v: 'high', label: 'Often' }], pf.sensitivity) + '</section>' +
         '<section class="bp-pf__sec"><h2>Skin goals</h2><p class="bp-pf__hint">The same skin concerns you can filter by across the shop. Pick as many as you like.</p>' + chips('concerns', t.concerns.map(function (c) { return { v: c.h, label: c.goal, note: 'Skin concern: ' + c.label }; }), pf.concerns, 1) + '</section>' +
-        '<section class="bp-pf__sec"><h2>Allergies &amp; sensitivities</h2><p class="bp-pf__hint">Optional. We compare these with each product’s listed ingredients and warn you when something matches. We can only check products whose ingredient list we have, and no alert never means a product is safe for you.</p><h3>Ingredient groups to flag</h3>' +
+        prefsHtml() + '<section class="bp-pf__sec"><h2>Allergies &amp; sensitivities</h2><p class="bp-pf__hint">Optional. We compare these with each product’s listed ingredients and warn you when something matches. We can only check products whose ingredient list we have, and no alert never means a product is safe for you.</p><h3>Ingredient groups to flag</h3>' +
         chips('groups', t.groups.map(function (g) { return { v: g.k, label: g.label, note: g.note }; }), pf.groups, 1) +
         '<h3>Specific ingredients to avoid</h3>' + picker('avoid', 'Search an ingredient, e.g. limonene', pf.avoid) + '</section>' +
         '<section class="bp-pf__sec"><h2>Shopping preferences</h2><h3>Favourite brands</h3>' + picker('brands', 'Search a brand', pf.brands) +
