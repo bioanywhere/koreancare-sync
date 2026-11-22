@@ -223,3 +223,22 @@ API token works again: `apply_routine_tags.py apply --write`, then `apply_routin
   --batches` and send the files through the connector, then `metafieldsSet` with `routine_counts.json`.
 - If a reused supplier-tag collection (mists, sun-cushion, fragrance, nails, oral-care, inner-beauty, color-lenses)
   ever drifts from the `bp-` tags, create the `bp-` version; nothing checks this automatically yet.
+
+## Makeup and Hair & body cards, live counters (Nov 2026)
+
+- Makeup and Hair & body in `snippets/bp-routine-planner.liquid` use the same cards as Skin: number, title,
+  description, kind pills and "Shop this step". The Also group uses the "+" extra cards.
+- Makeup pills are tag views of the step collection, e.g. `/collections/makeup-base/bp-kind-cushion`. The
+  `bp-kind-*` tags come from `makeup_kind()` in `apply_routine_tags.py` (one kind per product, first match wins).
+  Hair & body pills use the supplier tags (`shampoo`, `hairessence`, `hairtreatment`, `hairstyling`,
+  `bodywash`, `bodylotion`, `handfoot`).
+- First paint counts: `bp_routine.kind_counts` (shop metafield, written by `counts --write`, also saved to
+  `routine_kind_counts.json`).
+- Live counts: `templates/collection.bp-count.liquid` returns `{"n": products_count, "all": all_products_count}`
+  for any collection URL (tag path and storefront filters included). The planner script re-counts every link
+  whose URL differs from its plain collection (kind tag, skin need, Match my profile filters) whenever a link URL
+  or the area changes, so each number equals what the link opens. A pill at 0 is hidden; a step at 0 shows
+  "Nothing matches your profile here yet".
+- Profile filters (`makeup_finish`, `base_shade`, `care_focus`) only narrow results once those filters are
+  turned on in Search & Discovery; until then the counts (correctly) show the unfiltered numbers.
+- New products: run `apply` (or `plan --json` + connector batches) so they get their `bp-kind-*` tag.

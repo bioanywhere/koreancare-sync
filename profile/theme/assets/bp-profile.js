@@ -271,7 +271,7 @@
   function rpLinks(root, pf, on) {
     var links = root.querySelectorAll('[data-bp-rp-link]');
     for (var i = 0; i < links.length; i++) {
-      var a = links[i], base = a.getAttribute('data-url') || '', h = base.split('/').pop(), groups = RP_LINKS[h];
+      var a = links[i], base = a.getAttribute('data-url') || '', h = a.getAttribute('data-h') || base.split('/').pop(), groups = RP_LINKS[h];
       if (!groups) continue;
       var href = base;
       if (on) {

@@ -11,7 +11,8 @@ ONLY tags that start with `bp-`. Supplier (Hypercape) tags are never added, remo
     # live: read every product through the Admin API, classify, and apply the bp- tag changes
     python3 apply_routine_tags.py apply            # dry run: prints what would change
     python3 apply_routine_tags.py apply --write    # really writes tagsAdd / tagsRemove (bp- tags only)
-    python3 apply_routine_tags.py counts --write   # refresh the shop metafield bp_routine.counts (chip counts)
+    python3 apply_routine_tags.py counts --write   # refresh the shop metafields bp_routine.counts (chip counts) and
+                                                   # bp_routine.kind_counts (Makeup / Hair & body pill counts)
 
 `apply` and `counts` use ../normalized/load/shopify_api.py (the direct Admin API token). While that token is
 broken (401), run `plan --batches DIR` and send the generated mutation files through the Shopify connector.
@@ -90,6 +91,28 @@ def makeup_group(title, tags):
     if MK_PREP.search(t): return "prep"
     return "base"
 
+# ------------------------------------------------------------------ makeup kinds (the routine planner's pills)
+# Per makeup group, the first matching kind wins; a product that matches none gets no kind tag (it still shows
+# under "Shop this step"). Tags: bp-kind-<kind>, used as tag paths: /collections/makeup-<group>/bp-kind-<kind>.
+MK_KINDS = {
+    "base": [("cushion", r"cushion"), ("foundation", r"foundation|skin tint|\bbb\b|\bcc\b|stick|fluid|balm|cover")],
+    "conceal-set": [("concealer", r"concealer|corrector"), ("setting-spray", r"fixer|fixing|setting (spray|mist)|\bmist\b"),
+                    ("powder", r"powder|\bpact\b")],
+    "cheeks": [("highlighter", r"highlight|heartlighter|glow|shimmer"), ("contour", r"contour|shading|bronz"),
+               ("blush", r"blush|cheek|blusher|multi stick|face palette")],
+    "eyes-brows": [("mascara", r"mascara|microcara|maxicara|\blash"), ("brow", r"\bbrows?\b|eyebrow"), ("eyeliner", r"liner|\bline\b"),
+                   ("eyeshadow", r"shadow|palette|glitter|pigment|eye")],
+    "lips": [("lip-gloss", r"gloss|plump|glow lip"), ("lip-tint", r"tint|stain|lacquer|jelly|water"),
+             ("lipstick", r"lipstick|rouge|\bstick\b|matte|velvet|balm|pencil|overlip|mood lip")],
+}
+
+def makeup_kind(group, title):
+    t = re.sub(r"^\s*\[[^\]]*\]\s*", "", title)
+    for k, rx in MK_KINDS.get(group, []):
+        if re.search(rx, t, re.I):
+            return k
+    return None
+
 # ------------------------------------------------------------------ starter sets (multi-step kits)
 STARTER = _rx(r"line gift set|travel kit|trial kit|skincare set of|soothing set|k-pharmacy set|correcting clinic|"
               r"protect & reverse|sunscreen & ampoule|blemish duo")
@@ -107,7 +130,11 @@ def bp_tags(title, tags):
     elif ty in OTHER:
         out = list(OTHER[ty])
     elif group == "makeup":
-        out = ["bp-makeup-" + makeup_group(title, sup)]
+        g = makeup_group(title, sup)
+        out = ["bp-makeup-" + g]
+        k = makeup_kind(g, title)
+        if k:
+            out.append("bp-kind-" + k)
         if ty == "makeup with SPF":
             out.append("bp-type-spf-makeup")
     elif ty == "set/kit" and STARTER.search(title) and not NOT_STARTER.search(title):
@@ -204,6 +231,25 @@ def counts(rows):
         out[h] = d
     return out
 
+# Routine planner pills that are tag views of a step collection: (collection handle, tag). Their counts go to the
+# shop metafield bp_routine.kind_counts as {"<handle>/<tag>": n} (first paint; the planner re-counts live).
+KIND_PILLS = [(h, t) for h, ts in [
+    ("makeup-base", ["bp-kind-cushion", "bp-kind-foundation", "bp-type-spf-makeup"]),
+    ("makeup-conceal-set", ["bp-kind-concealer", "bp-kind-powder", "bp-kind-setting-spray"]),
+    ("makeup-cheeks", ["bp-kind-blush", "bp-kind-highlighter", "bp-kind-contour"]),
+    ("makeup-eyes-brows", ["bp-kind-eyeshadow", "bp-kind-eyeliner", "bp-kind-mascara", "bp-kind-brow"]),
+    ("makeup-lips", ["bp-kind-lip-tint", "bp-kind-lip-gloss", "bp-kind-lipstick"]),
+    ("hair-body-hair", ["shampoo", "hairessence", "hairtreatment", "hairstyling"]),
+    ("hair-body-body-hands", ["bodywash", "bodylotion", "handfoot"])] for t in ts]
+
+def kind_counts(rows):
+    ctags = {h: set(t) for h, _, t, _ in COLLECTIONS}
+    out = {}
+    for h, tag in KIND_PILLS:
+        out[h + "/" + tag] = sum(1 for r in rows if r["status"] == "ACTIVE" and set(r["bp_tags"].split()) & ctags[h]
+                                 and tag in (r["bp_tags"].split() + r["supplier_tags"].split()))
+    return out
+
 def check(rows):
     """Invariants: no product in two main steps (or a step and weekly care); every skin-care kind is placed."""
     bad = []
@@ -248,6 +294,7 @@ def write_plan(rows):
     with open(HERE / "routine_tag_plan.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
     json.dump(counts(rows), open(HERE / "routine_counts.json", "w"), indent=1, sort_keys=True)
+    json.dump(kind_counts(rows), open(HERE / "routine_kind_counts.json", "w"), indent=1, sort_keys=True)
 
 def summary(rows):
     C = collections.Counter
@@ -264,11 +311,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("mode", choices=["plan", "apply", "counts"])
     ap.add_argument("--csv", default=str(HERE / "routine_products.csv"))
-    ap.add_argument("--batches", help="plan: write connector-ready mutation files into this folder")
+    ap.add_argument("--json", help="plan: read products from a JSON list of {id, handle, title, tags, status} "
+                    "(for example the storefront /products.json export) instead of --csv")
+    ap.add_argument("--batches",help="plan: write connector-ready mutation files into this folder")
     ap.add_argument("--write", action="store_true", help="apply/counts: really write to Shopify")
     a = ap.parse_args()
     if a.mode == "plan":
-        rows = plan(from_csv(a.csv)); write_plan(rows); summary(rows)
+        src = json.load(open(a.json)) if a.json else from_csv(a.csv)
+        rows = plan(src); write_plan(rows); summary(rows)
         if a.batches:
             d = Path(a.batches); d.mkdir(parents=True, exist_ok=True)
             for n, doc in enumerate(mutation_docs(rows)):
@@ -294,7 +344,8 @@ def main():
         if not a.write: print("dry run: nothing written (add --write)"); return
         shop = gql("{ shop { id } }")["shop"]["id"]
         d = gql('mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){ userErrors{field message} } }',
-                {"m": [{"ownerId": shop, "namespace": "bp_routine", "key": "counts", "type": "json", "value": json.dumps(c, sort_keys=True)}]})
+                {"m": [{"ownerId": shop, "namespace": "bp_routine", "key": "counts", "type": "json", "value": json.dumps(c, sort_keys=True)},
+                       {"ownerId": shop, "namespace": "bp_routine", "key": "kind_counts", "type": "json", "value": json.dumps(kind_counts(rows), sort_keys=True)}]})
         print("userErrors:", d["metafieldsSet"]["userErrors"])
 
 if __name__ == "__main__":
