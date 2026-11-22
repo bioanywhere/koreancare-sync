@@ -21,7 +21,7 @@
   };
 
   /* ---------- storage ---------- */
-  function blank() { return { v: 1, skin_type: '', sensitivity: '', concerns: [], groups: [], avoid: [], brands: [], types: [], budget: 0, time: '', complexity: '' }; }
+  function blank() { return { v: 1, skin_type: '', sensitivity: '', concerns: [], groups: [], avoid: [], brands: [], types: [], budget: 0, time: '' }; }
   function load() {
     try { var p = JSON.parse(localStorage.getItem(KEY)); if (!p) return null; var b = blank(); for (var k in b) if (p[k] === undefined) p[k] = b[k]; return p; } catch (e) { return null; }
   }
@@ -258,7 +258,6 @@
         var said = [];
         if (need) { var b = root.querySelector('[data-bp-rp-need="' + need + '"]'); if (b) { b.click(); said.push(label); } }
         if (pf.time === 'am' || pf.time === 'pm') { var tb = root.querySelector('[data-bp-rp-time="' + pf.time + '"]'); if (tb) { tb.click(); said.push(pf.time === 'am' ? 'morning' : 'evening'); } }
-        root.classList.toggle('bp-rp--minimal', pf.complexity === 'minimal'); if (pf.complexity === 'minimal') said.push('minimal routine (optional steps hidden)');
         setMode(true);
         slot.querySelector('[data-note]').textContent = said.length ? 'Applied: ' + said.join(', ') + '. Tap any chip to change it for this visit; your saved profile stays the same.' : 'Your profile has no skin concern the planner can use yet. Product labels and ingredient alerts still follow your profile.';
       };
@@ -279,8 +278,9 @@
   function profilePage() {
     var app = document.getElementById('bp-profile-app'); if (!app) return;
     var t = D.tax, pf = load() || blank(), focusKeep = null;
-    function done() { return [pf.skin_type, pf.concerns.length, pf.groups.length || pf.avoid.length || pf.sensitivity, pf.brands.length || pf.types.length, pf.budget, pf.time || pf.complexity].filter(Boolean).length; }
+    function done() { return [pf.skin_type, pf.concerns.length, pf.groups.length || pf.avoid.length || pf.sensitivity, pf.brands.length || pf.types.length, pf.budget, pf.time].filter(Boolean).length; }
     function prefsHtml() { return (t.prefs ? t.prefs : []).map(function (sec) { return '<section class="bp-pf__sec"><h2>' + esc(sec.title) + '</h2><p class="bp-pf__hint">' + esc(sec.hint) + '</p>' + sec.groups.map(function (g) { return '<h3>' + esc(g.label) + '</h3>' + chips('types', g.options.map(function (x) { return { v: x.v, label: x.label }; }), pf.types, 1); }).join('') + '</section>'; }).join(''); }
+    function timeList() { return pf.time === 'both' ? ['am', 'pm'] : (pf.time ? pf.time.split(',') : []); }
     function render() {
       var n = done();
       app.innerHTML =
@@ -294,8 +294,7 @@
         '<section class="bp-pf__sec"><h2>Shopping preferences</h2><h3>Favourite brands</h3>' + picker('brands', 'Search a brand', pf.brands) +
         '<h3>Favourite categories</h3>' + chips('types', t.types.filter(function (x, i) { return t.non_cosmetic.indexOf(i) < 0; }).map(function (x) { return { v: x, label: x }; }), pf.types, 1) +
         '<h3>Budget per product</h3>' + chips('budget', [{ v: '0', label: 'Any' }].concat(BUDGETS.map(function (b) { return { v: String(b), label: 'Up to $' + b }; })), String(pf.budget || 0)) +
-        '<h3>Routine</h3>' + chips('time', [{ v: 'am', label: 'Morning' }, { v: 'pm', label: 'Evening' }, { v: 'both', label: 'Both' }], pf.time) +
-        chips('complexity', [{ v: 'minimal', label: 'Minimal', note: 'Core steps only' }, { v: 'balanced', label: 'Balanced' }, { v: 'advanced', label: 'Advanced', note: 'All steps, including optional ones' }], pf.complexity) + '</section>' +
+        '<h3>When do you do your routine?</h3>' + chips('time', [{ v: 'am', label: 'Morning' }, { v: 'pm', label: 'Evening' }], timeList(), 1) + '</section>' +
         '<section class="bp-pf__sec bp-pf__sec--privacy"><h2>Your data, your control</h2><p>Your beauty profile is saved in this browser on this device. It is only copied to your customer account if you sign in and turn on account sync yourself. It is never shared with analytics or advertisers. ' + (CFG.signedIn ? '' : 'You do not need an account to use it. ') + 'Matches and alerts are worked out on your device from product data. They are information only and do not replace advice from a doctor or dermatologist.</p>' +
         '<div class="bp-pf__actions"><button type="button" class="bp-pf__btn" data-act="export">Copy profile code</button><button type="button" class="bp-pf__btn" data-act="import">Paste profile code</button><button type="button" class="bp-pf__btn bp-pf__btn--danger" data-act="delete">Delete my profile</button></div><p class="bp-pf__hint">To use the same profile on another phone or computer, copy the code here and paste it there.</p></section>' +
         '<div class="bp-pf__next"><a class="bp-pf__cta" href="/pages/routine">Build my routine</a><a class="bp-pf__cta bp-pf__cta--ghost" href="/collections/all">Shop with my profile</a></div>';
@@ -308,6 +307,7 @@
         var f = b.getAttribute('data-f'), v = b.getAttribute('data-v');
         if (Array.isArray(pf[f])) { var i = pf[f].indexOf(v); i > -1 ? pf[f].splice(i, 1) : pf[f].push(v); }
         else if (f === 'budget') pf.budget = parseFloat(v) || 0;
+        else if (f === 'time') { var tl = timeList(), ti = tl.indexOf(v); if (ti > -1) tl.splice(ti, 1); else tl.push(v); pf.time = tl.sort().join(','); }
         else pf[f] = pf[f] === v ? '' : v;
         focusKeep = '[data-f="' + f + '"][data-v="' + v.replace(/"/g, '\\"') + '"]'; commit();
       } else if (rm) { var a = pf[rm.getAttribute('data-rm')], j = a.indexOf(rm.getAttribute('data-v')); if (j > -1) a.splice(j, 1); commit(); }
