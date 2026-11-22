@@ -69,21 +69,22 @@ def _rx(p):
 
 # ------------------------------------------------------------------ makeup groups (application order)
 MK_CHEEK = _rx(r"blush|cheek|highlight|heartlighter|contour|shading|bronz|aegyo|glow gel")
-MK_LIP = _rx(r"\blips?\b|tint\b|rouge|gloss|lipstick|lip ?stain|glow stick|lacquer")
-MK_EYE = _rx(r"\beyes?\b|shadow|palette|liner|mascara|\bbrow|lash|glitter")
-MK_PREP = _rx(r"primer|tone[- ]?up|make ?up base|makeup base|layering fit base|color correct|\bbase\b")
-MK_SET = _rx(r"concealer|powder|\bpact\b|setting|fixer|fixing|finish")
+MK_LIP = _rx(r"\blips?\b|tint\b|rouge|gloss|lipstick|lip ?stain|glow stick|lacquer|melting balm")
+MK_EYE = _rx(r"\beyes?\b|shadow|palette|liner|mascara|\bbrows?\b|eyebrow|lash|glitter")
+MK_PREP = _rx(r"primer|tone[- ]?up|make ?up base|makeup base|layering fit base|color correct|\bbase(\b|_)|face blur")
+MK_SET = _rx(r"concealer|powder|\bpact\b|setting|fixer|fixing|finish|sealer")
 MK_BASE = _rx(r"cushion|foundation|skin tint|\bbb\b|\bcc\b")
 
 def makeup_group(title, tags):
     t = re.sub(r"^\s*\[[^\]]*\]\s*", "", title)
     tg = set(tags)
+    if re.search(r"\beye ?(palette|shadow)|aegyo", t, re.I): return "eyes-brows"  # "Eye Palette - Nude Blush", under-eye makers
     if "lip" in tg and not MK_BASE.search(t): return "lips"
     if "cheek" in tg: return "cheeks"
     if ("eye" in tg or "brow" in tg) and not MK_CHEEK.search(t): return "eyes-brows"
     if "eye" in tg: return "cheeks"
     # base-tagged or untagged makeup: decide by the title
-    if re.search(r"lip ?& ?cheek|blush|cheek|highlight|glow gel|shading|contour", t, re.I): return "cheeks"
+    if re.search(r"lip ?& ?cheek|blush|cheek|highlight|heartlighter|glow gel|shading|contour", t, re.I): return "cheeks"
     if MK_LIP.search(t) and not MK_BASE.search(t): return "lips"
     if MK_EYE.search(t) and not MK_BASE.search(t): return "eyes-brows"
     if MK_BASE.search(t): return "base"
@@ -96,15 +97,24 @@ def makeup_group(title, tags):
 # under "Shop this step"). Tags: bp-kind-<kind>, used as tag paths: /collections/makeup-<group>/bp-kind-<kind>.
 MK_KINDS = {
     "base": [("cushion", r"cushion"), ("foundation", r"foundation|skin tint|\bbb\b|\bcc\b|stick|fluid|balm|cover")],
-    "conceal-set": [("concealer", r"concealer|corrector"), ("setting-spray", r"fixer|fixing|setting (spray|mist)|\bmist\b"),
-                    ("powder", r"powder|\bpact\b")],
+    "conceal-set": [("concealer", r"concealer|corrector"), ("powder", r"powder|\bpact\b"),
+                    ("setting-spray", r"fixer|fixing|setting (spray|mist)|\bmist\b")],
     "cheeks": [("highlighter", r"highlight|heartlighter|glow|shimmer"), ("contour", r"contour|shading|bronz"),
                ("blush", r"blush|cheek|blusher|multi stick|face palette")],
     "eyes-brows": [("mascara", r"mascara|microcara|maxicara|\blash"), ("brow", r"\bbrows?\b|eyebrow"), ("eyeliner", r"liner|\bline\b"),
                    ("eyeshadow", r"shadow|palette|glitter|pigment|eye")],
-    "lips": [("lip-gloss", r"gloss|plump|glow lip"), ("lip-tint", r"tint|stain|lacquer|jelly|water"),
+    "lips": [("lip-gloss", r"\bgloss\b|plump|glow lip"), ("lip-tint", r"tint|stain|lacquer|jelly(?! stick)|water"),
              ("lipstick", r"lipstick|rouge|\bstick\b|matte|velvet|balm|pencil|overlip|mood lip")],
 }
+
+# Body & hands pill "Body lotions & creams": the supplier tag bodylotion is not on every body cream, so also read
+# the title (creams, butters, body oils and balms that are not hand / foot care or washes).
+def body_moisturiser(title, sup):
+    t = re.sub(r"^\s*\[[^\]]*\]\s*", "", title)
+    if re.search(r"glove|clean|wash|scrub|soap", t, re.I): return False
+    if "bodylotion" in sup: return True
+    if "handfoot" in sup or "bodywash" in sup: return False
+    return bool(re.search(r"lotion|cream|butter|body oil|balm|moistur", t, re.I)) and not re.search(r"hand|foot|wash|scrub|highlight", t, re.I)
 
 def makeup_kind(group, title):
     t = re.sub(r"^\s*\[[^\]]*\]\s*", "", title)
@@ -129,6 +139,8 @@ def bp_tags(title, tags):
         out = list(SKIN[ty])
     elif ty in OTHER:
         out = list(OTHER[ty])
+        if "bp-hb-body" in out and body_moisturiser(title, sup):
+            out.append("bp-kind-body-moisturiser")
     elif group == "makeup":
         g = makeup_group(title, sup)
         out = ["bp-makeup-" + g]
@@ -240,7 +252,7 @@ KIND_PILLS = [(h, t) for h, ts in [
     ("makeup-eyes-brows", ["bp-kind-eyeshadow", "bp-kind-eyeliner", "bp-kind-mascara", "bp-kind-brow"]),
     ("makeup-lips", ["bp-kind-lip-tint", "bp-kind-lip-gloss", "bp-kind-lipstick"]),
     ("hair-body-hair", ["shampoo", "hairessence", "hairtreatment", "hairstyling"]),
-    ("hair-body-body-hands", ["bodywash", "bodylotion", "handfoot"])] for t in ts]
+    ("hair-body-body-hands", ["bodywash", "bp-kind-body-moisturiser", "handfoot"])] for t in ts]
 
 def kind_counts(rows):
     ctags = {h: set(t) for h, _, t, _ in COLLECTIONS}

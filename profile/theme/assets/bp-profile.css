@@ -80,8 +80,8 @@
 .bp-pf__motto{margin:18px 0 0;font-size:.875rem;color:var(--bp-ink-2)}
 .bp-rp .bp-rp__use{background:var(--bp-accent);border-color:var(--bp-accent);color:var(--bp-on-accent)}
 .bp-pf__sync{margin-top:14px;padding-top:12px;border-top:1px solid var(--bp-line)}
-
 .bp-pf__acct{margin:-10px 0 20px;font-size:.9rem;color:var(--bp-ink-2)}.bp-pf__acct a{color:var(--bp-ink);font-weight:700;text-underline-offset:3px}
+
 /* Status pill on product cards (top-left, inside the image box). */
 .bp-rib{position:absolute;z-index:2;top:8px;left:8px;display:inline-flex;align-items:center;gap:5px;min-width:0;max-width:calc(100% - 16px);padding:4px 9px 4px 7px;border-radius:999px;
   background:rgb(255 255 255 / .94);color:#0E1A2B;font:700 .6875rem/1.15 var(--font-body--family),sans-serif;white-space:nowrap;box-shadow:0 1px 4px rgb(14 26 43 / .16);pointer-events:auto}
@@ -99,3 +99,8 @@
 .bp-rp .bp-rp__match{box-sizing:border-box;width:auto;max-width:none;margin:0 0 14px}
 .bp-rp--sheet .bp-rp__match{padding:8px 10px;gap:8px 10px}
 .bp-rp--sheet .bp-rp__match .bp-matchbar__txt{flex-basis:100%;font-size:.8125rem}
+/* Routine planner: a format pill that matches the profile ("Your pick"), first in its card while Match my profile is on */
+.bp-rp .bp-rp__link--pick{background:var(--bp-ink,#0f1b2d);color:#fff;box-shadow:0 0 0 2px var(--bp-ink,#0f1b2d)}
+.bp-rp .bp-rp__link--pick .bp-rp__link-n{color:rgba(255,255,255,.78)}
+.bp-rp .bp-rp__pick{display:inline-flex;align-items:center;gap:3px;padding:1px 6px;border-radius:999px;background:#fff;color:var(--bp-ink,#0f1b2d);font-size:.6875rem;font-weight:700;letter-spacing:.01em}
+.bp-rp .bp-rp__pick::before{content:"";width:8px;height:5px;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-1px) rotate(-45deg)}

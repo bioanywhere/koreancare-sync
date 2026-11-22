@@ -65,7 +65,7 @@ def ptype(p):
         # gift sets and travel kits read better as sets than as their first item's type
         if tags & {"skincareset", "set", "bundle", "bp-starter-set"} or re.search(r"gift set|travel kit|\bkit\b", p["title"], re.I):
             return "Set & kit"
-    if tags & {"bp-makeup-cheeks", "bp-makeup-lips"} and re.search(r"eye ?(shadow|palette|liner)|mascara|\bbrow", p["title"], re.I):
+    if tags & {"bp-makeup-cheeks", "bp-makeup-lips"} and re.search(r"eye ?(shadow|palette|liner)|mascara|\bbrows?\b|eyebrow", p["title"], re.I):
         return "Eye & brow makeup"
     for tag, label in TYPE:
         if tag in tags:

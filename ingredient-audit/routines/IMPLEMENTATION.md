@@ -242,3 +242,13 @@ API token works again: `apply_routine_tags.py apply --write`, then `apply_routin
 - Profile filters (`makeup_finish`, `base_shade`, `care_focus`) only narrow results once those filters are
   turned on in Search & Discovery; until then the counts (correctly) show the unfiltered numbers.
 - New products: run `apply` (or `plan --json` + connector batches) so they get their `bp-kind-*` tag.
+
+## Second check of the classification (audit_kinds.py)
+
+`audit_kinds.py LIVE_JSON ../../profile/data_full.json` re-reads every title with its own vocabulary and cross-checks
+the tags against the type metafield and the profile engine's format attributes. First run (Nov 2026) found and
+fixed: lip balms filed as Base, Heartlighter / Aegyo-sal / Skin Veil Base / Face Blur / Multi Sealer / "Eye Palette -
+Blush" in the wrong step, jelly sticks and "Tint Glossy" in the wrong lip pill, a fixing pact as setting spray, body
+creams outside every pill (new `bp-kind-body-moisturiser`, pill "Body lotions & creams"), and `\bbrow` matching
+"Brown" (15 product type metafields corrected). Remaining `weak-kind` lines are read by hand and correct (BB creams,
+"Oh My Line" liners, blending sticks, face palettes). Latest report: `audit_kinds.csv`.

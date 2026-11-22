@@ -281,9 +281,42 @@
       }
       if (a.getAttribute('href') !== href) a.setAttribute('href', href);
     }
+    rpPicked(root, pf, on);
+  }
+  /* Format preferences (Cushion, Foundation, Tint, Gloss, SPF base ...) mark the matching pill as "Your pick" and
+     put it first in its card; switching Match my profile off puts every pill back in its place. */
+  var RP_PICK = { 'base:Cushion': 'bp-kind-cushion', 'base:Foundation': 'bp-kind-foundation', 'base:BB & CC cream': 'bp-kind-foundation',
+    'base:Powder & pact': 'bp-kind-powder', 'lip:Tint': 'bp-kind-lip-tint', 'lip:Gloss': 'bp-kind-lip-gloss',
+    'lip:Lipstick & stick': 'bp-kind-lipstick', 'spf:Base makeup with SPF': 'bp-type-spf-makeup' };
+  function rpPickTags(pf) {
+    var out = {};
+    pf.types.forEach(function (v) { var t = RP_PICK[v.replace(/^attr:/, '')]; if (t) out[t] = 1; });
+    return out;
+  }
+  function rpPicked(root, pf, on) {
+    var picks = on ? rpPickTags(pf) : {}, lbl = root.getAttribute('data-pick-label') || 'Your pick';
+    var boxes = root.querySelectorAll('.bp-rp__kinds');
+    for (var i = 0; i < boxes.length; i++) {
+      var box = boxes[i], pills = [].slice.call(box.querySelectorAll('[data-bp-rp-link]'));
+      pills.forEach(function (a, n) { if (!a.hasAttribute('data-o')) a.setAttribute('data-o', n); });
+      pills.forEach(function (a) {
+        var is = !!picks[a.getAttribute('data-tag')], has = a.classList.contains('bp-rp__link--pick');
+        if (is === has) return;
+        a.classList.toggle('bp-rp__link--pick', is);
+        var m = a.querySelector('.bp-rp__pick');
+        if (is && !m) { m = document.createElement('span'); m.className = 'bp-rp__pick'; m.textContent = lbl; a.insertBefore(m, a.firstChild); }
+        if (!is && m) m.remove();
+      });
+      pills.sort(function (x, y) {
+        var px = x.classList.contains('bp-rp__link--pick') ? 0 : 1, py = y.classList.contains('bp-rp__link--pick') ? 0 : 1;
+        return px - py || x.getAttribute('data-o') - y.getAttribute('data-o');
+      });
+      var same = pills.every(function (a, n) { return box.children[n] === a; });
+      if (!same) pills.forEach(function (a) { box.appendChild(a); });
+    }
   }
   function rpSummary(pf) {
-    var sk = rpSkin(pf), parts = [], mk = rpPicks(pf, 'shade').concat(rpPicks(pf, 'finish')), hb = rpPicks(pf, 'hair').concat(rpPicks(pf, 'body'));
+    var sk = rpSkin(pf), parts = [], mk = rpPicks(pf, 'shade').concat(rpPicks(pf, 'finish'), rpPicks(pf, 'base'), rpPicks(pf, 'lip'), rpPicks(pf, 'spf').map(function () { return 'SPF base'; })), hb = rpPicks(pf, 'hair').concat(rpPicks(pf, 'body'));
     var skin = [sk.label, sk.time === 'am' ? 'morning' : sk.time === 'pm' ? 'evening' : ''].filter(Boolean);
     if (skin.length) parts.push('Skin: ' + skin.join(', '));
     if (mk.length) parts.push('Makeup: ' + mk.join(', '));
