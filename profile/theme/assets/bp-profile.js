@@ -20,6 +20,8 @@
     unverified: { label: 'Ingredients not verified', cls: 'muted' }, great: { label: 'Great match', cls: 'great' }, good: { label: 'Good match', cls: 'good' }
   };
 
+  var RIB = { great: 'Great match', good: 'Good match', review: 'Review', allergen: '⚠ Allergen', unverified: 'Unverified' };
+
   /* ---------- storage ---------- */
   function blank() { return { v: 1, skin_type: '', sensitivity: '', concerns: [], groups: [], avoid: [], brands: [], types: [], budget: 0, time: '' }; }
   function load() {
@@ -125,14 +127,24 @@
     var cards = document.querySelectorAll('.product-grid__item, .resource-card, .bp-ss-prod');
     for (var i = 0; i < cards.length; i++) {
       var el = cards[i], a = el.querySelector('a[href*="/products/"]'); if (!a) continue;
-      var h = handleOf(a.getAttribute('href')), old = el.querySelector(':scope > .bp-mb-row');
+      var h = handleOf(a.getAttribute('href')), old = el.querySelector('.bp-rib, :scope > .bp-mb-row');
       var o = pf ? evaluate(h, pf) : null, html = o ? badge(o) : '', key = h + (o ? o.level : '');
       if (old && old.getAttribute('data-k') === key) continue;
       if (old) old.remove();
       if (!html) continue;
-      var row = document.createElement('p'); row.className = 'bp-mb-row'; row.setAttribute('data-k', key);
       var why = o.alerts.length ? o.alerts.map(function (x) { return (x.group || 'Listed ingredient') + ': ' + x.ing.join(', '); }).join(' · ') : o.reasons.join(' · ');
-      row.innerHTML = html; row.title = why; el.appendChild(row);
+      var media = el.querySelector('.card-gallery, .resource-card__media, .bp-ss-prod__img');
+      if (media) {
+        /* Corner ribbon inside the image box: the box clips it, so it never spills onto other cards. */
+        var L = LEVEL[o.level], rib = document.createElement('span');
+        rib.className = 'bp-rib bp-rib--' + L.cls; rib.setAttribute('data-k', key); rib.textContent = RIB[o.level] || L.label;
+        rib.setAttribute('aria-label', L.label + (why ? '. ' + why : '')); rib.title = L.label + (why ? ': ' + why : '');
+        if (getComputedStyle(media).position === 'static') media.style.position = 'relative';
+        media.appendChild(rib);
+      } else {
+        var row = document.createElement('p'); row.className = 'bp-mb-row'; row.setAttribute('data-k', key);
+        row.innerHTML = html; row.title = why; el.appendChild(row);
+      }
     }
   }
   function urlFilters() {
@@ -366,7 +378,7 @@
       document.addEventListener('bp:profile', refresh);
       var main = document.querySelector('main') || document.body;
       new MutationObserver(function (ms) {
-        for (var i = 0; i < ms.length; i++) { var tg = ms[i].target; if (tg.closest && tg.closest('.bp-pp, .bp-matchbar, .bp-mb-row, #bp-profile-app, .bp-rp__profile, .bp-cart-alert')) continue; clearTimeout(timer); timer = setTimeout(refresh, 250); return; }
+        for (var i = 0; i < ms.length; i++) { var tg = ms[i].target; if (tg.closest && tg.closest('.bp-pp, .bp-matchbar, .bp-mb-row, .bp-rib, #bp-profile-app, .bp-rp__profile, .bp-cart-alert')) continue; clearTimeout(timer); timer = setTimeout(refresh, 250); return; }
       }).observe(main, { childList: true, subtree: true });
     }).catch(function () {});
   }
