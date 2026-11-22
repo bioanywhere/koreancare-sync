@@ -82,14 +82,15 @@
 .bp-pf__sync{margin-top:14px;padding-top:12px;border-top:1px solid var(--bp-line)}
 
 .bp-pf__acct{margin:-10px 0 20px;font-size:.9rem;color:var(--bp-ink-2)}.bp-pf__acct a{color:var(--bp-ink);font-weight:700;text-underline-offset:3px}
-/* Corner ribbon on product cards (top-right, inside the image box, which clips it). */
-.bp-rib{position:absolute;z-index:2;top:22px;right:-36px;width:150px;padding:4px 0;transform:rotate(45deg);text-align:center;pointer-events:auto;
-  font:800 .625rem/1.15 var(--font-body--family),sans-serif;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;box-shadow:0 2px 6px rgb(14 26 43 / .22)}
-.bp-rib--great{background:var(--bp-ink);color:var(--bp-bg)}
-.bp-rib--good{background:var(--bp-bg);color:var(--bp-ink);box-shadow:0 0 0 1.5px var(--bp-ink) inset,0 2px 6px rgb(14 26 43 / .18)}
-.bp-rib--warn{background:#FFD45C;color:#3D2C00}
-.bp-rib--alert{background:#B3261E;color:#fff}
-.bp-rib--muted{background:#E6EAF1;color:#3B4657}
-[data-bp-theme="dark"] .bp-rib--muted{background:#2A3A55;color:#DCE4F0}
-@media (min-width:750px){.bp-rib{top:24px;right:-34px;width:160px;font-size:.6875rem;padding:5px 0}}
-@media (max-width:420px){.bp-rib{top:18px;right:-40px;width:140px;font-size:.5625rem}}
+/* Status pill on product cards (top-left, inside the image box). */
+.bp-rib{position:absolute;z-index:2;top:8px;left:8px;display:inline-flex;align-items:center;gap:5px;min-width:0;max-width:calc(100% - 16px);padding:4px 9px 4px 7px;border-radius:999px;
+  background:rgb(255 255 255 / .94);color:#0E1A2B;font:700 .6875rem/1.15 var(--font-body--family),sans-serif;white-space:nowrap;box-shadow:0 1px 4px rgb(14 26 43 / .16);pointer-events:auto}
+.bp-rib span{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.bp-rib i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--rib,#0E1A2B)}
+.bp-rib--great{--rib:#0E1A2B}
+.bp-rib--good{--rib:#1F9D5B}
+.bp-rib--warn{--rib:#E0A800}
+.bp-rib--muted{--rib:#8E9BB0}
+.bp-rib--alert{background:#B3261E;color:#FFFFFF;--rib:#FFFFFF}
+@media (min-width:750px){.bp-rib{top:10px;left:10px;font-size:.75rem;padding:5px 11px 5px 8px}}
+@media (max-width:420px){.bp-rib{top:6px;left:6px;font-size:.625rem;padding:3px 8px 3px 6px;gap:4px}.bp-rib i{width:7px;height:7px}}

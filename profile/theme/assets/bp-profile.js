@@ -135,9 +135,9 @@
       var why = o.alerts.length ? o.alerts.map(function (x) { return (x.group || 'Listed ingredient') + ': ' + x.ing.join(', '); }).join(' · ') : o.reasons.join(' · ');
       var media = el.querySelector('.card-gallery, .resource-card__media, .bp-ss-prod__img');
       if (media) {
-        /* Corner ribbon inside the image box: the box clips it, so it never spills onto other cards. */
+        /* Status pill inside the image box (top-left): the box clips it, so it never spills onto other cards. */
         var L = LEVEL[o.level], rib = document.createElement('span');
-        rib.className = 'bp-rib bp-rib--' + L.cls; rib.setAttribute('data-k', key); rib.textContent = RIB[o.level] || L.label;
+        rib.className = 'bp-rib bp-rib--' + L.cls; rib.setAttribute('data-k', key); rib.innerHTML = '<i aria-hidden="true"></i><span>' + esc(L.label) + '</span>';
         rib.setAttribute('aria-label', L.label + (why ? '. ' + why : '')); rib.title = L.label + (why ? ': ' + why : '');
         if (getComputedStyle(media).position === 'static') media.style.position = 'relative';
         media.appendChild(rib);
