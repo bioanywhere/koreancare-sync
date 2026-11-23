@@ -1,0 +1,177 @@
+[
+{
+"id": "gid://shopify/Product/9186507128903",
+"handle": "reblocell-nocnoc-needle-shot",
+"brand": "Reblocell",
+"name": "nocnoc Needle Shot",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9186135441479",
+"handle": "redcookies-brownie-velvet-lip-tint-4g",
+"brand": "RedCookies",
+"name": "BROWNIE VELVET LIP TINT 4g",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9186637578311",
+"handle": "ruminae-bouncy-eye-serum-30ml",
+"brand": "Ruminae",
+"name": "Bouncy Eye Serum 30ml",
+"type": "Eye care"
+},
+{
+"id": "gid://shopify/Product/9182534238279",
+"handle": "ruminae-regene-eyelash-serum-10ml",
+"brand": "Ruminae",
+"name": "Regene Eyelash Serum 10ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9183846105159",
+"handle": "ruminae-smooth-eye-cream-30ml",
+"brand": "Ruminae",
+"name": "Smooth Eye Cream 30ml",
+"type": "Eye care"
+},
+{
+"id": "gid://shopify/Product/9186369863751",
+"handle": "sioris-light-it-up-essener-100ml",
+"brand": "Sioris",
+"name": "Light it up essener 100ml",
+"type": "Essence"
+},
+{
+"id": "gid://shopify/Product/9183344361543",
+"handle": "skin1004-spot-cover-patch-22ea",
+"brand": "Skin1004",
+"name": "Spot Cover Patch 22ea",
+"type": "Spot care"
+},
+{
+"id": "gid://shopify/Product/9182355849287",
+"handle": "somebymi-aha-bha-pha-30days-miracle-acne-clear-foam-100ml",
+"brand": "SomeByMi",
+"name": "AHA-BHA-PHA 30DAYS MIRACLE ACNE CLEAR FOAM 100ml",
+"type": "Cleanser"
+},
+{
+"id": "gid://shopify/Product/9185774895175",
+"handle": "somebymi-bye-bye-blackhead-30-days-miracle-green-tea-tox-bubble-cleanser-120g",
+"brand": "SomeByMi",
+"name": "BYE BYE BLACKHEAD 30 DAYS MIRACLE GREEN TEA TOX BUBBLE CLEANSER 120g",
+"type": "Cleanser"
+},
+{
+"id": "gid://shopify/Product/9186177417287",
+"handle": "somebymi-beta-panthenol-repair-toner-150ml",
+"brand": "SomeByMi",
+"name": "Beta Panthenol Repair Toner 150ml",
+"type": "Toner"
+},
+{
+"id": "gid://shopify/Product/9184532299847",
+"handle": "somebymi-super-matcha-pore-tightening-toner-150ml",
+"brand": "SomeByMi",
+"name": "SUPER MATCHA PORE TIGHTENING TONER 150ml",
+"type": "Toner"
+},
+{
+"id": "gid://shopify/Product/9186134851655",
+"handle": "sulwhasoo-concentrated-ginseng-rejuvenating-eye-cream-15ml",
+"brand": "Sulwhasoo",
+"name": "Concentrated Ginseng Rejuvenating Eye Cream 15ml",
+"type": "Eye care"
+},
+{
+"id": "gid://shopify/Product/9183848988743",
+"handle": "sulwhasoo-perfecting-foundation-35ml-no-21c-cool-beige",
+"brand": "Sulwhasoo",
+"name": "Perfecting Foundation 35ml -No.21C Cool Beige",
+"type": "Base makeup"
+},
+{
+"id": "gid://shopify/Product/9186018525255",
+"handle": "thefaceshop-calendula-essential-moisture-cream-50ml",
+"brand": "Thefaceshop",
+"name": "CALENDULA ESSENTIAL MOISTURE CREAM 50ml",
+"type": "Cream"
+},
+{
+"id": "gid://shopify/Product/9183846203463",
+"handle": "thefaceshop-rice-water-bright-rice-bran-pore-peeling-to-foaming-cleanser-150g",
+"brand": "Thefaceshop",
+"name": "RICE WATER BRIGHT Rice Bran Pore Peeling to Foaming Cleanser 150g",
+"type": "Exfoliator & peel"
+},
+{
+"id": "gid://shopify/Product/9186455945287",
+"handle": "tiam-b3-niacin-sunscreen-50ml",
+"brand": "Tiam",
+"name": "B3 Niacin Sunscreen 50ml",
+"type": "Sunscreen"
+},
+{
+"id": "gid://shopify/Product/9186385854535",
+"handle": "tiam-surprise-b-patch-24-count-pack-of-1",
+"brand": "TIAM",
+"name": "Surprise B Patch (24 Count, Pack of 1)",
+"type": "Patches"
+},
+{
+"id": "gid://shopify/Product/9186380578887",
+"handle": "tiam-surprise-h-patch-18-count-pack-of-1",
+"brand": "TIAM",
+"name": "Surprise H Patch (18 Count, Pack of 1)",
+"type": "Patches"
+},
+{
+"id": "gid://shopify/Product/9183577636935",
+"handle": "tiptoe-mousse-tang-lip-matter-6-colors",
+"brand": "Tiptoe",
+"name": "Mousse Tang Lip Matter - 6 Colors",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9186150318151",
+"handle": "tonymoly-luminous-goddess-aura-bb-cream-45g-no-2-natural-beige",
+"brand": "TONYMOLY",
+"name": "Luminous Goddess Aura BB Cream 45g - No. 2 Natural Beige",
+"type": "Base makeup"
+},
+{
+"id": "gid://shopify/Product/9183552438343",
+"handle": "unleashia-a-by-unleashia-berry-cool-plumping-lip-balm-1-2g-2-colors",
+"brand": "Unleashia",
+"name": "A by Unleashia Berry Cool Plumping Lip Balm 1.2g - 2 Colors",
+"type": "Lip care"
+},
+{
+"id": "gid://shopify/Product/9183549227079",
+"handle": "unleashia-a-by-unleashia-cotton-candy-face-palette-1-3g-6-colors",
+"brand": "Unleashia",
+"name": "A by Unleashia Cotton Candy Face Palette 1.3g - 6 Colors",
+"type": "Blush & cheek"
+},
+{
+"id": "gid://shopify/Product/9182058971207",
+"handle": "unleashia-a-by-unleashia-lift-lock-fixing-mascara-no-1-clear-black-3-7g",
+"brand": "Unleashia",
+"name": "A by Unleashia Lift Lock Fixing Mascara No.1 Clear Black 3.7g",
+"type": "Eye & brow makeup"
+},
+{
+"id": "gid://shopify/Product/9181358063687",
+"handle": "unleashia-a-by-unleashia-pillow-kiss-lip-pencil-0-3g-3-colors",
+"brand": "Unleashia",
+"name": "A by Unleashia Pillow Kiss Lip Pencil 0.3g - 3 Colors",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9183554306119",
+"handle": "unleashia-a-by-unleashia-real-fine-1mm-eyebrow-pencil-0-025g-2-colors",
+"brand": "Unleashia",
+"name": "A by Unleashia Real Fine 1mm Eyebrow Pencil 0.025g - 2 Colors",
+"type": "Eye & brow makeup"
+}
+]

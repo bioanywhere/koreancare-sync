@@ -1,0 +1,177 @@
+[
+{
+"id": "gid://shopify/Product/9186184298567",
+"handle": "dr-g-red-blemish-clear-quick-soothing-pads-70ea",
+"brand": "Dr.G",
+"name": "Red Blemish Clear Quick Soothing Pads 70ea",
+"type": "Toner pad"
+},
+{
+"id": "gid://shopify/Product/9186184790087",
+"handle": "dr-g-royal-black-snail-ampoule-30ml",
+"brand": "Dr.G",
+"name": "Royal Black Snail Ampoule 30ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9186184953927",
+"handle": "dr-g-royal-black-snail-cream-mask-1ea-16g",
+"brand": "Dr.G",
+"name": "Royal Black Snail Cream Mask 1ea 16g",
+"type": "Sheet mask"
+},
+{
+"id": "gid://shopify/Product/9181281452103",
+"handle": "dr-g-royal-black-snail-first-essence-165ml",
+"brand": "Dr.G",
+"name": "Royal Black Snail First Essence 165ml",
+"type": "Essence"
+},
+{
+"id": "gid://shopify/Product/9183797706823",
+"handle": "dr-jart-britamine-brightening-plumping-mask-5ea",
+"brand": "Dr.Jart+",
+"name": "Britamine Brightening Plumping Mask 5ea",
+"type": "Sheet mask"
+},
+{
+"id": "gid://shopify/Product/9183798165575",
+"handle": "dr-jart-britamine-brightening-serum-8ml",
+"brand": "Dr.Jart+",
+"name": "Britamine Brightening Serum 8ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9181371957319",
+"handle": "dr-jart-cryo-sorbet™-icy-cooling-facial-mask-4ea",
+"brand": "Dr.Jart+",
+"name": "Cryo Sorbet™ Icy Cooling Facial Mask 4ea",
+"type": "Sheet mask"
+},
+{
+"id": "gid://shopify/Product/9181391290439",
+"handle": "dr-jart-dermaclear-hydrating-ph-gel-cleanser-150ml",
+"brand": "Dr.Jart+",
+"name": "Dermaclear Hydrating pH Gel Cleanser 150ml",
+"type": "Cleanser"
+},
+{
+"id": "gid://shopify/Product/9183790334023",
+"handle": "dr-jart-every-sun-day™-invisible-priming-korean-sunscreen-stick-spf40-pa-19g",
+"brand": "Dr.Jart+",
+"name": "Every Sun Day™ Invisible Priming Korean Sunscreen Stick SPF40 PA+++ 19g",
+"type": "Sun stick"
+},
+{
+"id": "gid://shopify/Product/9183790825543",
+"handle": "dr-jart-hydro-firming-mask-30g-1ea",
+"brand": "Dr.Jart+",
+"name": "Hydro Firming Mask 30g 1ea",
+"type": "Sheet mask"
+},
+{
+"id": "gid://shopify/Product/9183796691015",
+"handle": "dr-jart-prejuvenation-firming-bakuchiol-cream-50ml",
+"brand": "Dr.Jart+",
+"name": "Prejuvenation Firming Bakuchiol Cream 50ml",
+"type": "Cream"
+},
+{
+"id": "gid://shopify/Product/9183791382599",
+"handle": "dr-jart-prejuvenation-firming-bakuchiol-serum-50ml",
+"brand": "Dr.Jart+",
+"name": "Prejuvenation Firming Bakuchiol Serum 50ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9183880544327",
+"handle": "espoir-tone-pairing-contour-palette-10g-cool-gray",
+"brand": "Espoir",
+"name": "Tone Pairing Contour Palette 10g - Cool Gray",
+"type": "Blush & cheek"
+},
+{
+"id": "gid://shopify/Product/9183911510087",
+"handle": "espoir-tone-pairing-contour-palette-10g-neutral",
+"brand": "Espoir",
+"name": "Tone Pairing Contour Palette 10g - Neutral",
+"type": "Blush & cheek"
+},
+{
+"id": "gid://shopify/Product/9182539513927",
+"handle": "etudehouse-dear-darling-marker-tint-3-5g-01-raspberry-pop",
+"brand": "EtudeHouse",
+"name": "Dear Darling Marker Tint 3.5g #01 Raspberry Pop",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9182540103751",
+"handle": "etudehouse-dear-darling-marker-tint-3-5g-02-mono-plum",
+"brand": "EtudeHouse",
+"name": "Dear Darling Marker Tint 3.5g #02 Mono plum",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9182548525127",
+"handle": "etudehouse-dear-darling-marker-tint-3-5g-03-apple-candy",
+"brand": "EtudeHouse",
+"name": "Dear Darling Marker Tint 3.5g #03 Apple Candy",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9182549180487",
+"handle": "etudehouse-dear-darling-marker-tint-3-5g-04-milk-strawberry",
+"brand": "EtudeHouse",
+"name": "Dear Darling Marker Tint 3.5g #04 Milk Strawberry",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9182549737543",
+"handle": "etudehouse-dear-darling-marker-tint-3-5g-05-pink-tangerine",
+"brand": "EtudeHouse",
+"name": "Dear Darling Marker Tint 3.5g #05 Pink Tangerine",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9182550261831",
+"handle": "etudehouse-dear-darling-marker-tint-3-5g-06-grape-soda",
+"brand": "EtudeHouse",
+"name": "Dear Darling Marker Tint 3.5g #06 Grape Soda",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9184279724103",
+"handle": "etudehouse-double-lasting-foundation-30g-no-23n-beige",
+"brand": "Etudehouse",
+"name": "Double Lasting Foundation 30g -No.23N Beige*",
+"type": "Base makeup"
+},
+{
+"id": "gid://shopify/Product/9183833849927",
+"handle": "etudehouse-sebum-soak-pact-9-5g",
+"brand": "Etudehouse",
+"name": "Sebum soak Pact 9.5g",
+"type": "Concealer & setting"
+},
+{
+"id": "gid://shopify/Product/9183821135943",
+"handle": "etudehouse-sebum-soak-powder-5g",
+"brand": "Etudehouse",
+"name": "Sebum soak Powder 5g",
+"type": "Concealer & setting"
+},
+{
+"id": "gid://shopify/Product/9183848136775",
+"handle": "etudehouse-soonjung-hydro-barrier-cream-75ml",
+"brand": "Etudehouse",
+"name": "Soonjung Hydro Barrier Cream 75ml",
+"type": "Cream"
+},
+{
+"id": "gid://shopify/Product/9181823762503",
+"handle": "haruharuwonder-black-rice-moisture-deep-cleansing-oil-30ml_official",
+"brand": "haruharuwonder",
+"name": "Black Rice Moisture Deep Cleansing Oil 30ml_Official",
+"type": "Cleansing oil & balm"
+}
+]

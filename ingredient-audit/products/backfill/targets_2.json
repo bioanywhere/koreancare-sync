@@ -1,0 +1,177 @@
+[
+{
+"id": "gid://shopify/Product/9183785189447",
+"handle": "beautyofjoseon-revive-firming-moisturizer-ginseng-retinol-60ml",
+"brand": "BeautyOfJoseon",
+"name": "Revive Firming Moisturizer : Ginseng + Retinol 60ml",
+"type": "Lotion & emulsion"
+},
+{
+"id": "gid://shopify/Product/9182163763271",
+"handle": "beautyofjoseon-revive-under-eye-patch-ginseng-retinal-60ea",
+"brand": "BeautyOfJoseon",
+"name": "Revive Under Eye Patch: Ginseng + Retinal 60ea",
+"type": "Patches"
+},
+{
+"id": "gid://shopify/Product/9183623020615",
+"handle": "belif-problem-solution-vegan-pha-clearing-toner-150ml",
+"brand": "Belif",
+"name": "Problem Solution Vegan PHA Clearing Toner 150ml",
+"type": "Toner"
+},
+{
+"id": "gid://shopify/Product/9184405553223",
+"handle": "belif-stress-shooter-cica-bomb-cream-50-ml",
+"brand": "Belif",
+"name": "Stress shooter - cica bomb cream 50 ml",
+"type": "Cream"
+},
+{
+"id": "gid://shopify/Product/9184533348423",
+"handle": "belif-stress-shooter-cica-soothing-toner-200-ml",
+"brand": "Belif",
+"name": "Stress shooter - cica soothing toner 200 ml",
+"type": "Toner"
+},
+{
+"id": "gid://shopify/Product/9186155528263",
+"handle": "benton-aloe-propolis-soothing-gel-100ml",
+"brand": "Benton",
+"name": "Aloe Propolis Soothing Gel 100ml",
+"type": "Cream"
+},
+{
+"id": "gid://shopify/Product/9186352365639",
+"handle": "benton-bakuchiol-serum-35ml",
+"brand": "benton",
+"name": "Bakuchiol Serum 35ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9186352201799",
+"handle": "benton-heartleaf-80-skin-toner-pad-210g-70pcs",
+"brand": "benton",
+"name": "Heartleaf 80 Skin Toner Pad 210g / 70pcs",
+"type": "Toner pad"
+},
+{
+"id": "gid://shopify/Product/9186130231367",
+"handle": "blithe-pressed-serum-gold-apricot-50ml",
+"brand": "Blithe",
+"name": "Pressed Serum Gold Apricot 50ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9181447716935",
+"handle": "blithe-pressed-serum-tundra-chaga-50ml",
+"brand": "Blithe",
+"name": "Pressed Serum Tundra Chaga 50ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9182406049863",
+"handle": "blithe-pressed-serum-velvet-yam-50ml",
+"brand": "Blithe",
+"name": "Pressed Serum Velvet Yam 50ml",
+"type": "Serum & ampoule"
+},
+{
+"id": "gid://shopify/Product/9183867011143",
+"handle": "cellfusionc-airy-stick-sunscreen-19g-otc",
+"brand": "CellFusionC",
+"name": "Airy Stick Sunscreen 19g - OTC",
+"type": "Sun stick"
+},
+{
+"id": "gid://shopify/Product/9186523217991",
+"handle": "cellfusionc-centecassol-ointment-40ml",
+"brand": "CellFusionC",
+"name": "Centecassol Ointment 40ml",
+"type": "Cream"
+},
+{
+"id": "gid://shopify/Product/9187957473351",
+"handle": "cellfusionc-dark-spot-toning-sunscreen-spf50-pa-50ml",
+"brand": "CellFusionC",
+"name": "Dark Spot Toning Sunscreen SPF50+ PA++++ 50ml",
+"type": "Sunscreen"
+},
+{
+"id": "gid://shopify/Product/9183577079879",
+"handle": "clinfinite-black-salt-charcoal-deep-pore-foam-cleanser-150ml",
+"brand": "Clinfinite",
+"name": "Black Salt & Charcoal Deep Pore Foam Cleanser 150ml",
+"type": "Cleanser"
+},
+{
+"id": "gid://shopify/Product/9183576850503",
+"handle": "clinfinite-fermented-rice-mild-acidic-bubble-cleansing-water-300ml",
+"brand": "Clinfinite",
+"name": "Fermented Rice Mild Acidic Bubble Cleansing Water 300ml",
+"type": "Cleansing oil & balm"
+},
+{
+"id": "gid://shopify/Product/9183576653895",
+"handle": "clinfinite-fermented-rice-mild-acidic-creamy-foam-cleanser-150ml",
+"brand": "Clinfinite",
+"name": "Fermented Rice Mild Acidic Creamy Foam Cleanser 150ml",
+"type": "Cleanser"
+},
+{
+"id": "gid://shopify/Product/9183199821895",
+"handle": "clio-chiffon-blur-tint-4-colors",
+"brand": "Clio",
+"name": "Chiffon Blur Tint- 4 Colors",
+"type": "Lip makeup"
+},
+{
+"id": "gid://shopify/Product/9186182266951",
+"handle": "clio-kill-cover-mesh-glow-cushion-no-2-lingerie-15g-2",
+"brand": "Clio",
+"name": "Kill Cover Mesh Glow Cushion -No.2 Lingerie 15g*2",
+"type": "Base makeup"
+},
+{
+"id": "gid://shopify/Product/9186178596935",
+"handle": "clio-kill-cover-mesh-glow-cushion-no-3-linen-15-2",
+"brand": "Clio",
+"name": "Kill Cover Mesh Glow Cushion -No.3 Linen 15*2",
+"type": "Base makeup"
+},
+{
+"id": "gid://shopify/Product/9181473603655",
+"handle": "clio-kill-cover-mesh-glow-cushion-no-4-ginger-15-2",
+"brand": "Clio",
+"name": "Kill Cover Mesh Glow Cushion -No.4 Ginger 15*2",
+"type": "Base makeup"
+},
+{
+"id": "gid://shopify/Product/9183859703879",
+"handle": "cosrx-5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask-3ea",
+"brand": "Cosrx",
+"name": "5 PDRN Hyaluronic Acid Vital Hydrating Hydrogel Mask 3ea",
+"type": "Sheet mask"
+},
+{
+"id": "gid://shopify/Product/9186182758471",
+"handle": "cosrx-aloe-54-2-aqua-tone-up-sunscreen-50ml",
+"brand": "Cosrx",
+"name": "Aloe 54.2 Aqua Tone-up Sunscreen 50ml",
+"type": "Sunscreen"
+},
+{
+"id": "gid://shopify/Product/9183788892231",
+"handle": "cosrx-one-step-original-blemish-pore-clear-pad-100ea",
+"brand": "Cosrx",
+"name": "One Step Original Blemish Pore Clear Pad 100ea",
+"type": "Toner pad"
+},
+{
+"id": "gid://shopify/Product/9183788499015",
+"handle": "cosrx-one-step-original-clear-skin-calming-pad-100ea",
+"brand": "Cosrx",
+"name": "One Step Original Clear Skin Calming Pad 100ea",
+"type": "Toner pad"
+}
+]
