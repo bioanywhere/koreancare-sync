@@ -1,0 +1,202 @@
+[
+  {
+    "handle": "beautyofjoseon-revive-firming-moisturizer-ginseng-retinol-60ml",
+    "found": true,
+    "inci": "Water, Glycerin, 2,3-Butanediol, Caprylic/Capric Triglyceride, Isononyl Isononanoate, Hydroxyethyl Urea, Elaeis Guineensis (Palm) Kernel Oil, 1,2-Hexanediol, Dipropylene Glycol, Polyglyceryl-2 Stearate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Elaeis Guineensis (Palm) Oil, Tromethamine, Glyceryl Stearate, Hydroxyacetophenone, Stearyl Alcohol, Squalane, Caprylyl Glycol, Jojoba Esters, Camellia Japonica Seed Oil, Allantoin, Theobroma Cacao (Cocoa) Seed Extract, Ethylhexylglycerin, Xanthan Gum, Macadamia Ternifolia Seed Oil, Adenosine, Sodium Hyaluronate, Ceramide NP, Sodium Phytate, Butylene Glycol, Phytosphingosine, Retinol*, Tridecane, Hydrogenated Lecithin, Panax Ginseng Root Extract, Coptis Japonica Root Extract, Tocopherol, Dipotassium Glycyrrhizate, Candida Bombicola/Glucose/Methyl Rapeseedate Ferment, Glycolipids",
+    "source_url": "https://beautyofjoseon.com/products/revive-firming-moisturizer",
+    "source_type": "brand",
+    "note": "Exact match (official BOJ site). Source footnote for Retinol*: \"Formulated with 1.0% Fermented Retinol, providing 0.01%(100 ppm) pure retinol\". Identical to INCIDecoder list."
+  },
+  {
+    "handle": "beautyofjoseon-revive-under-eye-patch-ginseng-retinal-60ea",
+    "found": true,
+    "inci": "Water, Glycerin, Panax Ginseng Root Water, Chondrus Crispus Powder, Calcium Chloride, Ceratonia Siliqua Gum, Dipropylene Glycol, Polyglyceryl-10 Laurate, Xanthan Gum, Ethylhexylglycerin, Caprylhydroxamic Acid, Hydroxyethylcellulose, Caprylyl Glycol, Titanium Dioxide (CI 77891), Mica, Sucrose, Adenosine, Synthetic Fluorphlogopite, Disodium EDTA, 1,2-Hexanediol, Arginine, Dipotassium Glycyrrhizate, Allantoin, Butylene Glycol, Tin Oxide, Caprylic/Capric Triglyceride, Centella Asiatica Extract, Hydrogenated Lecithin, Beta-Glucan, Ceramide NP, Soluble Collagen, Lecithin, Retinal, Acetyl Hexapeptide-8, Ascorbic Acid",
+    "source_url": "https://beautyofjoseon.com/products/revive-under-eye-patch",
+    "source_type": "brand",
+    "note": "Exact match (official BOJ site); matches INCIDecoder \"Revive Under Eye Patch: Ginseng + Retinal\". Do NOT confuse with the different \"Revive Under Eye Patches For Wrinkles\" list (contains Bakuchiol, Collagen Water)."
+  },
+  {
+    "handle": "belif-problem-solution-vegan-pha-clearing-toner-150ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found. Only lists seen: INCIDecoder \"Problem Solution Toner\" (2019, older formula without PHA/niacinamide - different version) and a DoDoSkin list translated from Korean (non-INCI names). YesStyle also shows a separate \"2026 version\", so formula is in flux."
+  },
+  {
+    "handle": "belif-stress-shooter-cica-bomb-cream-50-ml",
+    "found": true,
+    "inci": "Water, Glycerin, Cyclohexasiloxane, Propanediol, Polyglyceryl-4 Caprate, 1,2-Hexanediol, Hydrogenated Olive Oil Stearyl Esters, Hydrogenated Polydecene, Cetyl Palmitate, Panthenol, Madecassoside(1000 Ppm), Centella Asiatica Leaf Extract(10 Ppm), Beta-Glucan, Rubus Idaeus (Raspberry) Leaf Extract, Nepeta Cataria Extract, Calendula Officinalis Flower Extract, Avena Sativa (Oat) Kernel Extract, Baptisia Tinctoria Root Extract, Stellaria Media (Chickweed) Extract, Urtica Dioica (Nettle) Leaf Extract, Equisetum Arvense Leaf Extract, Alchemilla Vulgaris Leaf Extract, Sodium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sorbitan Stearate, Sorbitan Isostearate, Caprylic/Capric Triglyceride, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Squalane, Butylene Glycol, Tridecyl Stearate, Tridecyl Trimellitate, Isohexadecane, Hydrogenated Vegetable Oil, Jojoba Esters, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Tromethamine, Polyglyceryl-10 Stearate, Dipentaerythrityl Hexacaprylate/Hexacaprate, Hydrogenated Olive Oil Unsaponifiables, Trisodium EDTA, Polysorbate 60, Tocopherol, Citrus Aurantifolia (Lime) Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Pelargonium Graveolens Flower Oil, Citral, Citronellol, Geraniol, Limonene, Linalool",
+    "source_url": "https://incidecoder.com/products/belif-stress-shooter-cica-bomb-cream",
+    "source_type": "incidecoder",
+    "note": "Exact match (INCIDecoder \"Belif Stress Shooter Cica Bomb Cream\", uploaded 2024-09). Note: the US \"Aqua Bomb Cica Cream - Stress Shooter\" is a slightly different formula (e.g. Lecithin instead of Hydrogenated Olive Oil Unsaponifiables) - not used."
+  },
+  {
+    "handle": "belif-stress-shooter-cica-soothing-toner-200-ml",
+    "found": true,
+    "inci": "Water, Dipropylene Glycol, Glycereth-26, 1,2-Hexanediol, Glycerin, Stellaria Media (Chickweed) Extract*+, Alchemilla Vulgaris Leaf Extract+, Equisetum Arvense Leaf Extract+, Equisetum Arvense Leaf Extract+, Avena Sativa (Oat) Kernel Extract*, Calendula Officinalis Flower Extract*, Nepeta Cataria Extract*, Rubus Idaeus (Raspberry) Leaf Extract*, Baptisia Tinctoria Root Extract*, Madecassoside (20 Ppm), Centella Asiatica Leaf Extract (10 Ppm), Dextrin, Theobroma Cacao (Cocoa) Seed Extract, Butylene Glycol, Sorbitol, Bis-PEG-18 Methyl Ether Dimethyl Silane, Panthenol, PEG-40 Hydrogenated Castor Oil, Triethylhexanoin, Xylitylglucoside, Lactobacillus/Soybean Ferment Extract, Phenyl Trimethicone, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Anhydroxylitol, Tromethamine, Saccharomyces/Potato Extract Ferment Filtrate, Lactobacillus Ferment, Curcuma Longa (Turmeric) Root Extract, Saccharomyces/Barley Seed Ferment Filtrate, Xylitol, Lauryl Dimethicone/Polyglycerin-3 Crosspolymer, Polymethylsilsesquioxane, Polyquaternium-51, Algin, Glucose, Trisodium EDTA, Ethylhexylglycerin, Biosaccharide Gum-1, Citrus Aurantium Dulcis (Orange) Peel Oil**, Citrus Aurantifolia (Lime) Oil**, Rosmarinus Officinalis (Rosemary) Leaf Oil**, Pelargonium Graveolens Flower Oil**, Citral, Citronellol, Limonene, Geraniol, Linalool (*Mark: Napiers Original Formula, +Mark: Napiers Aqua Formula, **Mark: Plant-Derived Fragrance)",
+    "source_url": "https://incidecoder.com/products/belif-stress-shooter-cica-soothing-toner",
+    "source_type": "incidecoder",
+    "note": "Exact match (uploaded 2025-05). Source lists Equisetum Arvense Leaf Extract+ twice (also on DoDoSkin) - kept verbatim. Footnote about * / + / ** marks is part of the source list."
+  },
+  {
+    "handle": "benton-aloe-propolis-soothing-gel-100ml",
+    "found": true,
+    "inci": "Aloe Barbadensis Leaf Juice (80%), Propolis Extract(83,320Ppm), Pentylene Glycol, Butylene Glycol, 1,2-Hexanediol, Glycerin, Aloe Barbadensis Leaf Extract(4,000Ppm), Betaine, Aqua (Water), Portulaca Oleracea Extract, Allantoin, Houttuynia Cordata Extract, Psidium Guajava Fruit Extract, Schisandra Chinensis Fruit Extract, Perilla Ocymoides Leaf Extract, Acorus Calamus Root Extract, Citrus Paradisi (Grapefruit) Fruit Extract, Caprylyl Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine",
+    "source_url": "https://incidecoder.com/products/benton-aloe-propolis-soothing-gel-4",
+    "source_type": "incidecoder",
+    "note": "Most recent INCIDecoder upload (2025-06) of current formula. CAUTION: Soko Glam and an older INCIDecoder entry (2023) print the same list plus Maltodextrin at the end; a 2019 list is an old formula. Brand site shows only key ingredients."
+  },
+  {
+    "handle": "benton-bakuchiol-serum-35ml",
+    "found": true,
+    "inci": "Aqua (Water), Glycerin, Caprylic/Capric Triglyceride, Bakuchiol, Niacinamide, 1,2-Hexanediol, Coco-Caprylate/Caprate, Behenyl Alcohol, Cetearyl Olivate, Sorbitan Olivate, Psoralea Corylifolia Fruit Extract, Carbomer, Arginine, Artemisia Vulgaris Oil, Xanthan Gum, Citrus Aurantium Amara (Bitter Orange) Flower Extract, Ethylhexylglycerin, Allantoin, Adenosine, Tocopherol, Lavandula Angustifolia (Lavender) Oil, Litsea Cubeba Fruit Oil, Ribes Nigrum (Black Currant) Leaf Extract",
+    "source_url": "https://incidecoder.com/products/benton-bakuchiol-serum",
+    "source_type": "incidecoder",
+    "note": "Exact match (only INCIDecoder entry, uploaded 2022-07)."
+  },
+  {
+    "handle": "benton-heartleaf-80-skin-toner-pad-210g-70pcs",
+    "found": true,
+    "inci": "Houttuynia Cordata Extract (80%), Butylene Glycol, Aqua (Water), 1,2-Hexanediol, Gluconolactone, Arginine, Allantoin, Panthenol, Dipotassium Glycyrrhizate, Ammonium Acryloyldimethyltaurate/VP Copolymer, Ethylhexylglycerin, Betaine Salicylate, Mandelic Acid, Sodium Chloride, Sodium Hyaluronate, Melaleuca Alternifolia (Tea Tree) Leaf Extract, Origanum Vulgare Flower/Leaf/Stem Extract, Thymus Vulgaris (Thyme) Extract, Rosmarinus Officinalis (Rosemary) Extract, Lavandula Angustifolia (Lavender) Extract, Cynanchum Atratum Extract, Capryloyl Salicylic Acid, Madecassic Acid, Madecassoside, Asiaticoside, Asiatic Acid, Dextrin",
+    "source_url": "https://incidecoder.com/products/benton-heartleaf-80-skin-toner-pad",
+    "source_type": "incidecoder",
+    "note": "Exact match - toner PAD (not the Heartleaf toner). Uploaded 2024-04."
+  },
+  {
+    "handle": "blithe-pressed-serum-gold-apricot-50ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found reliably. INCIDecoder list (2018) differs from a newer retailer list (DoDoSkin: adds bergamot oil, limonene, citral, linalool; reordered), and Blithe has released \"renewal\" Pressed Serums. Cannot tell which formula is sold."
+  },
+  {
+    "handle": "blithe-pressed-serum-tundra-chaga-50ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found reliably. INCIDecoder has two different old lists (2017: 60% chaga; 2020), and the current \"renewal\" version (56.4% chaga + phyto collagen per StyleKorean) has no published full INCI list found."
+  },
+  {
+    "handle": "blithe-pressed-serum-velvet-yam-50ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found reliably. INCIDecoder list (2018, 68.5% yam) is the old formula; the current \"renewal\" version (68.79% yam, ceramide, PDRN, hyaluronic acids per StyleKorean) has no published full INCI list found."
+  },
+  {
+    "handle": "cellfusionc-airy-stick-sunscreen-19g-otc",
+    "found": true,
+    "inci": "ACTIVE INGREDIENTS: Avobenzone 3.0%, Homosalate 9.5%, Octisalate 4.5%, Octocrylene 5.0%; INACTIVE INGREDIENTS: Diethylhexyl Carbonate, Dimethicone, Methyl Methacrylate Crosspolymer, Synthetic Wax, Butyloctyl Salicylate, Diphenylsiloxy Phenyl Trimethicone, Isopropyl Palmitate, Phenethyl Benzoate, Diisostearyl Malate, Caprylyl Trimethicone, Ethylhexyl Isononanoate, Synthetic Fluorphlogopite, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, Polyethylene, Polymethylsilsesquioxane, Dimethicone/Vinyl Dimethicone Crosspolymer, Camellia Japonica Seed Oil, Copernicia Cerifera (Carnauba) Wax, Curcuma Longa (Turmeric) Root Extract, Melia Azadirachta Flower Extract, Melia Azadirachta Leaf Extract, Corallina Officinalis Extract, Melia Azadirachta Bark Extract, Moringa Oleifera Seed Oil, Ocimum Sanctum Leaf Extract, Gossypium Herbaceum (Cotton) Seed Extract, Centella Asiatica Extract, Ethylene/Propylene Copolymer, Silica Dimethyl Silylate, Dimethicone Crosspolymer, Candelilla Wax Esters, Water, Butylene Glycol, Glycerin, Caprylic/Capric Triglyceride, 1,2-Hexanediol, Pistacia Lentiscus (Mastic) Gum, Hydrogenated Lecithin, Ethylhexylglycerin, Sodium DNA, Phenethyl Alcohol, Fragrance (Parfum)",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dffc699-3b56-2c70-e063-6294a90ae249",
+    "source_type": "database",
+    "note": "US OTC Drug Facts label filed with FDA by manufacturer CMS LAB (DailyMed SPL, 19 g, effective 2025-02-14); active and inactive sections copied verbatim, joined with section labels. Soko Glam prints the same ingredients as one INCI-order list."
+  },
+  {
+    "handle": "cellfusionc-centecassol-ointment-40ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found. Korean quasi-drug; retailers give only \"Titrated Extract of Centella Asiatica, Lavender Fragrance\" or conflicting partial lists. No brand/INCIDecoder/major-retailer full list."
+  },
+  {
+    "handle": "cellfusionc-dark-spot-toning-sunscreen-spf50-pa-50ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found. Not on INCIDecoder; only Skinsort/Hwahae entries (could not be accessed / no verbatim list). Not to be confused with \"Toning Sunscreen 100\"."
+  },
+  {
+    "handle": "clinfinite-black-salt-charcoal-deep-pore-foam-cleanser-150ml",
+    "found": true,
+    "inci": "Water, Sodium chloride, Sodium cocoyl glycinate, Sodium lauroyl glutamate, Hydroxypropyl starch phosphate, Glycerin, Charcoal powder, Sodium cocoyl alaninate, Citric acid, Salicylic acid, Fragrance, 1,2-Hexanediol, Azadirachta indica leaf extract, Beta-glucan, Disodium cocoamphodiacetate, Betaine salicylate, Ethylhexylglycerin, Hexylene glycol, Butylene glycol, Hydrogenated lecithin, Centella asiatica extract, Ficus carica (fig) fruit extract, Tocopherol, Ceramide NP",
+    "source_url": "https://helloseoul.co.uk/products/clinfinite-black-salt-charcoal-deep-pore-foam-cleanser-150ml",
+    "source_type": "retailer",
+    "note": "Exact name match. Source is a smaller UK retailer (Hello Seoul), not a major one; 24 ingredients matches Hwahae ingredient count (24). Lower confidence - verify against packaging if possible."
+  },
+  {
+    "handle": "clinfinite-fermented-rice-mild-acidic-bubble-cleansing-water-300ml",
+    "found": true,
+    "inci": "Water, Butylene glycol, Polyglyceryl-6 caprylate, Acrylates copolymer, 1,2-Hexanediol, Polyglyceryl-10 laurate, Polyglyceryl-6 dicaprate, Allantoin, Ethylhexylglycerin, Caprylyl glycol, Arginine, Disodium EDTA, Glycerin, Sodium PCA, Sodium lactate, Aspartic acid, PCA, Oryza sativa (rice) extract, Saccharomyces/rice ferment filtrate, Simmondsia chinensis (jojoba) seed oil, Glycine, Alanine, Serine, Hydrogenated lecithin, Valine, Ceramide NP, Proline, Threonine, Isoleucine, Padina pavonica thallus extract, Sodium hyaluronate, Beta-sitosterol, Linoleic acid, Histidine, Phenylalanine, Carthamus tinctorius (safflower) seed oil, Hydrolyzed hyaluronic acid, Hydrolyzed sodium hyaluronate, Hyaluronic acid, Hydroxypropyltrimonium hyaluronate, Potassium hyaluronate, Pentylene glycol, Sodium hyaluronate crosspolymer, Sodium acetylated hyaluronate, Tocopherol",
+    "source_url": "https://helloseoul.co.uk/products/clinfinite-fermented-rice-mild-acidic-bubble-cleansing-water-300ml",
+    "source_type": "retailer",
+    "note": "Exact name match. Source is a smaller UK retailer (Hello Seoul), not a major one; no brand/INCIDecoder list found. Lower confidence."
+  },
+  {
+    "handle": "clinfinite-fermented-rice-mild-acidic-creamy-foam-cleanser-150ml",
+    "found": true,
+    "inci": "Glycerin, Water, Sodium cocoyl isethionate, Potassium cocoyl glycinate, 1,2-hexanediol, Potassium cocoate, Hydroxypropyl starch phosphate, Citric acid, Sodium methyl cocoyl taurate, Butylene glycol, Xanthan gum, Allantoin, Ethylhexylglycerin, Saccharomyces/rice ferment filtrate, Oryza sativa (rice) extract, Theobroma cacao (cocoa) extract, Dextrin, Padina pavonica thallus extract, Honey, Tocopherol",
+    "source_url": "https://helloseoul.co.uk/products/clinfinite-fermented-rice-mild-acidic-creamy-foam-cleanser-150ml",
+    "source_type": "retailer",
+    "note": "Exact name match. Source is a smaller UK retailer (Hello Seoul); consistent with Skinsort entry for Holika Holika \"Clinfinite Fermented Brown Rice Creamy Foam Cleanser\" (same ingredients seen). Lower confidence."
+  },
+  {
+    "handle": "clio-chiffon-blur-tint-4-colors",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found. No full list from brand/INCIDecoder/major retailer; Hwahae shows different ingredient counts per shade (e.g. 41 vs 35), so lists are shade-specific and the store sells 4 shades."
+  },
+  {
+    "handle": "clio-kill-cover-mesh-glow-cushion-no-2-lingerie-15g-2",
+    "found": true,
+    "inci": "Water, Diphenylsiloxy Phenyl Trimethicone, Titanium Dioxide, Homosalate, Ethylhexyl Salicylate, Phenyl Trimethicone, Trimethylsiloxysilicate, Butylene Glycol, Propylene Glycol Dibenzoate, Glycerin, Lauryl PEG-10 Tris(Trimethylsiloxy)silylethyl Dimethicone, Acrylates/Dimethicone Copolymer, Niacinamide, Cetyl PEG/PPG-10/1 Dimethicone, Cyclopentasiloxane, Rosa Damascena Flower Water, Chamomilla Recutita (Matricaria) Flower Water, Disteardimonium Hectorite, Dimethicone, Cyclohexasiloxane, Magnesium Sulfate, Polymethylsilsesquioxane, Sorbitan Sesquioleate, Tribehenin, Glyceryl Behenate/Eicosadioate, 1,2-Hexanediol, Triethoxycaprylylsilane, Dimethicone/Vinyl Dimethicone Crosspolymer, Aluminum Hydroxide, Caprylyl Glycol, Silica Dimethyl Silylate, Ethylhexylglycerin, Adenosine, Panthenol, Caesalpinia Spinosa Fruit Extract, Tocopherol, Kappaphycus Alvarezii Extract, Sodium Hyaluronate Crosspolymer, Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate, Hydroxypropyltrimonium Hyaluronate, Sodium Acetylated Hyaluronate, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Crosspolymer, Potassium Hyaluronate, Titanium Dioxide (Ci 77891), Iron Oxide Red, Iron Oxide Yellow, Iron Oxide Black, Fragrance",
+    "source_url": "https://incidecoder.com/products/clio-kill-cover-mesh-glow-cushion",
+    "source_type": "incidecoder",
+    "note": "INCIDecoder \"Clio Kill Cover Mesh Glow Cushion\" (2023); shade not stated by source. Pigment/TiO2 order varies by shade (another INCIDecoder entry and a retailer list show the same ingredients in different order). Source has a stray standalone \"Crosspolymer\" entry after Hydrolyzed Sodium Hyaluronate (kept verbatim; likely upload artefact). Not the newer \"Mesh Glow Essential Cushion\"."
+  },
+  {
+    "handle": "clio-kill-cover-mesh-glow-cushion-no-3-linen-15-2",
+    "found": true,
+    "inci": "Water, Diphenylsiloxy Phenyl Trimethicone, Titanium Dioxide, Homosalate, Ethylhexyl Salicylate, Phenyl Trimethicone, Trimethylsiloxysilicate, Butylene Glycol, Propylene Glycol Dibenzoate, Glycerin, Lauryl PEG-10 Tris(Trimethylsiloxy)silylethyl Dimethicone, Acrylates/Dimethicone Copolymer, Niacinamide, Cetyl PEG/PPG-10/1 Dimethicone, Cyclopentasiloxane, Rosa Damascena Flower Water, Chamomilla Recutita (Matricaria) Flower Water, Disteardimonium Hectorite, Dimethicone, Cyclohexasiloxane, Magnesium Sulfate, Polymethylsilsesquioxane, Sorbitan Sesquioleate, Tribehenin, Glyceryl Behenate/Eicosadioate, 1,2-Hexanediol, Triethoxycaprylylsilane, Dimethicone/Vinyl Dimethicone Crosspolymer, Aluminum Hydroxide, Caprylyl Glycol, Silica Dimethyl Silylate, Ethylhexylglycerin, Adenosine, Panthenol, Caesalpinia Spinosa Fruit Extract, Tocopherol, Kappaphycus Alvarezii Extract, Sodium Hyaluronate Crosspolymer, Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate, Hydroxypropyltrimonium Hyaluronate, Sodium Acetylated Hyaluronate, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Crosspolymer, Potassium Hyaluronate, Titanium Dioxide (Ci 77891), Iron Oxide Red, Iron Oxide Yellow, Iron Oxide Black, Fragrance",
+    "source_url": "https://incidecoder.com/products/clio-kill-cover-mesh-glow-cushion",
+    "source_type": "incidecoder",
+    "note": "INCIDecoder \"Clio Kill Cover Mesh Glow Cushion\" (2023); shade not stated by source. Pigment/TiO2 order varies by shade (another INCIDecoder entry and a retailer list show the same ingredients in different order). Source has a stray standalone \"Crosspolymer\" entry after Hydrolyzed Sodium Hyaluronate (kept verbatim; likely upload artefact). Not the newer \"Mesh Glow Essential Cushion\"."
+  },
+  {
+    "handle": "clio-kill-cover-mesh-glow-cushion-no-4-ginger-15-2",
+    "found": true,
+    "inci": "Water, Diphenylsiloxy Phenyl Trimethicone, Titanium Dioxide, Homosalate, Ethylhexyl Salicylate, Phenyl Trimethicone, Trimethylsiloxysilicate, Butylene Glycol, Propylene Glycol Dibenzoate, Glycerin, Lauryl PEG-10 Tris(Trimethylsiloxy)silylethyl Dimethicone, Acrylates/Dimethicone Copolymer, Niacinamide, Cetyl PEG/PPG-10/1 Dimethicone, Cyclopentasiloxane, Rosa Damascena Flower Water, Chamomilla Recutita (Matricaria) Flower Water, Disteardimonium Hectorite, Dimethicone, Cyclohexasiloxane, Magnesium Sulfate, Polymethylsilsesquioxane, Sorbitan Sesquioleate, Tribehenin, Glyceryl Behenate/Eicosadioate, 1,2-Hexanediol, Triethoxycaprylylsilane, Dimethicone/Vinyl Dimethicone Crosspolymer, Aluminum Hydroxide, Caprylyl Glycol, Silica Dimethyl Silylate, Ethylhexylglycerin, Adenosine, Panthenol, Caesalpinia Spinosa Fruit Extract, Tocopherol, Kappaphycus Alvarezii Extract, Sodium Hyaluronate Crosspolymer, Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate, Hydroxypropyltrimonium Hyaluronate, Sodium Acetylated Hyaluronate, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Crosspolymer, Potassium Hyaluronate, Titanium Dioxide (Ci 77891), Iron Oxide Red, Iron Oxide Yellow, Iron Oxide Black, Fragrance",
+    "source_url": "https://incidecoder.com/products/clio-kill-cover-mesh-glow-cushion",
+    "source_type": "incidecoder",
+    "note": "INCIDecoder \"Clio Kill Cover Mesh Glow Cushion\" (2023); shade not stated by source. Pigment/TiO2 order varies by shade (another INCIDecoder entry and a retailer list show the same ingredients in different order). Source has a stray standalone \"Crosspolymer\" entry after Hydrolyzed Sodium Hyaluronate (kept verbatim; likely upload artefact). Not the newer \"Mesh Glow Essential Cushion\"."
+  },
+  {
+    "handle": "cosrx-5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask-3ea",
+    "found": true,
+    "inci": "Aqua/Water, Glycerin, Acrylates Copolymer, Niacinamide, 1,2-Hexanediol, Ceratonia Siliqua (Carob) Gum, Chondrus Crispus, Agar, Sclerotium Gum, Potassium Chloride, Sucrose, Butylene Glycol, Sodium Hyaluronate, Cellulose Gum, Polyglyceryl-10 Laurate, Panthenol, Allantoin, Xanthan Gum, Ethylhexylglycerin, Adenosine, Coptis Japonica Root Extract, Sodium Phytate, Sodium DNA, Alpha-Arbutin, Cyanocobalamin, Lactobacillus Ferment, Hydrolyzed Collagen, Centella Asiatica Extract, Caprylyl Glycol, Hydroxypropyltrimonium Hyaluronate, Hydrolyzed Hyaluronic Acid, Hydrolyzed Sodium Hyaluronate, Hyaluronic Acid, Potassium Hyaluronate, Sodium Hyaluronate Crosspolymer, Tocopherol, Acetyl Hexapeptide-8, Propanediol, Pentylene Glycol, Sodium Acetylated Hyaluronate, Hydrolyzed DNA",
+    "source_url": "https://www.cosrx.com/products/cosrx-5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask",
+    "source_type": "brand",
+    "note": "Exact match (official COSRX site)."
+  },
+  {
+    "handle": "cosrx-aloe-54-2-aqua-tone-up-sunscreen-50ml",
+    "found": true,
+    "inci": "Aloe Barbadensis Leaf Water, Homosalate, Butylene Glycol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Ethylhexyl Salicylate, Glycerin, Water, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, C12-15 Alkyl Benzoate, Methyl Trimethicone, Niacinamide, Titanium Dioxide (CI 77891), Diisopropyl Sebacate, Terephthalylidene Dicamphor Sulfonic Acid, 1,2-Hexanediol, Potassium Cetyl Phosphate, Cetearyl Alcohol, Tromethamine, Glyceryl Stearate, Behenyl Alcohol, Polyacrylate Crosspolymer-6, Xanthan Gum, Sodium Polyacryloyldimethyl Taurate, Hydrogenated Lecithin, Poly C10-30 Alkyl Acrylate, Ethylhexylglycerin, Stearic Acid, Aluminum Hydroxide, Polyglyceryl-3 Methylglucose Distearate, Palmitic Acid, Iron Oxides (CI 77491), Disodium EDTA, Triethoxycaprylylsilane, Iron Oxides (CI 77492), Sodium Hyaluronate, Allantoin, Myristic Acid, Cyanocobalamin, Lauric Acid, Tocopherol",
+    "source_url": "https://www.cosrx.com/products/aloe-54-2-aqua-tone-up-sunscreen-spf-50-pa",
+    "source_type": "brand",
+    "note": "Exact match (official COSRX site, SPF50+ PA++++ 50ml). Line breaks inside the source HTML collapsed to spaces."
+  },
+  {
+    "handle": "cosrx-one-step-original-blemish-pore-clear-pad-100ea",
+    "found": true,
+    "inci": "Salix Alba (Willow) Bark Water, Butylene Glycol, Glycerin, 1,2-Hexanediol, Betaine Salicylate, PEG-60 Hydrogenated Castor Oil, Ethyl Hexanediol, Panthenol, Sodium Hydroxide, Allantoin, Limonene, Adenosine, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Aqua/Water, Arginine, Pantothenic Acid, Citrus Aurantium Dulcis (Orange) Peel Oil, Sodium Hyaluronate, Gluconolactone, Zinc PCA, Pentylene Glycol, Madecassoside, Capryloyl Salicylic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Ethylhexylglycerin, Hydrolyzed Sodium Hyaluronate",
+    "source_url": "https://www.cosrx.com/products/one-step-original-blemish-pore-clear-pad",
+    "source_type": "brand",
+    "note": "Exact match (official COSRX site)."
+  },
+  {
+    "handle": "cosrx-one-step-original-clear-skin-calming-pad-100ea",
+    "found": true,
+    "inci": "Camellia Sinensis Leaf Water, Butylene Glycol, Niacinamide, 1,2-Hexanediol, Gluconolactone, Panthenol, Aqua/Water, Allantoin, Arginine, Polyglyceryl-10 Laurate, Polyglyceryl-10 Myristate, Glycerin, Pantothenic Acid, Adenosine, Asiaticoside, Pentylene Glycol, Madecassic Acid, Asiatic Acid, Caprylic/Capric Triglyceride, Sodium Hyaluronate, Madecassoside, Sodium Hyaluronate Crosspolymer, Ceramide Np, Hydrolyzed Hyaluronic Acid, Polyglyceryl-2 Stearate, Polyglyceryl-10 Stearate, Hydrogenated Lecithin, Beta-Glucan, Capryloyl Salicylic Acid, Glyceryl Stearate, Hyaluronic Acid, Stearyl Alcohol, Oleic Acid, Cholesterol, Ethylhexylglycerin, Hydroxyacetophenone, Centella Asiatica Extract, Hydrolyzed Sodium Hyaluronate",
+    "source_url": "https://www.cosrx.com/products/one-step-original-clear-skin-calming-pad-new",
+    "source_type": "brand",
+    "note": "Exact match (official COSRX site). Not the older \"One Step Green Hero Calming Pad\"."
+  }
+]
