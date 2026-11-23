@@ -97,7 +97,7 @@
   "blem": 0,
   "dry": 35,
   "dull": 11,
-  "lines": 35,
+  "lines": 34,
   "oily": 0,
   "sens": 7
  },
@@ -140,7 +140,7 @@
  "routine-moisturise": {
   "all": 610,
   "blem": 20,
-  "dry": 350,
+  "dry": 351,
   "dull": 78,
   "lines": 92,
   "oily": 16,
@@ -176,7 +176,7 @@
  "routine-sleeping-masks": {
   "all": 29,
   "blem": 1,
-  "dry": 14,
+  "dry": 15,
   "dull": 4,
   "lines": 9,
   "oily": 0,
@@ -244,7 +244,7 @@
   "blem": 38,
   "dry": 257,
   "dull": 142,
-  "lines": 141,
+  "lines": 140,
   "oily": 36,
   "sens": 195
  },
