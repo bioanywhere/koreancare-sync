@@ -165,13 +165,13 @@
   "sens": 38
  },
  "routine-serums": {
-  "all": 488,
+  "all": 486,
   "blem": 19,
-  "dry": 214,
-  "dull": 129,
+  "dry": 213,
+  "dull": 128,
   "lines": 104,
   "oily": 31,
-  "sens": 167
+  "sens": 166
  },
  "routine-sleeping-masks": {
   "all": 29,
@@ -213,13 +213,13 @@
   "sens": 11
  },
  "routine-tone": {
-  "all": 403,
+  "all": 405,
   "blem": 17,
-  "dry": 185,
-  "dull": 65,
+  "dry": 186,
+  "dull": 66,
   "lines": 36,
   "oily": 25,
-  "sens": 109
+  "sens": 110
  },
  "routine-toner-pads": {
   "all": 96,
@@ -231,22 +231,22 @@
   "sens": 39
  },
  "routine-toners": {
-  "all": 200,
+  "all": 202,
   "blem": 9,
-  "dry": 98,
-  "dull": 31,
+  "dry": 99,
+  "dull": 32,
   "lines": 13,
   "oily": 10,
-  "sens": 53
+  "sens": 54
  },
  "routine-treat": {
-  "all": 600,
+  "all": 598,
   "blem": 38,
-  "dry": 258,
-  "dull": 143,
+  "dry": 257,
+  "dull": 142,
   "lines": 141,
   "oily": 36,
-  "sens": 196
+  "sens": 195
  },
  "sun-cushion": {
   "all": 6,
