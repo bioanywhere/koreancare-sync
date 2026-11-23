@@ -1,0 +1,202 @@
+[
+ {
+  "handle": "3ce-soft-matte-lipstick-3-5g-speak-to-me",
+  "found": false,
+  "inci": "",
+  "source_url": "",
+  "source_type": "none",
+  "note": "Not found. Only Skinsort/Skincarisma have shade pages (incl. 'Speak to Me') and both block access; no brand, INCIDecoder or retailer full list found. Formula reportedly varies by shade."
+ },
+ {
+  "handle": "abib-bright-force-serum-13-0-pump-30ml",
+  "found": true,
+  "inci": "Water, Niacinamide, Glycerin, Tranexamic Acid, Hydrogenated Poly(C6-14 Olefin), 1,2-Hexanediol, Betaine, Polyglycerin-3, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Alpha-Arbutin, Pentylene Glycol, Glyceryl Stearate, Magnesium Ascorbyl Phosphate, Sodium Ascorbyl Phosphate, Panthenol, Bisabolol, Hydrogenated Lecithin, Chlorella Vulgaris Extract, Glucose, Ammonium Acryloyldimethyltaurate/VP Copolymer, Carbomer, Tromethamine, Butylene Glycol, Fructooligosaccharides, Fructose, Ubiquinone, Xanthan Gum, Palmitic Acid, Stearic Acid, Sodium Hyaluronate, Beta-Glucan, Ethylhexylglycerin, Tocopherol",
+  "source_url": "https://olivekollection.com/products/abib-bright-force-serum-13-0-pump",
+  "source_type": "retailer",
+  "note": "Exact product (Bright Force Serum 13.0 Pump). Same list also on dodoskin.com. CAUTION: Abib's own en.abib.com page shows a wrong list (a clay mask) for this product, and some retailers' marketing text claims 5% glutathione, which is not in this list; verify against packaging."
+ },
+ {
+  "handle": "abib-glutathiosome-dark-spot-serum-vita-drop-50ml",
+  "found": true,
+  "inci": "Water, Butylene Glycol, Niacinamide, 1,2-Hexanediol, Zea Mays (Corn) Starch, Chondrus Crispus Extract, Chlorella Vulgaris Extract, Saccharum Officinarum (Sugarcane) Extract, Centella Asiatica Leaf Extract, Chitosan, Malus Domestica Fruit Cell Culture Extract, Polyacrylate Crosspolymer-6, Betaine, Glucose, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Tromethamine, Acetyl Glucosamine, Fructooligosaccharides, Fructose, Glycerin, Pentylene Glycol, Ethylhexylglycerin, Allantoin, Dipropylene Glycol, Adenosine, Glutathione, Madecassoside, Hydroxypropyl Methylcellulose, Hydrogenated Lecithin, Beta-Glucan, Cholesterol, Asiaticoside, Ascorbic Acid, 3-O-Ethyl Ascorbic Acid, Ascorbyl Glucoside, Ceramide NP, Tocopherol, Ferulic Acid, Lactic Acid, Disodium EDTA, Carbomer, Iron Oxide Red",
+  "source_url": "https://incidecoder.com/products/abib-glutathiosome-dark-spot-serum-vita-drop-2",
+  "source_type": "incidecoder",
+  "note": "Exact product. Used the 2024-11 INCIDecoder entry; an older duplicate entry has the same list but with a truncated 'Hydroxypropyl' and 'Ci 77491' instead of 'Iron Oxide Red'."
+ },
+ {
+  "handle": "abib-jericho-rose-mist-serum-glow-spray-100ml",
+  "found": true,
+  "inci": "Water, Hydrogenated Poly(C6-14 Olefin), Propanediol, Niacinamide, Pentylene Glycol, Glycereth-26, 1,2-Hexanediol, Glycerin, Streptococcus Thermophilus Ferment, Persea Gratissima (Avocado) Oil, Sodium Chloride, Butylene Glycol, Helianthus Annuus (Sunflower) Seed Oil, Hydroxyethyl Urea, Anastatica Hierochuntica Extract, Betaine, Lactobacillus Ferment, Adenosine, Eclipta Prostrata Extract, Disodium EDTA, Eclipta Prostrata Leaf Extract, Glycine Soja (Soybean) Seed Extract, Citrus Aurantium Bergamia (Bergamot) Fruit Oil, Limonene, Tocopherol, Pyrus Malus (Apple) Juice, Linalool, Moringa Oleifera Seed Oil, Octanediol, Cynanchum Atratum Extract, Hydrolyzed Hyaluronic Acid, Ethylhexylglycerin, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Coccinia Indica Fruit Extract, Althaea Rosea Flower Extract, Aloe Barbadensis Flower Extract, Solanum Melongena (Eggplant) Fruit Extract, Simmondsia Chinensis (Jojoba) Seed Oil, Corallina Officinalis Extract, Curcuma Longa (Turmeric) Root Extract, Ocimum Sanctum Leaf Extract, Trehalose, Bakuchiol, Squalane, Beta-Glucan, Hydrogenated Lecithin, Sucrose Palmitate, Ceramide NP, Phytosphingosine, Macadamia Integrifolia Seed Oil, Olea Europaea (Olive) Fruit Oil, Vitis Vinifera (Grape) Seed Oil, Copper Tripeptide-1, Acetyl Hexapeptide-8",
+  "source_url": "https://incidecoder.com/products/abib-jericho-rose-facial-mist",
+  "source_type": "incidecoder",
+  "note": "INCIDecoder titles it 'Jericho Rose Facial Mist' but the list matches, in the same order, the lists retailers (dodoskin, pureseoul) print for the Jericho Rose Mist Serum Glow Spray 100ml. Name differs slightly on the source."
+ },
+ {
+  "handle": "aestura-a-cica-365-soothing-repair-mask-sheet-ph4-5-5ea",
+  "found": true,
+  "inci": "Water, Butylene Glycol, Glycerin, Niacinamide, 1,2-Hexanediol, Gluconolactone, Tromethamine, Xanthan Gum, Ethylhexylglycerin, Lecithin, Sodium Metaphosphate, Polyglyceryl-10 Oleate, Prunus Mume Fruit Extract, Sodium Hyaluronate, 3-O-Ethyl Ascorbic Acid, Zinc PCA, Polyglyceryl-4 Caprate, Asiaticoside, Madecassic Acid, Glyceryl Caprylate, Asiatic Acid, Madecassoside, Sodium Trimetaphosphate, Tocopherol, Oryza Sativa (Rice) Bran Oil",
+  "source_url": "https://koreanbeautify.com/products/aestura-a-cica-365-soothing-repair-mask-sheet-ph4-5-5ea",
+  "source_type": "retailer",
+  "note": "Exact product. Identical list on silverglass.co. Not on brand site or INCIDecoder."
+ },
+ {
+  "handle": "aestura-atobarrier-365-cleansing-foam-200ml",
+  "found": true,
+  "inci": "Water, Glycerin, Potassium Cocoyl Glycinate, Sodium Lauroyl Glutamate, Glyceryl Stearate, Glycol Distearate, Sodium Cocoyl Glycinate, Lauryl Hydroxysultaine, Citric Acid, Coco-glucoside, Decyl Glucoside, Betaine, Hydroxypropyl Starch Phosphate, Panthenol, Sodium Chloride, Caprylyl Glycol, Sodium Metaphosphate, Glyceryl Caprylate, Hydroxypropyl Guar Hydroxypropyltrimonium Chloride, Sphingomonas Ferment Extract, Ethylhexylglycerin, Zinc Chloride, Mannitol, Cetyl-PG Hydroxyethyl Palmitamide, Stearic Acid, Ceramide NP, Hydrogenated Lecithin, Tocopherol, Silica, Cholesterol, Sphingolipids, Sodium Hyaluronate, Hydroxypropyl Methylcellulose",
+  "source_url": "https://koreanbeautify.com/products/aestura-atobarrier-365-cleansing-foam-200ml",
+  "source_type": "retailer",
+  "note": "Exact product name on retailer. List is identical to the brand's ATOBARRIER365 CREAM CLEANSER 200g (int.aestura.com), which appears to be the international name for this product."
+ },
+ {
+  "handle": "aestura-atobarrier-365-cleansing-milk-200ml",
+  "found": true,
+  "inci": "WATER / AQUA / EAU, CETYL ETHYLHEXANOATE, BUTYLENE GLYCOL, ISODODECANE, C18-21 ALKANE, LAURYL GLUCOSIDE, POLYGLYCERYL-6 LAURATE, 1,2-HEXANEDIOL, ISOTRIDECYL ISONONANOATE, XANTHAN GUM, MYRISTYL GLUCOSIDE, CETEARYL OLIVATE, BETAINE, PANTHENOL, POLYGLYCERYL-6 DICAPRATE, SORBITAN OLIVATE, CELLULOSE, ETHYLHEXYLGLYCERIN, CITRIC ACID, PENTYLENE GLYCOL, GLYCERYL CAPRYLATE, ZINC CHLORIDE, MANNITOL, CETYL-PG HYDROXYETHYL PALMITAMIDE, STEARIC ACID, CERAMIDE NP, TOCOPHEROL, HYDROGENATED LECITHIN, SILICA, CHOLESTEROL, SPHINGOLIPIDS, SODIUM HYALURONATE, HYDROXYPROPYL METHYLCELLULOSE, TROMETHAMINE",
+  "source_url": "https://int.aestura.com/products/atobarrier-365-cleansing-milk",
+  "source_type": "brand",
+  "note": "Exact match, brand site (200ml)."
+ },
+ {
+  "handle": "aestura-atobarrier-365-foaming-cleanser-150ml",
+  "found": true,
+  "inci": "WATER / AQUA / EAU, GLYCERIN, SORBITOL, PROPANEDIOL, COCO-GLUCOSIDE, CAPRYLYL / CAPRYL GLUCOSIDE, DISODIUM COCOAMPHODIACETATE, DISODIUM COCOYL GLUTAMATE, SODIUM CHLORIDE, CITRIC ACID, GLYCERYL CAPRYLATE, DISODIUM EDTA, ETHYLHEXYLGLYCERIN, BUTYLENE GLYCOL, TOCOPHEROL, CAMELLIA SINENSIS LEAF EXTRACT",
+  "source_url": "https://int.aestura.com/products/atobarrier-365-foaming-cleanser",
+  "source_type": "brand",
+  "note": "Exact name match on brand site (ATOBARRIER 365 FOAMING CLEANSER 150ml, pump bubble cleanser). CAUTION: the brand also sells a newer ATOBARRIER365 GENTLE FOAMING CLEANSER 150ml with a different, ceramide-containing list; confirm which version is stocked."
+ },
+ {
+  "handle": "aestura-derma-uv-365-vita-c-radiance-sunscreen-40ml",
+  "found": true,
+  "inci": "Water, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Dibutyl Adipate, Diethylhexyl Succinate, Ethylhexyl Triazone, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Propanediol, Polysilicone-15, Niacinamide, 1,2-Hexanediol, Silica, Phenyl Trimethicone, Behenyl Alcohol, Glyceryl Stearate SE, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Tromethamine, Allantoin, Sodium Methyl Stearoyl Taurate, Ammonium Polyacryloyldimethyl Taurate, Polyglyceryl-3 Methylglucose Distearate, Glyceryl Caprylate, Ethylhexylglycerin, Adenosine, Sodium Metaphosphate, Ascorbyl Tetraisopalmitate, Ceramide NP, Hydrolyzed Hyaluronic Acid, Tocopherol",
+  "source_url": "https://incidecoder.com/products/aestura-vita-c-radiance-sunscreen-spf-50-pa",
+  "source_type": "incidecoder",
+  "note": "INCIDecoder entry 'Vita-C Radiance Sunscreen SPF 50+ PA++++' (same product; source omits 'Derma UV 365'). 28 ingredients, consistent with Skinsort/Skincarisma counts. Not on brand intl site."
+ },
+ {
+  "handle": "aestura-regederm-365-intensive-lifting-capsule-cream-50ml",
+  "found": true,
+  "inci": "WATER / AQUA / EAU, LACTOBACILLUS FERMENT LYSATE, BUTYLENE GLYCOL, GLYCERIN, DIMETHICONE, PROPANEDIOL, CETYL ETHYLHEXANOATE, NIACINAMIDE, HYDROGENATED POLY(C6-14 OLEFIN), DICAPRYLYL CARBONATE, BIS-HYDROXYETHOXYPROPYL DIMETHICONE, 1,2-HEXANEDIOL, C14-22 ALCOHOLS, AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER, CETEARYL OLIVATE, STEARIC ACID, ARACHIDYL ALCOHOL, GLYCERYL STEARATE, CETEARYL ALCOHOL, SORBITAN OLIVATE, POLYACRYLATE-13, HYDROXYPROPYL BISPALMITAMIDE MEA, BEHENYL ALCOHOL, MANNITOL, PALMITIC ACID, C12-20 ALKYL GLUCOSIDE, ARACHIDYL GLUCOSIDE, SODIUM STEAROYL GLUTAMATE, HYDROGENATED POLYISOBUTENE, GLYCERYL CAPRYLATE, ETHYLHEXYLGLYCERIN, DISODIUM EDTA, ADENOSINE, ACRYLATES/AMMONIUM METHACRYLATE COPOLYMER, POLYGLYCERYL-10 LAURATE, ETHYLHEXYL PALMITATE, CARBOMER, SORBITAN ISOSTEARATE, DEXTRIN, THEOBROMA CACAO (COCOA) EXTRACT, THYMOL TRIMETHOXYCINNAMATE, CHOLESTEROL, SILICA, OLEANOLIC ACID, 3-O-ETHYL ASCORBIC ACID, TOCOPHEROL, HYDROLYZED EXTENSIN, SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL, HYDROGENATED LECITHIN",
+  "source_url": "https://int.aestura.com/products/regederm-365-intesive-lifting-capsule-cream",
+  "source_type": "brand",
+  "note": "Exact match, brand site (50ml). Matches INCIDecoder."
+ },
+ {
+  "handle": "anuaretinol-0-1-caffeine-revitalizing-eye-cream-30g",
+  "found": true,
+  "inci": "Water, Propanediol, Dipropylene Glycol, Niacinamide, Glycerin, Limnanthes Alba (Meadowfoam) Seed Oil, Pentylene Glycol, Cyclohexasiloxane, Polyglyceryl-3 Methylglucose Distearate, Polyglyceryl-3 Distearate, 1,2-Hexanediol, Caffeine, Panthenol, Soluble Collagen, Squalane, Adenosine, Ceramide NP, Ceramide NG, Ceramide NS, Ceramide AP, Ceramide AS, Ceramide EOP, Hexapeptide-2, Copper Tripeptide-1, Acetyl Hexapeptide-8, Acetyl Dipeptide-1 Cetyl Ester, Retinol, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Sodium Hyaluronate, Sodium Hyaluronate Crosspolymer, Dimethylsilanol Hyaluronate, Hydrolyzed Sodium Hyaluronate, Potassium Hyaluronate, Hydroxypropyltrimonium Hyaluronate, Sodium Hyaluronate Dimethylsilanol, Sodium Acetylated Hyaluronate, Hippophae Rhamnoides Oil, Macadamia Ternifolia Seed Oil, Chitosan, Butyrospermum Parkii (Shea) Butter, Hippophae Rhamnoides Fruit Oil, Pentaerythrityl Tetraethylhexanoate, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Diglycerin, Polymethylsilsesquioxane, Tocopheryl Acetate, Sodium Polyacryloyldimethyl Taurate, Hydrogenated Polydecene, Hydroxyacetophenone, Glyceryl Stearate Citrate, Caprylic/Capric Triglyceride, Sodium Phytate, Butylene Glycol, Trideceth-10, Hydrogenated Lecithin, Sorbitan Isostearate, Palmitic Acid, Stearic Acid, Brassica Campestris (Rapeseed) Sterols, Cholesterol, Polyglyceryl-10 Laurate, Phytosteryl/Behenyl/Octyldodecyl Lauroyl Glutamate, Aluminum/Magnesium Hydroxide Stearate, Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate, Oleic Acid, Potassium Cetyl Phosphate, Tris(Tetramethylhydroxypiperidinol) Citrate, Octyldodecanol, Phytosterols, Sorbitan Laurate, Hydroxyethylcellulose, Phytosphingosine, Biotin, Cetearyl Alcohol, Xanthan Gum",
+  "source_url": "https://anua.global/products/retinol-0-1-caffeine-revitalizing-eye-cream",
+  "source_type": "brand",
+  "note": "Exact match, brand site (anua.global redirects to anua.com). Matches INCIDecoder."
+ },
+ {
+  "handle": "anua-zero-cast-moisturizing-finish-sunscreen-50ml",
+  "found": false,
+  "inci": "",
+  "source_url": "",
+  "source_type": "none",
+  "note": "Not used: two different formulas exist under this name. Brand US site (anua.com) lists a US OTC version (Avobenzone, Homosalate, Octisalate, Octocrylene...), while an INCIDecoder entry shows a different Korean/global formula (Ethylhexyl Triazone, Drometrizole Trisiloxane...). Need to know which version is stocked."
+ },
+ {
+  "handle": "arencia-fresh-green-rice-mochi-cleanser-120ml",
+  "found": true,
+  "inci": "Water, Glycerin, Sodium Cocoyl Isethionate, Sodium Cocoyl Glycinate, Prunus Amygdalus Dulcis (Sweet Almond) Seed Meal, 1,2-Hexanediol, Coconut Acid, Sodium Methyl Cocoyl Taurate, Cellulose, Oryza Sativa (Rice) Powder, Sodium Isethionate, Hamamelis Virginiana (Witch Hazel) Extract, Hydroxypropyl Starch Phosphate, Glyceryl Stearate, Propanediol, Sodium Chloride, Xanthan Gum, Artemisia Capillaris Powder, Fragrance, Caprylyl Glycol, Dextrin, Gardenia Florida Fruit Extract, Hexyl Cinnamal, Ethylhexylglycerin, Disodium EDTA, Helianthus Annuus (Sunflower) Seed Oil, Butylene Glycol, Olea Europaea (Olive) Fruit Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Camellia Sinensis Leaf Powder, Dipropylene Glycol, Lupinus Albus Seed Extract, Portulaca Oleracea Extract, Sodium Hyaluronate, Melaleuca Alternifolia (Tea Tree) Leaf Extract, Anthemis Nobilis Flower Extract, Adansonia Digitata Fruit Extract, Salix Alba (Willow) Bark Extract, Origanum Vulgare Leaf Extract, Chamaecyparis Obtusa Leaf Extract, Centella Asiatica Extract, Rosa Canina Fruit Extract, Saururus Chinensis Extract, Nelumbo Nucifera Leaf Extract, Camellia Sinensis Leaf Extract, Lactobacillus/Soybean Ferment Extract, Cinnamomum Cassia Bark Extract, Scutellaria Baicalensis Root Extract, Oryza Sativa (Rice) Extract, Ficus Carica (Fig) Fruit Extract, Vigna Radiata Seed Extract, Lycium Chinense Fruit Extract, Tocopherol",
+  "source_url": "https://arencia.us/products/arencia-fresh-green-mochi-cleanser",
+  "source_type": "brand",
+  "note": "Exact product, brand US site. Note: older INCIDecoder entry (2024) differs slightly (Glycerin first; no Artemisia Capillaris Powder), suggesting a reformulation or regional difference."
+ },
+ {
+  "handle": "arencia-rice-mucin-cleanser-120ml",
+  "found": true,
+  "inci": "Glycerin, Water, Sodium Cocoyl Isethionate, Sodium Cocoyl Glycinate, Coconut Acid, Sodium Methyl Cocoyl Taurate, 1,2-Hexanediol, Oryza Sativa (Rice) Powder, Sodium Isethionate, Hydroxypropyl Starch Phosphate, Glyceryl Stearate, Sodium Chloride, Xanthan Gum, Polyquaternium-67, Propanediol, Coptis Japonica Extract, Ethylhexylglycerin, Butylene Glycol, Disodium EDTA, Theobroma Cacao (Cocoa) Seed Extract, Oryza Sativa (Rice) Extract, Snail Secretion Filtrate, Dextrin, Oryza Sativa (Rice) Bran Extract",
+  "source_url": "https://incidecoder.com/products/arencia-rice-mucin-cleanser",
+  "source_type": "incidecoder",
+  "note": "Exact product (2025 upload). Not found on brand US site."
+ },
+ {
+  "handle": "aromatica-rosemary-root-enhancer-100ml",
+  "found": false,
+  "inci": "",
+  "source_url": "",
+  "source_type": "none",
+  "note": "Not used: at least four conflicting lists (INCIDecoder has 3 versions; Ulta/Lookfantastic differ, e.g. alcohol vs water first, with/without caffeine, salicylic acid, polysorbate 80). No brand-site list found to confirm the current formula."
+ },
+ {
+  "handle": "banilaco-blooming-youth-cica-panthenol-mask-10ea",
+  "found": false,
+  "inci": "",
+  "source_url": "",
+  "source_type": "none",
+  "note": "Not found. Only partial lists (Watsons, Ayzeze); Watsons blocked. No brand/INCIDecoder/database full list."
+ },
+ {
+  "handle": "banilaco-blooming-youth-peach-collagen-mask-sheet-10ea",
+  "found": true,
+  "inci": "Water, Collagen Extract, Glycerin, Dipropylene Glycol, Butylene Glycol, Prunus Persica (Peach) Fruit Extract, 1,2-Hexanediol, Hydroxyacetophenone, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Arginine, Polyglyceryl-10 Laurate, Xanthan Gum, Ethylhexylglycerin, Adenosine, Sodium Polyacrylate Crosspolymer-1, Disodium EDTA, Fragrance",
+  "source_url": "https://incidecoder.com/products/banila-co-blooming-youth-peach-collagen-mask",
+  "source_type": "incidecoder",
+  "note": "INCIDecoder 'Blooming Youth Peach Collagen Mask' (the sheet mask; 17 ingredients, matches Skinsignal). Not on brand US site."
+ },
+ {
+  "handle": "banilaco-clean-it-zero-pink-hydration-toner-pads-70ea",
+  "found": true,
+  "inci": "Water, Dipropylene Glycol, Butylene Glycol, Niacinamide, Hydroxyacetophenone, Polyglyceryl-10 Laurate, Caprylyl Glycol, Malpighia Emarginata (Acerola) Fruit Extract, Ethylhexylglycerin, 1,2-Hexanediol, Betaine, Allantoin, Sphingomonas Ferment Extract, Sodium Hyaluronate, Viola Odorata Leaf Extract, Vanilla Planifolia Fruit Extract, Hamamelis Virginiana (Witch Hazel) Extract, Crataegus Monogyna Fruit Extract, Prunus Amygdalus Amara (Bitter Almond) Seed Extract, Glycerin, Hydrogenated Lecithin, Hedera Helix (Ivy) Leaf/Stem Extract, Dipotassium Glycyrrhizate, Cyanocobalamin, Hydrolyzed Collagen, Amyris Balsamifera Bark Oil, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydroxypropyltrimonium Hyaluronate, Potassium Hyaluronate, Hydrolyzed Sodium Hyaluronate, Pentylene Glycol, Sodium Acetylated Hyaluronate, Disodium EDTA",
+  "source_url": "https://banilausa.com/products/clean-it-zero-pink-hydration-toner-pads",
+  "source_type": "brand",
+  "note": "Exact product, brand US site. Same ingredients as INCIDecoder but slightly different order (Acerola and Disodium EDTA positions), possibly US vs Korean packaging."
+ },
+ {
+  "handle": "banilaco-dew-boost-makeup-serum-30ml",
+  "found": true,
+  "inci": "Water, Betula Platyphylla Japonica Juice, Glycerin, Propanediol, Methyl Gluceth-20, Dipropylene Glycol, Glycereth-26, Niacinamide, 1,2-Hexanediol, Butylene Glycol, Cetyl Ethylhexanoate, Cyclomethicone, Dimethicone, Macadamia Integrifolia Seed Oil, Caprylic/Capric Triglyceride, Brassica Campestris (Rapeseed) Sterols, Cholesterol, Isononyl Isononanoate, Hydrogenated Lecithin, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Tromethamine, Hydroxyacetophenone, Ceteth-3, Ceteth-5, Glycereth-25 Pca Isostearate, Castor Oil/IPDI Copolymer, Ethylhexylglycerin, Adenosine, Squalane, Fragrance, Disodium EDTA, Hydrolyzed Gardenia Florida Extract, Hydrolyzed Malt Extract, Hydrolyzed Viola Tricolor Extract, Hexyldecyl Myristoyl Methylaminopropionate, Lithospermum Erythrorhizon Root Extract, Hyaluronic Acid, Hydrolyzed Hyaluronic Acid, Sodium Hyaluronate, Arginine, Carbomer, Panthenol, Moringa Oleifera Seed Extract, Pentylene Glycol, Hydrolyzed Collagen, Pyridoxine, Thiamine Hcl, Rosa Damascena Flower Water, Rosa Damascena Flower Oil, Alanine, Ascorbic Acid, Aspartic Acid, Bioflavonoids, Carnitine, Cyanocobalamin, Folic Acid, Glutamic Acid, Glycine, Histidine, Isoleucine, Leucine, Methionine, Niacin, Ornithine, Phenylalanine, Proline, Serine, Taurine, Tocopherol, Valine",
+  "source_url": "https://incidecoder.com/products/banila-dew-boost-makeup-serum",
+  "source_type": "incidecoder",
+  "note": "Exact product (2026 upload). Brand US page has no ingredient list."
+ },
+ {
+  "handle": "banilaco-overnight-soothing-cica-sleeping-mask-100ml",
+  "found": true,
+  "inci": "Centella Asiatica Leaf Water, Butylene Glycol, Propanediol, 1,2-Hexanediol, Ethylhexyl Palmitate, Tromethamine, Polyglyceryl-3 Methylglucose Distearate, Carbomer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Panthenol, Adenosine, Fragrance, Water, Disodium EDTA, Melia Azadirachta Leaf Extract, Trehalose, Melia Azadirachta Flower Extract, Artemisia Vulgaris Extract",
+  "source_url": "https://incidecoder.com/products/banila-co-overnight-soothing-cica-sleeping-mask",
+  "source_type": "incidecoder",
+  "note": "Exact product. Brand US page has the same list in the same order but with typos (Propanedial, 1-2 Hexanedial, Methyglucose), so INCIDecoder's clean copy was used."
+ },
+ {
+  "handle": "banilaco-white-collagen-hydrogel-mask-32g-6ea",
+  "found": false,
+  "inci": "",
+  "source_url": "",
+  "source_type": "none",
+  "note": "Not found. Only list seen (dodoskin) is a garbled machine translation with broken names; not trustworthy."
+ },
+ {
+  "handle": "barulab-530-s-peptide-ampoule-plus-2ml-x-30pcs",
+  "found": true,
+  "inci": "Propolis Extract, Glycerin, Butylene Glycol, Niacinamide, 1,2-Hexanediol, Water, Betaine, Sodium Carbomer, Ethylhexylglycerin, Centaurea Cyanus Flower Extract, Borago Officinalis Extract, Chamomilla Recutita (Matricaria) Flower Extract, Allantoin, Panthenol, Polyglyceryl-10 Laurate, Hyacinthus Orientalis (Hyacinth) Extract, Lavandula Angustifolia (Lavender) Flower Extract, Salvia Sclarea (Clary) Extract, Adenosine, Disodium EDTA, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Polyacrylate, Hydroxyethylcellulose, Tocopherol, Honey Extract, Salix Alba (Willow) Bark Extract, Beta-Glucan, Centella Asiatica Extract, Lecithin, Lactobacillus/Soybean Ferment Extract, Camellia Sinensis Leaf Extract, Polysorbate 20, Aphanothece Sacrum Polysaccharide, Copper Tripeptide-1, Sodium Ascorbyl Phosphate, Acetyl Hexapeptide-8, Glutathione, Oligopeptide-29, Oligopeptide-32, Oligopeptide-1, Oligopeptide-3, Palmitoyl Pentapeptide-4, Palmitoyl Tripeptide-1, Oligopeptide-6, Fragrance",
+  "source_url": "https://en.barulab.com/product/530-s-peptide-ampoule/235/category/47/display/1/",
+  "source_type": "brand",
+  "note": "Brand site '530 S-peptide ampoule' 2ml x 30. Silverglass's 'Ampoule Plus 2ml x 30' shows the same formula. CAUTION: INCIDecoder's 2020 'Ampoule Plus' entry is an old, completely different formula (not used); sources also differ slightly (Sodium Carbomer vs Tromethamine/Carbomer, Fragrance position)."
+ },
+ {
+  "handle": "barulab-barusol-expert-velvet-serum-bb-cream-30ml",
+  "found": false,
+  "inci": "",
+  "source_url": "",
+  "source_type": "none",
+  "note": "Not used: brand site (en.barulab.com) list (29 ingredients, ends Butylene Glycol, Centella Asiatica Extract) conflicts with Silverglass retailer list (36 ingredients, adds Chamomilla, Licorice, Green Tea, Polygonum, Rosemary, Scutellaria extracts and Alcohol). Unclear which is complete/current."
+ },
+ {
+  "handle": "barulab-black-clay-cleansing-foam-100ml",
+  "found": true,
+  "inci": "Water, Glycerin, Lauric Acid, Palmitic Acid, Myristic Acid, Stearic Acid, Butylene Glycol, Potassium Hydroxide, Cocamidopropyl Betaine, Glyceryl Stearate, PEG-100 Stearate, Argania Spinosa Kernel Oil,Charcoal Powder, Cetearyl Olivate, Lauryl Glucoside, Potassium Cocoyl Glycinate, Sorbitan Olivate, Phenoxyethanol, Sodium Chloride, Fragrance, Potassium Cocoate, Ethylhexylglycerin, Arachidic Acid, Disodium EDTA,1,2-Hexanediol, Bentonite, Kaolin, Olea Europaea (Olive) Fruit Oil, Pumice, Beta-Glucan, Acacia Senegal Gum, Glycine Soja (Soybean) Seed Extract, Morus Alba Fruit Extract, Oryza Sativa (Rice) Extract, Rubus Fruticosus (Blackberry) Fruit Extract, Sesamum Indicum (Sesame) Seed Extract, Peat Water, Citric Acid, Hydroxypropyl Methylcellulose ,Potassium Sorbate.",
+  "source_url": "https://en.barulab.com/product/blackclay-cleasing-foam/218/category/47/display/1/",
+  "source_type": "brand",
+  "note": "Brand site, exact product. Silverglass shows the same formula. INCIDecoder's 2020 entry is an older, different formula (not used)."
+ },
+ {
+  "handle": "beautyofjoseon-pore-firming-serum-red-bean-pdrn-peptide-30ml",
+  "found": true,
+  "inci": "Water, Butylene Glycol, Methyl Gluceth-20, 1,2-Hexanediol, Niacinamide, Glycerin, Polysorbate 20, Glycereth-26, Squalane, Carbomer, Tromethamine, Ethylhexylglycerin, Xanthan Gum, Adenosine, Disodium EDTA, Hydrogenated Lecithin, Coptis Japonica Root Extract, Centella Asiatica Extract, Ficus Carica (Fig) Fruit Extract, Dioscorea Japonica Root Extract, Sodium DNA, Phaseolus Angularis Seed Extract, Hydrolyzed Corn Starch, Ceramide NP, Beta-Glucan, Sucrose, Dipeptide Diaminobutyroyl Benzylamide Diacetate",
+  "source_url": "https://beautyofjoseon.com/products/pore-firming-red-bean-pdrn-serum-global",
+  "source_type": "brand",
+  "note": "Exact match, brand site. Matches INCIDecoder."
+ }
+]
