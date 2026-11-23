@@ -96,6 +96,8 @@ def detect_type(title, tags):
     t = strip_brand(title)
     # "apple peel" is an ingredient (e.g. SUNGBOON EDITOR Apple Peel Glow Skin toner/cream/pad), not an exfoliating peel
     t = re.sub(r"\bapple peel\b", "apple", t, flags=re.I)
+    # "Toner Skin Booster" (Abib) is a toner: the trailing "booster" must not make it a serum
+    t = re.sub(r"\btoner skin booster\b", "toner", t, flags=re.I)
     ex = []
     if "colorlens" in tg: return "contact lens", "other", ex
     if "kpopgoods" in tg: return "k-pop album/goods", "other", ex
