@@ -1,0 +1,202 @@
+[
+  {
+    "handle": "reblocell-nocnoc-needle-shot",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: only retailer marketing text (gold-plated microneedles + ampoule base); no full INCI on Kbeauti/Beautetrade, not in INCIDecoder or Korean databases searched"
+  },
+  {
+    "handle": "redcookies-brownie-velvet-lip-tint-4g",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found (rejected): only source is Dodoskin per-shade lists (B1-B8) that are visibly corrupted - e.g. 'Ethylhexylglycerin (Rosemary) Fruit Oil' (rosehip oil mislabelled), missing commas, '(Red 104) (1)' fragments. Not trustworthy for allergy use; no brand/INCIDecoder/OY list found"
+  },
+  {
+    "handle": "ruminae-bouncy-eye-serum-30ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: retailers (GlamGlobal, Keautyworld) only list key actives (dual collagen, 12 peptides, niacinamide, hyaluronic acid); no full INCI anywhere"
+  },
+  {
+    "handle": "ruminae-regene-eyelash-serum-10ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: retailers only list key actives (PDRN, EGF, 9 peptides, keratin, amino acids). Kbeauti list for Ruminae 'Power & Volume Boosting Eyelash Serum' is a different product - not used"
+  },
+  {
+    "handle": "ruminae-smooth-eye-cream-30ml",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: no ingredient list on any retailer, brand or database page located"
+  },
+  {
+    "handle": "sioris-light-it-up-essener-100ml",
+    "found": true,
+    "inci": "Purified Water, Platycodon Grandiflorum Flower/Leaf/Root/Stem Extract (19%), Butylene Glycol, Pentylene Glycol, Glycerin (6%), Brassica Oleracea Italica (Broccoli) Extract (4%), Rosa Damascena Flower Water (3%), Ascorbyl Glucoside, Arginine, Xanthan Gum, Decyl Glucoside, Polyglyceryl-10 Laurate, Sodium Hyaluronate, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Adenosine, Caprylic/Capric Triglyceride, Polyglutamic Acid, Sodium Phytate, Hydrogenated Lecithin, Caprylyl Glycol, Ceramide NP, Polyglyceryl-10 Stearate",
+    "source_url": "https://incidecoder.com/products/sioris-light-it-up-essener",
+    "source_type": "incidecoder",
+    "note": "Exact match; identical list on Dodoskin 100ml listing. INCIDecoder flags no listed preservative"
+  },
+  {
+    "handle": "skin1004-spot-cover-patch-22ea",
+    "found": true,
+    "inci": "Polyisobutene, Cellulose gum, Hydrogenated Styrene/Methylstyrene/Indene copolymer, Pectin",
+    "source_url": "https://www.skin1004.com/products/tea-trica-spot-cover-patch",
+    "source_type": "brand",
+    "note": "Exact match: official SKIN1004 'Spot Cover Patch' 1 Pack (22ea) (aka Tea-Trica Spot Cover Patch); same list on INCIDecoder and Dodoskin"
+  },
+  {
+    "handle": "somebymi-aha-bha-pha-30days-miracle-acne-clear-foam-100ml",
+    "found": true,
+    "inci": "Water, Glycerin, Centella Asiatica Extract, Palmitic Acid, Stearic Acid, Lauric Acid, Myristic Acid, Potassium Hydroxide, Lauryl Betaine, Butylene Glycol, PEG-100 Stearate, Glyceryl Stearate, Beeswax, Melaleuca Alternifolia (Tea Tree) Leaf Water, Sodium Methyl Cocoyl Taurate, Potassium Cocoyl Glycinate, Salicylic Acid, Dipropylene Glycol, Sodium Chloride, Hydroxyacetophenone, Mentha Piperita (Peppermint) Oil, Caprylyl Glycol, 1,2-Hexanediol, Disodium EDTA, Hydroxyethylcellulose, Calamine, Gluconolactone, Dipotassium Glycyrrhizate, Citric Acid, Artemisia Vulgaris Extract, Madecassoside, Asiaticoside, Asiatic Acid, Madecassic Acid",
+    "source_url": "https://incidecoder.com/products/some-by-mi-aha-bha-pha-30-days-miracle-acne-clear-foam",
+    "source_type": "incidecoder",
+    "note": "Exact match (face foam, not body cleanser); 34 ingredients consistent with Skinsort count"
+  },
+  {
+    "handle": "somebymi-bye-bye-blackhead-30-days-miracle-green-tea-tox-bubble-cleanser-120g",
+    "found": true,
+    "inci": "Water, Camellia Sinensis Leaf Water, Disodium Cocoamphodiacetate, Glycerin, Potassium Cocoyl Glycinate, Coco-Betaine, Methyl Perfluorobutyl Ether, Methyl Perfluoroisobutyl Ether, Acrylates Copolymer, Salix Alba (Willow) Bark Extract, Water(Carbonated Water), Jasminum Officinale (Jasmine) Flower Water, Chaenomeles Sinensis Fruit Extract, Diospyros Kaki Leaf Extract, Cinnamomum Cassia Bark Extract, Artemisia Princeps Leaf Extract, Chrysanthellum Indicum Extract, Camellia Sinensis Leaf Extract, Hibiscus Sabdariffa Flower Extract, Lavandula Angustifolia (Lavender) Extract, Rosmarinus Officinalis (Rosemary) Extract, Chamomilla Recutita (Matricaria) Flower Extract, Geranium Maculatum Extract, Salvia Officinalis (Sage) Leaf Extract, Trifolium Pratense (Clover) Flower Extract, Alchemilla Vulgaris Leaf Extract, Aspalathus Linearis Extract, Helichrysum Arenarium Extract, Pinus Densiflora Leaf Extract, Bambusa Vulgaris Extract, Thuja Orientalis Extract, Chamaecyparis Obtusa Leaf Extract, Melaleuca Alternifolia (Tea Tree) Leaf Water, Centella Asiatica Extract, Vitis Vinifera (Grape) Fruit Extract, Coffea Arabica (Coffee) Seed Extract, Carthamus Tinctorius (Safflower) Flower Extract, Polygonum Cuspidatum Root Extract, Castanea Crenata (Chestnut) Shell Extract, Zanthoxylum Piperitum Fruit Extract, Saccharide Isomerate, Mannan, Camellia Sinensis Leaf, Camellia Sinensis Leaf Powder, Butylene Glycol, Caprylyl Glycol, Citric Acid, 1,2-Hexanediol, Ethylhexylglycerin, Benzyl Glycol, Raspberry Ketone, Caramel, Ci 19140, Ci 42090, Disodium EDTA, Mentha Piperita (Peppermint) Oil",
+    "source_url": "https://incidecoder.com/products/some-by-mi-bye-bye-blackhead-30-days-miracle-green-tea-tox-bubble-cleanser-2",
+    "source_type": "incidecoder",
+    "note": "Exact match; matches Jolse 120g listing word-for-word. Another INCIDecoder entry gives 'Helichrysum Italicum' instead of 'Helichrysum Arenarium'"
+  },
+  {
+    "handle": "somebymi-beta-panthenol-repair-toner-150ml",
+    "found": true,
+    "inci": "Water (Aqua), Propanediol, Methylpropanediol, Niacinamide, Glycerin, 1,2-Hexanediol, Panthenol, Betaine, C12-14 Alketh-12, Caprylic/Capric Triglyceride, Trehalose, Ceramide NP, Ethylhexylglycerin, Adenosine, Hydrogenated Lecithin, Dipropylene Glycol, Hydrolyzed Hyaluronic Acid, Hyaluronic Acid, Allantoin, Xylitol, Glyceryl Glucoside, Musa Sapientum (Banana) Fruit Extract, Rosa Damascena Flower Water, Beta-Glucan, Sodium Citrate, Pyrus Communis (Pear) Fruit Extract, Prunus Domestica Fruit Extract, Sorbitan Olivate, Cucumis Melo (Melon) Fruit Extract, Cetearyl Olivate, Citric Acid, Sodium Phytate, Hedera Helix (Ivy) Leaf/Stem Extract, Glucose, Macadamia Integrifolia Seed Oil, Sodium Hyaluronate, Beta-Sitosterol, Bifida Ferment Lysate, Lactococcus Ferment Lysate, Lactobacillus Ferment Lysate, Phytosterols, Hydroxypropyltrimonium Hyaluronate, Sodium Acetylated Hyaluronate, Hydrolyzed Sodium Hyaluronate, Sodium Hyaluronate Crosspolymer, Potassium Hyaluronate",
+    "source_url": "https://incidecoder.com/products/some-by-mi-beta-panthenol-repair-toner",
+    "source_type": "incidecoder",
+    "note": "Exact match; identical list on W Cosmetics 150ml listing"
+  },
+  {
+    "handle": "somebymi-super-matcha-pore-tightening-toner-150ml",
+    "found": true,
+    "inci": "Camellia Sinensis Leaf Extract(83 %), Propanediol, Salix Alba (Willow) Bark Extract, Niacinamide, 1,2-Hexanediol, Lithium Magnesium Sodium Silicate, Calcium Chloride, Silica, Sodium Citrate, Polyglyceryl-10 Laurate, Polyglyceryl-10 Myristate, Ethylhexylglycerin, Adenosine, Glycerin, Citric Acid, Disodium EDTA, Fragrance, Centella Asiatica Extract, Water, Melaleuca Alternifolia (Tea Tree) Leaf Water, Houttuynia Cordata Extract, Butylene Glycol, Madecassoside, Asiaticoside, Asiatic Acid, Madecassic Acid, Glyceryl Caprylate, Hexyl Cinnamal",
+    "source_url": "https://incidecoder.com/products/some-by-mi-super-matcha-pore-tightening-toner-3",
+    "source_type": "incidecoder",
+    "note": "Same product; CAUTION: newest INCIDecoder entry (2024). An older entry and Dodoskin print a slightly different list that also includes Glacier Water and Carbonated Water - verify against packaging"
+  },
+  {
+    "handle": "sulwhasoo-concentrated-ginseng-rejuvenating-eye-cream-15ml",
+    "found": true,
+    "inci": "WATER / AQUA / EAU, SQUALANE, BUTYLENE GLYCOL, POLYGLYCERYL-3 METHYLGLUCOSE DISTEARATE, DIMETHICONE, CETYL ETHYLHEXANOATE, PROPANEDIOL, GLYCERYL STEARATE, CETEARYL ALCOHOL, PHYTOSTERYL ISOSTEARYL DIMER DILINOLEATE, BEHENYL ALCOHOL, 1,2-HEXANEDIOL, GLYCERIN, HYDROGENATED CASTOR OIL ISOSTEARATE, PANAX GINSENG ROOT WATER, POLYACRYLATE-13, SILICA, AMMONIUM ACRYLOYLDIMETHYLTAURATE/BEHENETH-25 METHACRYLATE CROSSPOLYMER, POLYISOBUTENE, FRAGRANCE / PARFUM, HYDROLYZED GINSENG SAPONINS, GLYCERYL CAPRYLATE, GLYCINE SOJA (SOYBEAN) OIL, POLYMETHYL METHACRYLATE, ETHYLHEXYLGLYCERIN, SODIUM METAPHOSPHATE, POLYSORBATE 20, THYMOL TRIMETHOXYCINNAMATE, SORBITAN ISOSTEARATE, DEXTRIN, THEOBROMA CACAO (COCOA) EXTRACT, LINALOOL, RETINOL, MANNITOL, PANAX GINSENG ROOT EXTRACT, SODIUM CHLORIDE, LIMONENE, REHMANNIA GLUTINOSA ROOT EXTRACT, PAEONIA LACTIFLORA ROOT EXTRACT, PANAX GINSENG FLOWER EXTRACT, POLYGONATUM ODORATUM RHIZOME EXTRACT, NELUMBO NUCIFERA FLOWER EXTRACT, LILIUM TIGRINUM BULB EXTRACT, CAPRYLYL GLYCOL, TOCOPHEROL, ACETYL HEPTAPEPTIDE-4, ACETYL TETRAPEPTIDE-11, HEXAPEPTIDE-9, ACETYL HEXAPEPTIDE-8, SODIUM HYDROXIDE, ACETYL OCTAPEPTIDE-3",
+    "source_url": "https://int.sulwhasoo.com/products/concentrated-ginseng-rejuvenating-eye-cream",
+    "source_type": "brand",
+    "note": "Exact match (15ml), official Sulwhasoo international site; same list on us.sulwhasoo.com and INCIDecoder '2024' entry"
+  },
+  {
+    "handle": "sulwhasoo-perfecting-foundation-35ml-no-21c-cool-beige",
+    "found": true,
+    "inci": "WATER / AQUA / EAU, CYCLOPENTASILOXANE, CAPRYLYL METHICONE, TRIMETHYLSILOXYSILICATE, CYCLOHEXASILOXANE, PROPANEDIOL, METHYL TRIMETHICONE, CETYL PEG/PPG-10/1 DIMETHICONE, ETHYLHEXYL METHOXYCINNAMATE, NIACINAMIDE, BETAINE, ALCOHOL DENAT., POLYMETHYL METHACRYLATE, HYDROGENATED POLY(C6-14 OLEFIN), 1,2-HEXANEDIOL, PEG-10 DIMETHICONE, ZINC OXIDE (NANO), TITANIUM DIOXIDE (NANO), CETYL ETHYLHEXANOATE, DISTEARDIMONIUM HECTORITE, POLYGLYCERYL-3 METHYLGLUCOSE DISTEARATE, ALUMINUM HYDROXIDE, GLYCERIN, TRIETHOXYCAPRYLYLSILANE, FRAGRANCE / PARFUM, CAPRYLYL GLYCOL, BUTYLENE GLYCOL, CETEARYL ALCOHOL, SODIUM STEAROYL GLUTAMATE, GLYCERYL CAPRYLATE, STEARIC ACID, LINALOOL, ADENOSINE, LIMONENE, GERANIOL, BENZYL BENZOATE, BETA-GLUCAN, CITRONELLOL, ETHYLHEXYLGLYCERIN, PRUNUS MUME FLOWER EXTRACT, BHT, CITRAL, HONEY / MEL / MIEL, REHMANNIA GLUTINOSA ROOT EXTRACT, PAEONIA LACTIFLORA ROOT EXTRACT, LILIUM CANDIDUM BULB EXTRACT, PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE, POLYGONATUM ODORATUM RHIZOME EXTRACT, NELUMBO NUCIFERA FLOWER EXTRACT, [+/- MAY CONTAIN: TITANIUM DIOXIDE (CI 77891), IRON OXIDES (CI 77492), IRON OXIDES (CI 77491), IRON OXIDES (CI 77499)]",
+    "source_url": "https://int.sulwhasoo.com/products/perfecting-foundation",
+    "source_type": "brand",
+    "note": "Exact match: official Sulwhasoo International list for shade No. 21C Cool Beige / 35ml (current version; differs from older SPF17/PA+ edition). Includes '+/- may contain' colorant clause"
+  },
+  {
+    "handle": "thefaceshop-calendula-essential-moisture-cream-50ml",
+    "found": true,
+    "inci": "Water, Calendula Officinalis Flower Extract, Fragrance, Butylene Glycol, Glycerin, Trehalose, Cetyl Ethylhexanoate, Hydrogenated Polydecene, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Butyrospermum Parkii Butter, 1,2-Hexanediol, Glyceryl Stearate, Panthenol, Salvia Officinalis Leaf Extract, Aspalathus Linearis Extract, Lilium Candidum Flower Extract, Anthemis Nobilis Flower Extract, Borago Officinalis Extract, Centaurea Cyanus Flower Extract, Sodium Hyaluronate, Dimethicone, Stearic Acid, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Methyl Methacrylate Crosspolymer, PEG-100 Stearate, Sorbitan Sesquioleate, Polysorbate 60, Phenoxyethanol, Isohexadecane, Caprylyl Glycol, Polysorbate 80, Perfume, Ethylhexylglycerin, Diethylhexyl Syringylidenemalonate, Melia Azadirachta Leaf Extract, Disodium EDTA, Melia Azadirachta Flower Extract, Curcuma Longa Root Extract, Ocimum Sanctum Leaf Extract, Corallina Officinalis Extract, Myristica Fragrans Extract",
+    "source_url": "https://incidecoder.com/products/the-face-shop-calendula-essential-moisture-cream-2",
+    "source_type": "incidecoder",
+    "note": "Exact match; same order as HelloSeoul 50ml listing. Older INCIDecoder entry has a jumbled order - not used"
+  },
+  {
+    "handle": "thefaceshop-rice-water-bright-rice-bran-pore-peeling-to-foaming-cleanser-150g",
+    "found": true,
+    "inci": "Purified water, glycerin, cellulose, potassium cocoyl glycinate, lauryl hydroxysultaine, acrylates copolymer, 1,2-hexanediol, coco-glucoside, sodium chloride, alcohol denat., caprylyl glycol, fragrance, ethylhexylglycerin, titanium dioxide (CI 77891), potassium hydroxide, glucomannan, gluconolactone, rice bran (1,000 ppm), rice ferment filtrate (600 ppm), tetrasodium EDTA, butylene glycol, yeast/rice ferment filtrate (6 ppm), hydrolyzed rice extract (1 ppm), hydrolyzed rice protein (1 ppm), rice bran oil (1 ppm), rice germ oil (1 ppm), rice germ extract (0.476 ppm), Rice amino acids (0.25 ppm), rice extract (0.0422 ppm)",
+    "source_url": "https://www.dodoskin.com/products/the-face-shop-rice-bran-pore-peeling-to-foam-cleanser-150ml",
+    "source_type": "retailer",
+    "note": "Same product (Rice Water Bright Rice Bran Pore Peeling to Foam Cleanser; retailer lists 150ml). List uses translated (non-INCI) names, e.g. 'alcohol denat.', 'rice bran'; same content/order on TesterKorea. Not the older 'Rice Bran Facial Foaming Cleanser'"
+  },
+  {
+    "handle": "tiam-b3-niacin-sunscreen-50ml",
+    "found": true,
+    "inci": "Water, Dibutyl Adipate, Propanediol, Methylpropanediol, Terephthalylidene Dicamphor Sulfonic Acid, 1,2-Hexanediol, Ethylhexyl Triazone, Niacinamide, Polymethylsilsesquioxane, Polysilicone-15, Trimethylpentanediol/Adipic Acid/Glycerin Crosspolymer, Tromethamine, Caprylyl Methicone, Cetearyl Alcohol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Polyglyceryl-3 Distearate, Methyl Trimethicone, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Glyceryl Stearate, Potassium Cetyl Phosphate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Vp/Va Copolymer, Polyether-1, Alpha-Arbutin, Carbomer, Dimethicone/Vinyl Dimethicone Crosspolymer, Glyceryl Stearate Citrate, Polyacrylate Crosspolymer-6, Dimethicone Crosspolymer, Glycerin, Adenosine, Citrus Aurantium Bergamia Fruit Oil, Pelargonium Graveolens Flower Oil, Disodium EDTA, Limonene, Citronellol, Linalool, Tranexamic Acid, Geraniol, Hydrogenated Lecithin, Polyglyceryl-10 Stearate, Panthenol, Sodium Ascorbyl Phosphate, Tocopheryl Acetate, Rose Flower Oil, Glyceryl Arachidonate, Glyceryl Linolenate, Biotin, Folic Acid, Pyridoxine, Retinyl Palmitate, Thiamine Hcl, Cyanocobalamin",
+    "source_url": "https://www.skincarisma.com/products/tia-m/b3-niacin-sunscreen/ingredient_list",
+    "source_type": "database",
+    "note": "Exact match; 53-ingredient list (Skincarisma), same order as sunscreen-ranker 'brand-published INCI'. NOTE: INCIDecoder and Dodoskin print a TRUNCATED 32-item list missing e.g. Citronellol, Linalool, Geraniol, Rose Flower Oil - not used. Skincarisma text captured via fetch tool (site blocks direct download)"
+  },
+  {
+    "handle": "tiam-surprise-b-patch-24-count-pack-of-1",
+    "found": true,
+    "inci": "Petroleum Resin, Cellulose Gum, Styrene Isoprene Styrene Block Copolymer, Polyurethane Film, Polyisobutylene, Liquid Paraffin, Tetrakismethane",
+    "source_url": "https://lilabeauty.com.au/products/surprise-b-patch-24-pcs",
+    "source_type": "retailer",
+    "note": "Same product (24 patches). Smaller retailer (Lila Beauty AU); Skincarisma gives the same 7 components with INCI-style names but last item as 'Tetrahydrodiferuloylmethane' (likely mis-mapping of 'Tetrakismethane') - moderate confidence"
+  },
+  {
+    "handle": "tiam-surprise-h-patch-18-count-pack-of-1",
+    "found": true,
+    "inci": "Petroleum Resin, Cellulose Gum, Styrene Isoprene Styrene Block Copolymer, Polyurethane Film, Polyisobutylene, Liquid Paraffin, Tetrakismethane",
+    "source_url": "https://lilabeauty.com.au/products/surprise-h-patch-18-patches",
+    "source_type": "retailer",
+    "note": "Same product (18 patches). Smaller retailer (Lila Beauty AU); Skincarisma gives the same 7 components with INCI-style names but last item as 'Tetrahydrodiferuloylmethane' - moderate confidence; identical list to Surprise B Patch"
+  },
+  {
+    "handle": "tiptoe-mousse-tang-lip-matter-6-colors",
+    "found": true,
+    "inci": "[Amelie] Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer,Polyglyceryl-2 Triisostearate,Phenyl Trimethicone,Dimethicone Crosspolymer,Hydrogenated Polyisobutene,Titanium Dioxide,Trimethylsiloxysilicate,Silica Silylate,1,2-Hexanediol,Cetyl PEG/PPG-10/1 Dimethicone,Isododecane,Iron Oxide Yellow,Silica,Talc,Tartrazine,Tocopheryl Acetate,Lithol Rubine BCA,Benzyl Benzoate,Triethoxycaprylylsilane,Aluminum Hydroxide,Fragrance,Anise Alcohol,Simmondsia Chinensis (Jojoba) Seed Oil,Iron Oxide Black,Iron Oxide Red,Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate,Sunset Yellow FCF\n[Talk to Her] Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer,Polyglyceryl-2 Triisostearate,Phenyl Trimethicone,Dimethicone Crosspolymer,Hydrogenated Polyisobutene,Tartrazine,Titanium Dioxide,Trimethylsiloxysilicate,Silica Silylate,1,2-Hexanediol,Cetyl PEG/PPG-10/1 Dimethicone,Isododecane,Silica,Talc,Lithol Rubine BCA,Tocopheryl Acetate,Iron Oxide Black,Benzyl Benzoate,Triethoxycaprylylsilane,Aluminum Hydroxide,Brilliant Blue FCF,Fragrance,Anise Alcohol,Simmondsia Chinensis (Jojoba) Seed Oil,Iron Oxide Red,Iron Oxide Yellow,Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate,Sunset Yellow FCF\n[Clementine] Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer,Polyglyceryl-2 Triisostearate,Phenyl Trimethicone,Dimethicone Crosspolymer,Hydrogenated Polyisobutene,Titanium Dioxide,Trimethylsiloxysilicate,Silica Silylate,1,2-Hexanediol,Cetyl PEG/PPG-10/1 Dimethicone,Isododecane,Iron Oxide Yellow,Silica,Talc,Sunset Yellow FCF,Tocopheryl Acetate,Lithol Rubine BCA,Tartrazine,Benzyl Benzoate,Triethoxycaprylylsilane,Aluminum Hydroxide,Iron Oxide Black,Fragrance,Anise Alcohol,Simmondsia Chinensis (Jojoba) Seed Oil,Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate,Iron Oxide Red,Brilliant Blue FCF\n[Priscilla] Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer,Polyglyceryl-2 Triisostearate,Phenyl Trimethicone,Dimethicone Crosspolymer,Hydrogenated Polyisobutene,Titanium Dioxide,Trimethylsiloxysilicate,Silica Silylate,1,2-Hexanediol,Cetyl PEG/PPG-10/1 Dimethicone,Isododecane,Silica,Iron Oxide Yellow,Talc,Tocopheryl Acetate,Lithol Rubine BCA,Iron Oxide Black,Iron Oxide Red,Benzyl Benzoate,Triethoxycaprylylsilane,Aluminum Hydroxide,Fragrance,Brilliant Blue FCF,Anise Alcohol,Simmondsia Chinensis (Jojoba) Seed Oil,Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate,Tartrazine,Sunset Yellow FCF\n[Norwegian Wood] Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer,Polyglyceryl-2 Triisostearate,Phenyl Trimethicone,Dimethicone Crosspolymer,Hydrogenated Polyisobutene,Iron Oxide Red,Trimethylsiloxysilicate,Titanium Dioxide,Silica Silylate,Iron Oxide Yellow,1,2-Hexanediol,Cetyl PEG/PPG-10/1 Dimethicone,Isododecane,Iron Oxide Black,Silica,Talc,Tocopheryl Acetate,Benzyl Benzoate,Triethoxycaprylylsilane,Aluminum Hydroxide,Fragrance,Anise Alcohol,Simmondsia Chinensis (Jojoba) Seed Oil,Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate,Tartrazine,Sunset Yellow FCF,Lithol Rubine BCA,\n[Quiet Scene] Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer,Polyglyceryl-2 Triisostearate,Phenyl Trimethicone,Dimethicone Crosspolymer,Hydrogenated Polyisobutene,Titanium Dioxide,Trimethylsiloxysilicate,Silica Silylate,1,2-Hexanediol,Cetyl PEG/PPG-10/1 Dimethicone,Isododecane,Iron Oxide Yellow,Silica,Iron Oxide Red,Talc,Tartrazine,Tocopheryl Acetate,Iron Oxide Black,Benzyl Benzoate,Triethoxycaprylylsilane,Aluminum Hydroxide,Lithol Rubine BCA,Fragrance,Anise Alcohol,Simmondsia Chinensis (Jojoba) Seed Oil,Pentaerythrityl Tetra-di-t-butyl Hydroxyhydrocinnamate,Sunset Yellow FCF",
+    "source_url": "https://www.dodoskin.com/products/tiptoe-mousse-tang-lip-matter-6-colors",
+    "source_type": "retailer",
+    "note": "Same product; retailer prints a separate full list per shade (001 Amelie, 002 Talk to Her, 003 Clementine, 004 Priscilla, 005 Norwegian Wood, 006 Quiet Scene) - all six kept verbatim, one per line with shade label. Uses colour names (Tartrazine, Lithol Rubine BCA, Sunset Yellow FCF, Brilliant Blue FCF); contains Fragrance, Anise Alcohol, Benzyl Benzoate"
+  },
+  {
+    "handle": "tonymoly-luminous-goddess-aura-bb-cream-45g-no-2-natural-beige",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: only Dodoskin list for 'Luminous Goddess Aura BB Cream SPF37 PA++ 45g' (shades 01 Bright Beige / 02 Calm Beige, not 'Natural Beige') printed WITHOUT separators, so cannot be copied verbatim as a list; INCIDecoder entry is the different SPF50+ 'Fabric' BB (discontinued)"
+  },
+  {
+    "handle": "unleashia-a-by-unleashia-berry-cool-plumping-lip-balm-1-2g-2-colors",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: Silverglass listing (shades #01 Ruby Kiss, #02 Peach Haze) has no INCI; not on INCIDecoder/Skincarisma"
+  },
+  {
+    "handle": "unleashia-a-by-unleashia-cotton-candy-face-palette-1-3g-6-colors",
+    "found": true,
+    "inci": "Calcium Aluminum Borosilicate, Diphenylsiloxy Phenyl Trimethicone, Diisostearyl Malate, Bis-Diglyceryl Polyacyladipate-2, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, Caprylic/Capric Triglyceride, Talc, Silica, 1,2-Hexanediol, CI 77491, Hydrogenated Rapeseed Oil, Tin Oxide, Glyceryl Caprylate, Mica, CI 77891, Phenyl Trimethicone, Dimethicone, Dipentaerythrityl Hexahydroxystearate/Hexastearate/Hexarosinate, CI 19140, Ethylhexylglycerin, Triethoxycaprylylsilane, Aluminum Hydroxide, Methicone, Cetearyl Alcohol, CI 77007",
+    "source_url": "https://www.skincarisma.com/products/unleashia/a-by-unleashia-cotton-candy-face-palette/ingredient_list",
+    "source_type": "database",
+    "note": "Same product, but source gives ONE generic 25-ingredient list with no shade; Skinsort shows shade-specific lists that differ (e.g. 06 Golden Bronze has 19 ingredients), so this may not match every one of the 6 shades. Captured via fetch tool. Low-moderate confidence"
+  },
+  {
+    "handle": "unleashia-a-by-unleashia-lift-lock-fixing-mascara-no-1-clear-black-3-7g",
+    "found": true,
+    "inci": "Isododecane, Trimethylsiloxysilicate, Paraffin, Talc, CI 77499, Silica, Hydrogenated Polyisobutene, Dipentaerythrityl Hexahydroxystearate/Hexastearate/Hexarosinate, Propylene Carbonate, Triethoxycaprylylsilane, Glyceryl Caprylate",
+    "source_url": "https://www.skincarisma.com/products/unleashia/a-by-unleashia-lift-lock-fixing-mascara/ingredient_list",
+    "source_type": "database",
+    "note": "Same product (A by Unleashia Lift Lock Fixing Mascara); source shows no shade. 11 ingredients, consistent with Skinsort count. Text captured via fetch tool (site blocks direct download); no brand/retailer list found to cross-check"
+  },
+  {
+    "handle": "unleashia-a-by-unleashia-pillow-kiss-lip-pencil-0-3g-3-colors",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: Silverglass listing has no INCI; search results mostly the different 'Oh! Happy Day Lip Pencil' - not used"
+  },
+  {
+    "handle": "unleashia-a-by-unleashia-real-fine-1mm-eyebrow-pencil-0-025g-2-colors",
+    "found": false,
+    "inci": "",
+    "source_url": "",
+    "source_type": "none",
+    "note": "Not found: Skinsort has an entry (No.1 Umber Gray, 12 ingredients) but blocks access; lists for the different 'Shaper Defining Eyebrow Pencil' not used"
+  }
+]
