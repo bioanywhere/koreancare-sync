@@ -1,0 +1,16 @@
+{
+ "abib-bright-force-serum-13-0-pump-30ml": "brand site shows a different product's list; retailers disagree on glutathione",
+ "aestura-atobarrier-365-foaming-cleanser-150ml": "a newer 'Gentle Foaming Cleanser' with a different list exists; check which one is stocked",
+ "dear-klairs-supple-preparation-all-over-lotion-250ml": "brand list cut off; INCIDecoder shows a different formula",
+ "dr-ceuracle-5α-control-no-sebum-sun-lotion-spf50-pa-50ml": "reformulated; older formula may still be stocked",
+ "dr-g-royal-black-snail-cream-mask-1ea-16g": "list read by a page-reading tool (Skincarisma), not copied",
+ "dr-jart-britamine-brightening-plumping-mask-5ea": "list read by a page-reading tool (Skincarisma), not copied",
+ "dr-jart-hydro-firming-mask-30g-1ea": "matched by name only; list read by a page-reading tool",
+ "menokin-30-seconds-quick-bubble-mask_moisture-95ml": "retailers print different lists for the Moisture version",
+ "ohui-day-shield-aqua-sun-stick-to-go-spf-50-pa-14g": "machine-translated names, partial lists elsewhere",
+ "tiam-surprise-b-patch-24-count-pack-of-1": "single small retailer; last ingredient differs between sources",
+ "tiam-surprise-h-patch-18-count-pack-of-1": "single small retailer; last ingredient differs between sources",
+ "unleashia-a-by-unleashia-cotton-candy-face-palette-1-3g-6-colors": "one generic list for six shades; read by a page-reading tool",
+ "unleashia-a-by-unleashia-lift-lock-fixing-mascara-no-1-clear-black-3-7g": "read by a page-reading tool, not cross-checked",
+ "unleashia-dough-dough-waffle-blush-7g-4-colors": "read by a page-reading tool; shade not stated"
+}

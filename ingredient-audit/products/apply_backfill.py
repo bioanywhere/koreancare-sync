@@ -41,9 +41,12 @@ def main():
     N.REF.load()
     targets = {t['handle']: t for f in glob.glob(os.path.join(HERE, 'backfill', 'targets_*.json')) for t in json.load(open(f))}
     results = [r for f in sorted(glob.glob(os.path.join(HERE, 'backfill', 'result_*.json'))) for r in json.load(open(f))]
+    hold = json.load(open(os.path.join(HERE, 'backfill', 'hold.json')))   # doubtful matches, reason per product
     acc, rej = [], {}
     for r in results:
         v = check(r)
+        if v == 'ok' and r['handle'] in hold:
+            v = 'held back (doubtful match)'
         if r['handle'] not in targets:
             v = 'unknown handle'
         if v == 'ok':
