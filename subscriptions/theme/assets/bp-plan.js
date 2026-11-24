@@ -374,19 +374,19 @@
         cells += '<button type="button" class="bp-pl__cell is-' + st + '" data-plan-day="' + key + '" data-k="d-' + key + '" aria-pressed="' + (S.sel === key) + '" aria-label="' + esc(fmtDate(d, { weekday: 'long', day: 'numeric', month: 'long' }) + ': ' + L['d_' + st]) + '">' + d.getDate() + '</button>';
       }
       var sel = S.sel || t, sst = sel > t ? 'future' : !H.first || sel < H.first ? 'before' : logState(log[sel]), e = log[sel];
-      var h = '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.cal_h) + '</h3><span>' + esc(n ? T('rate', { n: Math.round(full * 100 / n) }) : '') + '</span></div>' +
+      var h = '<div class="bp-pl__calrow"><div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.cal_h) + '</h3><span>' + esc(n ? T('rate', { n: Math.round(full * 100 / n) }) : '') + '</span></div>' +
         '<div class="bp-pl__grid">' + heads + cells + '</div>' +
         '<p class="bp-pl__legend"><span class="is-all"></span>' + esc(L.lg_all) + '<span class="is-some"></span>' + esc(L.lg_some) + '<span class="is-miss"></span>' + esc(L.lg_miss) + '</p></div>' +
+        '<div class="bp-pl__calside"><div class="bp-pl__stats">' + [[H.streak, L.s_streak], [H.best, L.s_best], [H.full, L.s_full]].map(function (s) { return '<div><strong>' + s[0] + '</strong><span>' + esc(s[1]) + '</span></div>'; }).join('') + '</div>' +
         '<div class="bp-pl__card"><strong>' + esc(fmtDate(fromIso(sel), { weekday: 'long', day: 'numeric', month: 'long' })) + '</strong><p class="bp-pl__p">' + esc(L['d_' + sst]) +
-        (e && (sst === 'all' || sst === 'some') ? ' ' + esc(T('d_counts', { a: e[0], at: e[1], p: e[2], pt: e[3] })) : '') + '</p></div>' +
-        '<div class="bp-pl__stats">' + [[H.streak, L.s_streak], [H.best, L.s_best], [H.full, L.s_full]].map(function (s) { return '<div><strong>' + s[0] + '</strong><span>' + esc(s[1]) + '</span></div>'; }).join('') + '</div>';
+        (e && (sst === 'all' || sst === 'some') ? ' ' + esc(T('d_counts', { a: e[0], at: e[1], p: e[2], pt: e[3] })) : '') + '</p></div>';
       var tip = L.insight_wait;
       if (H.days >= 14) {
         var worst = 0; H.miss.forEach(function (m, w) { if (m > H.miss[worst]) worst = w; });
         var top = H.miss[worst], ties = H.miss.filter(function (m) { return m === top; }).length;
         tip = top >= 2 && ties === 1 ? T('insight_day', { day: fmtDate(addDays(new Date(2024, 0, 7), worst), { weekday: 'long' }) }) : L.insight_good;   // 7 Jan 2024 is a Sunday
       }
-      return h + '<div class="bp-pl__tip"><strong>' + esc(L.insight_h) + '</strong><p class="bp-pl__p">' + esc(tip) + '</p></div>';
+      return h + '<div class="bp-pl__card"><strong>' + esc(L.insight_h) + '</strong><p class="bp-pl__p">' + esc(tip) + '</p></div></div></div>';
     }
 
     /* ---- companion: fixed questions, answers worked out from the customer's own data ---- */
