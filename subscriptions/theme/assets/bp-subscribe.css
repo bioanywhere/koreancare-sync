@@ -72,3 +72,36 @@
 .bp-mr__match{margin:0;font-size:.75rem;font-weight:700;color:var(--bp-ink-2)}
 .bp-mr__gap-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px}
 a.bp-sub__add{display:inline-flex;align-items:center;text-decoration:none}
+
+/* My routine: savings, Morning / Evening views, owned products, skin goal */
+.bp-mr__save{margin:0;padding:8px 12px;border-radius:10px;background:var(--bp-band);font-weight:600;font-size:.9375rem}
+.bp-mr__views{display:inline-grid;grid-template-columns:repeat(3,auto);padding:3px;margin:0 0 14px;border-radius:999px;background:var(--bp-band)}
+.bp-mr__views button{min-height:40px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--bp-ink-2);font:inherit;font-size:.9375rem;font-weight:600;cursor:pointer}
+.bp-mr__views button[aria-pressed="true"]{background:var(--bp-ink);color:var(--bp-bg)}
+.bp-mr__views button:focus-visible,.bp-mr__chip:focus-visible,.bp-mr__linkbtn:focus-visible,.bp-mr__own input:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
+.bp-mr__order{margin:0 0 10px;color:var(--bp-ink-2);font-size:.9375rem}
+.bp-mr__none{padding:16px 0;color:var(--bp-ink-2)}
+.bp-mr__img{position:relative}
+.bp-mr__num{position:absolute;left:4px;top:4px;z-index:1;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--bp-on-tile);color:var(--bp-tile);font-size:.75rem;font-weight:700}
+.bp-mr__field--time{flex:0 1 190px}
+.bp-mr__own{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:.875rem;font-weight:600;cursor:pointer}
+.bp-mr__own input{width:20px;height:20px;margin:0;accent-color:var(--bp-ink)}
+.bp-mr__row.is-own .bp-mr__img{opacity:.6}
+.bp-mr__have{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--bp-band);font-size:.75rem;font-weight:700}
+.bp-mr__left{margin:4px 0 0;font-size:.875rem;font-weight:600;color:var(--bp-ink-2)}
+.bp-mr__left.is-low{color:var(--bp-ink);text-decoration:underline;text-decoration-color:var(--bp-accent);text-decoration-thickness:2px;text-underline-offset:4px}
+.bp-mr__linkbtn{padding:0;border:0;background:none;font:inherit;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px}
+.bp-mr__gap-all{margin:0 0 12px}
+.bp-mr__havelist{margin:14px 0 0;font-size:.875rem;color:var(--bp-ink-2);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.bp-mr__chip{min-height:36px;padding:0 12px;border:1.5px solid var(--bp-line-strong);border-radius:999px;background:transparent;color:var(--bp-ink);font:inherit;font-size:.8125rem;font-weight:600;cursor:pointer}
+.bp-mr__goal:empty{display:none}
+.bp-mr__goal{margin:0 0 20px;padding:16px 18px;border-radius:16px;background:var(--bp-band)}
+.bp-mr__goal-h{margin:0;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--bp-ink-2)}
+.bp-mr__goal-t{margin:2px 0 4px;font-family:var(--font-heading--family);font-weight:700;font-size:1.375rem;line-height:1.15}
+.bp-mr__goal-p,.bp-mr__goal-note{margin:6px 0 0;line-height:1.5;max-width:62ch}
+.bp-mr__goal-note{font-size:.875rem;color:var(--bp-ink-2)}
+.bp-mr__goal-form{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin-top:12px}
+.bp-mr__goal-form .bp-mr__field{flex:1 1 200px}
+.bp-mr__goal-form .bp-mr__field--weeks{flex:0 0 130px}
+.bp-mr__bar{height:8px;margin:12px 0 0;border-radius:999px;background:var(--bp-line);overflow:hidden;max-width:420px}
+.bp-mr__bar span{display:block;height:100%;border-radius:999px;background:var(--bp-ink)}

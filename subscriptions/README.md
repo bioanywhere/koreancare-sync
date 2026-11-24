@@ -59,6 +59,31 @@ shipping separately.
 3. Keep the app's own "Subscription widget" app embed OFF in the theme editor (the theme has its own picker).
 4. Cancel test order #1002 and its two test contracts; turn Shopify Payments test mode off.
 
+## My routine: what it stores and shows (2026-11-24)
+
+Everything lives in My Beauty Profile (browser copy + the customer's account through `profile/sync-app`):
+
+| Key | Meaning |
+|---|---|
+| `routine[]` | `h` handle, `v` variant, `w` interval (weeks), `q` quantity, `s` subscribe, `o` already have it (`d` since), `t` used `am` / `pm` / `both` |
+| `have[]` | steps 1-5 covered by a product from another shop ("I already have one") |
+| `goal` | `c` concern, `w` weeks, `d` start, `r` review answer (`better` / `same` / `worse`), `rd` review date |
+
+- Savings: per order and per year, from the plan price vs the one-time price and each line's interval.
+- Views: Everything / Morning / Evening, in order of use (`ORDER` in `assets/bp-subscribe.js`; sunscreen is
+  morning, cleansing oils, sleeping masks and weekly care are evening, the customer can change each product).
+- "I already have this": the line is not bought again and shows how long it should still last (pack duration minus
+  days since it was ticked), with a "running low" note in the last two weeks.
+- Routine gaps: missing steps 1-5 not covered by `have[]`, each with the best profile match ("Add all" when
+  several). Products that target the skin goal rank first.
+- Skin goal: one concern for 8, 12 or 16 weeks; week counter, review date with a Google Calendar link, and a
+  review question when the time is up. The wording promises no result and "worse" points to a dermatologist.
+  There is no email reminder (no email tool is connected): the reminder is the calendar link and the card itself.
+- Cart (`snippets/bp-cart-subscribe.liquid`): a one-time line whose variant has plans offers "Get it automatically
+  and save N%" with the recommended interval pre-selected; it changes the line with `/cart/change.js`.
+
+`assets/bp-subscribe.js` is now loaded on every page (`snippets/bp-profile-head.liquid`) because of the cart.
+
 ## Nightly refresh
 
 `bash subscriptions/nightly.sh` runs, in order: sizes (`pack/`), refill estimates and the `bp-refill` tag

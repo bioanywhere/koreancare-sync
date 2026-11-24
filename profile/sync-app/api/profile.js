@@ -52,10 +52,25 @@ function clean(p) {
   // "My routine": the customer's own product list (assets/bp-subscribe.js). h handle, v variant id, w refill
   // interval in weeks, q quantity, s subscribe (true) or one time (false). Not a subscription: Shopify holds those.
   const int = (n, lo, hi, d) => (Number.isInteger(n) && n >= lo && n <= hi ? n : d);
+  const isDate = (d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d);
   out.routine = Array.isArray(p.routine)
     ? p.routine.filter((x) => x && typeof x === 'object' && typeof x.h === 'string' && /^[a-z0-9][a-z0-9-]{0,254}$/.test(x.h)).slice(0, 30)
-      .map((x) => ({ h: x.h, v: int(x.v, 1, Number.MAX_SAFE_INTEGER, 0), w: int(x.w, 0, 104, 0), q: int(x.q, 1, 10, 1), s: x.s !== false }))
+      .map((x) => {
+        // o: the customer already has it (d: since when), t: used in the morning, the evening or both
+        const it = { h: x.h, v: int(x.v, 1, Number.MAX_SAFE_INTEGER, 0), w: int(x.w, 0, 104, 0), q: int(x.q, 1, 10, 1), s: x.s !== false };
+        if (x.o === true) { it.o = true; if (isDate(x.d)) it.d = x.d; }
+        if (x.t === 'am' || x.t === 'pm' || x.t === 'both') it.t = x.t;
+        return it;
+      })
     : [];
+  // have: routine steps (1-5) the customer covers with a product from elsewhere
+  out.have = Array.isArray(p.have) ? [...new Set(p.have.filter((n) => Number.isInteger(n) && n >= 1 && n <= 5))] : [];
+  // goal: one skin concern to work on for a number of weeks (c concern handle, w weeks, d start, r review answer, rd review date)
+  const g = p.goal;
+  if (g && typeof g === 'object' && typeof g.c === 'string' && /^[a-z0-9-]{1,80}$/.test(g.c) && isDate(g.d)) {
+    out.goal = { c: g.c, w: int(g.w, 1, 52, 12), d: g.d };
+    if (['better', 'same', 'worse'].includes(g.r)) { out.goal.r = g.r; if (isDate(g.rd)) out.goal.rd = g.rd; }
+  }
   return out;
 }
 

@@ -1,0 +1,33 @@
+{%- comment -%}
+  Cart line: offer to switch a one-time item to a subscription (rendered per item by snippets/cart-products.liquid).
+  Shown only when the item is not a subscription yet and its variant has subscription plans. The refill interval
+  recommended for the product (variant metafield refill.weeks) is pre-selected. assets/bp-subscribe.js sends the
+  change to Shopify (/cart/change.js with selling_plan) and reloads. @param item - the cart line item
+{%- endcomment -%}
+{%- if item.selling_plan_allocation == nil and item.variant.selling_plan_allocations.size > 0 -%}
+  {%- liquid
+    assign bp_allocs = item.variant.selling_plan_allocations
+    assign bp_first = bp_allocs.first
+    assign bp_needle = 'every ' | append: item.variant.metafields.refill.weeks.value | append: ' weeks'
+    assign bp_pct = 0
+    if bp_first.compare_at_price > bp_first.price
+      assign bp_pct = bp_first.compare_at_price | minus: bp_first.price | times: 100.0 | divided_by: bp_first.compare_at_price | round
+    endif
+    assign bp_id = 'bp-cs-' | append: forloop.index | append: '-' | append: item.variant.id
+  -%}
+  <div class="bp-cart-sub" data-bp-cart-sub data-key="{{ item.key }}" data-qty="{{ item.quantity }}" data-error="{% if request.locale.iso_code == 'es' %}No se pudo cambiar. Inténtalo de nuevo.{% else %}Could not switch. Please try again.{% endif %}">
+    <label class="bp-cart-sub__label" for="{{ bp_id }}">
+      {%- if request.locale.iso_code == 'es' -%}Recíbelo automáticamente{% if bp_pct > 0 %} y ahorra {{ bp_pct }}%{% endif %}{%- else -%}Get it automatically{% if bp_pct > 0 %} and save {{ bp_pct }}%{% endif %}{%- endif -%}
+    </label>
+    <div class="bp-cart-sub__row">
+      <select id="{{ bp_id }}" class="bp-cart-sub__select">
+        {%- for a in bp_allocs -%}
+          {%- assign bp_name = a.selling_plan.options.first.value | default: a.selling_plan.name -%}
+          <option value="{{ a.selling_plan.id }}"{% if bp_name contains bp_needle %} selected{% endif %}>{{ bp_name | escape }} · {{ a.price | money }}</option>
+        {%- endfor -%}
+      </select>
+      <button type="button" class="bp-cart-sub__go" data-bp-cart-sub-go>{% if request.locale.iso_code == 'es' %}Suscribirme{% else %}Subscribe{% endif %}</button>
+    </div>
+    <span class="bp-cart-sub__status" role="status" data-bp-cart-sub-status></span>
+  </div>
+{%- endif -%}
