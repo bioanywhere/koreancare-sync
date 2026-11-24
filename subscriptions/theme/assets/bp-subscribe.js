@@ -241,8 +241,8 @@
       }).catch(function () {});
     }
 
-    /* Routine gaps: a main step (1 Cleanse ... 5 Protect) with no product in the list and not marked "I already
-       have one". For each one, suggest the product of that step that best fits the customer's beauty profile, using
+    /* Routine gaps: a main step (1 Cleanse ... 5 Protect) with no product in the list and not hidden by the customer ("Hide":
+       they have one from elsewhere, skip the step, or not now; profile key `have`). For each one, suggest the product of that step that best fits the customer's beauty profile, using
        the same matching rules as the rest of the site (BPProfile.evaluate: never a product with an ingredient
        alert); products that target the skin goal come first. No profile yet -> the gap is named and links to the
        profile and to the step's products, without a product suggestion. */
@@ -253,8 +253,7 @@
       rows.forEach(function (r) { have[r.p.step] = 1; });
       list.forEach(function (x) { inList[x.h] = 1; });
       var missing = [1, 2, 3, 4, 5].filter(function (st) { return !have[st] && own.indexOf(st) < 0; }), run = ++gapRun;
-      var ownHtml = own.length ? '<p class="bp-mr__havelist">' + esc(L.have_list) + ' ' + own.sort().map(function (st) {
-        return '<button type="button" class="bp-mr__chip" data-mr-unhave="' + st + '" aria-label="' + esc(L.have_undo + ': ' + L['step_' + st]) + '">' + esc(L['step_' + st]) + ' <span aria-hidden="true">&times;</span></button>'; }).join(' ') + '</p>' : '';
+      var ownHtml = own.length ? '<p class="bp-mr__havelist"><button type="button" class="bp-mr__linkbtn" data-mr-unhide>' + esc(L.have_list.replace('[n]', own.length)) + '</button></p>' : '';   // hidden steps: one link brings them all back
       if (!missing.length || !window.BPProfile) { box.innerHTML = ownHtml; return; }
       window.BPProfile.ready().then(function (D) {
         var pf = window.BPProfile.load();
@@ -328,7 +327,7 @@
       if (q('[data-mr-addall]')) { var l3 = routine(); [].forEach.call(body.querySelectorAll('[data-mr-add]'), function (b) { if (!l3.some(function (x) { return x.h === b.dataset.mrAdd; })) l3.push(newItem(b)); }); saveRoutine(l3); }
       if (vw) { view = vw.dataset.mrView; try { sessionStorage.setItem(VIEW, view); } catch (err) {} render(); }
       if (hv) setProfile(function (p) { p.have = (p.have || []).filter(function (s) { return s !== Number(hv.dataset.mrHave); }).concat(Number(hv.dataset.mrHave)); });
-      if (uh) setProfile(function (p) { p.have = (p.have || []).filter(function (s) { return s !== Number(uh.dataset.mrUnhave); }); });
+      if (uh || q('[data-mr-unhide]')) setProfile(function (p) { p.have = []; });
       if (q('[data-goal-set]')) {
         var gc = body.querySelector('[data-goal-c]').value, gw = Number(body.querySelector('[data-goal-w]').value);
         setProfile(function (p) { p.goal = { c: gc, w: gw, d: today() }; p.concerns = (p.concerns || []).filter(function (h) { return h !== gc; }); p.concerns.unshift(gc); });

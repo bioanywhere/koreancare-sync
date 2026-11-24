@@ -66,7 +66,7 @@ Everything lives in My Beauty Profile (browser copy + the customer's account thr
 | Key | Meaning |
 |---|---|
 | `routine[]` | `h` handle, `v` variant, `w` interval (weeks), `q` quantity, `s` subscribe, `o` already have it (`d` since), `t` used `am` / `pm` / `both` |
-| `have[]` | steps 1-5 covered by a product from another shop ("I already have one") |
+| `have[]` | steps 1-5 whose gap suggestion the customer hid ("Hide"); "Show hidden suggestions" empties it |
 | `goal` | `c` concern, `w` weeks, `d` start, `r` review answer (`better` / `same` / `worse`), `rd` review date |
 
 - Savings: per order and per year, from the plan price vs the one-time price and each line's interval.
@@ -74,7 +74,7 @@ Everything lives in My Beauty Profile (browser copy + the customer's account thr
   morning, cleansing oils, sleeping masks and weekly care are evening, the customer can change each product).
 - "I already have this": the line is not bought again and shows how long it should still last (pack duration minus
   days since it was ticked), with a "running low" note in the last two weeks.
-- Routine gaps: missing steps 1-5 not covered by `have[]`, each with the best profile match ("Add all" when
+- Routine gaps: missing steps 1-5 not hidden (`have[]`), each with the best profile match ("Add all" when
   several). Products that target the skin goal rank first.
 - Skin goal: one concern for 8, 12 or 16 weeks; week counter, review date with a Google Calendar link, and a
   review question when the time is up. The wording promises no result and "worse" points to a dermatologist.
