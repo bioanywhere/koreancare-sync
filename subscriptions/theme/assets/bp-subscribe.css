@@ -105,3 +105,9 @@ a.bp-sub__add{display:inline-flex;align-items:center;text-decoration:none}
 .bp-mr__goal-form .bp-mr__field--weeks{flex:0 0 130px}
 .bp-mr__bar{height:8px;margin:12px 0 0;border-radius:999px;background:var(--bp-line);overflow:hidden;max-width:420px}
 .bp-mr__bar span{display:block;height:100%;border-radius:999px;background:var(--bp-ink)}
+
+/* Goal: products for a hair, body or make-up goal */
+.bp-mr__goal-sub{margin:16px 0 8px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--bp-ink-2)}
+.bp-mr__goalpicks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+@media (min-width:750px){.bp-mr__goalpicks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bp-mr__goalpicks .bp-mr__img{background:var(--bp-tile-on-band)}

@@ -203,20 +203,67 @@
       });
     }
 
-    /* Skin goal: one concern to work on for a set number of weeks (profile key `goal`: c concern, w weeks, d start
-       date, r review answer, rd review date). The goal also joins the profile's concerns, so matches across the
-       site use it; gap suggestions favour products that target it. The review is asked here when the time is up;
-       the customer can also put the review date in their own calendar. No promise of a result is made. */
+    /* My goal: one thing to work on for a set number of weeks (profile key `goal`: c what, w weeks, d start date,
+       r review answer, rd review date). Goals come from the profile's own lists: skin concerns, and the hair, body
+       and make-up finish preferences (their `c` is "x-" + a slug of the preference, so every goal id is a plain
+       slug). The goal also joins the profile (concerns, or preferences), so matches across the site use it.
+       Skin goal -> the routine-gap suggestions favour products that target it. Hair, body or make-up goal ->
+       products for it are listed under the card. The review is asked here when the time is up; the customer can
+       also put the review date in their own calendar. No promise of a result is made. */
+    function goalList(t) {
+      var slug = function (v) { return 'x-' + v.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); };
+      var out = [{ g: 'skin', items: t.concerns.map(function (k) { return { id: k.h, label: k.label }; }) }];
+      (t.prefs || []).forEach(function (sec) { sec.groups.forEach(function (gr) {
+        var key = gr.k === 'hair' ? 'hair' : gr.k === 'body' ? 'body' : gr.k === 'finish' ? 'makeup' : '';
+        if (key) out.push({ g: key, items: gr.options.map(function (o) { return { id: slug(o.v.replace(/^attr:/, '')), label: o.label, pref: o.v, i: o.i }; }) });
+      }); });
+      return out;
+    }
+    function goalFind(t, id) {
+      var hit = null;
+      goalList(t).forEach(function (gr) { gr.items.forEach(function (it) { if (it.id === id) { hit = it; hit.g = gr.g; } }); });
+      return hit;
+    }
+    function goalPicks(D, c, box) {          // products for a hair / body / make-up goal: best profile matches, never one with an alert
+      var inList = {}, cand = [], pf = window.BPProfile.load() || {};
+      routine().forEach(function (x) { inList[x.h] = 1; });
+      for (var h in D.p) {
+        var r = D.p[h];
+        if (inList[h] || !r[9] || r[9].indexOf(c.i) < 0) continue;
+        var e = window.BPProfile.evaluate(h);
+        if (!e || e.alerts.length) continue;
+        cand.push([h, (e.level === 'great' ? 4 : e.level === 'good' ? 2 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 1 : 0), e]);
+      }
+      var mix = function (t) { var x = 7; for (var k = 0; k < t.length; k++) x = (x * 31 + t.charCodeAt(k)) | 0; return x; };
+      cand.sort(function (a, b) { return b[1] - a[1] || mix(a[0]) - mix(b[0]); });
+      cand = cand.slice(0, 6);
+      Promise.all(cand.map(function (k) { return load(k[0]); })).then(function (ps) {
+        if (!body.contains(box)) return;
+        var html = '', n = 0;
+        ps.forEach(function (p, i) {
+          if (!p || n >= 3) return;
+          var v = p.variants.filter(function (q) { return q.available; })[0];
+          if (!v) return;
+          n++;
+          html += '<li class="bp-mr__sugg"><a class="bp-mr__img" href="' + esc(p.url) + '">' + (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" width="56" height="56">' : '') + '</a>' +
+            '<div class="bp-mr__main"><a class="bp-mr__title" href="' + esc(p.url) + '">' + esc(p.title) + '</a>' +
+            '<p class="bp-mr__meta">' + esc([v.price_text, v.pack, cand[i][2].reasons.slice(0, 2).join(' · ')].filter(Boolean).join(' · ')) + '</p>' +
+            '<div class="bp-mr__gap-actions"><button type="button" class="bp-sub__add" data-mr-add="' + esc(p.handle) + '" data-v="' + v.id + '" data-w="' + (v.weeks || 0) + '">' + esc(L.gap_add) + '</button></div></div></li>';
+        });
+        if (html) box.innerHTML = '<p class="bp-mr__goal-sub">' + esc(L.goal_picks) + '</p><ul class="bp-mr__goalpicks" role="list">' + html + '</ul>';
+      });
+    }
     function goalCard() {
       var box = body.querySelector('[data-mr-goal]');
       if (!box || !window.BPProfile) return;
       window.BPProfile.ready().then(function (D) {
         if (!body.contains(box)) return;
-        var pf = profile() || {}, g = pf.goal, t = D.tax, c = g && t.conBy[g.c], html = '<h3 class="bp-mr__goal-h">' + esc(L.goal_h) + '</h3>';
+        var pf = profile() || {}, g = pf.goal, t = D.tax, c = g && goalFind(t, g.c), html = '<h3 class="bp-mr__goal-h">' + esc(L.goal_h) + '</h3>';
         if (!c) {
           html += '<p class="bp-mr__goal-p">' + esc(L.goal_intro) + '</p><div class="bp-mr__goal-form">' +
-            '<label class="bp-mr__field"><span>' + esc(L.goal_what) + '</span><select data-goal-c>' + t.concerns.map(function (k) { return '<option value="' + esc(k.h) + '"' + ((pf.concerns || [])[0] === k.h ? ' selected' : '') + '>' + esc(k.label) + '</option>'; }).join('') + '</select></label>' +
-            '<label class="bp-mr__field bp-mr__field--weeks"><span>' + esc(L.goal_for) + '</span><select data-goal-w>' + [8, 12, 16].map(function (w) { return '<option value="' + w + '"' + (w === 12 ? ' selected' : '') + '>' + esc(L.goal_weeks.replace('[n]', w)) + '</option>'; }).join('') + '</select></label>' +
+            '<label class="bp-mr__field"><span>' + esc(L.goal_what) + '</span><select data-goal-c>' + goalList(t).map(function (gr) {
+              return '<optgroup label="' + esc(L['goal_g_' + gr.g]) + '">' + gr.items.map(function (k) { return '<option value="' + esc(k.id) + '"' + (k.pref ? ' data-pref="' + esc(k.pref) + '"' : '') + ((pf.concerns || [])[0] === k.id ? ' selected' : '') + '>' + esc(k.label) + '</option>'; }).join('') + '</optgroup>'; }).join('') + '</select></label>' +
+            '<label class="bp-mr__field bp-mr__field--weeks"><span>' + esc(L.goal_for) + '</span><select data-goal-w>' + [4, 8, 12, 16].map(function (w) { return '<option value="' + w + '"' + (w === 12 ? ' selected' : '') + '>' + esc(L.goal_weeks.replace('[n]', w)) + '</option>'; }).join('') + '</select></label>' +
             '<button type="button" class="bp-sub__add" data-goal-set>' + esc(L.goal_set) + '</button></div>';
         } else {
           var days = daysSince(g.d), total = g.w * 7, end = new Date(Date.parse(g.d) + total * 86400000), endIso = end.toISOString().slice(0, 10), week = Math.min(g.w, Math.floor(days / 7) + 1);
@@ -232,12 +279,15 @@
               '&dates=' + endIso.replace(/-/g, '') + '/' + new Date(end.getTime() + 86400000).toISOString().slice(0, 10).replace(/-/g, '') + '&details=' + encodeURIComponent(location.origin + location.pathname + '#my-routine');
             html += '<p class="bp-mr__goal-p">' + esc(L.goal_week.replace('[w]', week).replace('[n]', g.w).replace('[date]', fmtDate(endIso))) + '</p>' +
               '<div class="bp-mr__bar" role="img" aria-label="' + esc(L.goal_week.replace('[w]', week).replace('[n]', g.w).replace('[date]', fmtDate(endIso))) + '"><span style="width:' + Math.max(4, Math.min(100, Math.round(days * 100 / total))) + '%"></span></div>' +
-              '<p class="bp-mr__goal-note">' + esc(L.goal_note.replace('[goal]', c.label.toLowerCase())) + '</p>' +
+              '<p class="bp-mr__goal-note">' + esc((c.pref ? L.goal_note_other : L.goal_note).replace('[goal]', c.label.toLowerCase())) + '</p>' +
               '<div class="bp-mr__gap-actions"><a class="bp-sub__add" href="' + esc(cal) + '" target="_blank" rel="noopener">' + esc(L.goal_cal) + '</a>' +
-              '<button type="button" class="bp-sub__view bp-mr__linkbtn" data-goal-clear>' + esc(L.goal_change) + '</button></div>';
+              '<button type="button" class="bp-sub__view bp-mr__linkbtn" data-goal-clear>' + esc(L.goal_change) + '</button></div>' +
+              (c.pref ? '<div data-goal-picks></div>' : '');
           }
         }
         box.innerHTML = html;
+        var pk = box.querySelector('[data-goal-picks]');
+        if (pk) goalPicks(D, c, pk);
       }).catch(function () {});
     }
 
@@ -329,10 +379,20 @@
       if (hv) setProfile(function (p) { p.have = (p.have || []).filter(function (s) { return s !== Number(hv.dataset.mrHave); }).concat(Number(hv.dataset.mrHave)); });
       if (uh || q('[data-mr-unhide]')) setProfile(function (p) { p.have = []; });
       if (q('[data-goal-set]')) {
-        var gc = body.querySelector('[data-goal-c]').value, gw = Number(body.querySelector('[data-goal-w]').value);
-        setProfile(function (p) { p.goal = { c: gc, w: gw, d: today() }; p.concerns = (p.concerns || []).filter(function (h) { return h !== gc; }); p.concerns.unshift(gc); });
+        var gs = body.querySelector('[data-goal-c]'), gc = gs.value, gp = gs.options[gs.selectedIndex].getAttribute('data-pref'), gw = Number(body.querySelector('[data-goal-w]').value);
+        setProfile(function (p) {
+          p.goal = { c: gc, w: gw, d: today() };
+          if (gp) { p.types = p.types || []; if (p.types.indexOf(gp) < 0) { p.types.push(gp); p.goal.a = 1; } }       // a hair, body or make-up goal joins the preferences
+          else { p.concerns = (p.concerns || []).filter(function (h) { return h !== gc; }); p.concerns.unshift(gc); }
+        });
       }
-      if (q('[data-goal-clear]')) setProfile(function (p) { delete p.goal; });
+      if (q('[data-goal-clear]')) window.BPProfile.ready().then(function (D) {
+        setProfile(function (p) {       // a preference that only the goal added leaves with it
+          var it = p.goal && p.goal.a && goalFind(D.tax, p.goal.c);
+          if (it && it.pref) p.types = (p.types || []).filter(function (v) { return v !== it.pref; });
+          delete p.goal;
+        });
+      });
       if (q('[data-goal-extend]')) setProfile(function (p) { if (p.goal) { p.goal.w = Math.min(26, p.goal.w + 4); delete p.goal.r; delete p.goal.rd; } });
       var rv = q('[data-goal-review]');
       if (rv) setProfile(function (p) { if (p.goal) { p.goal.r = rv.dataset.goalReview; p.goal.rd = today(); } });

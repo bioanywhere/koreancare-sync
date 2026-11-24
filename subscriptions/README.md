@@ -67,7 +67,7 @@ Everything lives in My Beauty Profile (browser copy + the customer's account thr
 |---|---|
 | `routine[]` | `h` handle, `v` variant, `w` interval (weeks), `q` quantity, `s` subscribe, `o` already have it (`d` since), `t` used `am` / `pm` / `both` |
 | `have[]` | steps 1-5 whose gap suggestion the customer hid ("Hide"); "Show hidden suggestions" empties it |
-| `goal` | `c` concern, `w` weeks, `d` start, `r` review answer (`better` / `same` / `worse`), `rd` review date |
+| `goal` | `c` concern handle or `x-<slug>` of a hair / body / make-up preference, `w` weeks, `d` start, `r` review answer (`better` / `same` / `worse`), `rd` review date |
 
 - Savings: per order and per year, from the plan price vs the one-time price and each line's interval.
 - Views: Everything / Morning / Evening, in order of use (`ORDER` in `assets/bp-subscribe.js`; sunscreen is
@@ -76,7 +76,9 @@ Everything lives in My Beauty Profile (browser copy + the customer's account thr
   days since it was ticked), with a "running low" note in the last two weeks.
 - Routine gaps: missing steps 1-5 not hidden (`have[]`), each with the best profile match ("Add all" when
   several). Products that target the skin goal rank first.
-- Skin goal: one concern for 8, 12 or 16 weeks; week counter, review date with a Google Calendar link, and a
+- My goal: one thing to work on for 4, 8, 12 or 16 weeks. Choices: the 9 skin concerns, plus the profile's hair
+  goals, body care and make-up finish preferences (goal id `x-<slug>`; products for such a goal are listed under
+  the card, best profile matches first, never one with an ingredient alert). For every goal: week counter, review date with a Google Calendar link, and a
   review question when the time is up. The wording promises no result and "worse" points to a dermatologist.
   There is no email reminder (no email tool is connected): the reminder is the calendar link and the card itself.
 - Cart (`snippets/bp-cart-subscribe.liquid`): a one-time line whose variant has plans offers "Get it automatically
