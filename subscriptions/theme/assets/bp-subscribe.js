@@ -230,11 +230,12 @@
       return hit;
     }
     function goalPicks(D, c, box) {          // products for a hair / body / make-up goal: one best match, then a ranked list; flagged products stay visible, last
-      var inList = {}, cand = [], pf = window.BPProfile.load() || {}, total = 0;
+      var inList = {}, cand = [], pf = window.BPProfile.load() || {}, total = 0, con = D.tax.conBy[c.id];
+      var col = c.pref ? 9 : 5, idx = c.pref ? c.i : con ? con.i : -1;        // a preference goal reads the product attributes, a skin goal the concerns it targets
       routine().forEach(function (x) { inList[x.h] = 1; });
       for (var h in D.p) {
         var r = D.p[h];
-        if (!r[9] || r[9].indexOf(c.i) < 0) continue;
+        if (!r[col] || r[col].indexOf(idx) < 0) continue;
         total++;
         if (inList[h]) continue;
         var e = window.BPProfile.evaluate(h);
@@ -249,16 +250,17 @@
       });
       var shown = cand.slice(0, 8);
       Promise.all(shown.map(function (k) { return load(k.h); })).then(function (ps) {
-        if (!body.contains(box)) return;
+        if (!document.documentElement.contains(box)) return;
         var rows = [];
         ps.forEach(function (p, i) {
           if (!p || rows.length >= 6) return;
           var v = p.variants.filter(function (q) { return q.available; })[0];
           if (v) rows.push({ p: p, v: v, k: shown[i] });
         });
-        if (!rows.length) return;
+        if (!rows.length) { box.innerHTML = ''; return; }
         var key = String(c.pref || '').replace(/^attr:/, '').split(':'), FKEY = { body: 'care_focus', hair: 'care_focus', finish: 'makeup_finish', shade: 'base_shade' };       // the shop filter behind each kind of goal
         var all = key.length > 1 && FKEY[key[0]] ? root + 'collections/all?filter.p.m.beauty.' + FKEY[key[0]] + '=' + encodeURIComponent(key.slice(1).join(':')) : '';
+        if (!c.pref && con && D.tax.filters && D.tax.filters.concerns) all = root + 'collections/all?' + D.tax.filters.concerns + '=' + encodeURIComponent(con.id);
         var st = function (k) { return k.e.level ? '<span class="bp-mr__st bp-mr__st--' + k.e.level + '"><i aria-hidden="true"></i>' + esc(L['lv_' + k.e.level]) + '</span>' : ''; };   // same statuses as the Shop page
         var note = function (k) {
           var a = k.e.alerts[0];
@@ -286,9 +288,16 @@
     }
     function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : (p.goal ? [p.goal] : []); }
     function setGoals(fn) { setProfile(function (p) { var l = goalsOf(p).slice(); fn(l, p); p.goals = l; delete p.goal; }); }
+    /* For the My beauty plan page (assets/bp-plan.js): the goal lists and the ranked products of a goal. */
+    window.BPGoals = {
+      list: function () { return window.BPProfile.ready().then(function (D) { return goalList(D.tax); }); },
+      find: function (id) { return window.BPProfile.ready().then(function (D) { return goalFind(D.tax, id); }); },
+      picks: function (id, box) { return window.BPProfile.ready().then(function (D) { var c = goalFind(D.tax, id); if (c) goalPicks(D, c, box); }); },
+      sort: function (k) { pickSort = k === 'price' ? 'price' : 'match'; }
+    };
     function goalCard() {
       var box = body.querySelector('[data-mr-goal]');
-      if (!box || !window.BPProfile) return;
+      if (!box || !window.BPProfile || el.closest('[data-bp-plan-page]')) return;       // on the plan page goals are set up by bp-plan.js
       window.BPProfile.ready().then(function (D) {
         if (!body.contains(box)) return;
         var pf = profile() || {}, t = D.tax, list = goalsOf(pf), used = {}, picks = [], html = '<h3 class="bp-mr__goal-h">' + esc(L.goal_h) + '</h3>';

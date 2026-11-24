@@ -151,13 +151,17 @@ price. "See all n" opens `/collections/all` with the shop filter for that kind o
 
 ## Goal setup apart from progress
 
-On `/pages/my-plan` the goal cards drawn by `bp-subscribe.js` (add a goal, length, order, pause, archive, calendar
-link, products for the goal) no longer sit on the Progress tab. They open as the **My goals** dialog: a bottom sheet
-on phones, a centred dialog from 750px. It opens from the goal switcher: "Edit goals" on phones; on desktop the
-"⋯" beside a goal (scrolls to that goal) and "Add a goal" (opens the add form). `bp-plan.js` only shows and hides
-it (`data-bp-goals="open"` on the page wrapper, styles in `bp-plan.css`), adds the title bar and Done button, keeps
-the keyboard inside, and closes on Escape or the backdrop.
+On `/pages/my-plan` goal setup is separate from results, and all of it is drawn by `bp-plan.js`; the goal cards of
+`bp-subscribe.js` are not used on this page (`goalCard` returns early inside `[data-bp-plan-page]`).
 
-Progress is results only (`trackHtml` in `bp-plan.js`): one card per goal with its status, week, review date, how
-many of today's steps count toward it, and, when the weeks are up, the better / same / worse review and "Give it 4
-more weeks". The calendar, streaks and ready-made questions follow. The goal filter narrows these cards.
+- **Add a goal** (under the goal filter) opens four short steps in a dialog (bottom sheet on phones): what, how
+  long, products, start. The goal is saved on the last step; products added in step 3 go straight to the routine.
+- **Setup tab**: appears beside Today / Routine / Progress while one goal is selected in the filter. Length
+  (4, 8, 12, 16 weeks), review reminder with a calendar link, the products for the goal, and Move up, Pause /
+  Resume, Archive.
+- **Progress tab**: results only (`trackHtml`): one card per goal with its status, week, review date, how many of
+  today's steps count toward it, and the better / same / worse review with "Give it 4 more weeks" when it is due.
+
+Product lists come from `window.BPGoals` (set by `bp-subscribe.js`: `list`, `find`, `picks(id, box)`, `sort`).
+`goalPicks` now also covers skin goals (products that target the concern; "See all" uses the concerns filter).
+Archived goals are kept in `past` but there is no restore list on this page: they can be added again as new goals.
