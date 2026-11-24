@@ -165,3 +165,10 @@ On `/pages/my-plan` goal setup is separate from results, and all of it is drawn 
 Product lists come from `window.BPGoals` (set by `bp-subscribe.js`: `list`, `find`, `picks(id, box)`, `sort`).
 `goalPicks` now also covers skin goals (products that target the concern; "See all" uses the concerns filter).
 Archived goals are kept in `past` but there is no restore list on this page: they can be added again as new goals.
+
+## Cart page colours
+
+Theme-only (the end of `assets/bp-theme.css`, not copied in this repo): on `/cart` the summary panel uses
+`--bp-band` from 750px (it was the palette colour `#D9E1EE`), the delivery ID box (`.hcd*`, injected from the
+footer group) uses `--bp-bg`, `--bp-line` and `--bp-ink`, and the checkout button locked by that box
+(`.hcd-locked`) is solid `--bp-ink-3` instead of the primary colour at 45% opacity.
