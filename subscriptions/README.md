@@ -59,8 +59,10 @@ shipping separately.
 3. Keep the app's own "Subscription widget" app embed OFF in the theme editor (the theme has its own picker).
 4. Cancel test order #1002 and its two test contracts; turn Shopify Payments test mode off.
 
-## Daily refresh
+## Nightly refresh
 
-    python3 pack/export_catalog.py && python3 pack/audit_pack.py && python3 pack/apply_pack.py --write
-    python3 pack/export_catalog.py && python3 refill/estimate.py --write && python3 refill/tag_eligible.py --write
-    python3 subscriptions/tag_subscribable.py --write
+`bash subscriptions/nightly.sh` runs, in order: sizes (`pack/`), refill estimates and the `bp-refill` tag
+(`refill/`), and the `bp-subscribe` tag that feeds the "Subscribe & save" collection. It writes only differences,
+stops at the first failure and ends with SUMMARY lines. It is step 5e of the scheduled task "beauty plan daily
+ingredient and routine sync" (03:17 America/Bogota). New products whose listing states no size stay without a
+refill estimate until a research run (`pack/research/BRIEF.md`); the summary counts them.
