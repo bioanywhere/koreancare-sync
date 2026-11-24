@@ -154,7 +154,7 @@ price. "See all n" opens `/collections/all` with the shop filter for that kind o
 On `/pages/my-plan` goal setup is separate from results, and all of it is drawn by `bp-plan.js`; the goal cards of
 `bp-subscribe.js` are not used on this page (`goalCard` returns early inside `[data-bp-plan-page]`).
 
-- **Add a goal** (under the goal filter) opens four short steps in a dialog (bottom sheet on phones): what, how
+- **Add a goal** (under the goal filter) shows four short steps in the main column, in place of the tabs: what, how
   long, products, start. The goal is saved on the last step; products added in step 3 go straight to the routine.
 - **Setup tab**: appears beside Today / Routine / Progress while one goal is selected in the filter. Length
   (4, 8, 12, 16 weeks), review reminder with a calendar link, the products for the goal, and Move up, Pause /

@@ -110,10 +110,10 @@
     function topHtml(pf) {            // the goal list (it only selects a goal) and Add a goal
       var gl = activeGoals(pf);
       if (S.goal !== 'all' && !gl.some(function (g) { return g.c === S.goal; })) S.goal = 'all';
-      var add = gl.length >= 6 ? '' : '<button type="button" class="bp-pl__addgoal" data-plan-goals-open data-k="goals-add">' + esc(L.add_goal) + '</button>';
+      var add = gl.length >= 6 ? '' : '<button type="button" class="bp-pl__addgoal" data-plan-goals-open data-k="goals-add" aria-pressed="' + !!S.wiz + '">' + esc(L.add_goal) + '</button>';
       if (!gl.length) return '<p class="bp-pl__p">' + esc(L.no_goals_p) + '</p><div class="bp-pl__chips bp-pl__goals">' + add + '</div>';
       return '<div class="bp-pl__chips bp-pl__goals" role="group" aria-label="' + esc(L.goal_filter) + '">' + [{ c: 'all' }].concat(gl).map(function (g) {
-        return '<button type="button" data-plan-goal="' + esc(g.c) + '" data-k="g-' + esc(g.c) + '" aria-pressed="' + (S.goal === g.c) + '">' + esc(g.c === 'all' ? L.all_goals : goalLabel(g.c) + (g.p ? ' ' + L.paused_tag : '')) + '</button>'; }).join('') + add + '</div>' +
+        return '<button type="button" data-plan-goal="' + esc(g.c) + '" data-k="g-' + esc(g.c) + '" aria-pressed="' + (!S.wiz && S.goal === g.c) + '">' + esc(g.c === 'all' ? L.all_goals : goalLabel(g.c) + (g.p ? ' ' + L.paused_tag : '')) + '</button>'; }).join('') + add + '</div>' +
         (gl.length >= 6 ? '<p class="bp-pl__p bp-pl__max">' + esc(L.max_goals) + '</p>' : '');
     }
     function goalStrip(pf) {          // on Today, for the goal chosen in the list: where it stands, and pause or resume
@@ -123,7 +123,7 @@
       return '<div class="bp-pl__goalstrip"><div><strong>' + esc(goalLabel(g.c)) + '</strong><span>' + esc(txt) + '</span><div class="bp-pl__bar" role="img" aria-label="' + esc(txt) + '"><i style="width:' + Math.max(4, Math.round(w.pct)) + '%"></i></div></div>' +
         (g.r ? '' : '<button type="button" class="bp-pl__btn" data-plan-pause="' + esc(g.c) + '" data-k="pause">' + esc(g.p ? L.resume : L.pause) + '</button>') + '</div>';
     }
-    /* ---- new goal: four short steps (what, how long, products, start) in a dialog ---- */
+    /* ---- new goal: four short steps (what, how long, products, start), shown in the main column in place of the tabs ---- */
     function openWiz(from) {
       S.wiz = { step: 1, c: '', w: 12, item: null, groups: null, added: 0, from: from || '' };
       render();
@@ -149,7 +149,7 @@
           (W.added ? '<p class="bp-pl__p">' + esc(T('w_added', { n: W.added })) + '</p>' : '') + '</div>';
       }
       var bars = ''; for (var k = 1; k <= 4; k++) bars += '<i class="' + (k < W.step ? 'is-done' : k === W.step ? 'is-now' : '') + '"></i>';
-      return '<div class="bp-pl__backdrop" data-plan-wiz-close></div><div class="bp-pl__wiz" role="dialog" aria-modal="true" aria-label="' + esc(L.add_goal) + '" tabindex="-1" data-plan-wiz>' +
+      return '<div class="bp-pl__wiz" role="region" aria-label="' + esc(L.add_goal) + '" tabindex="-1" data-plan-wiz>' +
         '<div class="bp-pl__bars">' + bars + '</div><p class="bp-pl__kick2">' + esc(T('wiz_new', { i: W.step })) + '</p><h2 class="bp-pl__wizh">' + esc(L['w' + W.step + '_t']) + '</h2><p class="bp-pl__p">' + esc(L['w' + W.step + '_h']) + '</p>' +
         '<div class="bp-pl__wizbody">' + body2 + '</div><div class="bp-pl__wizfoot"><button type="button" class="bp-pl__btn" data-plan-wiz-back data-k="wiz-back">' + esc(W.step === 1 ? L.cancel : L.back) + '</button>' +
         '<button type="button" class="bp-pl__go" data-plan-wiz-next data-k="wiz-next"' + dis + '>' + esc(W.step === 4 ? L.start_goal : L.wnext) + '</button></div></div>';
@@ -458,24 +458,26 @@
       var I = info(pf), act = document.activeElement, key = focusKey || (act && page.contains(act) && act.getAttribute('data-k')) || '', H = history(pf);
       var tabs = TABS.concat(S.goal !== 'all' ? ['setup'] : []);
       if (tabs.indexOf(S.tab) < 0) S.tab = 'progress';
-      page.setAttribute('data-bp-tab', S.tab);
+      page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab);
       if (headSub) headSub.textContent = H.streak > 1 ? T('streak_head', { n: H.streak }) : L.sub;
       body.innerHTML = topHtml(pf);
-      tabsBox.innerHTML = '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
+      tabsBox.innerHTML = S.wiz ? '' : '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
         return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (S.tab === t) + '" aria-controls="bp-pl-panel" tabindex="' + (S.tab === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(L['t_' + t]) + '</button>'; }).join('') + '</div>' +
         (S.tab === 'routine' ? '<p class="bp-pl__intro">' + esc(L.routine_intro) + '</p>' : S.tab === 'progress' ? '<p class="bp-pl__intro">' + esc(L.progress_intro) + '</p>' : S.tab === 'setup' ? '<p class="bp-pl__intro">' + esc(T('setup_intro', { goal: goalLabel(S.goal) })) + '</p>' : '');
       var h = '<div class="bp-pl__panel" id="bp-pl-panel" role="tabpanel" aria-labelledby="bp-pl-tab-' + S.tab + '">' +
         (S.tab === 'today' ? todayHtml(pf, I) : S.tab === 'setup' ? setupHtml(pf) : S.tab === 'progress' ? trackHtml(pf, I) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>' : '') + '</div>';
+      if (S.wiz) h = wizHtml(pf);
       if (S.play) h += playerHtml(pf, I);
-      if (S.wiz) h += wizHtml(pf);
       panel.innerHTML = h;
-      document.documentElement.classList.toggle('bp-pl-lock', !!S.play || !!S.wiz);
+      document.documentElement.classList.toggle('bp-pl-lock', !!S.play);
       applyFilter();
       var f = key && page.querySelector('[data-k="' + key.replace(/"/g, '') + '"]');
       if (!f && S.play) f = page.querySelector('[data-plan-dialog]');
       if (!f && S.wiz) f = page.querySelector('[data-plan-wiz]');
       drawPicks();
       if (f && (key || S.play || S.wiz)) { try { f.focus({ preventScroll: true }); } catch (e) { f.focus(); } }
+      var wz = S.wiz && S.wiz.seen !== S.wiz.step && page.querySelector('[data-plan-wiz]');       // a new step starts at its top
+      if (wz) { S.wiz.seen = S.wiz.step; var wr = wz.getBoundingClientRect(); if (wr.top < 0 || wr.top > window.innerHeight * .6) wz.scrollIntoView({ block: 'start' }); }
     }
     function setTab(t, focus) { S.tab = t; S.msg = ''; S.open = null; try { sessionStorage.setItem('bp-plan-tab', t); } catch (e) {} render(focus ? 'tab-' + t : ''); }
 
@@ -505,12 +507,12 @@
       if ((b = q('[data-goal-sort]'))) { if (window.BPGoals) window.BPGoals.sort(b.dataset.goalSort); return drawPicks(); }
       if (S.wiz) {
         var W = S.wiz;
-        if (q('[data-plan-wiz-close]')) return closeWiz();
         if ((b = q('[data-plan-wiz-c]'))) { W.c = b.dataset.planWizC; W.item = null; (W.groups || []).forEach(function (gr) { gr.items.forEach(function (k) { if (k.id === W.c) W.item = k; }); }); return render(); }
         if ((b = q('[data-plan-wiz-w]'))) { W.w = Number(b.dataset.planWizW); return render(); }
         if (q('[data-plan-wiz-back]')) { if (W.step === 1) return closeWiz(); W.step--; return render('wiz-back'); }
         if (q('[data-plan-wiz-next]')) { if (W.step === 1 && !W.c) return; if (W.step === 4) return startGoal(); W.step++; return render('wiz-next'); }
-        return;
+        if (q('[data-plan-goal]')) S.wiz = null;        // choosing a goal leaves the steps
+        else return;
       }
       if ((b = q('[data-plan-goals-open]'))) return openWiz(b.getAttribute('data-k'));
       if ((b = q('[data-plan-len]'))) { var ln = Number(b.dataset.planLen); return setGoals(function (l) { l.forEach(function (g) { if (g.c === S.goal) { g.w = ln; delete g.r; delete g.rd; } }); }); }
@@ -567,14 +569,6 @@
       if ((b = q('[data-plan-ask]'))) { S.asked = b.dataset.planAsk === 'reset' ? [] : S.asked.concat(b.dataset.planAsk); return render(S.asked.length < 5 ? '' : 'q-reset'); }
     });
     page.addEventListener('keydown', function (e) {
-      if (e.key === 'Tab' && S.wiz) {       // keep the keyboard inside the dialog
-        var gb = page.querySelector('[data-plan-wiz]'), gf = gb ? [].filter.call(gb.querySelectorAll('button:not([disabled]), a[href]'), function (x) { return x.offsetParent; }) : [];
-        if (!gf.length) return;
-        if (e.shiftKey && (document.activeElement === gf[0] || document.activeElement === gb)) { e.preventDefault(); gf[gf.length - 1].focus(); }
-        else if (!e.shiftKey && document.activeElement === gf[gf.length - 1]) { e.preventDefault(); gf[0].focus(); }
-        else if (!gb.contains(document.activeElement)) { e.preventDefault(); gf[0].focus(); }
-        return;
-      }
       if (e.key === 'Escape' && S.play) { S.play = null; render('start'); return; }
       var tab = e.target.closest('[role="tab"][data-plan-tab]');
       if (tab && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
@@ -590,7 +584,6 @@
     });
     if (mrBody && window.MutationObserver) new MutationObserver(applyFilter).observe(mrBody, { childList: true, subtree: true });
     document.addEventListener('bp:routine', refresh);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && S.wiz) closeWiz(); });       // also when focus has left the page area
     if (window.BPProfile && window.BPProfile.ready) window.BPProfile.ready().then(function (D) { window.BPProfile._D = D; render(); }).catch(function () {});
     refresh();
   }
