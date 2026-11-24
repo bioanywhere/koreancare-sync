@@ -1,0 +1,382 @@
+[
+ {
+  "handle": "skin1004-madagascar-centella-tone-brightening-travel-kit",
+  "title": "[SKIN1004] Madagascar Centella Tone Brightening Travel Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Travel Kit"
+  ]
+ },
+ {
+  "handle": "sungboon-editor-apple-peel-glow-skin-soothing-toner-340ml",
+  "title": "[SUNGBOON EDITOR] Apple Peel Glow Skin Soothing Toner 340ml",
+  "brand": "vhy00t-a5",
+  "type": "Toner",
+  "why": "conflict",
+  "catalog_says": "option \"350ml\" vs title \"340 ml\"",
+  "variants": [
+   "350ml"
+  ]
+ },
+ {
+  "handle": "sungboon-editor-deep-collagen-power-boosting-cream-in-serum-30ml",
+  "title": "[SUNGBOON EDITOR] Deep Collagen Power Boosting Cream In Serum 30ml",
+  "brand": "vhy00t-a5",
+  "type": "Serum & ampoule",
+  "why": "conflict",
+  "catalog_says": "option \"35ml\" vs title \"30 ml\"",
+  "variants": [
+   "35ml"
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-ampoule-kit",
+  "title": "[Skin1004] Madagascar Centella Ampoule Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Ampoule Kit"
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-poremizing-clear-toner-210ml",
+  "title": "[Skin1004] Madagascar Centella Poremizing Clear Toner 210ml",
+  "brand": "vhy00t-a5",
+  "type": "Toner",
+  "why": "conflict",
+  "catalog_says": "option \"20ml\" vs title \"210 ml\"",
+  "variants": [
+   "20ml"
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-travel-kit",
+  "title": "[Skin1004] Madagascar Centella Travel Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Travel Kit"
+  ]
+ },
+ {
+  "handle": "skin1004-zombie-beauty-by-skin1004-mummy-pack-activator-kit-2g-x-8ea-3-5ml-x-8ea",
+  "title": "[Skin1004] ZOMBIE BEAUTY by SKIN1004 Mummy Pack & Activator Kit 2g x 8ea 3.5ml x 8ea",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "conflict",
+  "catalog_says": "2 g x 64 (128 g)",
+  "variants": [
+   "Kit"
+  ]
+ },
+ {
+  "handle": "skin1004-zombie-beauty-by-skin1004-zombie-pack-activator-kit-2g-x-8ea-3-5ml-x-8ea",
+  "title": "[Skin1004] ZOMBIE BEAUTY by SKIN1004 Zombie Pack & Activator Kit 2g x 8ea 3.5ml x 8ea",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "conflict",
+  "catalog_says": "2 g x 64 (128 g)",
+  "variants": [
+   "Kit"
+  ]
+ },
+ {
+  "handle": "somebymi-clear-spot-patch",
+  "title": "[Somebymi] Clear spot patch",
+  "brand": "vhy00t-a5",
+  "type": "Spot care",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "1"
+  ]
+ },
+ {
+  "handle": "su-m37-losecsumma-repair-cream-50ml",
+  "title": "[Su:m37] LosecSumma Repair Cream 50ml",
+  "brand": "vhy00t-a5",
+  "type": "Cream",
+  "why": "conflict",
+  "catalog_says": "option \"60ml\" vs title \"50 ml\"",
+  "variants": [
+   "60ml"
+  ]
+ },
+ {
+  "handle": "su-m37-water-full-cc-cushion-perfect-finish-spf50-pa-no-1-light-beige",
+  "title": "[Su:m37] Water-full CC Cushion Perfect Finish SPF50+/PA+++ -No.1 Light Beige",
+  "brand": "vhy00t-a5",
+  "type": "Base makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "beige"
+  ]
+ },
+ {
+  "handle": "suiskin-avobab-clean-soap-1ea",
+  "title": "[Suiskin] Avobab Clean Soap - 1ea",
+  "brand": "vhy00t-a5",
+  "type": "Body care",
+  "why": "partial",
+  "catalog_says": null,
+  "variants": [
+   "1ea"
+  ]
+ },
+ {
+  "handle": "the-lab-by-blanc-doux-oligo-hyaluronic-acid-healthy-cream-cushion-2-colors",
+  "title": "[THE LAB by BLANC DOUX] Oligo Hyaluronic Acid Healthy Cream Cushion - 2 Colors",
+  "brand": "vhy00t-a5",
+  "type": "Base makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#1 IVORY",
+   "#2 BEIGE"
+  ]
+ },
+ {
+  "handle": "the-lab-by-blanc-doux-oligo-hyaluronic-acid-healthy-cream-cushion-refill-2-colors",
+  "title": "[THE LAB by BLANC DOUX] Oligo Hyaluronic Acid Healthy Cream Cushion Refill - 2 Colors",
+  "brand": "vhy00t-a5",
+  "type": "Base makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#1 IVORY",
+   "#2 BEIGE"
+  ]
+ },
+ {
+  "handle": "tonymoly-intense-care-gold-24k-snail-skincare-set-of-3",
+  "title": "[TONYMOLY] Intense Care Gold 24K Snail Skincare Set of 3",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "set"
+  ]
+ },
+ {
+  "handle": "thehistoryofwhoo-gongjinhyang-radiant-white-moisture-cushion-foundation-no-23-x-2ea",
+  "title": "[TheHistoryOfWhoo] Gongjinhyang Radiant White Moisture Cushion Foundation -NO.23 X 2ea",
+  "brand": "vhy00t-a5",
+  "type": "Base makeup",
+  "why": "partial",
+  "catalog_says": "2 items",
+  "variants": [
+   "2ea"
+  ]
+ },
+ {
+  "handle": "tiptoe-mousse-tang-lip-matter-6-colors",
+  "title": "[Tiptoe] Mousse Tang Lip Matter - 6 Colors",
+  "brand": "vhy00t-a5",
+  "type": "Lip makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "001 Amelie",
+   "002 Talk to Her",
+   "003 Clementine",
+   "004 Priscilla",
+   "005 Norwegian Wood",
+   "006 Quiet Scene"
+  ]
+ },
+ {
+  "handle": "tiptoe-wish-touch-eye-palette-6-colors",
+  "title": "[Tiptoe] Wish Touch Eye Palette - 6 Colors",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "00 Cosmos",
+   "01 Saturn Beige by myu",
+   "02 Mercury Gray by myu",
+   "03 Venus Pink by myu",
+   "04 Jupiter Peach",
+   "05 Pluto Berry"
+  ]
+ },
+ {
+  "handle": "tiptoe-blurry-puree-blush-13-colors",
+  "title": "[Tiptoe] blurry puree blush  - 13 colors",
+  "brand": "vhy00t-a5",
+  "type": "Blush & cheek",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "F01 Strawberry Chou",
+   "F02 Peach Cream",
+   "F03 Berry Souffle",
+   "F04 Baked Apricot",
+   "F05 Steam Milk",
+   "F06 Toeshoes",
+   "R01 Fig Spread",
+   "R02 1/2 Cup Chai Tea",
+   "... 5 more"
+  ]
+ },
+ {
+  "handle": "tiptoe-glide-shadow-stick-4colors",
+  "title": "[Tiptoe] glide shadow stick - 4colors",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#101",
+   "#102",
+   "#103",
+   "#104"
+  ]
+ },
+ {
+  "handle": "tocobo-apple-dewy-fit-cushion-6-colors-with-refill-set",
+  "title": "[Tocobo] Apple Dewy Fit Cushion - 6 Colors with Refill Set",
+  "brand": "vhy00t-a5",
+  "type": null,
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "19 CREAM",
+   "19 CREAM REFILL SET",
+   "21C PEACH",
+   "21C PEACH REFILL SET",
+   "21W VANILLA",
+   "21W VANILLA REFILL SET",
+   "23 HONEY",
+   "23 HONEY REFILL SET",
+   "... 3 more"
+  ]
+ },
+ {
+  "handle": "tocobo-apple-dewy-fit-cushion-refill-set-6-colors",
+  "title": "[Tocobo] Apple Dewy Fit Cushion REFILL SET - 6 Colors",
+  "brand": "vhy00t-a5",
+  "type": null,
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "19 CREAM",
+   "21C PEACH",
+   "21W VANILLA",
+   "23 HONEY",
+   "25 PEANUT",
+   "27 TOAST"
+  ]
+ },
+ {
+  "handle": "tocobo-blur-finish-sun-cushion-2types",
+  "title": "[Tocobo] Blur Finish Sun Cushion - 2types",
+  "brand": "vhy00t-a5",
+  "type": "Sun cushion",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "00 PURE",
+   "01 COTTON BLUE"
+  ]
+ },
+ {
+  "handle": "tocobo-glass-tinted-lip-balm-3-types",
+  "title": "[Tocobo] Glass Tinted Lip Balm - 3 types",
+  "brand": "vhy00t-a5",
+  "type": "Lip care",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "011 FLUSH CHERRY",
+   "012 BETTER PINK",
+   "013 TANGERINE RED"
+  ]
+ },
+ {
+  "handle": "tocobo-juicy-berry-plumping-lip-oil-14-colors",
+  "title": "[Tocobo] Juicy Berry Plumping Lip Oil - 14 colors",
+  "brand": "vhy00t-a5",
+  "type": "Lip care",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "00 GLAM MAX Frozen Berry",
+   "01 Chill Red",
+   "02 Berry Brandy",
+   "03 Black Cherry",
+   "04 Bitter Brown",
+   "05 Rosy Girl",
+   "06 Berry Candy",
+   "07 Plum Jam",
+   "... 6 more"
+  ]
+ },
+ {
+  "handle": "tocobo-lip-mask-4type",
+  "title": "[Tocobo] Lip Mask - 4type",
+  "brand": "vhy00t-a5",
+  "type": "Lip care",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Collagen Boosting",
+   "Lemon Sugar Scrub",
+   "Mint Cooling",
+   "Vita Glazed Lip"
+  ]
+ },
+ {
+  "handle": "tocobo-powder-cream-lip-balm-3types",
+  "title": "[Tocobo] Powder Cream Lip Balm - 3types",
+  "brand": "vhy00t-a5",
+  "type": "Lip care",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "031 ROSE BURN",
+   "032 ROSE PETAL",
+   "033 CARROT CAKE"
+  ]
+ },
+ {
+  "handle": "unleashia-a-by-unleashia-non-stop-liquid-eyeliner-2-colors",
+  "title": "[Unleashia] A by Unleashia Non Stop Liquid Eyeliner - 2 Colors",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "No.1 Ash Black",
+   "No.2 Classic Brown"
+  ]
+ },
+ {
+  "handle": "unleashia-glitterpedia-eye-palette-9-colors",
+  "title": "[Unleashia] Glitterpedia Eye Palette - 9 Colors",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "No.1 All of Glitter",
+   "No.2 All of Brown",
+   "No.3 All of Coralpink",
+   "No.4 All of Lavender Fog",
+   "No.5 All of Dusty Rose",
+   "No.6 All of Citrus",
+   "No.7 All of Peach Ade",
+   "No.8 All of Dancing Swan",
+   "... 1 more"
+  ]
+ }
+]

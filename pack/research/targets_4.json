@@ -1,0 +1,329 @@
+[
+ {
+  "handle": "goodal-green-tangerine-vitac-dark-spot-care-serum-40ml",
+  "title": "[Goodal] Green Tangerine VitaC Dark Spot Care Serum 40ml",
+  "brand": "vhy00t-a5",
+  "type": "Serum & ampoule",
+  "why": "conflict",
+  "catalog_says": "option \"30ml\" vs title \"40 ml\"",
+  "variants": [
+   "30ml"
+  ]
+ },
+ {
+  "handle": "hanskin-blemish-cover-concealer-natural",
+  "title": "[Hanskin] Blemish Cover Concealer - natural",
+  "brand": "vhy00t-a5",
+  "type": "Concealer & setting",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "natural"
+  ]
+ },
+ {
+  "handle": "hera-brow-designer-auto-pencil-41-4mm-no-33-brown",
+  "title": "[Hera] Brow Designer Auto Pencil 41.4mm - No 33 Brown",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Brown"
+  ]
+ },
+ {
+  "handle": "hera-brow-designer-auto-pencil-41-4mm-no-77-grey",
+  "title": "[Hera] Brow Designer Auto Pencil 41.4mm - No 77 Grey",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Grey"
+  ]
+ },
+ {
+  "handle": "hera-refreshing-cleansing-foam-160g",
+  "title": "[Hera] Refreshing Cleansing Foam 160g",
+  "brand": "vhy00t-a5",
+  "type": "Cleanser",
+  "why": "conflict",
+  "catalog_says": "option \"200ml\" vs title \"160 g\"",
+  "variants": [
+   "200ml"
+  ]
+ },
+ {
+  "handle": "hera-refreshing-cleansing-foam-160g-1",
+  "title": "[Hera] Refreshing Cleansing Foam 160g",
+  "brand": "vhy00t-a5",
+  "type": "Cleanser",
+  "why": "conflict",
+  "catalog_says": "option \"200ml\" vs title \"160 g\"",
+  "variants": [
+   "200ml"
+  ]
+ },
+ {
+  "handle": "imfrom-mugwort-essence-150ml",
+  "title": "[ImFrom] Mugwort Essence 150ml",
+  "brand": "vhy00t-a5",
+  "type": "Essence",
+  "why": "conflict",
+  "catalog_says": "option \"150g\" vs title \"150 ml\"",
+  "variants": [
+   "150g"
+  ]
+ },
+ {
+  "handle": "lilybyred-smiley-lip-blending-stick-01-grin-with-me",
+  "title": "[Lilybyred] Smiley Lip Blending Stick #01 Grin with me",
+  "brand": "vhy00t-a5",
+  "type": "Lip makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#01 Grin with me"
+  ]
+ },
+ {
+  "handle": "lilybyred-smiley-lip-blending-stick-02-laugh-with-me",
+  "title": "[Lilybyred] Smiley Lip Blending Stick #02 Laugh with me",
+  "brand": "vhy00t-a5",
+  "type": "Lip makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#02 Laugh with me"
+  ]
+ },
+ {
+  "handle": "lilybyred-smiley-lip-blending-stick-03-be-happy-with-me",
+  "title": "[Lilybyred] Smiley Lip Blending Stick #03 Be happy with me",
+  "brand": "vhy00t-a5",
+  "type": "Lip makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#03 Be happy with me"
+  ]
+ },
+ {
+  "handle": "lilybyred-smiley-lip-blending-stick-04-giggle-with-me",
+  "title": "[Lilybyred] Smiley Lip Blending Stick #04 Giggle with me",
+  "brand": "vhy00t-a5",
+  "type": "Lip makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "#04 Giggle with me"
+  ]
+ },
+ {
+  "handle": "mixsoon-step-7-8-9-bean-essence-bean-cream-centella-sun-cream-1-5ml-1ml-2ea",
+  "title": "[MIXSOON] (Step 7,8,9) Bean Essence, Bean Cream, Centella Sun Cream [1.5ml, 1ml*2ea]",
+  "brand": "vhy00t-a5",
+  "type": "Sunscreen",
+  "why": "conflict",
+  "catalog_says": "1.5 ml x 2 (3 ml)",
+  "variants": [
+   "Set"
+  ]
+ },
+ {
+  "handle": "mixsoon-9-step-trial-kit",
+  "title": "[MIXSOON] 9 Step Trial Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Kit"
+  ]
+ },
+ {
+  "handle": "mixsoon-derma-booster-shot-pro_brand",
+  "title": "[MIXSOON] Derma Booster Shot PRO_Brand",
+  "brand": "vhy00t-a5",
+  "type": "Serum & ampoule",
+  "why": "partial",
+  "catalog_says": null,
+  "variants": [
+   "1ea"
+  ]
+ },
+ {
+  "handle": "mixsoon-melting-collagen-eye-film-5ea_brand",
+  "title": "[MIXSOON] Melting Collagen Eye Film 5ea_Brand",
+  "brand": "vhy00t-a5",
+  "type": "Eye care",
+  "why": "partial",
+  "catalog_says": "5 items",
+  "variants": [
+   "5ea"
+  ]
+ },
+ {
+  "handle": "mamonde-pore-shrinker-bakuchiol-retinol-toner-200ml",
+  "title": "[Mamonde] Pore Shrinker Bakuchiol Retinol Toner 200ml",
+  "brand": "vhy00t-a5",
+  "type": "Toner",
+  "why": "conflict",
+  "catalog_says": "option \"150ml\" vs title \"200 ml\"",
+  "variants": [
+   "150ml"
+  ]
+ },
+ {
+  "handle": "mary-may-sensitive-soothing-gel-cream-70g",
+  "title": "[Mary&May] Sensitive Soothing Gel Cream 70g",
+  "brand": "vhy00t-a5",
+  "type": "Cream",
+  "why": "conflict",
+  "catalog_says": "option \"70ml\" vs title \"70 g\"",
+  "variants": [
+   "70ml"
+  ]
+ },
+ {
+  "handle": "moonshot-melting-mood-lip-cheek-16-colors",
+  "title": "[Moonshot] Melting Mood Lip & Cheek -16 colors",
+  "brand": "vhy00t-a5",
+  "type": "Blush & cheek",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "01 Alluring",
+   "02 Shy",
+   "03 Joyful",
+   "04 Bliss",
+   "05 Humble",
+   "06 Honest",
+   "07 Classy",
+   "08 Confident",
+   "... 8 more"
+  ]
+ },
+ {
+  "handle": "neogen-volume-metal-mascara-black",
+  "title": "[NeoGen] VOLUME METAL MASCARA - BLACK",
+  "brand": "vhy00t-a5",
+  "type": "Eye & brow makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Black"
+  ]
+ },
+ {
+  "handle": "ohui-ultimate-fit-longwear-jean-cushion-01-light-beige",
+  "title": "[OHUI] Ultimate Fit Longwear Jean Cushion #01 Light Beige",
+  "brand": "vhy00t-a5",
+  "type": "Base makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "01 Light Beige"
+  ]
+ },
+ {
+  "handle": "ohui-ultimate-fit-longwear-jean-cushion-02-natural-beige",
+  "title": "[OHUI] Ultimate Fit Longwear Jean Cushion #02 Natural Beige",
+  "brand": "vhy00t-a5",
+  "type": "Base makeup",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "02 Natural Beige"
+  ]
+ },
+ {
+  "handle": "ohui-age-recovery-essence-50ml",
+  "title": "[OHui] AGE RECOVERY ESSENCE 50ml",
+  "brand": "vhy00t-a5",
+  "type": "Essence",
+  "why": "conflict",
+  "catalog_says": "option \"45ml\" vs title \"50 ml\"",
+  "variants": [
+   "45ml"
+  ]
+ },
+ {
+  "handle": "primera-organience-watery-essence-250ml",
+  "title": "[Primera] Organience Watery Essence 250ml",
+  "brand": "vhy00t-a5",
+  "type": "Essence",
+  "why": "conflict",
+  "catalog_says": "option \"230ml\" vs title \"250 ml\"",
+  "variants": [
+   "230ml"
+  ]
+ },
+ {
+  "handle": "purito-luminous-ceramide-sleeping-pack-100ml",
+  "title": "[Purito] Luminous Ceramide Sleeping Pack 100ml",
+  "brand": "vhy00t-a5",
+  "type": "Sleeping mask",
+  "why": "conflict",
+  "catalog_says": "option \"80ml\" vs title \"100 ml\"",
+  "variants": [
+   "80ml"
+  ]
+ },
+ {
+  "handle": "pyunkangyul-kids-toothbrush-12ea",
+  "title": "[PyunkangYul] Kids Toothbrush 12ea",
+  "brand": "vhy00t-a5",
+  "type": null,
+  "why": "partial",
+  "catalog_says": "12 items",
+  "variants": [
+   "12ea"
+  ]
+ },
+ {
+  "handle": "reblocell-nocnoc-needle-shot",
+  "title": "[Reblocell] nocnoc Needle Shot",
+  "brand": "vhy00t-a5",
+  "type": "Serum & ampoule",
+  "why": "partial",
+  "catalog_says": null,
+  "variants": [
+   "1ea"
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-hyalu-cica-travel-kit",
+  "title": "[SKIN1004] Madagascar Centella Hyalu-Cica Travel Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Travel Kit"
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-poremizing-travel-kit",
+  "title": "[SKIN1004] Madagascar Centella Poremizing Travel Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Travel Kit"
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-tea-trica-travel-kit",
+  "title": "[SKIN1004] Madagascar Centella Tea-Trica Travel Kit",
+  "brand": "vhy00t-a5",
+  "type": "Set & kit",
+  "why": "missing",
+  "catalog_says": null,
+  "variants": [
+   "Travel Kit"
+  ]
+ }
+]
