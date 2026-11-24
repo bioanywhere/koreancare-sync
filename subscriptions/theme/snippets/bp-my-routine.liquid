@@ -1,0 +1,94 @@
+{%- comment -%}
+  "My routine" on the routine page (rendered by sections/bp-routine-page.liquid, under the planner).
+  The customer's own list of products (added with "Add to my routine" on product pages), one line per product
+  with its own refill interval, and one button that puts everything in the cart: subscriptions where a plan is
+  chosen, one-time otherwise. Rendered by assets/bp-subscribe.js from the list in My Beauty Profile.
+  Copy: the l_* assigns (English, Spanish).
+{%- endcomment -%}
+{%- liquid
+  if request.locale.iso_code == 'es'
+    assign l_h = 'Mi rutina'
+    assign l_sub = 'Tus productos, cada uno con su propio ritmo de reposición. Suscríbete a toda la rutina o solo a lo que quieras.'
+    assign l_empty = 'Tu rutina está vacía. Abre cualquier producto y toca "Añadir a mi rutina": aparecerá aquí con la frecuencia de reposición que le recomendamos.'
+    assign l_delivery = 'Entrega'
+    assign l_once = 'Solo esta vez'
+    assign l_reco = 'recomendado'
+    assign l_qty = 'Cant.'
+    assign l_remove = 'Quitar'
+    assign l_today = 'Total de hoy'
+    assign l_go_sub = 'Suscribirme a mi rutina'
+    assign l_go_once = 'Añadir mi rutina al carrito'
+    assign l_note_sub = 'Cada producto se repone a su propio ritmo y se cobra en cada entrega. Pausa, salta o cancela cuando quieras desde tu cuenta.'
+    assign l_note_mixed = 'Elige una frecuencia de entrega en cualquier producto para recibirlo automáticamente.'
+    assign l_note_once = 'Compra única. Te mostramos cuánto dura cada producto para que sepas cuándo reponerlo.'
+    assign l_manage_text = 'Cambiar esta lista no modifica las suscripciones que ya tienes.'
+    assign l_manage_link = 'Gestionar mis suscripciones'
+    assign l_adding = 'Añadiendo al carrito…'
+    assign l_error = 'No se pudo añadir al carrito.'
+    assign l_nothing = 'Ningún producto de tu rutina está disponible ahora.'
+    assign l_sold = 'Agotado: no se añadirá al carrito'
+    assign l_lw = 'dura aprox. [n] semanas'
+    assign l_ld = 'dura aprox. [n] días'
+    assign l_s1 = 'Paso 1 · Limpiar'
+    assign l_s2 = 'Paso 2 · Tonificar'
+    assign l_s3 = 'Paso 3 · Tratar'
+    assign l_s4 = 'Paso 4 · Hidratar'
+    assign l_s5 = 'Paso 5 · Proteger'
+    assign l_s6 = 'Cuidado semanal'
+    assign l_s9 = 'También en mi rutina'
+  else
+    assign l_h = 'My routine'
+    assign l_sub = 'Your products, each on its own refill schedule. Subscribe to the whole routine or only to what you want.'
+    assign l_empty = 'Your routine is empty. Open any product and tap "Add to my routine": it shows up here with the refill interval we recommend for it.'
+    assign l_delivery = 'Delivery'
+    assign l_once = 'One time only'
+    assign l_reco = 'recommended'
+    assign l_qty = 'Qty'
+    assign l_remove = 'Remove'
+    assign l_today = "Today's total"
+    assign l_go_sub = 'Subscribe to my routine'
+    assign l_go_once = 'Add my routine to cart'
+    assign l_note_sub = 'Each product refills on its own schedule and is charged at each delivery. Pause, skip or cancel any time from your account.'
+    assign l_note_mixed = 'Choose a delivery interval on any product to receive it automatically.'
+    assign l_note_once = 'One-time purchase. We show how long each product lasts so you know when to restock.'
+    assign l_manage_text = 'Changing this list does not change subscriptions you already have.'
+    assign l_manage_link = 'Manage my subscriptions'
+    assign l_adding = 'Adding to your cart…'
+    assign l_error = 'Could not add to your cart.'
+    assign l_nothing = 'No product in your routine is available right now.'
+    assign l_sold = 'Sold out: it will not be added to the cart'
+    assign l_lw = 'lasts about [n] weeks'
+    assign l_ld = 'lasts about [n] days'
+    assign l_s1 = 'Step 1 · Cleanse'
+    assign l_s2 = 'Step 2 · Tone'
+    assign l_s3 = 'Step 3 · Treat'
+    assign l_s4 = 'Step 4 · Moisturise'
+    assign l_s5 = 'Step 5 · Protect'
+    assign l_s6 = 'Weekly care'
+    assign l_s9 = 'Also in my routine'
+  endif
+  assign account_url = 'https://shopify.com/' | append: shop.id | append: '/account'
+-%}
+{{ 'bp-subscribe.css' | asset_url | stylesheet_tag }}
+<section class="bp-mr" id="my-routine" data-bp-my-routine aria-labelledby="bp-mr-h">
+  <div class="bp-mr__head">
+    <div>
+      <h2 class="bp-mr__h" id="bp-mr-h">{{ l_h }}</h2>
+      <p class="bp-mr__sub">{{ l_sub }}</p>
+    </div>
+  </div>
+  <div data-mr-body><p class="bp-mr__empty">{{ l_empty }}</p></div>
+  {%- capture labels -%}
+    { "currency": {{ cart.currency.iso_code | json }}, "account_url": {{ account_url | json }}, "empty": {{ l_empty | json }},
+      "delivery": {{ l_delivery | json }}, "once": {{ l_once | json }}, "recommended": {{ l_reco | json }}, "qty": {{ l_qty | json }},
+      "remove": {{ l_remove | json }}, "today": {{ l_today | json }}, "go_sub": {{ l_go_sub | json }}, "go_once": {{ l_go_once | json }},
+      "note_sub": {{ l_note_sub | json }}, "note_mixed": {{ l_note_mixed | json }}, "note_once": {{ l_note_once | json }},
+      "manage_text": {{ l_manage_text | json }}, "manage_link": {{ l_manage_link | json }}, "adding": {{ l_adding | json }},
+      "error": {{ l_error | json }}, "nothing": {{ l_nothing | json }}, "sold_out": {{ l_sold | json }},
+      "lasts_weeks": {{ l_lw | json }}, "lasts_days": {{ l_ld | json }},
+      "step_1": {{ l_s1 | json }}, "step_2": {{ l_s2 | json }}, "step_3": {{ l_s3 | json }}, "step_4": {{ l_s4 | json }},
+      "step_5": {{ l_s5 | json }}, "step_6": {{ l_s6 | json }}, "step_9": {{ l_s9 | json }} }
+  {%- endcapture -%}
+  <script type="application/json" data-mr-labels>{{ labels | strip }}</script>
+</section>
+<script src="{{ 'bp-subscribe.js' | asset_url }}" defer></script>

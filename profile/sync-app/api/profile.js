@@ -49,6 +49,13 @@ function clean(p) {
     else if (SHAPE[k] === 'n') out[k] = Number.isFinite(v) && v >= 0 && v <= 100000 ? v : 0;
     else out[k] = Array.isArray(v) ? v.filter((x) => typeof x === 'string').slice(0, 200).map((x) => x.slice(0, 120)) : [];
   }
+  // "My routine": the customer's own product list (assets/bp-subscribe.js). h handle, v variant id, w refill
+  // interval in weeks, q quantity, s subscribe (true) or one time (false). Not a subscription: Shopify holds those.
+  const int = (n, lo, hi, d) => (Number.isInteger(n) && n >= lo && n <= hi ? n : d);
+  out.routine = Array.isArray(p.routine)
+    ? p.routine.filter((x) => x && typeof x === 'object' && typeof x.h === 'string' && /^[a-z0-9][a-z0-9-]{0,254}$/.test(x.h)).slice(0, 30)
+      .map((x) => ({ h: x.h, v: int(x.v, 1, Number.MAX_SAFE_INTEGER, 0), w: int(x.w, 0, 104, 0), q: int(x.q, 1, 10, 1), s: x.s !== false }))
+    : [];
   return out;
 }
 

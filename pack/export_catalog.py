@@ -4,7 +4,7 @@
     python3 pack/export_catalog.py
 
 Fields kept: what the capacity audit reads (titles, variant options, SKU, weight, description, type, tags, the
-supplier's custom.* text fields and the pack.* metafields already stored). Read-only.
+supplier's custom.* text fields and the pack.* and refill.* metafields already stored). Read-only.
 """
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,9 +17,11 @@ Q = '''query($cursor: String) { products(first: 60, after: $cursor) { pageInfo {
   kind: metafield(namespace: "beauty", key: "product_type") { value }
   how: metafield(namespace: "custom", key: "how_to_use") { value }
   pack: metafields(namespace: "pack", first: 20) { nodes { key value } }
+  refill: metafields(namespace: "refill", first: 20) { nodes { key value } }
   variants(first: 100) { nodes { id title sku price barcode selectedOptions { name value }
     inventoryItem { measurement { weight { value unit } } }
-    pack: metafields(namespace: "pack", first: 20) { nodes { key value } } } } } } }'''
+    pack: metafields(namespace: "pack", first: 20) { nodes { key value } }
+    refill: metafields(namespace: "refill", first: 20) { nodes { key value } } } } } } }'''
 
 def main():
     os.makedirs(os.path.join(HERE, 'data'), exist_ok=True)

@@ -1,0 +1,108 @@
+{%- comment -%}
+  Purchase options on the product page: refill estimate, "One-time / Subscribe & save" with the delivery
+  frequency, and "Add to my routine". Rendered INSIDE the product form (blocks/buy-buttons.liquid), so the hidden
+  `selling_plan` input is sent with Add to cart and with the express checkout buttons.
+  - Refill estimate: variant metafields refill.* (refill/estimate.py in the repository), built on pack.*.
+  - Subscription plans: whatever selling plans the product has in Shopify (created by the subscriptions app).
+    No plans on the product -> no picker; the estimate and the routine button still show.
+  Behaviour: assets/bp-subscribe.js. Styles: assets/bp-subscribe.css. Copy: the l_* assigns (English, Spanish).
+{%- endcomment -%}
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  assign rf_days = v.metafields.refill.days.value
+  assign rf_weeks = v.metafields.refill.weeks.value
+  assign rf_ok = v.metafields.refill.eligible.value
+  assign allocs = v.selling_plan_allocations
+  if request.locale.iso_code == 'es'
+    assign l_lasts = 'Dura aprox.'
+    assign l_weeks = 'semanas'
+    assign l_days = 'días'
+    assign l_typical = 'con un uso normal'
+    assign l_legend = 'Opciones de compra'
+    assign l_once = 'Compra única'
+    assign l_sub = 'Suscríbete'
+    assign l_save = 'y ahorra'
+    assign l_every = 'Entrega cada'
+    assign l_reco = 'recomendado'
+    assign l_terms = 'Pausa, salta una entrega o cancela cuando quieras desde tu cuenta. Se cobra [price] en cada entrega.'
+    assign l_add = 'Añadir a mi rutina'
+    assign l_added = 'En mi rutina'
+    assign l_view = 'Ver mi rutina'
+  else
+    assign l_lasts = 'Lasts about'
+    assign l_weeks = 'weeks'
+    assign l_days = 'days'
+    assign l_typical = 'with typical use'
+    assign l_legend = 'Purchase options'
+    assign l_once = 'One-time purchase'
+    assign l_sub = 'Subscribe'
+    assign l_save = '& save'
+    assign l_every = 'Deliver every'
+    assign l_reco = 'recommended'
+    assign l_terms = 'Pause, skip or cancel any time from your account. You are charged [price] at each delivery.'
+    assign l_add = 'Add to my routine'
+    assign l_added = 'In my routine'
+    assign l_view = 'View my routine'
+  endif
+-%}
+{{ 'bp-subscribe.css' | asset_url | stylesheet_tag }}
+<div class="bp-sub" data-bp-sub data-handle="{{ product.handle }}" data-variant="{{ v.id }}" data-weeks="{{ rf_weeks }}">
+  {%- if rf_days -%}
+    <p class="bp-sub__lasts">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>
+        <strong>
+          {{- l_lasts }}
+          {% if rf_days < 21 %}{{ rf_days }} {{ l_days }}{% else %}{{ rf_days | divided_by: 7.0 | round }} {{ l_weeks }}{% endif -%}
+        </strong>
+        {{ l_typical }}{% if v.metafields.pack.label.value != blank %} · {{ v.metafields.pack.label.value | escape }}{% endif %}
+        {%- if v.metafields.refill.basis.value != blank %}<span class="bp-sub__basis">{{ v.metafields.refill.basis.value | escape }}</span>{% endif -%}
+      </span>
+    </p>
+  {%- endif -%}
+
+  {%- if allocs.size > 0 -%}
+    {%- liquid
+      assign first = allocs.first
+      assign pct = 0
+      if first.compare_at_price > first.price
+        assign pct = first.compare_at_price | minus: first.price | times: 100.0 | divided_by: first.compare_at_price | round
+      endif
+    -%}
+    <fieldset class="bp-sub__box">
+      <legend class="visually-hidden">{{ l_legend }}</legend>
+      {%- unless product.requires_selling_plan -%}
+        <label class="bp-sub__opt">
+          <input type="radio" name="bp-purchase-{{ section.id }}" value="once" form="" checked data-bp-sub-mode>
+          <span class="bp-sub__name">{{ l_once }}</span>
+          <span class="bp-sub__price">{{ v.price | money }}</span>
+        </label>
+      {%- endunless -%}
+      <label class="bp-sub__opt">
+        <input type="radio" name="bp-purchase-{{ section.id }}" value="sub" form="" data-bp-sub-mode{% if product.requires_selling_plan %} checked{% endif %}>
+        <span class="bp-sub__name">{{ l_sub }}{% if pct > 0 %} {{ l_save }} {{ pct }}%{% endif %}</span>
+        <span class="bp-sub__price" data-bp-sub-price>{{ first.price | money }}</span>
+      </label>
+      <div class="bp-sub__more" data-bp-sub-more{% unless product.requires_selling_plan %} hidden{% endunless %}>
+        <label class="bp-sub__label" for="bp-sub-plan-{{ section.id }}">{{ l_every }}</label>
+        <select id="bp-sub-plan-{{ section.id }}" class="bp-sub__select" form="" data-bp-sub-plan data-reco="{{ l_reco }}">
+          {%- for a in allocs -%}
+            <option value="{{ a.selling_plan.id }}" data-price="{{ a.price | money | escape }}" data-name="{{ a.selling_plan.name | escape }}">
+              {{- a.selling_plan.options.first.value | default: a.selling_plan.name | escape -}}
+            </option>
+          {%- endfor -%}
+        </select>
+        <p class="bp-sub__terms" data-bp-sub-terms data-text="{{ l_terms | escape }}"></p>
+      </div>
+      <input type="hidden" name="selling_plan" value="{% if product.requires_selling_plan %}{{ first.selling_plan.id }}{% endif %}" data-bp-sub-input>
+    </fieldset>
+  {%- endif -%}
+
+  {%- if rf_ok -%}
+    <p class="bp-sub__routine">
+      <button type="button" class="bp-sub__add" data-bp-routine-add aria-pressed="false" data-add="{{ l_add }}" data-added="{{ l_added }}">{{ l_add }}</button>
+      <a class="bp-sub__view" href="{{ routes.root_url | append: 'pages/routine' | replace: '//pages', '/pages' }}#my-routine" data-bp-routine-view hidden>{{ l_view }}</a>
+    </p>
+  {%- endif -%}
+</div>
+<script src="{{ 'bp-subscribe.js' | asset_url }}" defer></script>
