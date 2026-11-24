@@ -148,3 +148,16 @@ within budget 1, clean ingredient check 0.5), ties in a fixed mixed order; "Revi
 products stay visible, last, with the reason. Statuses use the Shop page's names and colours. Sort: best match or
 price. "See all n" opens `/collections/all` with the shop filter for that kind of goal (`care_focus`,
 `makeup_finish`, `base_shade`); goals with no shop filter get no link.
+
+## Goal setup apart from progress
+
+On `/pages/my-plan` the goal cards drawn by `bp-subscribe.js` (add a goal, length, order, pause, archive, calendar
+link, products for the goal) no longer sit on the Progress tab. They open as the **My goals** dialog: a bottom sheet
+on phones, a centred dialog from 750px. It opens from the goal switcher: "Edit goals" on phones; on desktop the
+"⋯" beside a goal (scrolls to that goal) and "Add a goal" (opens the add form). `bp-plan.js` only shows and hides
+it (`data-bp-goals="open"` on the page wrapper, styles in `bp-plan.css`), adds the title bar and Done button, keeps
+the keyboard inside, and closes on Escape or the backdrop.
+
+Progress is results only (`trackHtml` in `bp-plan.js`): one card per goal with its status, week, review date, how
+many of today's steps count toward it, and, when the weeks are up, the better / same / worse review and "Give it 4
+more weeks". The calendar, streaks and ready-made questions follow. The goal filter narrows these cards.
