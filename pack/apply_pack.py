@@ -49,14 +49,16 @@ def from_research(r, variant_title):
     pieces = int(d['pieces']) if d.get('pieces') else None
     ptype = d.get('piece_type') if d.get('piece_type') in PIECE_TYPES else ('piece' if pieces else None)
     if amount is None and not pieces:
-        return None
+        # a kit of different parts: no single amount; keep the source's own wording as the label
+        text = (d.get('size_text') or d.get('note') or '').strip()
+        return {'amount': None, 'unit': None, 'items': 1, 'pieces': None, 'piece_type': None, 'total': None, 'notes': ['kit'], 'kit_label': text[:250]} if text else None
     return {'amount': amount, 'unit': unit if amount is not None else None, 'items': items, 'pieces': pieces, 'piece_type': ptype,
             'total': round(amount * items, 3) if amount is not None else None, 'notes': []}
 
 
 def packaging(p, notes, research_note=''):
     text = ' '.join(notes) + ' ' + (research_note or '').lower()
-    if p.get('parts') or 'kit' in notes:
+    if p.get('parts') or 'kit' in notes or 'kit' in p.get('notes', []):
         return 'kit'
     if 'refill' in text and p['items'] > 1:
         return 'refill-included'
@@ -82,7 +84,10 @@ def build():
                     rp['items'] = p['items']; rp['total'] = round(rp['amount'] * rp['items'], 3)     # listing "2ea" + researched "15 g"
                 if status == 'partial' and p and p.get('pieces') and not rp['pieces']:
                     rp['pieces'], rp['piece_type'] = p['pieces'], p['piece_type']
-                p, src, text, url, conf, status = rp, 'research', r.get('size_text'), r['source_url'], r.get('confidence') if r.get('confidence') in ('high', 'medium') else 'medium', 'ok'
+                # high only when the brand itself (or the store's supplier) states the size; retailer and database
+                # listings are medium, whatever the researcher rated them
+                rc = 'high' if r.get('source_type') in ('brand', 'supplier') and r.get('confidence') == 'high' else 'medium'
+                p, src, text, url, conf, status = rp, 'research', r.get('size_text'), r['source_url'], rc, 'ok'
             elif status == 'partial' and p and (p['items'] > 1 or p['pieces']):
                 status, conf = 'count-only', 'medium'       # keep what the listing does say (the count)
             else:
@@ -98,7 +103,7 @@ def build():
             mf = {'amount': p['amount'], 'unit': p['unit'], 'items': p['items'], 'total': p['total'], 'pieces': p['pieces'],
                   'piece_type': p['piece_type'] if p['pieces'] else None,
                   'packaging': packaging(p, a['notes'] if src != 'research' else [], (r or {}).get('note') if src == 'research' else ''),
-                  'label': label(p), 'source': src, 'source_text': (text or '').strip() or None, 'source_url': url, 'confidence': conf}
+                  'label': p.get('kit_label') or label(p), 'source': src, 'source_text': (text or '').strip() or None, 'source_url': url, 'confidence': conf}
             if p.get('parts') and p['total'] is None:
                 mf['unit'] = None
             row['mf'] = {k: v for k, v in mf.items() if v is not None and v != ''}

@@ -43,7 +43,7 @@ description ("Volume: 50ml"). The first source that states a size wins; agreeing
 `research/BRIEF.md` for the rules. A researched size never replaces a clear size from the listing.
 
 Confidence is `medium` for: sizes taken from the description, converted from oz, read from a typo unit, pads/patches
-written as "150ml*60ea" (read as one 150 ml jar of 60), single-source research, and count-only records.
+written as "150ml*60ea" (read as one 150 ml jar of 60), every researched size that does not come from the brand or the supplier (retailer and database pages), and count-only records.
 
 Known supplier quirks handled: "100hl / 300hL / 700dL" are VT Reedle Shot strengths, not sizes; numbers in product
 names ("Atobarrier 365 Capsule Toner", "Glow 333 Capsule Cream") are not counts; the weight of a tool is not net
