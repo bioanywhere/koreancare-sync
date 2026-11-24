@@ -111,3 +111,14 @@ a.bp-sub__add{display:inline-flex;align-items:center;text-decoration:none}
 .bp-mr__goalpicks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 @media (min-width:750px){.bp-mr__goalpicks{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .bp-mr__goalpicks .bp-mr__img{background:var(--bp-tile-on-band)}
+/* Several goals: priority number, manage links, archived list */
+.bp-mr__goal-item{margin-top:14px;padding-top:14px;border-top:1px solid var(--bp-line)}
+.bp-mr__goal-h + .bp-mr__goal-item{margin-top:8px;padding-top:0;border-top:0}
+.bp-mr__goal-item.is-paused .bp-mr__goal-t{color:var(--bp-ink-2)}
+.bp-mr__goal-n{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:8px;border-radius:50%;background:var(--bp-ink);color:var(--bp-bg);font-family:var(--font-body--family);font-size:.8125rem;vertical-align:middle}
+.bp-mr__goal-manage{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:8px}
+.bp-mr__goal-manage .bp-mr__linkbtn,.bp-mr__goal-past .bp-mr__linkbtn,.bp-mr__goal-form .bp-mr__linkbtn{min-height:44px}
+.bp-mr__goal-more{margin-top:16px;padding-top:16px;border-top:1px solid var(--bp-line)}
+.bp-mr__goal-item ~ .bp-mr__goal-form{margin-top:16px;padding-top:16px;border-top:1px solid var(--bp-line)}
+.bp-mr__goal-past{list-style:none;margin:0;padding:0;display:grid;font-size:.875rem;color:var(--bp-ink-2)}
+.bp-mr__goal-past li{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px}

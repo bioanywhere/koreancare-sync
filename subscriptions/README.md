@@ -110,3 +110,12 @@ Stored in My Beauty Profile, so it follows the account: `day` (today's ticks), `
 use was started; set on first tick or from the Shelf). No separate database: the log is about 3 KB.
 `templates/product.bp-item.liquid` now also returns `how`, `steps`, `video` and `poster` for the player.
 Weekly-care products are listed in the evening as optional and do not count toward the day.
+
+## My goals (several at once)
+
+The goal card on My routine now holds up to 6 goals in priority order (profile key `goals`, each
+`{c, w, d, r?, rd?, p?, a?}`; `past` keeps archived goals for "Restore"). A profile saved with the older single
+`goal` is read as a one-item list and rewritten as `goals` on the next change. Each goal has Move up, Pause /
+Resume (paused weeks do not count: the start date moves forward on resume) and Archive. Routine-gap suggestions
+favour products for skin goals in progress, the first in priority most. My plan shows one ring per goal in
+progress (up to 3) and the companion reports every goal.

@@ -120,6 +120,7 @@
     var more = el.querySelector('[data-mr-labels2]');
     if (more) { var L2 = JSON.parse(more.textContent); for (var lk in L2) L[lk] = L2[lk]; }
     var VIEW = 'bp-mr-view', view = 'all';
+    var addOpen = false;
     try { view = sessionStorage.getItem(VIEW) || 'all'; } catch (e) {}
     var cache = {}, money = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } };
     var money0 = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency, maximumFractionDigits: 0 }).format(Math.round(c / 100)); } catch (e) { return String(Math.round(c / 100)); } };
@@ -203,8 +204,9 @@
       });
     }
 
-    /* My goal: one thing to work on for a set number of weeks (profile key `goal`: c what, w weeks, d start date,
-       r review answer, rd review date). Goals come from the profile's own lists: skin concerns, and the hair, body
+    /* My goals: up to 6 things to work on, each for a set number of weeks, in priority order (profile key `goals`:
+       c what, w weeks, d start date, r review answer, rd review date, p paused since; `past`: archived goals;
+       the older single `goal` is read as a one-item list). Goals come from the profile's own lists: skin concerns, and the hair, body
        and make-up finish preferences (their `c` is "x-" + a slug of the preference, so every goal id is a plain
        slug). The goal also joins the profile (concerns, or preferences), so matches across the site use it.
        Skin goal -> the routine-gap suggestions favour products that target it. Hair, body or make-up goal ->
@@ -253,41 +255,57 @@
         if (html) box.innerHTML = '<p class="bp-mr__goal-sub">' + esc(L.goal_picks) + '</p><ul class="bp-mr__goalpicks" role="list">' + html + '</ul>';
       });
     }
+    function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : (p.goal ? [p.goal] : []); }
+    function setGoals(fn) { setProfile(function (p) { var l = goalsOf(p).slice(); fn(l, p); p.goals = l; delete p.goal; }); }
     function goalCard() {
       var box = body.querySelector('[data-mr-goal]');
       if (!box || !window.BPProfile) return;
       window.BPProfile.ready().then(function (D) {
         if (!body.contains(box)) return;
-        var pf = profile() || {}, g = pf.goal, t = D.tax, c = g && goalFind(t, g.c), html = '<h3 class="bp-mr__goal-h">' + esc(L.goal_h) + '</h3>';
-        if (!c) {
-          html += '<p class="bp-mr__goal-p">' + esc(L.goal_intro) + '</p><div class="bp-mr__goal-form">' +
-            '<label class="bp-mr__field"><span>' + esc(L.goal_what) + '</span><select data-goal-c>' + goalList(t).map(function (gr) {
-              return '<optgroup label="' + esc(L['goal_g_' + gr.g]) + '">' + gr.items.map(function (k) { return '<option value="' + esc(k.id) + '"' + (k.pref ? ' data-pref="' + esc(k.pref) + '"' : '') + ((pf.concerns || [])[0] === k.id ? ' selected' : '') + '>' + esc(k.label) + '</option>'; }).join('') + '</optgroup>'; }).join('') + '</select></label>' +
-            '<label class="bp-mr__field bp-mr__field--weeks"><span>' + esc(L.goal_for) + '</span><select data-goal-w>' + [4, 8, 12, 16].map(function (w) { return '<option value="' + w + '"' + (w === 12 ? ' selected' : '') + '>' + esc(L.goal_weeks.replace('[n]', w)) + '</option>'; }).join('') + '</select></label>' +
-            '<button type="button" class="bp-sub__add" data-goal-set>' + esc(L.goal_set) + '</button></div>';
-        } else {
-          var days = daysSince(g.d), total = g.w * 7, end = new Date(Date.parse(g.d) + total * 86400000), endIso = end.toISOString().slice(0, 10), week = Math.min(g.w, Math.floor(days / 7) + 1);
-          html += '<p class="bp-mr__goal-t">' + esc(c.label) + '</p>';
+        var pf = profile() || {}, t = D.tax, list = goalsOf(pf), used = {}, picks = [], html = '<h3 class="bp-mr__goal-h">' + esc(L.goal_h) + '</h3>';
+        var link = function (attr, label) { return '<button type="button" class="bp-sub__view bp-mr__linkbtn" ' + attr + '>' + esc(label) + '</button>'; };
+        list.forEach(function (g, i) {
+          var c = goalFind(t, g.c);
+          if (!c) return;
+          used[g.c] = 1;
+          var days = Math.max(0, daysSince(g.d) - (g.p ? daysSince(g.p) : 0)), total = g.w * 7, end = new Date(Date.parse(g.d) + total * 86400000), endIso = end.toISOString().slice(0, 10), week = Math.min(g.w, Math.floor(days / 7) + 1);
+          html += '<div class="bp-mr__goal-item' + (g.p ? ' is-paused' : '') + '" data-gi="' + i + '"><p class="bp-mr__goal-t"><span class="bp-mr__goal-n" role="img" aria-label="' + esc(L.goal_priority.replace('[n]', i + 1)) + '">' + (i + 1) + '</span>' + esc(c.label) + '</p>';
           if (g.r) {
-            html += '<p class="bp-mr__goal-p">' + esc(L['goal_after_' + g.r]) + '</p><div class="bp-mr__gap-actions"><button type="button" class="bp-sub__add" data-goal-clear>' + esc(L.goal_new) + '</button>' +
-              (g.r === 'same' ? '<button type="button" class="bp-sub__view bp-mr__linkbtn" data-goal-extend>' + esc(L.goal_extend) + '</button>' : '') + '</div>';
+            html += '<p class="bp-mr__goal-p">' + esc(L['goal_after_' + g.r]) + '</p>' +
+              (g.r === 'same' ? '<div class="bp-mr__gap-actions"><button type="button" class="bp-sub__add" data-goal-extend>' + esc(L.goal_extend) + '</button></div>' : '');
+          } else if (g.p) {
+            html += '<p class="bp-mr__goal-p">' + esc(L.goal_paused.replace('[date]', fmtDate(g.p))) + '</p>';
           } else if (days >= total) {
             html += '<p class="bp-mr__goal-p"><strong>' + esc(L.goal_due.replace('[n]', g.w)) + '</strong> ' + esc(L.goal_ask) + '</p><div class="bp-mr__gap-actions">' +
               ['better', 'same', 'worse'].map(function (k) { return '<button type="button" class="bp-sub__add" data-goal-review="' + k + '">' + esc(L['goal_' + k]) + '</button>'; }).join('') + '</div>';
           } else {
             var cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(L.goal_cal_title.replace('[goal]', c.label)) +
               '&dates=' + endIso.replace(/-/g, '') + '/' + new Date(end.getTime() + 86400000).toISOString().slice(0, 10).replace(/-/g, '') + '&details=' + encodeURIComponent(location.origin + location.pathname + '#my-routine');
-            html += '<p class="bp-mr__goal-p">' + esc(L.goal_week.replace('[w]', week).replace('[n]', g.w).replace('[date]', fmtDate(endIso))) + '</p>' +
-              '<div class="bp-mr__bar" role="img" aria-label="' + esc(L.goal_week.replace('[w]', week).replace('[n]', g.w).replace('[date]', fmtDate(endIso))) + '"><span style="width:' + Math.max(4, Math.min(100, Math.round(days * 100 / total))) + '%"></span></div>' +
+            var wk = L.goal_week.replace('[w]', week).replace('[n]', g.w).replace('[date]', fmtDate(endIso));
+            html += '<p class="bp-mr__goal-p">' + esc(wk) + '</p>' +
+              '<div class="bp-mr__bar" role="img" aria-label="' + esc(wk) + '"><span style="width:' + Math.max(4, Math.min(100, Math.round(days * 100 / total))) + '%"></span></div>' +
               '<p class="bp-mr__goal-note">' + esc((c.pref ? L.goal_note_other : L.goal_note).replace('[goal]', c.label.toLowerCase())) + '</p>' +
-              '<div class="bp-mr__gap-actions"><a class="bp-sub__add" href="' + esc(cal) + '" target="_blank" rel="noopener">' + esc(L.goal_cal) + '</a>' +
-              '<button type="button" class="bp-sub__view bp-mr__linkbtn" data-goal-clear>' + esc(L.goal_change) + '</button></div>' +
-              (c.pref ? '<div data-goal-picks></div>' : '');
+              '<div class="bp-mr__gap-actions"><a class="bp-sub__add" href="' + esc(cal) + '" target="_blank" rel="noopener">' + esc(L.goal_cal) + '</a></div>' +
+              (c.pref ? '<div data-goal-picks="' + picks.length + '"></div>' : '');
+            if (c.pref) picks.push(c);
           }
+          html += '<div class="bp-mr__goal-manage">' + (i ? link('data-goal-up', L.goal_up) : '') + (g.r ? '' : link('data-goal-pause', g.p ? L.goal_resume : L.goal_pause)) + link('data-goal-archive', L.goal_archive) + '</div></div>';
+        });
+        var count = Object.keys(used).length;
+        if (count >= 6) html += '<p class="bp-mr__goal-note">' + esc(L.goal_max) + '</p>';
+        else if (count && !addOpen) html += '<div class="bp-mr__goal-more"><button type="button" class="bp-sub__add" data-goal-open>' + esc(L.goal_add) + '</button></div>';
+        else {
+          html += (count ? '' : '<p class="bp-mr__goal-p">' + esc(L.goal_intro) + '</p>') + '<div class="bp-mr__goal-form">' +
+            '<label class="bp-mr__field"><span>' + esc(L.goal_what) + '</span><select data-goal-c>' + goalList(t).map(function (gr) {
+              var items = gr.items.filter(function (k) { return !used[k.id]; });
+              return items.length ? '<optgroup label="' + esc(L['goal_g_' + gr.g]) + '">' + items.map(function (k) { return '<option value="' + esc(k.id) + '"' + (k.pref ? ' data-pref="' + esc(k.pref) + '"' : '') + (!count && (pf.concerns || [])[0] === k.id ? ' selected' : '') + '>' + esc(k.label) + '</option>'; }).join('') + '</optgroup>' : ''; }).join('') + '</select></label>' +
+            '<label class="bp-mr__field bp-mr__field--weeks"><span>' + esc(L.goal_for) + '</span><select data-goal-w>' + [4, 8, 12, 16].map(function (w) { return '<option value="' + w + '"' + (w === 12 ? ' selected' : '') + '>' + esc(L.goal_weeks.replace('[n]', w)) + '</option>'; }).join('') + '</select></label>' +
+            '<button type="button" class="bp-sub__add" data-goal-set>' + esc(count ? L.goal_add : L.goal_set) + '</button>' + (count ? link('data-goal-cancel', L.goal_cancel) : '') + '</div>';
         }
+        var past = (Array.isArray(pf.past) ? pf.past : []).map(function (g, i) { var c = goalFind(t, g.c); return c && !used[g.c] ? '<li>' + esc(c.label) + ' ' + link('data-goal-restore="' + i + '"', L.goal_restore) + '</li>' : ''; }).join('');
+        if (past) html += '<p class="bp-mr__goal-sub">' + esc(L.goal_past) + '</p><ul class="bp-mr__goal-past" role="list">' + past + '</ul>';
         box.innerHTML = html;
-        var pk = box.querySelector('[data-goal-picks]');
-        if (pk) goalPicks(D, c, pk);
+        picks.forEach(function (c, n) { var pk = box.querySelector('[data-goal-picks="' + n + '"]'); if (pk) goalPicks(D, c, pk); });
       }).catch(function () {});
     }
 
@@ -308,7 +326,9 @@
       window.BPProfile.ready().then(function (D) {
         var pf = window.BPProfile.load();
         var filled = !!(pf && (pf.skin_type || pf.sensitivity || (pf.concerns || []).length || (pf.groups || []).length || (pf.avoid || []).length));
-        var goal = pf && pf.goal && D.tax.conBy[pf.goal.c] ? D.tax.conBy[pf.goal.c].i : -1;
+        var goalW = {}, gn = 0;      // skin goals in progress: the first in priority weighs most
+        goalsOf(pf || {}).forEach(function (g) { var k = !g.p && !g.r && D.tax.conBy[g.c]; if (k && goalW[k.i] === undefined) goalW[k.i] = gn++ ? 2 : 3; });
+        var goalScore = function (r) { var m = 0; (r[5] || []).forEach(function (ci) { if (goalW[ci] > m) m = goalW[ci]; }); return m; };
         return Promise.all(missing.map(function (st) {
           if (!filled) return { st: st, pick: null };
           var cand = [];
@@ -317,7 +337,7 @@
             if (r[2] !== st - 1 || inList[h]) continue;
             var e = window.BPProfile.evaluate(h);
             if (!e || e.alerts.length || !e.level) continue;
-            cand.push([h, (e.level === 'great' ? 4 : 2) + (goal > -1 && r[5].indexOf(goal) > -1 ? 3 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 1 : 0) + e.reasons.length * 0.1, e]);
+            cand.push([h, (e.level === 'great' ? 4 : 2) + goalScore(r) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 1 : 0) + e.reasons.length * 0.1, e]);
           }
           var mix = function (t) { var x = 7; for (var k = 0; k < t.length; k++) x = (x * 31 + t.charCodeAt(k)) | 0; return x; };   // equal matches: a stable order that does not favour brands starting with A
           cand.sort(function (a, b) { return b[1] - a[1] || mix(a[0]) - mix(b[0]); });
@@ -378,24 +398,49 @@
       if (vw) { view = vw.dataset.mrView; try { sessionStorage.setItem(VIEW, view); } catch (err) {} render(); }
       if (hv) setProfile(function (p) { p.have = (p.have || []).filter(function (s) { return s !== Number(hv.dataset.mrHave); }).concat(Number(hv.dataset.mrHave)); });
       if (uh || q('[data-mr-unhide]')) setProfile(function (p) { p.have = []; });
+      var gi = q('[data-gi]'), gix = gi ? Number(gi.dataset.gi) : -1;
+      var shift = function (d, n) { return new Date(Date.parse(d) + n * 86400000).toISOString().slice(0, 10); };
+      if (q('[data-goal-open]')) { addOpen = true; goalCard(); }
+      if (q('[data-goal-cancel]')) { addOpen = false; goalCard(); }
       if (q('[data-goal-set]')) {
         var gs = body.querySelector('[data-goal-c]'), gc = gs.value, gp = gs.options[gs.selectedIndex].getAttribute('data-pref'), gw = Number(body.querySelector('[data-goal-w]').value);
-        setProfile(function (p) {
-          p.goal = { c: gc, w: gw, d: today() };
-          if (gp) { p.types = p.types || []; if (p.types.indexOf(gp) < 0) { p.types.push(gp); p.goal.a = 1; } }       // a hair, body or make-up goal joins the preferences
-          else { p.concerns = (p.concerns || []).filter(function (h) { return h !== gc; }); p.concerns.unshift(gc); }
+        addOpen = false;
+        if (gc) setGoals(function (l, p) {
+          if (l.some(function (g) { return g.c === gc; }) || l.length >= 6) return;
+          var g = { c: gc, w: gw, d: today() };
+          if (gp) { p.types = p.types || []; if (p.types.indexOf(gp) < 0) { p.types.push(gp); g.a = 1; } }       // a hair, body or make-up goal joins the preferences
+          else if ((p.concerns || []).indexOf(gc) < 0) { p.concerns = (p.concerns || []).concat(gc); }
+          l.push(g);
+          p.past = (p.past || []).filter(function (o) { return o.c !== gc; });
         });
       }
-      if (q('[data-goal-clear]')) window.BPProfile.ready().then(function (D) {
-        setProfile(function (p) {       // a preference that only the goal added leaves with it
-          var it = p.goal && p.goal.a && goalFind(D.tax, p.goal.c);
+      if (q('[data-goal-archive]') && gix > -1) window.BPProfile.ready().then(function (D) {
+        setGoals(function (l, p) {       // a preference that only the goal added leaves with it
+          var g = l[gix]; if (!g) return;
+          var it = g.a && goalFind(D.tax, g.c);
           if (it && it.pref) p.types = (p.types || []).filter(function (v) { return v !== it.pref; });
-          delete p.goal;
+          l.splice(gix, 1);
+          p.past = [{ c: g.c, w: g.w }].concat((p.past || []).filter(function (o) { return o.c !== g.c; })).slice(0, 12);
         });
       });
-      if (q('[data-goal-extend]')) setProfile(function (p) { if (p.goal) { p.goal.w = Math.min(26, p.goal.w + 4); delete p.goal.r; delete p.goal.rd; } });
+      if (q('[data-goal-up]') && gix > 0) setGoals(function (l) { var g = l[gix]; l[gix] = l[gix - 1]; l[gix - 1] = g; });
+      if (q('[data-goal-pause]') && gix > -1) setGoals(function (l) {
+        var g = l[gix]; if (!g) return;
+        if (g.p) { g.d = shift(g.d, Math.max(0, daysSince(g.p))); delete g.p; } else g.p = today();       // paused weeks do not count
+      });
+      if (q('[data-goal-extend]') && gix > -1) setGoals(function (l) { var g = l[gix]; if (g) { g.w = Math.min(26, g.w + 4); delete g.r; delete g.rd; } });
+      var rs = q('[data-goal-restore]');
+      if (rs) window.BPProfile.ready().then(function (D) {
+        setGoals(function (l, p) {
+          var o = (p.past || [])[Number(rs.dataset.goalRestore)]; if (!o || l.length >= 6 || l.some(function (g) { return g.c === o.c; })) return;
+          var g = { c: o.c, w: o.w || 12, d: today() }, it = goalFind(D.tax, o.c);
+          if (it && it.pref) { p.types = p.types || []; if (p.types.indexOf(it.pref) < 0) { p.types.push(it.pref); g.a = 1; } }
+          l.push(g);
+          p.past = p.past.filter(function (x) { return x.c !== o.c; });
+        });
+      });
       var rv = q('[data-goal-review]');
-      if (rv) setProfile(function (p) { if (p.goal) { p.goal.r = rv.dataset.goalReview; p.goal.rd = today(); } });
+      if (rv && gix > -1) setGoals(function (l) { var g = l[gix]; if (g) { g.r = rv.dataset.goalReview; g.rd = today(); } });
       if (go) {
         var items = (body._rows || []).filter(function (r) { return r.v.available && !r.x.o; }).map(function (r) {
           var it = { id: r.v.id, quantity: r.x.q || 1, properties: { _routine: '1' } };

@@ -34,6 +34,7 @@
     var n = +m[1], u = m[2].charAt(0).toLowerCase();
     return u === 'w' || u === 's' ? n : u === 'm' ? n * 4 : Math.round(n / 7);
   }
+  function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : (p.goal ? [p.goal] : []); }
   function orderOf(p) { return p.step === 6 ? 60 : (ORDER[p.type] || p.step * 10 + 5); }
   function timeOf(r) {
     if (r.x.t === 'am' || r.x.t === 'pm' || r.x.t === 'both') return r.x.t;
@@ -127,7 +128,11 @@
       var out = String(c).replace(/^x-/, '').replace(/-/g, ' ');
       try {
         var D = window.BPProfile && window.BPProfile._D;
-        if (D && D.tax) (D.tax.concerns || []).forEach(function (k) { if (k.h === c) out = k.label; });
+        if (D && D.tax) {
+          (D.tax.concerns || []).forEach(function (k) { if (k.h === c) out = k.label; });
+          (D.tax.prefs || []).forEach(function (sec) { (sec.groups || []).forEach(function (gr) { (gr.options || []).forEach(function (o) {
+            if ('x-' + String(o.v).replace(/^attr:/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') === c) out = o.label; }); }); });
+        }
       } catch (e) {}
       return out;
     }
@@ -148,8 +153,9 @@
     }
     function todayHtml(pf, I) {
       var h = '<div class="bp-pl__rings">' + ring(I.amT ? I.amD * 100 / I.amT : 0, L.am, I.amD + '/' + I.amT) + ring(I.pmT ? I.pmD * 100 / I.pmT : 0, L.pm, I.pmD + '/' + I.pmT) + ring(weekPct(pf), L.r_week, weekPct(pf) + '%');
-      var g = pf.goal;
-      if (g && g.d && g.w) { var ds = Math.max(0, daysSince(g.d)), w = Math.min(g.w, Math.floor(ds / 7) + 1); h += ring(ds * 100 / (g.w * 7), goalLabel(g.c), T('r_goal', { w: w, n: g.w })); }
+      goalsOf(pf).filter(function (g) { return g.d && g.w && !g.p && !g.r; }).slice(0, 3).forEach(function (g) {      // one ring per goal in progress
+        var ds = Math.max(0, daysSince(g.d)), w = Math.min(g.w, Math.floor(ds / 7) + 1); h += ring(ds * 100 / (g.w * 7), goalLabel(g.c), T('r_goal', { w: w, n: g.w }));
+      });
       h += '</div>';
       var nt = nextTime(I);
       h += nt ? '<button type="button" class="bp-pl__go" data-plan-start="' + nt + '" data-k="start">' + esc(T('start_' + nt, { n: nt === 'am' ? I.amT - I.amD : I.pmT - I.pmD })) + '</button>'
@@ -250,9 +256,12 @@
         return (low.length ? low.map(function (o) { return o.r.p.title + ': ' + leftText(o); }).join('. ') + '.' : L.a_low_none) + (un ? ' ' + T('a_low_unknown', { n: un }) : '');
       }
       if (q === 'goal') {
-        var g = pf.goal; if (!g || !g.d) return L.a_goal_none;
-        var ds = Math.max(0, daysSince(g.d));
-        return T('a_goal', { w: Math.min(g.w, Math.floor(ds / 7) + 1), n: g.w, goal: goalLabel(g.c), date: fmtDate(addDays(fromIso(g.d), g.w * 7), { day: 'numeric', month: 'long' }) });
+        var gl = goalsOf(pf).filter(function (g) { return g.d && g.w; });
+        if (!gl.length) return L.a_goal_none;
+        return gl.map(function (g) {
+          var ds = Math.max(0, daysSince(g.d) - (g.p ? daysSince(g.p) : 0)), o = { w: Math.min(g.w, Math.floor(ds / 7) + 1), n: g.w, goal: goalLabel(g.c), date: fmtDate(addDays(fromIso(g.d), g.w * 7), { day: 'numeric', month: 'long' }) };
+          return g.p ? T('a_goal_paused', o) : g.r ? T('a_goal_done', o) : T('a_goal', o);
+        }).join(' ');
       }
       if (q === 'gaps') {
         var have = {}, own = pf.have || [], names5 = L.gap_names || [];

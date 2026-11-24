@@ -66,12 +66,19 @@ function clean(p) {
     : [];
   // have: routine steps (1-5) the customer covers with a product from elsewhere
   out.have = Array.isArray(p.have) ? [...new Set(p.have.filter((n) => Number.isInteger(n) && n >= 1 && n <= 5))] : [];
-  // goal: one skin concern to work on for a number of weeks (c concern handle, w weeks, d start, r review answer, rd review date)
-  const g = p.goal;
-  if (g && typeof g === 'object' && typeof g.c === 'string' && /^[a-z0-9-]{1,80}$/.test(g.c) && isDate(g.d)) {
-    out.goal = { c: g.c, w: int(g.w, 1, 52, 12), d: g.d };
-    if (['better', 'same', 'worse'].includes(g.r)) { out.goal.r = g.r; if (isDate(g.rd)) out.goal.rd = g.rd; }
-  }
+  // goals: up to 6 things to work on, in priority order (c concern handle or "x-" preference slug, w weeks, d start,
+  // r review answer, rd review date, p paused since, a the goal added its preference). past: archived goals.
+  // A profile saved with the older single `goal` becomes a one-item list.
+  const isGoal = (g) => g && typeof g === 'object' && typeof g.c === 'string' && /^[a-z0-9-]{1,80}$/.test(g.c);
+  const seen = new Set();
+  out.goals = (Array.isArray(p.goals) ? p.goals : p.goal ? [p.goal] : []).filter((g) => isGoal(g) && isDate(g.d) && !seen.has(g.c) && seen.add(g.c)).slice(0, 6).map((g) => {
+    const o = { c: g.c, w: int(g.w, 1, 52, 12), d: g.d };
+    if (['better', 'same', 'worse'].includes(g.r)) { o.r = g.r; if (isDate(g.rd)) o.rd = g.rd; }
+    if (isDate(g.p)) o.p = g.p;
+    if (g.a === 1) o.a = 1;
+    return o;
+  });
+  out.past = (Array.isArray(p.past) ? p.past : []).filter((g) => isGoal(g) && !seen.has(g.c) && seen.add(g.c)).slice(0, 12).map((g) => ({ c: g.c, w: int(g.w, 1, 52, 12) }));
   // My plan (assets/bp-plan.js). day: today's ticked products (a morning, p evening). log: per day
   // [morning done, morning steps, evening done, evening steps], last 120 days.
   const handles = (a) => (Array.isArray(a) ? a.filter((h) => typeof h === 'string' && /^[a-z0-9][a-z0-9-]{0,254}$/.test(h)).slice(0, 30) : []);
