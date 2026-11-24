@@ -249,7 +249,7 @@
         return d || mix(a.h) - mix(b.h);
       });
       var shown = cand.slice(0, 8);
-      Promise.all(shown.map(function (k) { return load(k.h); })).then(function (ps) {
+      var paint = function (ps, last) {        // called twice: when the first three products have loaded, then with all of them
         if (!document.documentElement.contains(box)) return;
         var rows = [];
         ps.forEach(function (p, i) {
@@ -257,7 +257,7 @@
           var v = p.variants.filter(function (q) { return q.available; })[0];
           if (v) rows.push({ p: p, v: v, k: shown[i] });
         });
-        if (!rows.length) { box.innerHTML = ''; return; }
+        if (!rows.length) { if (last) box.innerHTML = '<p class="bp-mr__picknote">' + esc(L.pick_fail) + '</p>'; return; }
         var key = String(c.pref || '').replace(/^attr:/, '').split(':'), FKEY = { body: 'care_focus', hair: 'care_focus', finish: 'makeup_finish', shade: 'base_shade' };       // the shop filter behind each kind of goal
         var all = key.length > 1 && FKEY[key[0]] ? root + 'collections/all?filter.p.m.beauty.' + FKEY[key[0]] + '=' + encodeURIComponent(key.slice(1).join(':')) : '';
         if (!c.pref && con && D.tax.filters && D.tax.filters.concerns) all = root + 'collections/all?' + D.tax.filters.concerns + '=' + encodeURIComponent(con.id);
@@ -284,7 +284,13 @@
             '<p class="bp-mr__picknote' + (n ? ' is-flag' : '') + '">' + esc(n || r.k.e.reasons[0] || '') + '</p></div>' +
             '<button type="button" class="bp-mr__plus" ' + add(r) + ' aria-label="' + esc(L.gap_add + ': ' + r.p.title) + '">+</button></li>'; }).join('') + '</ul>';
         box.innerHTML = html;
-      });
+      };
+      if (!cand.length) { box.innerHTML = '<p class="bp-mr__picknote">' + esc(L.pick_none) + '</p>'; return; }
+      if (!box.querySelector('.bp-mr__hero, .bp-mr__ranked')) box.innerHTML = '<p class="bp-mr__picknote">' + esc(L.pick_loading) + '</p>';
+      var got = [], get = function (k) { return load(k.h); };
+      Promise.all(shown.slice(0, 3).map(get)).then(function (a) { got = a; paint(got, shown.length <= 3); return Promise.all(shown.slice(3).map(get)); })
+        .then(function (b) { if (shown.length > 3) paint(got.concat(b), true); })
+        .catch(function () { paint(got, true); });
     }
     function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : (p.goal ? [p.goal] : []); }
     function setGoals(fn) { setProfile(function (p) { var l = goalsOf(p).slice(); fn(l, p); p.goals = l; delete p.goal; }); }
