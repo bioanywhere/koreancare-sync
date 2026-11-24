@@ -60,6 +60,7 @@ function clean(p) {
         const it = { h: x.h, v: int(x.v, 1, Number.MAX_SAFE_INTEGER, 0), w: int(x.w, 0, 104, 0), q: int(x.q, 1, 10, 1), s: x.s !== false };
         if (x.o === true) { it.o = true; if (isDate(x.d)) it.d = x.d; }
         if (x.t === 'am' || x.t === 'pm' || x.t === 'both') it.t = x.t;
+        if (isDate(x.b)) it.b = x.b;   // b: the day the customer started the pack in use (My plan shelf)
         return it;
       })
     : [];
@@ -70,6 +71,17 @@ function clean(p) {
   if (g && typeof g === 'object' && typeof g.c === 'string' && /^[a-z0-9-]{1,80}$/.test(g.c) && isDate(g.d)) {
     out.goal = { c: g.c, w: int(g.w, 1, 52, 12), d: g.d };
     if (['better', 'same', 'worse'].includes(g.r)) { out.goal.r = g.r; if (isDate(g.rd)) out.goal.rd = g.rd; }
+  }
+  // My plan (assets/bp-plan.js). day: today's ticked products (a morning, p evening). log: per day
+  // [morning done, morning steps, evening done, evening steps], last 120 days.
+  const handles = (a) => (Array.isArray(a) ? a.filter((h) => typeof h === 'string' && /^[a-z0-9][a-z0-9-]{0,254}$/.test(h)).slice(0, 30) : []);
+  if (p.day && typeof p.day === 'object' && isDate(p.day.d)) out.day = { d: p.day.d, a: handles(p.day.a), p: handles(p.day.p) };
+  if (p.log && typeof p.log === 'object' && !Array.isArray(p.log)) {
+    out.log = {};
+    Object.keys(p.log).filter(isDate).sort().slice(-120).forEach((k) => {
+      const e = p.log[k];
+      if (Array.isArray(e) && e.length === 4 && e.every((n) => Number.isInteger(n) && n >= 0 && n <= 30)) out.log[k] = e;
+    });
   }
   return out;
 }

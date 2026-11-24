@@ -93,3 +93,20 @@ Everything lives in My Beauty Profile (browser copy + the customer's account thr
 stops at the first failure and ends with SUMMARY lines. It is step 5e of the scheduled task "beauty plan daily
 ingredient and routine sync" (03:17 America/Bogota). New products whose listing states no size stay without a
 refill estimate until a research run (`pack/research/BRIEF.md`); the summary counts them.
+
+## My plan (routine page)
+
+`theme/snippets/bp-my-plan.liquid`, `theme/assets/bp-plan.js`, `theme/assets/bp-plan.css`, rendered by
+`sections/bp-routine-page.liquid` above My routine. Hidden while the routine list is empty. Four tabs:
+
+- **Today**: rings (morning, evening, last 7 days, goal week), morning and evening checklists, and a guided
+  player that walks through the steps left with each product's how-to video or text.
+- **Shelf**: how much of each product is left (refill estimate minus days in use), and "Add n running low to cart".
+- **Calendar**: last 5 weeks of check-offs, streaks, and the weekday missed most often (after 14 days).
+- **Companion**: five fixed questions answered from the customer's own data. No AI model.
+
+Stored in My Beauty Profile, so it follows the account: `day` (today's ticks), `log` (per day
+`[morning done, morning steps, evening done, evening steps]`, last 120 days) and `routine[].b` (day the pack in
+use was started; set on first tick or from the Shelf). No separate database: the log is about 3 KB.
+`templates/product.bp-item.liquid` now also returns `how`, `steps`, `video` and `poster` for the player.
+Weekly-care products are listed in the evening as optional and do not count toward the day.

@@ -1,7 +1,7 @@
 {%- layout none -%}
 {%- comment -%}
   One product as JSON for "My routine" (assets/bp-subscribe.js): /products/<handle>?view=bp-item
-  Variants with their size (pack.*), refill estimate (refill.*) and subscription plans (selling plan allocations).
+  How-to text, steps and video (for the guided player in assets/bp-plan.js). Variants with their size (pack.*), refill estimate (refill.*) and subscription plans (selling plan allocations).
 {%- endcomment -%}
 {%- liquid
   assign step = 9
@@ -22,6 +22,17 @@
         assign step = 6
     endcase
   endfor
+  assign vid = product.metafields.bp_howto.video.value
+  assign how_steps = vid.steps
+  if how_steps == blank or how_steps.size == 0
+    assign how_steps = product.metafields.bp_howto.guide.value.steps
+  endif
+  assign how = ''
+  assign how_marker = '<p><strong>How to use</strong></p>'
+  assign ing_marker = '<p><strong>Ingredients</strong></p>'
+  if product.description contains how_marker
+    assign how = product.description | split: how_marker | last | split: ing_marker | first | strip_html | strip | truncate: 420
+  endif
 -%}
 {
   "handle": {{ product.handle | json }},
@@ -31,6 +42,10 @@
   "type": {{ product.metafields.beauty.product_type.value | json }},
   "step": {{ step }},
   "image": {% if product.featured_image %}{{ product.featured_image | image_url: width: 240 | json }}{% else %}null{% endif %},
+  "how": {{ how | json }},
+  "video": {% if vid.files.vertical.url != blank %}{{ vid.files.vertical.url | json }}{% else %}null{% endif %},
+  "poster": {% if vid.poster.portrait != blank %}{{ vid.poster.portrait | json }}{% else %}null{% endif %},
+  "steps": [{%- for s in how_steps limit: 6 -%}{{ s.title | append: '. ' | append: s.caption | json }}{% unless forloop.last %},{% endunless %}{%- endfor -%}],
   "variants": [
     {%- for v in product.variants -%}
       {
