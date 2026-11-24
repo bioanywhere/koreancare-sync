@@ -107,20 +107,21 @@
     function inGoal(r) { return S.goal === 'all' || supports(r.x.h, S.goal); }
     function goalsFor(pf, h) { return activeGoals(pf).filter(function (g) { return !g.p && !g.r && supports(h, g.c); }).map(function (g) { return goalLabel(g.c); }); }
     function weekOf(g) { var ds = Math.max(0, daysSince(g.d) - (g.p ? daysSince(g.p) : 0)); return { w: Math.min(g.w, Math.floor(ds / 7) + 1), pct: Math.min(100, ds * 100 / (g.w * 7)) }; }
-    function topHtml(pf) {            // goal filter and, for one goal, where it stands
+    function topHtml(pf) {            // the goal list (it only selects a goal) and Add a goal
       var gl = activeGoals(pf);
       if (S.goal !== 'all' && !gl.some(function (g) { return g.c === S.goal; })) S.goal = 'all';
-      var add = gl.length >= 6 ? '<p class="bp-pl__p bp-pl__max">' + esc(L.max_goals) + '</p>' : '<button type="button" class="bp-pl__addgoal" data-plan-goals-open data-k="goals-add">' + esc(L.add_goal) + '</button>';
-      if (!gl.length) return '<p class="bp-pl__p">' + esc(L.no_goals_p) + '</p>' + add;
-      var h = '<div class="bp-pl__chips bp-pl__goals" role="group" aria-label="' + esc(L.goal_filter) + '">' + [{ c: 'all' }].concat(gl).map(function (g) {
-        return '<button type="button" data-plan-goal="' + esc(g.c) + '" data-k="g-' + esc(g.c) + '" aria-pressed="' + (S.goal === g.c) + '">' + esc(g.c === 'all' ? L.all_goals : goalLabel(g.c) + (g.p ? ' ' + L.paused_tag : '')) + '</button>'; }).join('') + '</div>' + add;
-      var g = gl.filter(function (x) { return x.c === S.goal; })[0];
-      if (g) {
-        var w = weekOf(g), txt = g.r ? L.g_reviewed : T(g.p ? 'g_paused' : 'g_week', { w: w.w, n: g.w });
-        h += '<div class="bp-pl__goalstrip"><div><strong>' + esc(goalLabel(g.c)) + '</strong><span>' + esc(txt) + '</span><div class="bp-pl__bar" role="img" aria-label="' + esc(txt) + '"><i style="width:' + Math.max(4, Math.round(w.pct)) + '%"></i></div></div>' +
-          (g.r ? '' : '<button type="button" class="bp-pl__btn" data-plan-pause="' + esc(g.c) + '" data-k="pause">' + esc(g.p ? L.resume : L.pause) + '</button>') + '</div>';
-      }
-      return h;
+      var add = gl.length >= 6 ? '' : '<button type="button" class="bp-pl__addgoal" data-plan-goals-open data-k="goals-add">' + esc(L.add_goal) + '</button>';
+      if (!gl.length) return '<p class="bp-pl__p">' + esc(L.no_goals_p) + '</p><div class="bp-pl__chips bp-pl__goals">' + add + '</div>';
+      return '<div class="bp-pl__chips bp-pl__goals" role="group" aria-label="' + esc(L.goal_filter) + '">' + [{ c: 'all' }].concat(gl).map(function (g) {
+        return '<button type="button" data-plan-goal="' + esc(g.c) + '" data-k="g-' + esc(g.c) + '" aria-pressed="' + (S.goal === g.c) + '">' + esc(g.c === 'all' ? L.all_goals : goalLabel(g.c) + (g.p ? ' ' + L.paused_tag : '')) + '</button>'; }).join('') + add + '</div>' +
+        (gl.length >= 6 ? '<p class="bp-pl__p bp-pl__max">' + esc(L.max_goals) + '</p>' : '');
+    }
+    function goalStrip(pf) {          // on Today, for the goal chosen in the list: where it stands, and pause or resume
+      var g = activeGoals(pf).filter(function (x) { return x.c === S.goal; })[0];
+      if (!g) return '';
+      var w = weekOf(g), txt = g.r ? L.g_reviewed : T(g.p ? 'g_paused' : 'g_week', { w: w.w, n: g.w });
+      return '<div class="bp-pl__goalstrip"><div><strong>' + esc(goalLabel(g.c)) + '</strong><span>' + esc(txt) + '</span><div class="bp-pl__bar" role="img" aria-label="' + esc(txt) + '"><i style="width:' + Math.max(4, Math.round(w.pct)) + '%"></i></div></div>' +
+        (g.r ? '' : '<button type="button" class="bp-pl__btn" data-plan-pause="' + esc(g.c) + '" data-k="pause">' + esc(g.p ? L.resume : L.pause) + '</button>') + '</div>';
     }
     /* ---- new goal: four short steps (what, how long, products, start) in a dialog ---- */
     function openWiz(from) {
@@ -320,7 +321,7 @@
     }
     function todayHtml(pf, I) {
       if (!S.rows.length) return '<div class="bp-pl__empty"><h2>' + esc(L.empty_h) + '</h2><p class="bp-pl__p">' + esc(L.empty_p) + '</p><a class="bp-pl__go" href="' + esc(L.planner_url) + '">' + esc(L.empty_cta) + '</a></div>';
-      var nt = nextTime(I), H = history(pf), h = '<div class="bp-pl__hero">';
+      var nt = nextTime(I), H = history(pf), h = goalStrip(pf) + '<div class="bp-pl__hero">';
       if (nt) {            // next up: the routine to do now
         var dn = I.day[nt === 'am' ? 'a' : 'p'], left = listFor(nt).filter(function (r) { return counted(r) && dn.indexOf(r.x.h) < 0; }), gs = {};
         left.forEach(function (r) { goalsFor(pf, r.x.h).forEach(function (n) { gs[n] = 1; }); });

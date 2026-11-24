@@ -43,7 +43,6 @@
   .bp-plan-side{position:sticky;top:96px}
   .bp-pl__goals{flex-direction:column;overflow:visible}
   .bp-pl__goals button{min-height:48px;border-radius:14px;text-align:left;font-size:.9375rem}
-  .bp-pl__goalstrip{flex-direction:column;align-items:stretch}
   .bp-pl__hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .bp-pl__tabs{max-width:480px}
 }
@@ -146,13 +145,11 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__kick2{margin:6px 0 0;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--bp-ink-2)}
 .bp-pl__btn--a{display:inline-flex;align-items:center;justify-self:start;text-decoration:none}
 .bp-pl__picks .bp-mr__pickhead{margin-top:0}
-.bp-pl__addgoal{display:inline-flex;align-items:center;min-height:48px;margin-top:10px;padding:0 16px;border:1.5px dashed var(--bp-line-strong);border-radius:999px;background:transparent;color:var(--bp-ink);font:inherit;font-size:.9375rem;font-weight:600;cursor:pointer}
+.bp-pl__chips .bp-pl__addgoal{border-style:dashed}
+.bp-pl--panel .bp-pl__goalstrip{margin-top:0}
 .bp-pl__max{margin-top:10px}
 .bp-pl__pill{flex:none;padding:4px 10px;border-radius:999px;background:var(--bp-bg);color:var(--bp-ink)!important;font-size:.75rem!important;font-weight:600}
 .bp-pl__track{gap:8px}
 @media (min-width:750px){
   .bp-pl__wiz{left:50%;right:auto;top:50%;bottom:auto;transform:translate(-50%,-50%);width:min(640px,92vw);max-height:86vh;padding:24px 24px 0;border-radius:24px}
-}
-@media (min-width:990px){
-  .bp-pl__addgoal{display:flex;width:100%;border-radius:14px}
 }
