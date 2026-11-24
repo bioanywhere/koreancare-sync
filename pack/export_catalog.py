@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'ingredient-audit', 'normalized', 'load'))
 from shopify_api import paginate  # noqa: E402
 
-Q = '''query($cursor: String) { products(first: 40, after: $cursor) { pageInfo { hasNextPage endCursor } nodes {
+Q = '''query($cursor: String) { products(first: 15, after: $cursor) { pageInfo { hasNextPage endCursor } nodes {
   id handle title status vendor productType tags descriptionHtml
   options { name values }
   kind: metafield(namespace: "beauty", key: "product_type") { value }
@@ -26,10 +26,12 @@ Q = '''query($cursor: String) { products(first: 40, after: $cursor) { pageInfo {
 def main():
     os.makedirs(os.path.join(HERE, 'data'), exist_ok=True)
     n = v = 0
-    with open(os.path.join(HERE, 'data', 'catalog.jsonl'), 'w', encoding='utf-8') as f:
+    out = os.path.join(HERE, 'data', 'catalog.jsonl')
+    with open(out + '.tmp', 'w', encoding='utf-8') as f:      # the old export stays in place if the read fails
         for p in paginate(Q, ['products']):
             p['variants'] = p['variants']['nodes']
             f.write(json.dumps(p, ensure_ascii=False) + '\n'); n += 1; v += len(p['variants'])
+    os.replace(out + '.tmp', out)
     print('products: %d, variants: %d' % (n, v))
 
 if __name__ == '__main__':
