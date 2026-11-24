@@ -166,7 +166,10 @@ def main():
         for k in keys:
             if k in mf:
                 val = fmt(k, mf[k])
-                if cur.get(k) != val:
+                same = cur.get(k) == val
+                if not same and k in cur and TYPES.get(k) == 'number_decimal':
+                    same = float(cur[k]) == float(val)          # Shopify returns 75 as "75.0"
+                if not same:
                     sets.append({'ownerId': owner, 'namespace': 'pack', 'key': k, 'type': TYPES.get(k, 'single_line_text_field'), 'value': val})
             elif k in cur:
                 dels.append({'ownerId': owner, 'namespace': 'pack', 'key': k})

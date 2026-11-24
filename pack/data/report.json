@@ -2,32 +2,30 @@
  "variants": 4274,
  "products": 3401,
  "variant_status": {
-  "ok": 3945,
-  "count-only": 9,
-  "unknown": 200,
-  "n/a": 120
+  "ok": 4149,
+  "n/a": 120,
+  "unknown": 5
  },
  "variant_source": {
-  "option": 2593,
-  "research": 127,
+  "option": 2584,
+  "research": 331,
   "variant": 40,
   "title": 1189,
   "description": 5
  },
  "variant_confidence": {
-  "high": 3921,
-  "medium": 33
+  "high": 3819,
+  "medium": 330
  },
  "packaging": {
-  "single": 3732,
-  "multipack": 194,
-  "kit": 18,
-  "refill-included": 10
+  "single": 3911,
+  "refill-included": 24,
+  "multipack": 193,
+  "kit": 21
  },
  "product_status": {
-  "complete": 3246,
-  "unknown": 74,
+  "complete": 3317,
   "not-applicable": 80,
-  "partial": 1
+  "unknown": 4
  }
 }
