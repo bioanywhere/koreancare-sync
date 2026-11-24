@@ -79,7 +79,7 @@
         var list = routine(), i = -1;
         list.forEach(function (x, k) { if (x.h === box.dataset.handle) i = k; });
         if (i > -1) list.splice(i, 1);
-        else list.push({ h: box.dataset.handle, v: Number(box.dataset.variant), w: (select && weeksOf(select.options[select.selectedIndex].textContent)) || weeks || 0, q: 1, s: true });
+        else list.push({ h: box.dataset.handle, v: Number(box.dataset.variant), w: (input && input.value && select && weeksOf(select.options[select.selectedIndex].textContent)) || weeks || 0, q: 1, s: true });
         saveRoutine(list); paint();
       });
       paint();
