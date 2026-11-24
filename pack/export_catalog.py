@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'ingredient-audit', 'normalized', 'load'))
 from shopify_api import paginate  # noqa: E402
 
-Q = '''query($cursor: String) { products(first: 60, after: $cursor) { pageInfo { hasNextPage endCursor } nodes {
+Q = '''query($cursor: String) { products(first: 40, after: $cursor) { pageInfo { hasNextPage endCursor } nodes {
   id handle title status vendor productType tags descriptionHtml
   options { name values }
   kind: metafield(namespace: "beauty", key: "product_type") { value }
