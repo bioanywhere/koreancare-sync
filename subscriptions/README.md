@@ -168,7 +168,8 @@ Archived goals are kept in `past` but there is no restore list on this page: the
 
 ## Cart page colours
 
-Theme-only (the end of `assets/bp-theme.css`, not copied in this repo): on `/cart` the summary panel uses
-`--bp-band` from 750px (it was the palette colour `#D9E1EE`), the delivery ID box (`.hcd*`, injected from the
-footer group) uses `--bp-bg`, `--bp-line` and `--bp-ink`, and the checkout button locked by that box
-(`.hcd-locked`) is solid `--bp-ink-3` instead of the primary colour at 45% opacity.
+Theme-only (the end of `assets/bp-theme.css`, not copied in this repo). The cart is plain, like Dawn: the summary
+column keeps the page colour (the Horizon panel tint is overridden), the delivery ID box (`.hcd*`, injected from
+the footer group) has no card and a token-coloured input, the subscribe offer in each row has no filled box and an
+outlined button, and the checkout button keeps its normal solid look while `.hcd-locked`. The injected script
+still stops the click and shows its message when the ID is missing.
