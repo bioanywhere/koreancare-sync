@@ -120,7 +120,7 @@
     var more = el.querySelector('[data-mr-labels2]');
     if (more) { var L2 = JSON.parse(more.textContent); for (var lk in L2) L[lk] = L2[lk]; }
     var VIEW = 'bp-mr-view', view = 'all';
-    var addOpen = false;
+    var addOpen = false, pickSort = 'match';
     try { view = sessionStorage.getItem(VIEW) || 'all'; } catch (e) {}
     var cache = window.BPItemCache = window.BPItemCache || {}, money = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } };
     var money0 = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency, maximumFractionDigits: 0 }).format(Math.round(c / 100)); } catch (e) { return String(Math.round(c / 100)); } };
@@ -229,33 +229,59 @@
       goalList(t).forEach(function (gr) { gr.items.forEach(function (it) { if (it.id === id) { hit = it; hit.g = gr.g; } }); });
       return hit;
     }
-    function goalPicks(D, c, box) {          // products for a hair / body / make-up goal: best profile matches, never one with an alert
-      var inList = {}, cand = [], pf = window.BPProfile.load() || {};
+    function goalPicks(D, c, box) {          // products for a hair / body / make-up goal: one best match, then a ranked list; flagged products stay visible, last
+      var inList = {}, cand = [], pf = window.BPProfile.load() || {}, total = 0;
       routine().forEach(function (x) { inList[x.h] = 1; });
       for (var h in D.p) {
         var r = D.p[h];
-        if (inList[h] || !r[9] || r[9].indexOf(c.i) < 0) continue;
+        if (!r[9] || r[9].indexOf(c.i) < 0) continue;
+        total++;
+        if (inList[h]) continue;
         var e = window.BPProfile.evaluate(h);
-        if (!e || e.alerts.length) continue;
-        cand.push([h, (e.level === 'great' ? 4 : e.level === 'good' ? 2 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 1 : 0), e]);
+        if (!e) continue;
+        cand.push({ h: h, e: e, flag: e.level === 'allergen' ? 3 : e.level === 'review' ? 2 : e.level === 'unverified' ? 1 : 0, price: r[3] || 0,
+          score: (e.level === 'great' ? 4 : e.level === 'good' ? 2 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 1 : 0) });
       }
       var mix = function (t) { var x = 7; for (var k = 0; k < t.length; k++) x = (x * 31 + t.charCodeAt(k)) | 0; return x; };
-      cand.sort(function (a, b) { return b[1] - a[1] || mix(a[0]) - mix(b[0]); });
-      cand = cand.slice(0, 6);
-      Promise.all(cand.map(function (k) { return load(k[0]); })).then(function (ps) {
+      cand.sort(function (a, b) {
+        var d = pickSort === 'price' ? (a.price - b.price) || (a.flag - b.flag) : (a.flag - b.flag) || (b.score - a.score);
+        return d || mix(a.h) - mix(b.h);
+      });
+      var shown = cand.slice(0, 8);
+      Promise.all(shown.map(function (k) { return load(k.h); })).then(function (ps) {
         if (!body.contains(box)) return;
-        var html = '', n = 0;
+        var rows = [];
         ps.forEach(function (p, i) {
-          if (!p || n >= 3) return;
+          if (!p || rows.length >= 6) return;
           var v = p.variants.filter(function (q) { return q.available; })[0];
-          if (!v) return;
-          n++;
-          html += '<li class="bp-mr__sugg"><a class="bp-mr__img" href="' + esc(p.url) + '">' + (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" width="56" height="56">' : '') + '</a>' +
-            '<div class="bp-mr__main"><a class="bp-mr__title" href="' + esc(p.url) + '">' + esc(p.title) + '</a>' +
-            '<p class="bp-mr__meta">' + esc([v.price_text, v.pack, cand[i][2].reasons.slice(0, 2).join(' · ')].filter(Boolean).join(' · ')) + '</p>' +
-            '<div class="bp-mr__gap-actions"><button type="button" class="bp-sub__add" data-mr-add="' + esc(p.handle) + '" data-v="' + v.id + '" data-w="' + (v.weeks || 0) + '">' + esc(L.gap_add) + '</button></div></div></li>';
+          if (v) rows.push({ p: p, v: v, k: shown[i] });
         });
-        if (html) box.innerHTML = '<p class="bp-mr__goal-sub">' + esc(L.goal_picks) + '</p><ul class="bp-mr__goalpicks" role="list">' + html + '</ul>';
+        if (!rows.length) return;
+        var key = String(c.pref || '').replace(/^attr:/, '').split(':'), FKEY = { body: 'care_focus', hair: 'care_focus', finish: 'makeup_finish', shade: 'base_shade' };       // the shop filter behind each kind of goal
+        var all = key.length > 1 && FKEY[key[0]] ? root + 'collections/all?filter.p.m.beauty.' + FKEY[key[0]] + '=' + encodeURIComponent(key.slice(1).join(':')) : '';
+        var st = function (k) { return k.e.level ? '<span class="bp-mr__st bp-mr__st--' + k.e.level + '"><i aria-hidden="true"></i>' + esc(L['lv_' + k.e.level]) + '</span>' : ''; };   // same statuses as the Shop page
+        var note = function (k) {
+          var a = k.e.alerts[0];
+          if (a) return (a.kind === 'confirmed' ? L.al_confirmed : L.al_group).replace('[ing]', a.ing.slice(0, 3).join(', ')).replace('[group]', a.group || '');
+          return k.e.level === 'unverified' ? (k.e.unknown || '') : '';
+        };
+        var add = function (r) { return 'data-mr-add="' + esc(r.p.handle) + '" data-v="' + r.v.id + '" data-w="' + (r.v.weeks || 0) + '"'; };
+        var meta = function (r) { return esc([r.v.price_text, r.v.pack].filter(Boolean).join(' · ')); };
+        var html = '<div class="bp-mr__pickhead"><p class="bp-mr__goal-sub">' + esc(L.goal_picks) + '</p>' + (all ? '<a class="bp-mr__seeall" href="' + esc(all) + '">' + esc(L.pick_all.replace('[n]', total)) + '</a>' : '') + '</div>' +
+          '<div class="bp-mr__views bp-mr__sorts" role="group" aria-label="' + esc(L.pick_sort) + '">' + ['match', 'price'].map(function (k) {
+            return '<button type="button" data-goal-sort="' + k + '" aria-pressed="' + (pickSort === k) + '">' + esc(L['pick_sort_' + k]) + '</button>'; }).join('') + '</div>';
+        var hero = pickSort === 'match' && !rows[0].k.flag && rows[0].k.e.level ? rows.shift() : null;
+        if (hero) html += '<div class="bp-mr__hero"><a class="bp-mr__hero-img" href="' + esc(hero.p.url) + '">' + (hero.p.image ? '<img src="' + esc(hero.p.image) + '" alt="" loading="lazy" width="240" height="240">' : '') + st(hero.k) + '</a>' +
+          '<div class="bp-mr__hero-main"><p class="bp-mr__hero-k">' + esc(L.pick_best) + '</p><a class="bp-mr__title" href="' + esc(hero.p.url) + '">' + esc(hero.p.title) + '</a><p class="bp-mr__meta">' + meta(hero) + '</p>' +
+          '<ul class="bp-mr__why" role="list">' + hero.k.e.reasons.slice(0, 3).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
+          '<button type="button" class="bp-btn bp-mr__hero-add" ' + add(hero) + '>' + esc(L.gap_add) + '</button></div></div>';
+        if (rows.length) html += '<ul class="bp-mr__ranked" role="list">' + rows.map(function (r) {
+          var n = note(r.k);
+          return '<li><a class="bp-mr__img" href="' + esc(r.p.url) + '">' + (r.p.image ? '<img src="' + esc(r.p.image) + '" alt="" loading="lazy" width="56" height="56">' : '') + '</a>' +
+            '<div class="bp-mr__main">' + st(r.k) + '<a class="bp-mr__title" href="' + esc(r.p.url) + '">' + esc(r.p.title) + '</a><p class="bp-mr__meta">' + meta(r) + '</p>' +
+            '<p class="bp-mr__picknote' + (n ? ' is-flag' : '') + '">' + esc(n || r.k.e.reasons[0] || '') + '</p></div>' +
+            '<button type="button" class="bp-mr__plus" ' + add(r) + ' aria-label="' + esc(L.gap_add + ': ' + r.p.title) + '">+</button></li>'; }).join('') + '</ul>';
+        box.innerHTML = html;
       });
     }
     function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : (p.goal ? [p.goal] : []); }
@@ -405,6 +431,7 @@
       var shift = function (d, n) { return new Date(Date.parse(d) + n * 86400000).toISOString().slice(0, 10); };
       if (q('[data-goal-open]')) { addOpen = true; goalCard(); }
       if (q('[data-goal-cancel]')) { addOpen = false; goalCard(); }
+      if (q('[data-goal-sort]')) { pickSort = q('[data-goal-sort]').dataset.goalSort; goalCard(); }
       if (q('[data-goal-set]')) {
         var gs = body.querySelector('[data-goal-c]'), gc = gs.value, gp = gs.options[gs.selectedIndex].getAttribute('data-pref'), gw = Number(body.querySelector('[data-goal-w]').value);
         addOpen = false;

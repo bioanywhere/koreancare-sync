@@ -138,3 +138,13 @@ preference (profile data, `BPProfile`). Both scripts stay mounted and `bp-plan.c
 `data-bp-tab` on the page wrapper. Product JSON is fetched once and shared (`window.BPItemCache`); a throttled
 request is retried and only a 404 removes a product from the list. The phone tab bar has a "My plan" entry
 (`snippets/bp-tabbar.liquid`). The desktop header shows "My plan" right after the Routine link; it is added in `blocks/_header-menu.liquid` (theme only), not in the Shopify menu, so it does not appear under Content > Menus.
+
+## Products for a goal
+
+Under a hair, body or make-up goal (Progress tab), `goalPicks` in `bp-subscribe.js` lists the products that carry
+the goal's attribute, minus those already in the routine: one "Best match for you" card with up to three reasons,
+then a ranked list (six products in all). Order: no ingredient flag first, then score (great match 4, good 2,
+within budget 1, clean ingredient check 0.5), ties in a fixed mixed order; "Review", "Unverified" and "Allergen"
+products stay visible, last, with the reason. Statuses use the Shop page's names and colours. Sort: best match or
+price. "See all n" opens `/collections/all` with the shop filter for that kind of goal (`care_focus`,
+`makeup_finish`, `base_shade`); goals with no shop filter get no link.
