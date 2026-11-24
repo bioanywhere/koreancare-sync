@@ -137,4 +137,4 @@ The goal filter narrows all three tabs; a product counts toward a goal when it t
 preference (profile data, `BPProfile`). Both scripts stay mounted and `bp-plan.css` shows the right parts through
 `data-bp-tab` on the page wrapper. Product JSON is fetched once and shared (`window.BPItemCache`); a throttled
 request is retried and only a 404 removes a product from the list. The phone tab bar has a "My plan" entry
-(`snippets/bp-tabbar.liquid`); the desktop header menu is a Shopify menu and is edited in the admin.
+(`snippets/bp-tabbar.liquid`). The desktop header shows "My plan" right after the Routine link; it is added in `blocks/_header-menu.liquid` (theme only), not in the Shopify menu, so it does not appear under Content > Menus.
