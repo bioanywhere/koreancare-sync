@@ -119,3 +119,22 @@ The goal card on My routine now holds up to 6 goals in priority order (profile k
 Resume (paused weeks do not count: the start date moves forward on resume) and Archive. Routine-gap suggestions
 favour products for skin goals in progress, the first in priority most. My plan shows one ring per goal in
 progress (up to 3) and the companion reports every goal.
+
+## My beauty plan page (/pages/my-plan)
+
+My plan and My routine now live on one dedicated page: `theme/sections/bp-plan-page.liquid`,
+`theme/templates/page.my-plan.json` (Shopify page "My beauty plan", handle `my-plan`). The routine page keeps only
+the planner plus a link to the new page. Layout: title and goal filter in a side column (top on phones), then
+three tabs. Opens on a tab with `?tab=today|routine|progress`.
+
+- **Today** (`bp-plan.js`): next-up card that starts the guided player, rings, running-low card with restock,
+  morning and evening checklists. "Details" on a step opens the product behind it (how much is left, refill, mark
+  as opened, edit in Routine).
+- **Routine** (`bp-subscribe.js`): the product list, missing-step suggestions, totals and the cart button.
+- **Progress**: goal cards (`bp-subscribe.js`), then the 5-week calendar, streaks and the ready-made questions.
+
+The goal filter narrows all three tabs; a product counts toward a goal when it targets that goal's skin concern or
+preference (profile data, `BPProfile`). Both scripts stay mounted and `bp-plan.css` shows the right parts through
+`data-bp-tab` on the page wrapper. Product JSON is fetched once and shared (`window.BPItemCache`); a throttled
+request is retried and only a 404 removes a product from the list. The phone tab bar has a "My plan" entry
+(`snippets/bp-tabbar.liquid`); the desktop header menu is a Shopify menu and is edited in the admin.

@@ -122,11 +122,14 @@
     var VIEW = 'bp-mr-view', view = 'all';
     var addOpen = false;
     try { view = sessionStorage.getItem(VIEW) || 'all'; } catch (e) {}
-    var cache = {}, money = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } };
+    var cache = window.BPItemCache = window.BPItemCache || {}, money = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } };
     var money0 = function (c) { try { return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: L.currency, maximumFractionDigits: 0 }).format(Math.round(c / 100)); } catch (e) { return String(Math.round(c / 100)); } };
     var fmtDate = function (d) { try { return new Date(d).toLocaleDateString(document.documentElement.lang || 'en', { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return d; } };
     function load(h) {
-      if (!cache[h]) cache[h] = fetch(root + 'products/' + encodeURIComponent(h) + '?view=bp-item', { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { return null; });
+      if (!cache[h]) cache[h] = (function get(n) {       // shared with the other bp- script on the page; a throttled request is retried, only a 404 means the product is gone
+        return fetch(root + 'products/' + encodeURIComponent(h) + '?view=bp-item', { credentials: 'same-origin' }).then(function (r) { if (r.status === 404) return null; if (!r.ok) throw 0; return r.json(); })
+          .catch(function () { if (n) return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { return get(n - 1); }); delete cache[h]; return undefined; });
+      })(2);
       return cache[h];
     }
     function render() {
@@ -135,7 +138,7 @@
         var rows = [], gone = false;
         list.forEach(function (x, i) {
           var p = prods[i];
-          if (!p) { gone = true; return; }
+          if (!p) { if (p === null) gone = true; return; }
           var v = p.variants.filter(function (q) { return q.id === x.v; })[0] || p.variants[0];
           v.plans.forEach(function (pl) { pl.weeks = weeksOf(pl.name); });
           var plan = x.s && !x.o && v.plans.length ? (v.plans.filter(function (pl) { return pl.weeks === x.w; })[0] || bestPlan(v.plans, x.w || v.weeks)) : null;
@@ -200,7 +203,7 @@
         body._rows = rows;
         goalCard();
         if (view === 'all') gaps(rows, list);
-        if (gone) saveRoutine(list.filter(function (x, i) { return prods[i]; }));
+        if (gone) saveRoutine(list.filter(function (x, i) { return prods[i] !== null; }));
       });
     }
 
@@ -280,7 +283,7 @@
               ['better', 'same', 'worse'].map(function (k) { return '<button type="button" class="bp-sub__add" data-goal-review="' + k + '">' + esc(L['goal_' + k]) + '</button>'; }).join('') + '</div>';
           } else {
             var cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(L.goal_cal_title.replace('[goal]', c.label)) +
-              '&dates=' + endIso.replace(/-/g, '') + '/' + new Date(end.getTime() + 86400000).toISOString().slice(0, 10).replace(/-/g, '') + '&details=' + encodeURIComponent(location.origin + location.pathname + '#my-routine');
+              '&dates=' + endIso.replace(/-/g, '') + '/' + new Date(end.getTime() + 86400000).toISOString().slice(0, 10).replace(/-/g, '') + '&details=' + encodeURIComponent(location.origin + location.pathname + '?tab=progress');
             var wk = L.goal_week.replace('[w]', week).replace('[n]', g.w).replace('[date]', fmtDate(endIso));
             html += '<p class="bp-mr__goal-p">' + esc(wk) + '</p>' +
               '<div class="bp-mr__bar" role="img" aria-label="' + esc(wk) + '"><span style="width:' + Math.max(4, Math.min(100, Math.round(days * 100 / total))) + '%"></span></div>' +

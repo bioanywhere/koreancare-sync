@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "bp-plan-page",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}
