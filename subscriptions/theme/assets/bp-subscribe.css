@@ -57,3 +57,18 @@
   .bp-mr__price{grid-column:2;text-align:left}
   .bp-mr__go{width:100%}
 }
+
+/* Routine gaps (My routine): a missing step and a product matched to the profile */
+.bp-mr__gaps:empty{display:none}
+.bp-mr__gaps{margin-top:22px}
+.bp-mr__gaps-h{margin:0 0 10px;font-family:var(--font-heading--family);font-weight:700;font-size:1.125rem}
+.bp-mr__gaplist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+@media (min-width:750px){.bp-mr__gaplist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bp-mr__gap{padding:16px;border:1.5px dashed var(--bp-line-strong);border-radius:16px;min-width:0}
+.bp-mr__gap-t{margin:2px 0 2px;font-weight:700;font-size:1.0625rem}
+.bp-mr__gap-why{margin:0 0 12px;font-size:.875rem;line-height:1.45;color:var(--bp-ink-2)}
+.bp-mr__sugg{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px}
+.bp-mr__sugg .bp-mr__img{width:56px;height:56px}
+.bp-mr__match{margin:0;font-size:.75rem;font-weight:700;color:var(--bp-ink-2)}
+.bp-mr__gap-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px}
+a.bp-sub__add{display:inline-flex;align-items:center;text-decoration:none}

@@ -3,6 +3,7 @@
   The customer's own list of products (added with "Add to my routine" on product pages), one line per product
   with its own refill interval, and one button that puts everything in the cart: subscriptions where a plan is
   chosen, one-time otherwise. Rendered by assets/bp-subscribe.js from the list in My Beauty Profile.
+  Routine gaps: a main step (1-5) with no product gets a note and a product matched to the profile.
   Copy: the l_* assigns (English, Spanish).
 {%- endcomment -%}
 {%- liquid
@@ -36,6 +37,22 @@
     assign l_s5 = 'Paso 5 · Proteger'
     assign l_s6 = 'Cuidado semanal'
     assign l_s9 = 'También en mi rutina'
+    assign l_gap_h = 'A tu rutina le falta un paso'
+    assign l_gap_1 = 'Aún no tienes limpiador'
+    assign l_gap_2 = 'Aún no tienes tónico'
+    assign l_gap_3 = 'Aún no tienes sérum ni tratamiento'
+    assign l_gap_4 = 'Aún no tienes hidratante'
+    assign l_gap_5 = 'Aún no tienes protector solar'
+    assign l_why_1 = 'La limpieza retira el protector solar, el maquillaje y los residuos del día para que el resto funcione.'
+    assign l_why_2 = 'Un tónico o esencia rehidrata la piel justo después de limpiarla.'
+    assign l_why_3 = 'El sérum es el paso que trabaja lo que quieres cambiar en tu piel.'
+    assign l_why_4 = 'La hidratante sella los pasos anteriores.'
+    assign l_why_5 = 'El protector solar protege todo lo demás que haces. Úsalo cada mañana.'
+    assign l_gap_great = 'Muy compatible con tu perfil'
+    assign l_gap_good = 'Compatible con tu perfil'
+    assign l_gap_add = 'Añadir a mi rutina'
+    assign l_gap_all = 'Ver todos'
+    assign l_gap_profile = 'Completa tu perfil para ver una sugerencia'
   else
     assign l_h = 'My routine'
     assign l_sub = 'Your products, each on its own refill schedule. Subscribe to the whole routine or only to what you want.'
@@ -66,6 +83,22 @@
     assign l_s5 = 'Step 5 · Protect'
     assign l_s6 = 'Weekly care'
     assign l_s9 = 'Also in my routine'
+    assign l_gap_h = 'Your routine is missing a step'
+    assign l_gap_1 = 'No cleanser yet'
+    assign l_gap_2 = 'No toner yet'
+    assign l_gap_3 = 'No serum or treatment yet'
+    assign l_gap_4 = 'No moisturiser yet'
+    assign l_gap_5 = 'No sunscreen yet'
+    assign l_why_1 = "Cleansing removes sunscreen, make-up and the day's build-up so the rest of your routine can work."
+    assign l_why_2 = 'A toner or essence rehydrates your skin right after cleansing.'
+    assign l_why_3 = 'A serum is the step that works on what you want to change.'
+    assign l_why_4 = 'A moisturiser seals in the steps before it.'
+    assign l_why_5 = 'Sunscreen protects everything else you do. Use it every morning.'
+    assign l_gap_great = 'Great match for your profile'
+    assign l_gap_good = 'Good match for your profile'
+    assign l_gap_add = 'Add to my routine'
+    assign l_gap_all = 'See all'
+    assign l_gap_profile = 'Set up my profile for a match'
   endif
   assign account_url = 'https://shopify.com/' | append: shop.id | append: '/account'
 -%}
@@ -87,7 +120,13 @@
       "error": {{ l_error | json }}, "nothing": {{ l_nothing | json }}, "sold_out": {{ l_sold | json }},
       "lasts_weeks": {{ l_lw | json }}, "lasts_days": {{ l_ld | json }},
       "step_1": {{ l_s1 | json }}, "step_2": {{ l_s2 | json }}, "step_3": {{ l_s3 | json }}, "step_4": {{ l_s4 | json }},
-      "step_5": {{ l_s5 | json }}, "step_6": {{ l_s6 | json }}, "step_9": {{ l_s9 | json }} }
+      "step_5": {{ l_s5 | json }}, "step_6": {{ l_s6 | json }}, "step_9": {{ l_s9 | json }},
+      "profile_url": {{ routes.root_url | append: 'pages/my-beauty-profile' | replace: '//pages', '/pages' | json }},
+      "gap_h": {{ l_gap_h | json }}, "gap_1": {{ l_gap_1 | json }}, "gap_2": {{ l_gap_2 | json }}, "gap_3": {{ l_gap_3 | json }},
+      "gap_4": {{ l_gap_4 | json }}, "gap_5": {{ l_gap_5 | json }}, "gap_why_1": {{ l_why_1 | json }}, "gap_why_2": {{ l_why_2 | json }},
+      "gap_why_3": {{ l_why_3 | json }}, "gap_why_4": {{ l_why_4 | json }}, "gap_why_5": {{ l_why_5 | json }},
+      "gap_great": {{ l_gap_great | json }}, "gap_good": {{ l_gap_good | json }}, "gap_add": {{ l_gap_add | json }},
+      "gap_all": {{ l_gap_all | json }}, "gap_profile": {{ l_gap_profile | json }} }
   {%- endcapture -%}
   <script type="application/json" data-mr-labels>{{ labels | strip }}</script>
 </section>

@@ -3,7 +3,8 @@
   1. Product page (snippets/bp-subscribe.liquid): One-time / Subscribe switch, delivery frequency with the
      recommended refill interval pre-selected, and the "Add to my routine" button.
   2. Routine page (snippets/bp-my-routine.liquid): the customer's own routine, one product per line, each with its
-     own refill interval; "Subscribe to my routine" puts every line in the cart with its own plan.
+     own refill interval; "Subscribe to my routine" puts every line in the cart with its own plan. Missing main
+     steps are pointed out with a product matched to the customer's beauty profile ("routine gaps").
   Shopify is the only record of subscriptions: this script only chooses selling plans and adds lines to the cart.
   The routine list is part of My Beauty Profile (key `routine` of localStorage bp-beauty-profile), so it follows the
   profile to the customer's account (assets/bp-profile-sync.js). Changing it never changes an existing subscription.
@@ -135,15 +136,78 @@
             '</div></div>' +
             '<p class="bp-mr__price">' + esc(money(unit * q)) + (r.plan && r.plan.price < v.price ? '<s>' + esc(money(v.price * q)) + '</s>' : '') + '</p></li>';
         });
-        html += '</ul><div class="bp-mr__foot"><p class="bp-mr__total"><span>' + esc(L.today) + '</span><strong>' + esc(money(now)) + '</strong></p>' +
+        html += '</ul><div class="bp-mr__gaps" data-mr-gaps></div><div class="bp-mr__foot"><p class="bp-mr__total"><span>' + esc(L.today) + '</span><strong>' + esc(money(now)) + '</strong></p>' +
           '<p class="bp-mr__note">' + esc(subs ? L.note_sub : anyPlans ? L.note_mixed : L.note_once) + '</p>' +
           '<button type="button" class="bp-btn bp-mr__go" data-mr-go>' + esc(subs ? L.go_sub : L.go_once) + '</button>' +
           '<p class="bp-mr__status" role="status" data-mr-status></p>' +
           '<p class="bp-mr__manage">' + esc(L.manage_text) + ' <a href="' + esc(L.account_url) + '">' + esc(L.manage_link) + '</a></p></div>';
         body.innerHTML = html;
         body._rows = rows;
+        gaps(rows, list);
         if (gone) saveRoutine(list.filter(function (x, i) { return prods[i]; }));
       });
+    }
+    /* Routine gaps: a main step (1 Cleanse ... 5 Protect) with no product in the list. For each one, suggest the
+       product of that step that best fits the customer's beauty profile, using the same matching rules as the
+       rest of the site (BPProfile.evaluate: never a product with an ingredient alert). No profile yet -> the gap
+       is named and links to the profile and to the step's products, without a product suggestion. */
+    var STEP_COL = { 1: 'routine-cleanse', 2: 'routine-tone', 3: 'routine-treat', 4: 'routine-moisturise', 5: 'routine-protect' }, gapRun = 0;
+    function gaps(rows, list) {
+      var box = body.querySelector('[data-mr-gaps]'), have = {}, inList = {};
+      if (!box) return;
+      rows.forEach(function (r) { have[r.p.step] = 1; });
+      list.forEach(function (x) { inList[x.h] = 1; });
+      var missing = [1, 2, 3, 4, 5].filter(function (st) { return !have[st]; }), run = ++gapRun;
+      if (!missing.length || !window.BPProfile) return;
+      window.BPProfile.ready().then(function (D) {
+        var pf = window.BPProfile.load();
+        var filled = !!(pf && (pf.skin_type || pf.sensitivity || (pf.concerns || []).length || (pf.groups || []).length || (pf.avoid || []).length));
+        return Promise.all(missing.map(function (st) {
+          if (!filled) return { st: st, pick: null };
+          var cand = [];
+          for (var h in D.p) {
+            var r = D.p[h];
+            if (r[2] !== st - 1 || inList[h]) continue;
+            var e = window.BPProfile.evaluate(h);
+            if (!e || e.alerts.length || !e.level) continue;
+            cand.push([h, (e.level === 'great' ? 4 : 2) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 1 : 0) + e.reasons.length * 0.1, e]);
+          }
+          var mix = function (t) { var x = 7; for (var k = 0; k < t.length; k++) x = (x * 31 + t.charCodeAt(k)) | 0; return x; };   // equal matches: a stable order that does not favour brands starting with A
+          cand.sort(function (a, b) { return b[1] - a[1] || mix(a[0]) - mix(b[0]); });
+          cand = cand.slice(0, 5);
+          return Promise.all(cand.map(function (c) { return load(c[0]); })).then(function (ps) {
+            var pick = null;
+            ps.forEach(function (p, i) {
+              if (!p) return;
+              var v = p.variants.filter(function (q) { return q.available && q.eligible !== false; })[0];
+              if (!v) return;
+              var sc = v.plans.length ? 1 : 0;                 // among the best matches, prefer one that can be subscribed to
+              if (!pick || sc > pick.sc) pick = { p: p, v: v, e: cand[i][2], sc: sc };
+            });
+            return { st: st, pick: pick };
+          });
+        })).then(function (res) { return { res: res, filled: filled }; });
+      }).then(function (o) {
+        if (run !== gapRun || !body.contains(box)) return;
+        var html = '<h3 class="bp-mr__gaps-h">' + esc(L.gap_h) + '</h3><ul class="bp-mr__gaplist" role="list">';
+        o.res.forEach(function (g) {
+          var all = root + 'collections/' + STEP_COL[g.st];
+          html += '<li class="bp-mr__gap"><p class="bp-mr__step">' + esc(L['step_' + g.st]) + '</p><p class="bp-mr__gap-t">' + esc(L['gap_' + g.st]) + '</p><p class="bp-mr__gap-why">' + esc(L['gap_why_' + g.st]) + '</p>';
+          if (g.pick) {
+            var p = g.pick.p, v = g.pick.v, why = g.pick.e.reasons.slice(0, 2).join(' · ');
+            html += '<div class="bp-mr__sugg"><a class="bp-mr__img" href="' + esc(p.url) + '">' + (p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" width="56" height="56">' : '') + '</a>' +
+              '<div class="bp-mr__main"><p class="bp-mr__match">' + esc(g.pick.e.level === 'great' ? L.gap_great : L.gap_good) + '</p><a class="bp-mr__title" href="' + esc(p.url) + '">' + esc(p.title) + '</a>' +
+              '<p class="bp-mr__meta">' + esc([v.price_text, v.pack, why].filter(Boolean).join(' · ')) + '</p>' +
+              '<div class="bp-mr__gap-actions"><button type="button" class="bp-sub__add" data-mr-add="' + esc(p.handle) + '" data-v="' + v.id + '" data-w="' + (v.weeks || 0) + '">' + esc(L.gap_add) + '</button>' +
+              '<a class="bp-sub__view" href="' + esc(all) + '">' + esc(L.gap_all) + '</a></div></div></div>';
+          } else {
+            html += '<div class="bp-mr__gap-actions">' + (o.filled ? '' : '<a class="bp-sub__add" href="' + esc(L.profile_url) + '">' + esc(L.gap_profile) + '</a>') +
+              '<a class="bp-sub__view" href="' + esc(all) + '">' + esc(L.gap_all) + '</a></div>';
+          }
+          html += '</li>';
+        });
+        box.innerHTML = html + '</ul>';
+      }).catch(function () {});
     }
     body.addEventListener('change', function (e) {
       var row = e.target.closest('[data-i]'); if (!row) return;
@@ -155,6 +219,8 @@
     body.addEventListener('click', function (e) {
       var rm = e.target.closest('[data-mr-rm]'), go = e.target.closest('[data-mr-go]');
       if (rm) { var list = routine(); list.splice(Number(rm.closest('[data-i]').dataset.i), 1); saveRoutine(list); }
+      var ad = e.target.closest('[data-mr-add]');
+      if (ad) { var l2 = routine(); if (!l2.some(function (x) { return x.h === ad.dataset.mrAdd; })) { l2.push({ h: ad.dataset.mrAdd, v: Number(ad.dataset.v), w: Number(ad.dataset.w) || 0, q: 1, s: true }); saveRoutine(l2); } }
       if (go) {
         var items = (body._rows || []).filter(function (r) { return r.v.available; }).map(function (r) {
           var it = { id: r.v.id, quantity: r.x.q || 1, properties: { _routine: '1' } };
