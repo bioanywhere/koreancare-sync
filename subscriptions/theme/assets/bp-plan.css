@@ -128,3 +128,5 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__ring{align-content:start}
 .bp-plan-page{grid-template-columns:minmax(0,1fr)}
 @media (min-width:990px){.bp-plan-page{grid-template-columns:260px minmax(0,1fr)}}
+/* the side column scrolls with the page: the header stays fixed and is taller than a safe sticky offset */
+@media (min-width:990px){.bp-plan-side{position:static}}
