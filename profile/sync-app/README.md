@@ -14,5 +14,9 @@ Environment variables (Vercel > Project > Settings > Environment Variables, Prod
 Shopify app (Dev Dashboard): scopes `read_customers, write_customers`; app proxy prefix `apps`, subpath
 `beauty-profile`, proxy URL = the production URL above; install on the store.
 
-Theme side: `assets/bp-profile-sync.js` (kept in the live theme only; loaded for signed-in customers by
-`snippets/bp-profile-head.liquid`). The sync switch appears on the profile page only when the proxy answers.
+Theme side: `assets/bp-profile-sync.js` (copy in `profile/theme/assets/`), loaded for every visitor by
+`snippets/bp-profile-head.liquid`, before `bp-profile.js`. Signed in: every profile save is sent here (the save is
+the consent; the profile page says the profile is saved to the account), the account copy is pulled on the profile
+page and at most every 10 minutes elsewhere, and "Delete my profile" deletes the account copy. Signed out: the
+browser copy of an account profile is removed. If the proxy does not answer, the profile keeps working from the
+browser and is saved on a later visit.

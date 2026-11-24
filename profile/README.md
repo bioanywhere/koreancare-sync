@@ -25,8 +25,12 @@ or skin type. Products are never hidden for missing data. "Match my profile" set
 parameters (concerns, max price); customised filters can be saved back to the profile.
 
 ## Privacy
-The profile lives only in the visitor's browser (localStorage `bp-beauty-profile`). Nothing is sent to Shopify, to a
-server or to analytics. Cross-device: "Copy profile code" / "Paste profile code". Account sync would need a small app.
+Signed-in customers: the profile is saved to their Shopify account (customer metafield `$app:beauty_profile.data`,
+written by `profile/sync-app` through the app proxy `/apps/beauty-profile`). Every save goes there by itself; there is
+no switch. `assets/bp-profile-sync.js` loads the account copy on each device, keeps a copy in localStorage
+(`bp-beauty-profile`) so pages render without waiting, and removes that copy at sign-out. The newest change wins.
+Guests: the profile stays in the browser (same localStorage key) and is saved to the account at the next sign-in;
+"Copy profile code" / "Paste profile code" are shown to guests only. Nothing is sent to analytics.
 
 ## Refresh
 `python3 profile/build_index.py --write` (nightly, after filters/build_filters.py). The version stamp busts the
