@@ -173,20 +173,35 @@
       return seq.concat('miss', 'plan');
     }
     function inWizPlan(h) { var r = rowOf(h); return !!(r && Array.isArray(r.x.g) && r.x.g.indexOf(S.wiz.c) >= 0); }
-    function wizStepHtml(st) {          // one step of the routine: the best matches for the goal at this step, best first
-      var list = (stepTop(S.wiz.c) || [])[st - 1] || [], waiting = false;
+    var WPER = 8;
+    function wizStepHtml(st) {          // one step of the plan: every product of the step, best match first. The first one is shown large with its reasons; the rest as a list, eight to a page
+      var W = S.wiz, all = (stepTop(W.c) || [])[st - 1] || [], pages = Math.max(1, Math.ceil(all.length / WPER)), waiting = false;
+      W.pp = W.pp || {}; var pg = Math.min(pages - 1, Math.max(0, W.pp[st] || 0)); W.pp[st] = pg;
+      var list = all.slice(pg * WPER, pg * WPER + WPER), hero = '';
       var rows = list.map(function (c, i) {
         var pr = GAPROW[c.h];
         if (pr === undefined) { GAPROW[c.h] = null; load(c.h).then(function (x) { GAPROW[c.h] = x || false; if (S.wiz) render(); }); }
         if (pr === null || pr === undefined) { waiting = true; return ''; }
         var v = pr && pr.variants.filter(function (q) { return q.available; })[0]; if (!v) return '';
-        var on = inWizPlan(c.h), h = esc(c.h);
+        var on = inWizPlan(c.h), h = esc(c.h), tgt = c.t ? T('sh_target', { goal: goalLabel(W.c).toLowerCase() }) : '';
+        var add = 'data-mr-add="' + h + '" data-v="' + v.id + '" data-w="' + (Number(v.weeks) || 0) + '" data-k="ws-' + h + '"', rm = 'data-plan-wiz-rm="' + h + '" data-k="ws-' + h + '" aria-pressed="true"';
+        if (pg === 0 && i === 0) {
+          var why = (tgt ? [tgt] : []).concat((c.rs || []).filter(function (t) { return t !== tgt; })).slice(0, 3);
+          hero = '<div class="bp-mr__hero bp-pl__hero"><a class="bp-mr__hero-img" href="' + esc(pr.url) + '">' + (pr.image ? '<img src="' + esc(pr.image) + '" alt="" loading="lazy" width="240" height="240">' : '') +
+            (c.lv ? '<span class="bp-mr__st bp-mr__st--' + c.lv + '"><i aria-hidden="true"></i>' + esc(L['lvb_' + c.lv]) + '</span>' : '') + '</a>' +
+            '<div class="bp-mr__hero-main"><p class="bp-mr__hero-k">' + esc(L.best_k) + '</p><a class="bp-mr__title" href="' + esc(pr.url) + '">' + esc(pr.title) + '</a><p class="bp-mr__meta">' + esc([money(v.price), v.pack].filter(Boolean).join(' \u00b7 ')) + '</p>' +
+            (why.length ? '<ul class="bp-mr__why" role="list">' + why.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : '') +
+            (on ? '<button type="button" class="bp-pl__btn is-on bp-pl__heroadd" ' + rm + '>' + esc(L.in_plan) + '</button>' : '<button type="button" class="bp-btn bp-mr__hero-add" ' + add + '>' + esc(L.add_this) + '</button>') + '</div></div>';
+          return '';
+        }
         return '<div class="bp-pl__steprow"><a class="bp-pl__step" href="' + esc(pr.url) + '">' + (pr.image ? '<img src="' + esc(pr.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') +
-          '<span class="bp-pl__st">' + (i === 0 ? '<em class="bp-pl__best">' + esc(L.best_k) + '</em>' : '') + '<b>' + esc(pr.title) + '</b><small>' + esc([money(v.price), v.pack, c.lv ? L['lv_' + c.lv] : '', c.t ? T('sh_target', { goal: goalLabel(S.wiz.c).toLowerCase() }) : ''].filter(Boolean).join(' \u00b7 ')) + '</small></span></a>' +
-          (on ? '<button type="button" class="bp-pl__btn is-on" data-plan-wiz-rm="' + h + '" data-k="ws-' + h + '" aria-pressed="true">' + esc(L.in_plan) + '</button>'
-            : '<button type="button" class="bp-pl__btn" data-mr-add="' + h + '" data-v="' + v.id + '" data-w="' + (Number(v.weeks) || 0) + '" data-k="ws-' + h + '">' + esc(L.add_this) + '</button>') + '</div>';
+          '<span class="bp-pl__st"><b>' + esc(pr.title) + '</b><small>' + esc([money(v.price), v.pack, c.lv ? L['lv_' + c.lv] : '', tgt].filter(Boolean).join(' \u00b7 ')) + '</small></span></a>' +
+          (on ? '<button type="button" class="bp-pl__btn is-on" ' + rm + '>' + esc(L.in_plan) + '</button>' : '<button type="button" class="bp-pl__btn" ' + add + '>' + esc(L.add_this) + '</button>') + '</div>';
       }).join('');
-      return '<div class="bp-pl__card bp-pl__wizstep">' + (rows || '<p class="bp-pl__p">' + esc(waiting || !stepTop(S.wiz.c) ? L.no_picks : L.ws_none) + '</p>') + '</div>';
+      var pager = pages > 1 ? '<div class="bp-pl__pager"><button type="button" class="bp-pl__btn" data-plan-wiz-pg="-1" data-k="wpg-prev"' + (pg ? '' : ' disabled') + '>' + esc(L.pg_prev) + '</button><span>' + esc(T('pg_of', { i: pg + 1, n: pages, t: all.length })) + '</span>' +
+        '<button type="button" class="bp-pl__btn" data-plan-wiz-pg="1" data-k="wpg-next"' + (pg < pages - 1 ? '' : ' disabled') + '>' + esc(L.pg_next) + '</button></div>' : '';
+      if (!hero && !rows) return '<div class="bp-pl__card bp-pl__wizstep"><p class="bp-pl__p">' + esc(waiting || !stepTop(W.c) ? L.no_picks : L.ws_none) + '</p></div>' + pager;
+      return hero + (rows ? '<div class="bp-pl__card bp-pl__wizstep">' + rows + '</div>' : '') + pager;
     }
     function wizHtml(pf) {
       var W = S.wiz, used = {}, body2 = '', dis = '', seq = wizSeq(W), pg = seq[W.step - 1], title = '', hint = '';
@@ -619,7 +634,7 @@
       var names = L[mk ? 'mk_steps' : 'hb_steps'] || [], nouns = L[mk ? 'mk_names' : 'hb_names'] || [];
       return { id: mk ? 'makeup' : 'hb', n: types.length, k: k, idx: function (h) { var r = D.p[h]; return r && r[1] >= 0 ? types.indexOf(r[1]) : -1; }, title: function (i) { return T('step_n', { i: i + 1, name: names[i] || '' }); }, noun: function (i) { return nouns[i] || ''; } };
     }
-    function stepTop(c) {              // per step of the plan's track, the six best products, those that match the goal first
+    function stepTop(c) {              // per step of the plan's track, every product of the step, those that match the goal first
       var D = window.BPProfile && window.BPProfile._D, tr = track(c); if (!tr) return null;
       var k = tr.k, pf = profile() || {}, sig = c + JSON.stringify([pf.skin_type, pf.concerns, pf.avoid, pf.groups, pf.budget, pf.types]);
       if (SB[sig]) return SB[sig];
@@ -629,9 +644,9 @@
         var r = D.p[h], st = tr.idx(h); if (st < 0 || !r[3]) return;
         var e = window.BPProfile.evaluate(h); if (!e || e.alerts.length || e.level === 'allergen' || (tr.id === 'skin' && (!e.cosmetic || e.level === 'review'))) return;
         var t = (r[k.col] || []).indexOf(k.i) >= 0;
-        by[st].push({ h: h, t: t, lv: e.level === 'great' || e.level === 'good' ? e.level : '', s: (t ? 3 : 0) + (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) });
+        by[st].push({ h: h, t: t, rs: (e.reasons || []).slice(0, 3), lv: e.level === 'great' || e.level === 'good' ? e.level : '', s: (t ? 3 : 0) + (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) });
       });
-      return (SB[sig] = by.map(function (l) { return l.sort(function (a, b) { return b.s - a.s || mix(a.h) - mix(b.h); }).slice(0, 6); }));
+      return (SB[sig] = by.map(function (l) { return l.sort(function (a, b) { return b.s - a.s || mix(a.h) - mix(b.h); }); }));
     }
     function stepBest(c) { var t = stepTop(c); return t && t.map(function (l) { return l[0] ? l[0].h : null; }); }
     function gapsHtml(c) {
@@ -907,6 +922,7 @@
         if ((b = q('[data-plan-wiz-w]'))) { W.w = Number(b.dataset.planWizW); return render(); }
         if (q('[data-plan-wiz-back]')) { if (W.step === 1) return closeWiz(); W.step--; return render('wiz-back'); }
         if (q('[data-plan-wiz-next]')) { if (W.step === 1 && !W.c) return; if (W.step >= wizSeq(W).length) return startGoal(); W.step++; return render('wiz-next'); }
+        if ((b = q('[data-plan-wiz-pg]'))) { var ws = Number(wizSeq(W)[W.step - 1].charAt(1)); W.pp = W.pp || {}; W.pp[ws] = (W.pp[ws] || 0) + Number(b.dataset.planWizPg); W.seen = 0; return render(); }
         if ((b = q('[data-plan-wiz-rm]'))) {          // take a product back out of the plan being built
           var wh = b.dataset.planWizRm;
           setProfile(function (p) { p.routine = (p.routine || []).filter(function (x) { if (x.h !== wh || !Array.isArray(x.g)) return true; x.g = x.g.filter(function (c) { return c !== W.c; }); return x.g.length > 0 || W.added.indexOf(wh) < 0; }); });

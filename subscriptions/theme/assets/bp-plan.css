@@ -347,3 +347,9 @@ html.bp-pl-lock{overflow:hidden}
   .bp-plan-page .bp-mr__field--qty{flex:0 0 72px}
   .bp-plan-page .bp-mr__field--time{flex:1 1 120px}
 }
+/* new plan step: best match large, then the list, with pages */
+.bp-pl__hero{background:var(--bp-bg);border-radius:var(--pl-r)}
+.bp-pl__hero .bp-pl__heroadd{justify-self:stretch;width:100%;min-height:48px}
+.bp-pl__pager{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bp-pl__pager span{font-size:.875rem;color:var(--bp-ink-2);text-align:center}
+.bp-pl__pager .bp-pl__btn[disabled]{opacity:.4;cursor:default}
