@@ -173,3 +173,25 @@ column keeps the page colour (the Horizon panel tint is overridden), the deliver
 the footer group) has no card and a token-coloured input, the subscribe offer in each row has no filled box and an
 outlined button, and the checkout button keeps its normal solid look while `.hcd-locked`. The injected script
 still stops the click and shows its message when the ID is missing.
+
+## Locked products and the path (My plan, Today tab)
+
+A routine step can be ticked only once its product is unlocked. `assets/bp-plan.js` works the state out per product:
+
+| State | When | Shown as |
+|---|---|---|
+| `own` | "I already own this" (`routine[].o`), "It arrived" (`routine[].u`), or a fulfilled order of the signed-in customer | in colour, tick box |
+| `ordered` | a paid, not yet fulfilled order | "Ordered · on its way", "It arrived" button |
+| `cart` | the product is in the cart (`/cart.js`) | "In your cart", "View cart" |
+| `locked` | everything else | greyed, lock, "Unlock · price" |
+
+- Orders come from `customer.orders` (last 30), printed by `snippets/bp-my-plan.liquid` into `[data-plan-orders]`.
+  Cancelled, voided and fully refunded orders are left out, so their products are locked again. Guests have no
+  order list: for them only the cart and the two manual buttons change a state.
+- Locked steps are left out of the day's totals (`counted()`), so they never break a streak, and the guided player
+  skips them.
+- Today shows the path (one stop per product, ending at "Full routine"), the unlock card ("Unlock the rest" adds every
+  locked, in-stock product to the cart with its refill plan), the milestones, and the checklists with locked rows.
+- Any stop or locked row opens the product panel: why it is in the plan, what it unlocks, add to cart, "I already
+  own this".
+- A product seen unlocked for the first time gets one banner (`localStorage` `bp-plan-seen`).
