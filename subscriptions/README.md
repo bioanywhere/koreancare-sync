@@ -208,8 +208,9 @@ routine. `assets/bp-plan.js`:
   cleansing oils in the evening, the rest both, or the customer's own choice in the product list). Weekly-care
   products (`bp-weekly`) are set on Wednesdays and Sundays; everything else is daily. There is no per-product
   frequency data and no incompatibility data yet.
-- **Tabs.** Today (unlock card, next routine, checklists), Calendar (day, week, month), Products (the product list
-  drawn by `bp-subscribe.js`, each row with its state and schedule; for one plan also products to add, length,
-  pause, archive), Progress (plan cards, milestones, last 5 weeks, streaks, questions). `?tab=today|calendar|products|progress`.
+- **Tabs.** Progress (unlock card, plan cards, milestones, last 5 weeks, streaks, questions), Calendar (day, week,
+  month; today's page has the next routine, the checklists and the guided player), Products (the product list drawn
+  by `bp-subscribe.js`, each row with its state and schedule, plus what is running low; for one plan also products
+  to add, length, pause, archive). `?tab=progress|calendar|products`; the old `today` opens Calendar.
 - **New plan.** Three steps: goal, products, schedule and length. Cancelling takes back the products added for it.
 - **Sync.** `profile/sync-app/api/profile.js` keeps `routine[].g` and `routine[].u`.

@@ -3,11 +3,10 @@
   A plan is a goal plus the products added to it. There is no routine to build: each product has a time of day
   (morning, evening or both) and days of the week, and the daily schedule is worked out from all plans together.
     side list  All plans, one button per plan (products unlocked / in the plan), New plan
-    Today      how much is unlocked, the next routine to do, morning and evening checklists, the guided player
-    Calendar   the schedule by day, week or month
+    Progress   how much is unlocked, one card per plan (week, review), milestones, the last 5 weeks, streaks, questions
+    Calendar   the schedule by day, week or month; today's page has the next routine, the checklists and the guided player
     Products   the product list of the selected plan (drawn by assets/bp-subscribe.js, snippets/bp-my-routine.liquid),
                each row with its state and schedule; for one plan also products to add, its length, pause and archive
-    Progress   one card per plan (week, review), milestones, the last 5 weeks, streaks, ready-made questions
   "New plan" is three steps: goal, products, schedule and length. Product lists come from window.BPGoals.
   A product belongs to a plan when the plan is listed in routine[].g; a product without g (added elsewhere on the
   site) belongs to every plan whose concern or preference it targets, and to "Essentials" when it targets none.
@@ -66,14 +65,14 @@
     var page = el.closest('[data-bp-plan-page]') || el.parentNode, tabsBox = page.querySelector('[data-plan-tabs]'), panel = page.querySelector('[data-plan-panel]');
     var mrBody = page.querySelector('[data-mr-body]'), headSub = el.querySelector('[data-plan-sub]'), after = document.createElement('div');
     after.className = 'bp-pl bp-pl--after'; (panel.parentNode || page).appendChild(after);
-    var S = { tab: 'today', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null }, TABS = ['today', 'calendar', 'routine', 'progress'], PF = null;       // 'routine' is the Products tab
+    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null }, TABS = ['progress', 'calendar', 'routine'], PF = null;       // 'routine' is the Products tab
     (function () {       // which tab to open: ?tab=, #routine / #progress, else the last one used
       var m = /[?&]tab=(today|calendar|routine|products|setup|progress)/.exec(location.search), hs = location.hash.replace('#', '');
-      try { S.tab = sessionStorage.getItem('bp-plan-tab') || 'today'; } catch (e) {}
-      if (TABS.indexOf(S.tab) < 0) S.tab = 'today';
+      try { S.tab = sessionStorage.getItem('bp-plan-tab') || 'progress'; } catch (e) {}
+      if (TABS.indexOf(S.tab) < 0) S.tab = S.tab === 'today' ? 'calendar' : 'progress';
       if (hs === 'my-routine' || hs === 'routine') S.tab = 'routine';
       if (hs === 'progress' || hs === 'goals') S.tab = 'progress';
-      if (m) S.tab = m[1] === 'products' || m[1] === 'setup' ? 'routine' : m[1];
+      if (m) S.tab = m[1] === 'products' || m[1] === 'setup' ? 'routine' : m[1] === 'today' ? 'calendar' : m[1];
     })();
     var T = function (k, o) { var s = L[k] || ''; for (var n in (o || {})) s = s.split('[' + n + ']').join(o[n]); return s; };
     var fmtDate = function (d, opt) { try { return d.toLocaleDateString(lang, opt || { day: 'numeric', month: 'short' }); } catch (e) { return iso(d); } };
@@ -458,37 +457,27 @@
       if (a && (new Date().getHours() < 15 || !p)) return 'am';
       return p ? 'pm' : '';
     }
-    function todayHtml(pf, I) {
-      if (!S.rows.length) return '<div class="bp-pl__empty"><h2>' + esc(L.empty_h) + '</h2><p class="bp-pl__p">' + esc(L.empty_p) + '</p><a class="bp-pl__go" href="' + esc(L.planner_url) + '">' + esc(L.empty_cta) + '</a></div>';
-      var nt = nextTime(I), H = history(pf), h = celeHtml() + '<div class="bp-pl__hero">' + unlockHtml(pf);
-      if (nt) {            // next up: the routine to do now
-        var dn = I.day[nt === 'am' ? 'a' : 'p'], left = listFor(nt).filter(function (r) { return counted(r) && dn.indexOf(r.x.h) < 0; }), gs = {};
-        left.forEach(function (r) { goalsFor(pf, r.x.h).forEach(function (n) { gs[n] = 1; }); });
-        var k = Object.keys(gs).length;
-        h += '<div class="bp-pl__next"><span class="bp-pl__kick">' + esc(L.next_up) + '</span><strong>' + esc(L['next_' + nt]) + '</strong><span>' + esc(T(k > 1 ? 'next_text' : k ? 'next_text1' : 'next_text0', { n: left.length, k: k })) + '</span>' +
-          '<button type="button" class="bp-pl__nextgo" data-plan-start="' + nt + '" data-k="start">' + esc(L.start) + '</button></div>';
-      } else if (I.amT + I.pmT) {
-        h += '<div class="bp-pl__next"><span class="bp-pl__kick">' + esc(L.t_today) + '</span><strong>' + esc(I.amT + I.pmT ? L.done_title : L.none_time) + '</strong><span>' + esc(H.streak > 1 ? T('streak_line', { n: H.streak }) : L.done_text) + '</span></div>';
-      }
-      h += '</div>';
-      var low = shelf().filter(function (o) { return o.state === 'low' && unlocked(o.r); }), can = low.filter(function (o) { return o.r.v.available; }).length;
-      if (low.length) h += '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.low_h) + '</h3></div>' + low.map(function (o) { return '<p class="bp-pl__p"><b>' + esc(o.r.p.title) + '</b> · ' + esc(leftText(o)) + '</p>'; }).join('') +
-        (can ? '<button type="button" class="bp-pl__btn" data-plan-restock data-k="restock">' + esc(T('restock', { n: can })) + '</button>' : '') + '</div>';
-      var cols = '';
-      [['am', I.am, I.amD, I.amT], ['pm', I.pm, I.pmD, I.pmT]].forEach(function (c) {
-        var rows = c[1].filter(inGoal);
-        if (S.goal !== 'all' && !rows.length) return;
-        cols += '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L[c[0]]) + '</h3><span>' + c[2] + '/' + c[3] + '</span></div>' +
-          (rows.length ? rows.map(function (r) { return stepRow(r, c[0], I.day, pf); }).join('') : '<p class="bp-pl__none">' + esc(L.none_time) + '</p>') + '</div>';
-      });
-      return h + (cols ? '<div class="bp-pl__cols">' + cols + '</div>' : '<p class="bp-pl__none">' + esc(L.none_goal) + '</p>');
+    function emptyHtml() { return '<div class="bp-pl__empty"><h2>' + esc(L.empty_h) + '</h2><p class="bp-pl__p">' + esc(L.empty_p) + '</p><button type="button" class="bp-pl__go" data-plan-goals-open data-k="goals-add3">' + esc(L.add_goal) + '</button></div>'; }
+    function nextHtml(pf, I) {         // on today's page of the calendar: the routine to do now, with the guided player
+      var nt = nextTime(I), H = history(pf);
+      if (!nt) return I.amT + I.pmT ? '<div class="bp-pl__next"><span class="bp-pl__kick">' + esc(L.t_today) + '</span><strong>' + esc(L.done_title) + '</strong><span>' + esc(H.streak > 1 ? T('streak_line', { n: H.streak }) : L.done_text) + '</span></div>' : '';
+      var dn = I.day[nt === 'am' ? 'a' : 'p'], left = listFor(nt).filter(function (r) { return counted(r) && dn.indexOf(r.x.h) < 0; }), gs = {};
+      left.forEach(function (r) { goalsFor(pf, r.x.h).forEach(function (n) { gs[n] = 1; }); });
+      var k = Object.keys(gs).length;
+      return '<div class="bp-pl__next"><span class="bp-pl__kick">' + esc(L.next_up) + '</span><strong>' + esc(L['next_' + nt]) + '</strong><span>' + esc(T(k > 1 ? 'next_text' : k ? 'next_text1' : 'next_text0', { n: left.length, k: k })) + '</span>' +
+        '<button type="button" class="bp-pl__nextgo" data-plan-start="' + nt + '" data-k="start">' + esc(L.start) + '</button></div>';
+    }
+    function lowHtml() {               // on Products: what is running low, with one button to restock
+      var low = shelf().filter(function (o) { return o.state === 'low' && unlocked(o.r) && inGoal(o.r); }), can = low.filter(function (o) { return o.r.v.available; }).length;
+      return low.length ? '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.low_h) + '</h3></div>' + low.map(function (o) { return '<p class="bp-pl__p"><b>' + esc(o.r.p.title) + '</b> \u00b7 ' + esc(leftText(o)) + '</p>'; }).join('') +
+        (can ? '<button type="button" class="bp-pl__btn" data-plan-restock data-k="restock">' + esc(T('restock', { n: can })) + '</button>' : '') + '<p class="bp-pl__status" role="status">' + esc(S.msg) + '</p></div>' : '';
     }
 
     /* ---- Calendar tab: the schedule by day, week or month ---- */
     function planRow(r) { return '<div class="bp-pl__steprow"><div class="bp-pl__step">' + (r.p.image ? '<img src="' + esc(r.p.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') + '<span class="bp-pl__st"><b>' + esc(r.p.title) + '</b><small>' + esc(stepName(r)) + '</small></span></div></div>'; }
     function stepShort(r) { return String(stepName(r)).split('\u00b7').pop().trim(); }
     function calendarHtml(pf, I) {
-      if (!S.rows.length) return todayHtml(pf, I);
+      if (!S.rows.length) return emptyHtml();
       var today = new Date(), t = iso(today), day = S.cday ? fromIso(S.cday) : today, sel = iso(day), log = pf.log || {}, H = history(pf), h = '';
       var title = S.cview === 'month' ? fmtDate(day, { month: 'long', year: 'numeric' }) : S.cview === 'week' ? T('cal_week', { date: fmtDate(addDays(day, -((day.getDay() + 6) % 7)), { day: 'numeric', month: 'long' }) }) : fmtDate(day, { weekday: 'long', day: 'numeric', month: 'long' }) + (sel === t ? ' \u00b7 ' + L.t_today.toLowerCase() : '');
       h += '<div class="bp-pl__calhead"><div class="bp-pl__calnav"><button type="button" class="bp-pl__arrow" data-plan-cmove="-1" data-k="c-prev" aria-label="' + esc(L.cal_prev) + '">\u2039</button><h2 class="bp-pl__calh">' + esc(title) + '</h2><button type="button" class="bp-pl__arrow" data-plan-cmove="1" data-k="c-next" aria-label="' + esc(L.cal_next) + '">\u203a</button></div>' +
@@ -499,6 +488,7 @@
         h += '<div class="bp-pl__days">' + week.map(function (d) { var k = iso(d); return '<button type="button" class="' + (k === t ? 'is-today' : '') + '" data-plan-cday="' + k + '" data-k="cd-' + k + '" aria-pressed="' + (k === sel) + '"><small>' + esc(fmtDate(d, { weekday: 'short' })) + '</small><b>' + d.getDate() + '</b></button>'; }).join('') + '</div>';
         var st = sel > t ? 'future' : !H.first || sel < H.first ? 'before' : logState(log[sel]), e = log[sel];
         h += '<p class="bp-pl__p">' + esc(sel === t ? L.cal_today : sel > t ? L.cal_future : L['d_' + st] + (e && (st === 'all' || st === 'some') ? ' ' + T('d_counts', { a: e[0], at: e[1], p: e[2], pt: e[3] }) : '')) + '</p>';
+        if (sel === t) h += nextHtml(pf, I);
         var cols = '';
         ['am', 'pm'].forEach(function (time) {
           var rows = listFor(time, day).filter(inGoal);
@@ -634,7 +624,7 @@
       S.rows.forEach(function (r) { if (by[r.x.h]) r.x = by[r.x.h]; });
       var I = info(pf), act = document.activeElement, key = focusKey || (act && page.contains(act) && act.getAttribute('data-k')) || '', H = history(pf);
       var tabs = TABS;
-      if (tabs.indexOf(S.tab) < 0) S.tab = 'today';
+      if (tabs.indexOf(S.tab) < 0) S.tab = 'progress';
       page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab);
       if (headSub) headSub.textContent = H.streak > 1 ? T('streak_head', { n: H.streak }) : L.sub;
       body.innerHTML = topHtml(pf);
@@ -642,7 +632,7 @@
         return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (S.tab === t) + '" aria-controls="bp-pl-panel" tabindex="' + (S.tab === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(L['t_' + t]) + '</button>'; }).join('') + '</div>' +
         (S.tab === 'routine' ? '<p class="bp-pl__intro">' + esc(L.routine_intro) + '</p>' : S.tab === 'progress' ? '<p class="bp-pl__intro">' + esc(L.progress_intro) + '</p>' : '');
       var h = '<div class="bp-pl__panel" id="bp-pl-panel" role="tabpanel" aria-labelledby="bp-pl-tab-' + S.tab + '">' +
-        (S.tab === 'today' ? todayHtml(pf, I) : S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'routine' ? celeHtml() + unlockHtml(pf) : S.tab === 'progress' ? trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>' : '') + '</div>';
+        (S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'routine' ? celeHtml() + lowHtml() : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
       if (S.wiz) h = wizHtml(pf);
       if (S.play) h += playerHtml(pf, I);
       if (S.sheet && !S.wiz) h += sheetHtml(pf);
