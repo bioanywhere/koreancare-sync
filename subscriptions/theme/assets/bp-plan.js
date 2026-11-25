@@ -9,7 +9,8 @@
     Calendar   the schedule by day, week or month; today's page has the next routine, the checklists and the guided player
     Products   the product list of the selected plan (drawn by assets/bp-subscribe.js, snippets/bp-my-routine.liquid),
                each row with its state and schedule; for one plan also products to add, its length, pause and archive
-  "New plan" is three steps: goal, products, schedule and length. Product lists come from window.BPGoals.
+  "New plan": goal, then for a skin goal one page per step (cleanse, tone, treat, moisturise, protect) and a last
+  check of what is missing, then schedule and length. Other goals have one product page (window.BPGoals).
   A product belongs to a plan when the plan is listed in routine[].g; a product without g (added elsewhere on the
   site) belongs to every plan whose concern or preference it targets, and to "Essentials" when it targets none.
   Storage: part of My Beauty Profile (localStorage bp-beauty-profile, saved to the account by bp-profile-sync.js):
@@ -163,29 +164,60 @@
       render(f);
     }
     function schedText(r) { var t = timeOf(r); return L['sc_' + t] + ' \u00b7 ' + (r.p.step === 6 ? L.sc_twice : L.sc_daily); }
+    function wizSeq(W) {              // the pages of New plan: a skin goal goes step by step, then a last check; other goals have one product page
+      var k = W.c && goalKey(W.c);
+      return !W.c || (k && k.col === 5) ? ['goal', 's1', 's2', 's3', 's4', 's5', 'miss', 'plan'] : ['goal', 'picks', 'plan'];
+    }
+    function inWizPlan(h) { var r = rowOf(h); return !!(r && Array.isArray(r.x.g) && r.x.g.indexOf(S.wiz.c) >= 0); }
+    function wizStepHtml(st) {          // one step of the routine: the best matches for the goal at this step, best first
+      var list = (stepTop(S.wiz.c) || [])[st - 1] || [], waiting = false;
+      var rows = list.map(function (c, i) {
+        var pr = GAPROW[c.h];
+        if (pr === undefined) { GAPROW[c.h] = null; load(c.h).then(function (x) { GAPROW[c.h] = x || false; if (S.wiz) render(); }); }
+        if (pr === null || pr === undefined) { waiting = true; return ''; }
+        var v = pr && pr.variants.filter(function (q) { return q.available; })[0]; if (!v) return '';
+        var on = inWizPlan(c.h), h = esc(c.h);
+        return '<div class="bp-pl__steprow"><a class="bp-pl__step" href="' + esc(pr.url) + '">' + (pr.image ? '<img src="' + esc(pr.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') +
+          '<span class="bp-pl__st">' + (i === 0 ? '<em class="bp-pl__best">' + esc(L.best_k) + '</em>' : '') + '<b>' + esc(pr.title) + '</b><small>' + esc([money(v.price), v.pack, c.lv ? L['lv_' + c.lv] : '', c.t ? T('sh_target', { goal: goalLabel(S.wiz.c).toLowerCase() }) : ''].filter(Boolean).join(' \u00b7 ')) + '</small></span></a>' +
+          (on ? '<button type="button" class="bp-pl__btn is-on" data-plan-wiz-rm="' + h + '" data-k="ws-' + h + '" aria-pressed="true">' + esc(L.in_plan) + '</button>'
+            : '<button type="button" class="bp-pl__btn" data-mr-add="' + h + '" data-v="' + v.id + '" data-w="' + (Number(v.weeks) || 0) + '" data-k="ws-' + h + '">' + esc(L.add_this) + '</button>') + '</div>';
+      }).join('');
+      return '<div class="bp-pl__card bp-pl__wizstep">' + (rows || '<p class="bp-pl__p">' + esc(waiting || !stepTop(S.wiz.c) ? L.no_picks : L.ws_none) + '</p>') + '</div>';
+    }
     function wizHtml(pf) {
-      var W = S.wiz, used = {}, body2 = '', dis = '';
+      var W = S.wiz, used = {}, body2 = '', dis = '', seq = wizSeq(W), pg = seq[W.step - 1], title = '', hint = '';
       goalsOf(pf).forEach(function (g) { used[g.c] = 1; });
-      if (W.step === 1) {
+      if (pg === 'goal') {
+        title = L.w1_t; hint = L.w1_h;
         (W.groups || []).forEach(function (gr) {
           var items = gr.items.filter(function (k) { return !used[k.id]; });
           if (items.length) body2 += '<p class="bp-pl__kick2">' + esc(L['grp_' + gr.g] || gr.g) + '</p><div class="bp-pl__chips bp-pl__chips--wrap">' + items.map(function (k) {
             return '<button type="button" data-plan-wiz-c="' + esc(k.id) + '" data-k="wc-' + esc(k.id) + '" aria-pressed="' + (W.c === k.id) + '">' + esc(k.label) + '</button>'; }).join('') + '</div>';
         });
         if (!W.c) dis = ' disabled';
-      } else if (W.step === 2) {
-        body2 = '<div class="bp-pl__picks" data-plan-picks="' + esc(W.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div>' + gapsHtml(W.c);
+      } else if (pg === 'picks') {
+        title = L.w2_t; hint = L.w2_h;
+        body2 = '<div class="bp-pl__picks" data-plan-picks="' + esc(W.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div>';
+      } else if (pg.charAt(0) === 's') {
+        var st = Number(pg.charAt(1));
+        title = L['step_' + st]; hint = L.ws_h;
+        body2 = wizStepHtml(st);
+      } else if (pg === 'miss') {
+        title = L.wm_t; hint = L.wm_h;
+        body2 = gapsHtml(W.c) || '<div class="bp-pl__card"><p class="bp-pl__alldone">' + esc(L.wm_ok) + '</p></div>';
       } else {
+        title = L.w3_t; hint = L.w3_h;
         var mine = S.rows.filter(function (r) { return Array.isArray(r.x.g) && r.x.g.indexOf(W.c) >= 0; });
         body2 = '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.w_sched) + '</p>' + (mine.length ? mine.map(function (r) { return '<p class="bp-pl__p"><b>' + esc(r.p.title) + '</b><br>' + esc(schedText(r)) + '</p>'; }).join('') : '<p class="bp-pl__p">' + esc(L.w_noprod) + '</p>') + '</div>' +
           '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.su_len) + '</p><div class="bp-pl__chips bp-pl__chips--wrap">' + [4, 8, 12, 16].map(function (n) { return '<button type="button" data-plan-wiz-w="' + n + '" data-k="ww-' + n + '" aria-pressed="' + (W.w === n) + '">' + esc(T('weeks', { n: n })) + '</button>'; }).join('') + '</div>' +
           '<p class="bp-pl__p">' + esc(T('w_sum', { n: W.w, date: fmtDate(addDays(new Date(), W.w * 7), { day: 'numeric', month: 'long', year: 'numeric' }) })) + '</p></div>';
       }
-      var bars = ''; for (var k = 1; k <= 3; k++) bars += '<i class="' + (k < W.step ? 'is-done' : k === W.step ? 'is-now' : '') + '"></i>';
+      var bars = ''; for (var k = 1; k <= seq.length; k++) bars += '<i class="' + (k < W.step ? 'is-done' : k === W.step ? 'is-now' : '') + '"></i>';
+      var added = pg.charAt(0) === 's' && pg !== 'goal' && S.rows.some(function (r) { return r.p.step === Number(pg.charAt(1)) && inWizPlan(r.x.h); });
       return '<div class="bp-pl__wiz" role="region" aria-label="' + esc(L.add_goal) + '" tabindex="-1" data-plan-wiz>' +
-        '<div class="bp-pl__bars">' + bars + '</div><p class="bp-pl__kick2">' + esc(T('wiz_new', { i: W.step })) + '</p><h2 class="bp-pl__wizh">' + esc(L['w' + W.step + '_t']) + '</h2><p class="bp-pl__p">' + esc(L['w' + W.step + '_h']) + '</p>' +
+        '<div class="bp-pl__bars">' + bars + '</div><p class="bp-pl__kick2">' + esc(T('wiz_new', { i: W.step, n: seq.length })) + '</p><h2 class="bp-pl__wizh">' + esc(title) + '</h2><p class="bp-pl__p">' + esc(hint) + '</p>' +
         '<div class="bp-pl__wizbody">' + body2 + '</div><div class="bp-pl__wizfoot"><button type="button" class="bp-pl__btn" data-plan-wiz-back data-k="wiz-back">' + esc(W.step === 1 ? L.cancel : L.back) + '</button>' +
-        '<button type="button" class="bp-pl__go" data-plan-wiz-next data-k="wiz-next"' + dis + '>' + esc(W.step === 3 ? L.start_goal : L.wnext) + '</button></div></div>';
+        '<button type="button" class="bp-pl__go" data-plan-wiz-next data-k="wiz-next"' + dis + '>' + esc(pg === 'plan' ? L.start_goal : /^s\d$/.test(pg) && !added ? L.skip_step : L.wnext) + '</button></div></div>';
     }
     function startGoal() {
       var W = S.wiz, it = W.item, t = iso(new Date());
@@ -554,21 +586,20 @@
     }
     /* ---- a plan that is being built: which of the five steps it does not cover yet, with the best match for each ---- */
     var SB = {}, GAPROW = {};
-    function stepBest(c) {             // skin goals only: per step, the best product for the goal (else the best for the profile)
+    function stepTop(c) {              // skin goals only: per step, the six best products, those that target the goal first
       var D = window.BPProfile && window.BPProfile._D, k = goalKey(c); if (!D || !D.p || !k || k.col !== 5) return null;
       var pf = profile() || {}, sig = c + JSON.stringify([pf.skin_type, pf.concerns, pf.avoid, pf.groups, pf.budget]);
       if (SB[sig]) return SB[sig];
-      var best = [], any = [], mix = function (t) { var x = 7; for (var j = 0; j < t.length; j++) x = (x * 31 + t.charCodeAt(j)) | 0; return x; };
-      var better = function (a, b) { return !b || a.s > b.s || (a.s === b.s && mix(a.h) < mix(b.h)); };
+      var by = [[], [], [], [], []], mix = function (t) { var x = 7; for (var j = 0; j < t.length; j++) x = (x * 31 + t.charCodeAt(j)) | 0; return x; };
       Object.keys(D.p).forEach(function (h) {
         var r = D.p[h]; if (!(r[2] >= 0 && r[2] <= 4) || !r[3]) return;
         var e = window.BPProfile.evaluate(h); if (!e || !e.cosmetic || e.alerts.length || e.level === 'allergen' || e.level === 'review') return;
-        var cand = { h: h, s: (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) };
-        if (better(cand, any[r[2]])) any[r[2]] = cand;
-        if ((r[5] || []).indexOf(k.i) >= 0 && better(cand, best[r[2]])) best[r[2]] = cand;
+        var t = (r[5] || []).indexOf(k.i) >= 0;
+        by[r[2]].push({ h: h, t: t, lv: e.level === 'great' || e.level === 'good' ? e.level : '', s: (t ? 3 : 0) + (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) });
       });
-      return (SB[sig] = [0, 1, 2, 3, 4].map(function (st) { var x = best[st] || any[st]; return x ? x.h : null; }));
+      return (SB[sig] = by.map(function (l) { return l.sort(function (a, b) { return b.s - a.s || mix(a.h) - mix(b.h); }).slice(0, 6); }));
     }
+    function stepBest(c) { var t = stepTop(c); return t && t.map(function (l) { return l[0] ? l[0].h : null; }); }
     function gapsHtml(c) {
       var sb = stepBest(c); if (!sb) return '';
       var have = {}; S.rows.forEach(function (r) { if (Array.isArray(r.x.g) && r.x.g.indexOf(c) >= 0) have[r.p.step] = 1; });
@@ -834,7 +865,13 @@
         if ((b = q('[data-plan-wiz-c]'))) { W.c = b.dataset.planWizC; W.item = null; (W.groups || []).forEach(function (gr) { gr.items.forEach(function (k) { if (k.id === W.c) W.item = k; }); }); return render(); }
         if ((b = q('[data-plan-wiz-w]'))) { W.w = Number(b.dataset.planWizW); return render(); }
         if (q('[data-plan-wiz-back]')) { if (W.step === 1) return closeWiz(); W.step--; return render('wiz-back'); }
-        if (q('[data-plan-wiz-next]')) { if (W.step === 1 && !W.c) return; if (W.step === 3) return startGoal(); W.step++; return render('wiz-next'); }
+        if (q('[data-plan-wiz-next]')) { if (W.step === 1 && !W.c) return; if (W.step >= wizSeq(W).length) return startGoal(); W.step++; return render('wiz-next'); }
+        if ((b = q('[data-plan-wiz-rm]'))) {          // take a product back out of the plan being built
+          var wh = b.dataset.planWizRm;
+          setProfile(function (p) { p.routine = (p.routine || []).filter(function (x) { if (x.h !== wh || !Array.isArray(x.g)) return true; x.g = x.g.filter(function (c) { return c !== W.c; }); return x.g.length > 0 || W.added.indexOf(wh) < 0; }); });
+          document.dispatchEvent(new CustomEvent('bp:routine'));
+          return;
+        }
         if (q('[data-plan-goal]')) S.wiz = null;        // choosing a goal leaves the steps
         else return;
       }

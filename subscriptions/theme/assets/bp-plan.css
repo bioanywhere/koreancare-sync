@@ -301,3 +301,10 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__gap{display:grid;gap:8px;align-content:start;justify-items:start;padding:16px;border:1.5px dashed var(--bp-ink-3);border-radius:16px}
 .bp-pl__gap .bp-pl__steprow{border-top:0;width:100%}
 .bp-pl__gap .bp-pl__step{padding:4px 0}
+/* new plan: one page per step */
+.bp-pl__wizstep{gap:0}
+.bp-pl__wizstep .bp-pl__steprow:first-child{border-top:0}
+.bp-pl__wizstep .bp-pl__btn{flex:none;white-space:nowrap}
+.bp-pl__btn.is-on{background:var(--bp-ink);border-color:var(--bp-ink);color:var(--bp-bg)}
+.bp-pl__best{font-style:normal;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bp-accent-ink,var(--bp-ink-2))}
+@media (max-width:749px){.bp-pl__wizstep .bp-pl__steprow{flex-wrap:wrap}.bp-pl__wizstep .bp-pl__btn{margin:0 0 12px 56px}}
