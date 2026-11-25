@@ -340,3 +340,10 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__seg button[aria-pressed="true"]{background:var(--bp-ink);color:var(--bp-bg)}
 .bp-pl__seg button:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
 .bp-plan-page .bp-mr__save{background:var(--bp-bg)}
+@media (max-width:749px){
+  .bp-plan-page .bp-mr__list{padding:4px 16px}
+  .bp-plan-page .bp-mr__controls{gap:8px 10px}
+  .bp-plan-page .bp-mr__field{flex:1 1 100%;max-width:none}
+  .bp-plan-page .bp-mr__field--qty{flex:0 0 72px}
+  .bp-plan-page .bp-mr__field--time{flex:1 1 120px}
+}
