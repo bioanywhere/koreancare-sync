@@ -243,3 +243,10 @@ not unlocked; unlocked products stay, without a plan ("Essentials"). The product
 this plan" (`data-add-label`), and a missing-step suggestion added while a plan is selected joins that plan.
 With six plans, New plan and Follow say so instead of doing nothing. On phones the selected plan is kept in view
 in the plan row, which is redrawn on every update.
+
+## Missing steps while building a plan
+
+Step 2 of New plan shows, under the product picker, "Your plan is missing a step": for each of the five steps not
+yet covered by a product added to this plan, the best match for the goal (else for the profile), with "Add to this
+plan" and "Add all N suggestions". `stepBest()` and `gapsHtml()` in `assets/bp-plan.js`. Skin goals only: hair,
+body and make-up plans do not get skincare steps suggested.

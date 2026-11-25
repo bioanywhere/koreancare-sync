@@ -174,7 +174,7 @@
         });
         if (!W.c) dis = ' disabled';
       } else if (W.step === 2) {
-        body2 = '<div class="bp-pl__picks" data-plan-picks="' + esc(W.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div>';
+        body2 = '<div class="bp-pl__picks" data-plan-picks="' + esc(W.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div>' + gapsHtml(W.c);
       } else {
         var mine = S.rows.filter(function (r) { return Array.isArray(r.x.g) && r.x.g.indexOf(W.c) >= 0; });
         body2 = '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.w_sched) + '</p>' + (mine.length ? mine.map(function (r) { return '<p class="bp-pl__p"><b>' + esc(r.p.title) + '</b><br>' + esc(schedText(r)) + '</p>'; }).join('') : '<p class="bp-pl__p">' + esc(L.w_noprod) + '</p>') + '</div>' +
@@ -552,6 +552,39 @@
         return '<button type="button" class="bp-pl__tpl" data-plan-tpl="' + esc(t.c) + '" data-k="tpl-' + esc(t.c) + '"><span class="bp-pl__tag">' + esc(mineG[t.c] ? L.tpl_following : L.tpl_by) + '</span><strong>' + esc(T('tpl_title', { goal: t.label })) + '</strong><span>' + esc(T('tpl_meta', { n: t.hs.length, price: money(t.cost * 100), w: t.w })) + '</span></button>'; }).join('') +
         '<button type="button" class="bp-pl__tpl bp-pl__tpl--own" data-plan-goals-open data-k="tpl-own"><span class="bp-pl__tag">' + esc(L.tpl_own_k) + '</span><strong>' + esc(L.tpl_own) + '</strong><span>' + esc(L.tpl_own_x) + '</span></button></div>';
     }
+    /* ---- a plan that is being built: which of the five steps it does not cover yet, with the best match for each ---- */
+    var SB = {}, GAPROW = {};
+    function stepBest(c) {             // skin goals only: per step, the best product for the goal (else the best for the profile)
+      var D = window.BPProfile && window.BPProfile._D, k = goalKey(c); if (!D || !D.p || !k || k.col !== 5) return null;
+      var pf = profile() || {}, sig = c + JSON.stringify([pf.skin_type, pf.concerns, pf.avoid, pf.groups, pf.budget]);
+      if (SB[sig]) return SB[sig];
+      var best = [], any = [], mix = function (t) { var x = 7; for (var j = 0; j < t.length; j++) x = (x * 31 + t.charCodeAt(j)) | 0; return x; };
+      var better = function (a, b) { return !b || a.s > b.s || (a.s === b.s && mix(a.h) < mix(b.h)); };
+      Object.keys(D.p).forEach(function (h) {
+        var r = D.p[h]; if (!(r[2] >= 0 && r[2] <= 4) || !r[3]) return;
+        var e = window.BPProfile.evaluate(h); if (!e || !e.cosmetic || e.alerts.length || e.level === 'allergen' || e.level === 'review') return;
+        var cand = { h: h, s: (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) };
+        if (better(cand, any[r[2]])) any[r[2]] = cand;
+        if ((r[5] || []).indexOf(k.i) >= 0 && better(cand, best[r[2]])) best[r[2]] = cand;
+      });
+      return (SB[sig] = [0, 1, 2, 3, 4].map(function (st) { var x = best[st] || any[st]; return x ? x.h : null; }));
+    }
+    function gapsHtml(c) {
+      var sb = stepBest(c); if (!sb) return '';
+      var have = {}; S.rows.forEach(function (r) { if (Array.isArray(r.x.g) && r.x.g.indexOf(c) >= 0) have[r.p.step] = 1; });
+      var cards = [1, 2, 3, 4, 5].filter(function (st) { return !have[st] && sb[st - 1]; }).map(function (st) {
+        var h = sb[st - 1], pr = GAPROW[h];
+        if (pr === undefined) { GAPROW[h] = null; load(h).then(function (x) { GAPROW[h] = x || false; if (S.wiz) render(); }); }
+        if (!pr) return '';
+        var v = pr.variants.filter(function (q) { return q.available; })[0]; if (!v) return '';
+        return '<div class="bp-pl__gap"><p class="bp-pl__kick2">' + esc(L['step_' + st]) + '</p><b>' + esc(T('gap_no', { name: (L.gap_names || [])[st - 1] || '' })) + '</b><div class="bp-pl__steprow"><a class="bp-pl__step" href="' + esc(pr.url) + '">' +
+          (pr.image ? '<img src="' + esc(pr.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') + '<span class="bp-pl__st"><b>' + esc(pr.title) + '</b><small>' + esc([money(v.price), v.pack].filter(Boolean).join(' \u00b7 ')) + '</small></span></a></div>' +
+          '<button type="button" class="bp-pl__btn" data-mr-add="' + esc(h) + '" data-v="' + v.id + '" data-w="' + (Number(v.weeks) || 0) + '" data-k="gap-' + st + '">' + esc(L.add_this) + '</button></div>';
+      }).filter(Boolean);
+      if (!cards.length) return '';
+      return '<div class="bp-pl__card" data-plan-gaps><div class="bp-pl__cardh"><h3>' + esc(L.gap_h) + '</h3></div><p class="bp-pl__p">' + esc(L.gap_x) + '</p>' +
+        (cards.length > 1 ? '<button type="button" class="bp-pl__btn" data-plan-gapall data-k="gap-all">' + esc(T('gap_all', { n: cards.length })) + '</button>' : '') + '<div class="bp-pl__gaps">' + cards.join('') + '</div></div>';
+    }
     function nextUnlockHtml() {        // on today's page: the locked product that would add the most to the day
       var r = S.rows.filter(function (x) { return inGoal(x) && stateOf(x) === 'locked' && x.v.available; })[0]; if (!r) return '';
       var n = timeOf(r) === 'both' ? 2 : 1;
@@ -767,6 +800,20 @@
         }, 0);
         return;
       }            // the product list handles its own buttons (bp-subscribe.js)
+      if (q('[data-plan-gapall]') && S.wiz) {
+        var gw = S.wiz, btns = [].slice.call(page.querySelectorAll('[data-plan-gaps] [data-mr-add]'));
+        setProfile(function (p) {
+          p.routine = Array.isArray(p.routine) ? p.routine : [];
+          btns.forEach(function (x) {
+            var ex = p.routine.filter(function (y) { return y.h === x.dataset.mrAdd; })[0];
+            if (!ex) { ex = { h: x.dataset.mrAdd, v: Number(x.dataset.v), w: Number(x.dataset.w) || 0, q: 1, s: true, g: [] }; p.routine.push(ex); } else ex.g = planIds(p, ex);
+            if (ex.g.indexOf(gw.c) < 0) ex.g.push(gw.c);
+            if (gw.added.indexOf(ex.h) < 0) gw.added.push(ex.h);
+          });
+        });
+        document.dispatchEvent(new CustomEvent('bp:routine'));
+        return;
+      }
       if ((b = q('[data-mr-add]'))) {       // a product of a goal: add it to the routine
         var nh = b.dataset.mrAdd, nv = Number(b.dataset.v), nw = Number(b.dataset.w) || 0;
         var pc = S.wiz ? S.wiz.c : (isPlan(profile() || {}) ? S.goal : '');
