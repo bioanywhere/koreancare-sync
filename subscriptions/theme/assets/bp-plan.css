@@ -312,3 +312,10 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__prodh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:8px}
 .bp-pl__prodh h3{margin:0;font-size:1.125rem;font-weight:700}
 .bp-pl__prodh span{font-size:.875rem;font-weight:600;color:var(--bp-ink-2)}
+/* missing steps: room between the text, the add-all button and the suggestions */
+.bp-pl__card[data-plan-gaps]{gap:16px}
+.bp-pl__card[data-plan-gaps]>.bp-pl__cardh+.bp-pl__p{margin-top:-10px;max-width:60ch}
+.bp-pl__card[data-plan-gaps]>.bp-pl__btn{justify-self:start}
+.bp-pl__gaps{gap:16px}
+.bp-pl__gap{gap:10px;padding:20px}
+.bp-pl__gap>.bp-pl__btn{margin-top:4px}
