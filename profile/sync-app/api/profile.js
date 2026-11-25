@@ -68,6 +68,8 @@ function clean(p) {
       })
     : [];
   // have: routine steps (1-5) the customer covers with a product from elsewhere
+  // saved: Discover plans the customer bookmarked
+  out.saved = Array.isArray(p.saved) ? [...new Set(p.saved.filter((c) => typeof c === 'string' && /^[a-z0-9-]{1,90}$/.test(c)))].slice(0, 60) : [];
   out.have = Array.isArray(p.have) ? [...new Set(p.have.filter((n) => Number.isInteger(n) && n >= 1 && n <= 5))] : [];
   // goals: up to 6 things to work on, in priority order (c concern handle or "x-" preference slug, w weeks, d start,
   // r review answer, rd review date, p paused since, a the goal added its preference). past: archived goals.
@@ -80,6 +82,12 @@ function clean(p) {
     if (isDate(g.p)) o.p = g.p;
     if (g.a === 1) o.a = 1;
     if (typeof g.n === 'string' && g.n.trim()) o.n = g.n.trim().slice(0, 40);   // n: the name the customer gave the plan
+    // src: the Discover plan this one was copied from (id, k kind, by creator name). pub: published to Discover.
+    if (g.src && typeof g.src === 'object' && typeof g.src.id === 'string' && /^[a-z0-9-]{1,90}$/.test(g.src.id)) {
+      o.src = { id: g.src.id, k: ['official', 'expert', 'brand', 'community'].includes(g.src.k) ? g.src.k : 'official' };
+      if (typeof g.src.by === 'string' && g.src.by.trim()) o.src.by = g.src.by.trim().slice(0, 60);
+    }
+    if (g.pub === 1) o.pub = 1;
     return o;
   });
   out.past = (Array.isArray(p.past) ? p.past : []).filter((g) => isGoal(g) && !seen.has(g.c) && seen.add(g.c)).slice(0, 12).map((g) => ({ c: g.c, w: int(g.w, 1, 52, 12) }));
@@ -97,6 +105,92 @@ function clean(p) {
   return out;
 }
 
+/* ---- Discover: plans customers publish for others to copy, with join counts and ratings ----
+   Kept in app-owned metafields on the app installation, in 8 shards (m0..m7) of at most 40 plans each. A plan holds
+   no free text: goal id, product handles, weeks, and the creator's first name only if they chose to show it.
+   Each customer's own ratings and joins live in their customer metafield ($app:beauty_profile.market), so a customer
+   counts once. Plan ids are an HMAC of customer id and goal, so they do not reveal the customer. */
+const MNS = 'beauty_plans', SHARDS = 8, PER = 40, TAGS = 3;
+const isHandle = (h) => typeof h === 'string' && /^[a-z0-9][a-z0-9-]{0,254}$/.test(h);
+const isGoalId = (c) => typeof c === 'string' && /^[a-z0-9-]{1,80}$/.test(c);
+const isPlanId = (c) => typeof c === 'string' && /^[a-z0-9-]{1,90}$/.test(c);
+const shardOf = (id) => parseInt(crypto.createHash('sha256').update(id).digest('hex').slice(0, 6), 16) % SHARDS;
+async function readMarket(shop) {
+  const parts = Array.from({ length: SHARDS }, (_, i) => `m${i}:metafield(namespace:"${MNS}",key:"m${i}"){value}`).join(' ');
+  const d = await gql(shop, `{currentAppInstallation{id ${parts}}}`, {});
+  const inst = d.currentAppInstallation, shards = [];
+  for (let i = 0; i < SHARDS; i++) { let v = {}; try { v = inst['m' + i] ? JSON.parse(inst['m' + i].value) : {}; } catch (e) { v = {}; } shards.push(v && typeof v === 'object' ? v : {}); }
+  return { inst: inst.id, shards };
+}
+async function writeShard(shop, inst, i, data) {
+  const d = await gql(shop, 'mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}', { m: [{ ownerId: inst, namespace: MNS, key: 'm' + i, type: 'json', value: JSON.stringify(data) }] });
+  if (d.metafieldsSet.userErrors.length) throw new Error('market save');
+}
+const publicPlan = (p) => ({ id: p.id, c: p.c, hs: p.hs, w: p.w, k: p.k, by: p.by || '', at: p.at, j: p.j || 0, rn: p.rn || 0, rs: p.rs || 0, tg: p.tg || [0, 0, 0] });
+async function readMine(shop, owner) {
+  const d = await gql(shop, 'query($id:ID!,$ns:String!){customer(id:$id){firstName displayName tags metafield(namespace:$ns,key:"market"){value}}}', { id: owner, ns: NS });
+  let mine = {}; try { mine = d.customer && d.customer.metafield ? JSON.parse(d.customer.metafield.value) : {}; } catch (e) { mine = {}; }
+  if (!mine || typeof mine !== 'object') mine = {};
+  mine.rated = mine.rated && typeof mine.rated === 'object' ? mine.rated : {}; mine.joined = Array.isArray(mine.joined) ? mine.joined : [];
+  return { mine, customer: d.customer || {} };
+}
+async function writeMine(shop, owner, mine) {
+  const keys = Object.keys(mine.rated).slice(-200), rated = {}; keys.forEach((k) => { rated[k] = mine.rated[k]; });
+  await gql(shop, 'mutation($m:[MetafieldsSetInput!]!){metafieldsSet(metafields:$m){userErrors{message}}}', { m: [{ ownerId: owner, namespace: NS, key: 'market', type: 'json', value: JSON.stringify({ rated, joined: mine.joined.slice(-200) }) }] });
+}
+async function market(req, send, shop, secret, id, body) {
+  const owner = id ? 'gid://shopify/Customer/' + id : null;
+  const planId = (c) => 'u' + crypto.createHmac('sha256', secret).update(id + ':' + c).digest('hex').slice(0, 14);
+  if (req.method === 'GET') {
+    const m = await readMarket(shop), plans = [];
+    m.shards.forEach((s) => Object.keys(s).forEach((k) => plans.push(publicPlan(s[k]))));
+    const out = { signedIn: !!owner, plans };
+    if (owner) { const r = await readMine(shop, owner); out.rated = r.mine.rated; out.mine = plans.filter((p) => p.id === planId(p.c)).map((p) => p.id); }
+    return send(200, out);
+  }
+  if (!owner) return send(200, { signedIn: false });
+  const act = body.market;
+  if (act === 'publish' || act === 'unpublish') {
+    if (!isGoalId(body.c)) return send(400, { error: 'bad_plan' });
+    const pid = planId(body.c), i = shardOf(pid), m = await readMarket(shop), sh = m.shards[i];
+    if (act === 'unpublish') { delete sh[pid]; await writeShard(shop, m.inst, i, sh); return send(200, { signedIn: true, unpublished: pid }); }
+    const hs = [...new Set((Array.isArray(body.hs) ? body.hs : []).filter(isHandle))].slice(0, 12);
+    if (hs.length < 2) return send(400, { error: 'too_few_products' });
+    if (!sh[pid] && Object.keys(sh).length >= PER) return send(409, { error: 'market_full' });
+    const { customer } = await readMine(shop, owner), tags = customer.tags || [];
+    const k = tags.includes('bp-expert') ? 'expert' : tags.includes('bp-brand') ? 'brand' : 'community';
+    const by = k !== 'community' ? String(customer.displayName || '').slice(0, 60) : body.name === true ? String(customer.firstName || '').slice(0, 30) : '';
+    const old = sh[pid] || {};
+    sh[pid] = { id: pid, c: body.c, hs, w: Number.isInteger(body.w) && body.w >= 1 && body.w <= 52 ? body.w : 12, k, by, at: old.at || new Date().toISOString().slice(0, 10), j: old.j || 0, rn: old.rn || 0, rs: old.rs || 0, tg: old.tg || [0, 0, 0] };
+    await writeShard(shop, m.inst, i, sh);
+    return send(200, { signedIn: true, published: publicPlan(sh[pid]) });
+  }
+  if (act === 'rate' || act === 'join') {
+    if (!isPlanId(body.id)) return send(400, { error: 'bad_plan' });
+    const { mine } = await readMine(shop, owner);
+    const official = /^bp-/.test(body.id), i = shardOf(body.id), m = await readMarket(shop), sh = m.shards[i];
+    if (!sh[body.id]) {                    // official plans are made in the browser; they get a counter the first time someone rates or joins one
+      if (!official || !isGoalId(body.id.slice(3)) || Object.keys(sh).length >= PER + 30) return send(404, { error: 'no_plan' });
+      sh[body.id] = { id: body.id, c: body.id.slice(3), hs: [], w: 12, k: 'official', by: '', at: '', j: 0, rn: 0, rs: 0, tg: [0, 0, 0] };
+    }
+    const p = sh[body.id]; p.tg = Array.isArray(p.tg) ? p.tg : [0, 0, 0];
+    if (act === 'join') {
+      if (!mine.joined.includes(body.id)) { mine.joined.push(body.id); p.j = (p.j || 0) + 1; }
+    } else {
+      const stars = Number.isInteger(body.stars) && body.stars >= 1 && body.stars <= 5 ? body.stars : 0;
+      if (!stars) return send(400, { error: 'bad_rating' });
+      const tags = [...new Set((Array.isArray(body.tags) ? body.tags : []).filter((t) => Number.isInteger(t) && t >= 0 && t < TAGS))];
+      const prev = mine.rated[body.id];
+      if (Array.isArray(prev)) { p.rn = Math.max(0, (p.rn || 0) - 1); p.rs = Math.max(0, (p.rs || 0) - prev[0]); (prev[1] || []).forEach((t) => { p.tg[t] = Math.max(0, (p.tg[t] || 0) - 1); }); }
+      p.rn = (p.rn || 0) + 1; p.rs = (p.rs || 0) + stars; tags.forEach((t) => { p.tg[t] = (p.tg[t] || 0) + 1; });
+      mine.rated[body.id] = [stars, tags];
+    }
+    await writeShard(shop, m.inst, i, sh); await writeMine(shop, owner, mine);
+    return send(200, { signedIn: true, plan: publicPlan(p), rated: mine.rated[body.id] || null });
+  }
+  return send(400, { error: 'bad_action' });
+}
+
 module.exports = async (req, res) => {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store, private');
@@ -106,8 +200,11 @@ module.exports = async (req, res) => {
     if (!shop || !secret || !process.env.SHOPIFY_CLIENT_ID) return send(503, { error: 'not_configured' });
     const q = req.query || {};
     if (!verify(q, secret) || q.shop !== shop) return send(401, { error: 'bad_signature' });
-    const id = q.logged_in_customer_id;
-    if (!id || !/^\d+$/.test(String(id))) return send(200, { signedIn: false });
+    const id = q.logged_in_customer_id, known = !!id && /^\d+$/.test(String(id));
+    let mbody = req.body;
+    if (typeof mbody === 'string') { try { mbody = JSON.parse(mbody); } catch (e) { mbody = null; } }
+    if ((req.method === 'GET' && q.market) || (req.method === 'POST' && mbody && typeof mbody === 'object' && mbody.market)) return await market(req, send, shop, secret, known ? String(id) : '', mbody || {});
+    if (!known) return send(200, { signedIn: false });
     const owner = 'gid://shopify/Customer/' + id;
 
     if (req.method === 'GET') {
