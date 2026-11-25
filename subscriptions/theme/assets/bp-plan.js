@@ -71,7 +71,7 @@
     after.className = 'bp-pl bp-pl--after'; (panel.parentNode || page).appendChild(after);
     var mrTop = document.createElement('div'); mrTop.className = 'bp-pl bp-pl__mrtop';       // heading and step filter of the product list, kept inside the list's own box
     if (mrBody) mrBody.parentNode.insertBefore(mrTop, mrBody);
-    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, tpl: null, tplRows: null, del: null, ptab: 'products', pstep: 'all' }, TABS = ['discover', 'progress', 'calendar'], PF = null;       // S.tab is also 'plan': the screen of the plan chosen in the list, with its products
+    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, tpl: null, tplRows: null, del: null, pstep: 'all' }, TABS = ['discover', 'plan', 'progress', 'calendar', 'settings'], PF = null;       // S.tab is also 'plan': the screen of the plan chosen in the list, with its products
     (function () {       // which tab to open: ?tab=, #routine / #progress, else the last one used
       var m = /[?&]tab=(today|calendar|routine|products|setup|progress|discover)/.exec(location.search), hs = location.hash.replace('#', '');
       var has = activeGoals(profile() || {}).length > 0;       // with a plan the page opens on today; without one, on Discover
@@ -260,7 +260,7 @@
       var name = goalLabel(g.c), end = addDays(fromIso(g.d), g.w * 7 + (g.p ? Math.max(0, daysSince(g.p)) : 0)), endS = iso(end).replace(/-/g, ''), nextS = iso(addDays(end, 1)).replace(/-/g, '');
       var cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(T('cal_title', { goal: name })) + '&dates=' + endS + '/' + nextS + '&details=' + encodeURIComponent(location.origin + location.pathname + '?tab=progress');
       var del = S.del === g.c ? '<div class="bp-pl__card"><p class="bp-pl__p"><b>' + esc(T('del_ask', { goal: name })) + '</b></p><div class="bp-pl__acts"><button type="button" class="bp-pl__go" data-plan-del-yes="' + esc(g.c) + '" data-k="del-yes">' + esc(L.del_yes) + '</button><button type="button" class="bp-pl__btn" data-plan-del-no data-k="su-del">' + esc(L.cancel) + '</button></div></div>' : '';
-      if (S.ptab !== 'settings') return '<div class="bp-pl__panel"><div class="bp-pl__card"><div class="bp-pl__picks" data-plan-picks="' + esc(g.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__kick2">' + esc(L.su_prod) + '</p><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div></div></div>';
+      if (S.tab !== 'settings') return '<div class="bp-pl__panel"><div class="bp-pl__card"><div class="bp-pl__picks" data-plan-picks="' + esc(g.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__kick2">' + esc(L.su_prod) + '</p><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div></div></div>';
       return '<div class="bp-pl__panel"><div class="bp-pl__card"><label class="bp-pl__kick2" for="bp-pl-name">' + esc(L.su_name) + '</label><div class="bp-pl__namerow"><input class="bp-pl__input" id="bp-pl-name" type="text" maxlength="40" value="' + esc(name) + '" data-plan-name data-k="su-name"><button type="button" class="bp-pl__btn" data-plan-rename="' + esc(g.c) + '" data-k="su-rename">' + esc(L.save) + '</button></div></div>' +
         '<div class="bp-pl__cols"><div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.su_len) + '</p><p class="bp-pl__p">' + esc(T('su_started', { n: g.w, date: fmtDate(fromIso(g.d), { day: 'numeric', month: 'short', year: 'numeric' }) })) + '</p>' +
         '<div class="bp-pl__chips bp-pl__chips--wrap">' + [4, 8, 12, 16].map(function (n) { return '<button type="button" data-plan-len="' + n + '" data-k="len-' + n + '" aria-pressed="' + (g.w === n) + '">' + esc(T('weeks', { n: n })) + '</button>'; }).join('') + '</div></div>' +
@@ -558,7 +558,7 @@
     }
     function openTpl(c) {
       var t = (templates() || []).filter(function (x) { return x.c === c; })[0]; if (!t) return;
-      if (activeGoals(profile() || {}).some(function (g) { return g.c === c; })) return goPlan(c, 'plan-back');       // a plan already followed opens as the plan itself
+      if (activeGoals(profile() || {}).some(function (g) { return g.c === c; })) return goPlan(c, 'tab-plan');       // a plan already followed opens as the plan itself
       S.tpl = c; S.tplRows = null; render('tpl-back');
       Promise.all(t.hs.map(load)).then(function (ps) {
         if (S.tpl !== c) return;
@@ -582,18 +582,18 @@
       S.goal = t.c; S.tpl = null; S.tplRows = null; S.tab = 'plan';
       document.dispatchEvent(new CustomEvent('bp:routine'));
     }
-    function goPlan(c, focus) { if (S.goal !== c || S.tab !== 'plan') { S.ptab = 'products'; S.pstep = 'all'; } S.goal = c; S.tab = 'plan'; S.tpl = null; S.tplRows = null; S.open = null; S.sheet = null; S.msg = ''; render(focus || ''); }
-    function planHtml(pf) {            // the screen of one plan (or of all plans, or Essentials): what it is, then its products. The list itself, with delivery, quantity, total and Subscribe, is drawn by bp-subscribe.js right under this
+    function goPlan(c, focus, keep) {  // choose a plan. From the list the open tab stays (Products, Progress, Calendar or Settings); from Discover it opens on Products
+      if (S.goal !== c) S.pstep = 'all';
+      S.goal = c; if (!keep || S.tab === 'discover') S.tab = 'plan'; S.tpl = null; S.tplRows = null; S.open = null; S.sheet = null; S.msg = ''; render(focus || ''); }
+    function headHtml(pf) {            // above the tabs: the plan chosen in the list (or all plans, or Essentials)
       var g = activeGoals(pf).filter(function (x) { return x.c === S.goal; })[0], t = g && (templates() || []).filter(function (x) { return x.c === g.c; })[0];
       var rows = S.rows.filter(inGoal), total = rows.reduce(function (a, r) { return a + r.v.price * (Number(r.x.q) || 1); }, 0), have = rows.filter(unlocked).length;
       var label = g ? goalLabel(g.c) : '';
-      return '<button type="button" class="bp-pl__link" data-plan-tab="discover" data-k="plan-back">\u2190 ' + esc(L.t_discover) + '</button>' + celeHtml() +
-        '<div class="bp-pl__card"><span class="bp-pl__tag">' + esc(g ? (t ? L.tpl_by : L.tpl_own_k) : L.pl_yours) + '</span><h2 class="bp-pl__wizh">' + esc(g ? (g.n || T('tpl_title', { goal: label })) : scopeName(pf)) + '</h2>' +
+      if (!g && !rows.length && !activeGoals(pf).length) return '';
+      return '<div class="bp-pl__card bp-pl__head"><span class="bp-pl__tag">' + esc(g ? (t ? L.tpl_by : L.tpl_own_k) : L.pl_yours) + '</span><h2 class="bp-pl__wizh">' + esc(g ? (g.n || T('tpl_title', { goal: label })) : scopeName(pf)) + '</h2>' +
         (t && !g.n ? '<p class="bp-pl__p">' + esc(T('tpl_desc', { goal: label.toLowerCase() })) + '</p>' : '') +
         '<p class="bp-pl__left">' + esc(g ? T('tpl_meta', { n: rows.length, price: money(total), w: g.w }) : T('pl_meta', { n: rows.length, price: money(total) })) + '</p>' +
-        (rows.length ? '<p class="bp-pl__p">' + esc(T('pl_have', { n: have, t: rows.length })) + '</p>' : '') + '</div>' +
-        (g ? '<div class="bp-pl__seg" role="group" aria-label="' + esc(label) + '">' + ['products', 'settings'].map(function (k) { return '<button type="button" data-plan-ptab="' + k + '" data-k="pt-' + k + '" aria-pressed="' + (S.ptab === k) + '">' + esc(k === 'products' ? L.t_routine : L.pt_settings) + '</button>'; }).join('') + '</div>' : '') +
-        (S.ptab === 'settings' && g ? '' : lowHtml());
+        (rows.length ? '<p class="bp-pl__p">' + esc(T('pl_have', { n: have, t: rows.length })) + '</p>' : '') + '</div>';
     }
     function mrTopHtml() {             // above the product list: heading, then one pill per step that has a product
       var rows = S.rows.filter(inGoal), seen = {}, steps = [];
@@ -822,25 +822,26 @@
       (pf.routine || []).forEach(function (x) { by[x.h] = x; });
       S.rows.forEach(function (r) { if (by[r.x.h]) r.x = by[r.x.h]; });
       var I = info(pf), act = document.activeElement, key = focusKey || (act && page.contains(act) && act.getAttribute('data-k')) || '', H = history(pf);
-      var tabs = TABS;
-      if (tabs.indexOf(S.tab) < 0 && S.tab !== 'plan') S.tab = 'discover';
-      var shown = S.tab === 'plan' ? 'discover' : S.tab;       // the plan screen sits under Discover in the tab row
-      if (S.ptab === 'settings' && !isPlan(pf)) S.ptab = 'products';
-      page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab === 'plan' ? (S.ptab === 'settings' ? 'settings' : 'routine') : S.tab);
+      var tabs = TABS.filter(function (t) { return t !== 'settings' || isPlan(pf); });       // Settings belongs to one plan
+      if (tabs.indexOf(S.tab) < 0) S.tab = S.tab === 'settings' ? 'plan' : 'discover';
+      var shown = S.tab;
+      page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab === 'plan' ? 'routine' : S.tab);
       if (headSub) headSub.textContent = H.streak > 1 ? T('streak_head', { n: H.streak }) : L.sub;
       body.innerHTML = topHtml(pf);
-      tabsBox.innerHTML = S.wiz ? '' : '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
-        return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (shown === t) + '" aria-controls="bp-pl-panel" tabindex="' + (shown === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(L['t_' + t]) + '</button>'; }).join('') + '</div>' +
+      tabsBox.innerHTML = S.wiz ? '' : (S.tab === 'discover' ? '' : headHtml(pf)) + '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
+        return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (shown === t) + '" aria-controls="bp-pl-panel" tabindex="' + (shown === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(t === 'plan' ? L.t_routine : t === 'settings' ? L.pt_settings : L['t_' + t]) + '</button>'; }).join('') + '</div>' +
         (S.tab === 'progress' ? '<p class="bp-pl__intro">' + esc(L.progress_intro) + '</p>' : '');
       var h = '<div class="bp-pl__panel" id="bp-pl-panel" role="tabpanel" aria-labelledby="bp-pl-tab-' + shown + '">' +
-        (S.tab === 'discover' ? celeHtml() + discoverHtml(pf) : S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'plan' ? planHtml(pf) : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
+        (S.tab === 'discover' ? celeHtml() + discoverHtml(pf) : S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'plan' ? celeHtml() + lowHtml() : S.tab === 'settings' ? '' : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
       if (S.wiz) h = wizHtml(pf);
       if (S.play) h += playerHtml(pf, I);
       if (S.sheet && !S.wiz) h += sheetHtml(pf);
       panel.innerHTML = h;
       var selB = body.querySelector('.bp-pl__goals [aria-pressed="true"]'), rowB = selB && selB.parentNode;
       if (rowB && rowB.scrollWidth > rowB.clientWidth) rowB.scrollLeft = Math.max(0, selB.offsetLeft - rowB.offsetLeft - 16);
-      after.innerHTML = !S.wiz && S.tab === 'plan' && isPlan(pf) ? setupHtml(pf) : '';
+      after.innerHTML = !S.wiz && (S.tab === 'plan' || S.tab === 'settings') && isPlan(pf) ? setupHtml(pf) : '';
+      var selT = tabsBox.querySelector('[aria-selected="true"]'), rowT = selT && selT.parentNode;
+      if (rowT && rowT.scrollWidth > rowT.clientWidth) rowT.scrollLeft = Math.max(0, selT.offsetLeft - rowT.offsetLeft - 16);
       var mt = !S.wiz && S.tab === 'plan' ? mrTopHtml() : ''; if (mrTop.innerHTML !== mt) mrTop.innerHTML = mt;
       document.documentElement.classList.toggle('bp-pl-lock', !!S.play || !!S.sheet);
       applyFilter();
@@ -855,7 +856,7 @@
     }
     function setTab(t, focus) {
       if (t === 'routine') return goPlan(S.goal);       // "edit the products" links open the plan screen
-      S.tab = t; S.msg = ''; S.open = null; S.sheet = null; S.tpl = null; S.tplRows = null; try { sessionStorage.setItem('bp-plan-tab', t); } catch (e) {} render(focus ? 'tab-' + t : '');
+      S.tab = t; S.msg = ''; S.open = null; S.sheet = null; S.tpl = null; S.tplRows = null; S.del = null; try { sessionStorage.setItem('bp-plan-tab', t); } catch (e) {} render(focus ? 'tab-' + t : '');
     }
 
     page.addEventListener('change', function (e) {
@@ -997,9 +998,8 @@
         document.dispatchEvent(new CustomEvent('bp:routine'));
         return;
       }
-      if ((b = q('[data-plan-ptab]'))) { S.ptab = b.dataset.planPtab; S.del = null; return render(); }
       if ((b = q('[data-plan-pstep]'))) { S.pstep = b.dataset.planPstep; return render(); }
-      if ((b = q('[data-plan-goal]'))) return goPlan(b.dataset.planGoal);       // a plan in the list opens that plan; Progress and Calendar then show only that plan
+      if ((b = q('[data-plan-goal]'))) return goPlan(b.dataset.planGoal, '', !b.closest('[data-plan-panel]'));       // a plan in the list opens that plan; Progress and Calendar then show only that plan
       if ((b = q('[data-plan-pause]'))) {
         var gc = b.dataset.planPause, td = iso(new Date());
         setProfile(function (p) {
@@ -1045,7 +1045,7 @@
       if (e.key === 'Escape' && S.play) { S.play = null; render('start'); return; }
       var tab = e.target.closest('[role="tab"][data-plan-tab]');
       if (tab && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
-        var tl = TABS, i = tl.indexOf(S.tab === 'plan' ? 'discover' : S.tab) + (e.key === 'ArrowRight' ? 1 : tl.length - 1);
+        var tl = TABS.filter(function (t) { return t !== 'settings' || isPlan(profile() || {}); }), i = tl.indexOf(S.tab) + (e.key === 'ArrowRight' ? 1 : tl.length - 1);
         e.preventDefault(); setTab(tl[i % tl.length], true);
       }
       if (e.key === 'Tab' && S.play) {            // keep the keyboard inside the player

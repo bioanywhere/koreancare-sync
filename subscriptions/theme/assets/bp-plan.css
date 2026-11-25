@@ -353,3 +353,10 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__pager{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .bp-pl__pager span{font-size:.875rem;color:var(--bp-ink-2);text-align:center}
 .bp-pl__pager .bp-pl__btn[disabled]{opacity:.4;cursor:default}
+/* plan card above the tabs; five tabs scroll sideways on phones */
+.bp-pl__head{margin-bottom:var(--pl-gap)}
+@media (max-width:749px){
+  .bp-pl__tabs{overflow-x:auto;scrollbar-width:none}
+  .bp-pl__tabs::-webkit-scrollbar{display:none}
+  .bp-pl__tabs button{flex:none;padding:0 14px}
+}
