@@ -8,7 +8,7 @@
 /* the Routine list (snippets/bp-my-routine.liquid) is shown on the Routine tab only; its goal cards are not used here */
 .bp-plan-page .bp-mr{margin:0;padding:0;border-radius:0;background:transparent}
 .bp-plan-page .bp-mr__head,.bp-plan-page .bp-mr [data-mr-goal]{display:none}
-.bp-plan-page[data-bp-tab="routine"] .bp-pl--panel,.bp-plan-page:not([data-bp-tab="routine"]) .bp-mr{display:none}
+.bp-plan-page:not([data-bp-tab="routine"]) .bp-mr,.bp-plan-page:not([data-bp-tab="routine"]) .bp-pl--after{display:none}
 /* title and goal list */
 .bp-pl__h{margin:0;font-family:var(--font-heading--family);font-weight:700;font-size:clamp(1.75rem,4vw,2rem);line-height:1.08;letter-spacing:-.02em}
 .bp-pl__sub{margin:8px 0 16px;color:var(--bp-ink-2);font-size:1rem;line-height:1.45}
@@ -195,6 +195,31 @@ button.bp-pl__step{border:0;background:none;font:inherit;color:inherit;text-alig
 @keyframes bp-pl-shine{0%{background-position:-140% 0}100%{background-position:240% 0}}
 @keyframes bp-pl-up{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.bp-pl *{animation:none!important}}
+/* plans in the side list, product rows in the list, and the Calendar tab */
+.bp-pl__goals button{display:inline-flex;align-items:center;justify-content:space-between;gap:12px}
+.bp-pl__cnt{font-size:.75rem;opacity:.8}
+.bp-pl__rowinfo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;width:100%;flex-basis:100%;grid-column:1 / -1;margin-top:8px}
+.bp-pl__rowinfo .bp-pl__btn{flex:none;white-space:nowrap}
+.bp-pl__calhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.bp-pl__calnav{display:flex;align-items:center;gap:8px;min-width:0}
+.bp-pl__calh{margin:0;font-family:var(--font-heading--family);font-size:1.25rem;line-height:1.2}
+.bp-pl__arrow{flex:none;width:44px;height:44px;padding:0;border:1.5px solid var(--bp-btn-line);border-radius:50%;background:transparent;color:var(--bp-btn-line);font:inherit;font-size:1.25rem;line-height:1;cursor:pointer}
+.bp-pl__days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.bp-pl__days button{min-height:56px;padding:4px 2px;border:1.5px solid var(--bp-line);border-radius:14px;background:transparent;color:var(--bp-ink);font:inherit;cursor:pointer;display:grid;place-items:center;align-content:center;gap:2px}
+.bp-pl__days small{font-size:.6875rem;font-weight:700}
+.bp-pl__days b{font-size:1rem}
+.bp-pl__days button.is-today{border-color:var(--bp-accent)}
+.bp-pl__days button[aria-pressed="true"]{background:var(--bp-ink);border-color:var(--bp-ink);color:var(--bp-bg)}
+.bp-pl__week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.bp-pl__wday{min-width:0;display:grid;gap:6px;align-content:start;padding:6px 4px;border:1.5px solid transparent;border-radius:12px;background:var(--bp-bg)}
+.bp-pl__wday.is-today{border-color:var(--bp-accent)}
+.bp-pl__wday button{min-height:44px;padding:0;border:0;background:none;color:var(--bp-ink);font:inherit;cursor:pointer;display:grid;place-items:center;align-content:center}
+.bp-pl__wday small{font-size:.6875rem;font-weight:700;color:var(--bp-ink-2)}
+.bp-pl__wday span{padding:3px 2px;border-radius:6px;background:var(--bp-line);color:var(--bp-ink-2);font-size:.625rem;font-weight:700;text-align:center;overflow:hidden;white-space:nowrap}
+.bp-pl__wday span.is-own{background:var(--bp-ink);color:var(--bp-bg)}
+.bp-pl__cell--m{aspect-ratio:auto;min-height:48px;display:grid;place-items:center;align-content:center;gap:0}
+.bp-pl__cell--m small{font-size:.625rem;font-weight:600;opacity:.85}
+.bp-pl__cell--m.is-today{border:2px solid var(--bp-accent)}
 /* guided player: full screen on the inverse band */
 html.bp-pl-lock{overflow:hidden}
 .bp-pl__player{position:fixed;inset:0;z-index:1000;background:var(--bp-inverse-bg);color:var(--bp-inverse-ink);display:flex;justify-content:center;overflow-y:auto}

@@ -61,6 +61,9 @@ function clean(p) {
         if (x.o === true) { it.o = true; if (isDate(x.d)) it.d = x.d; }
         if (x.t === 'am' || x.t === 'pm' || x.t === 'both') it.t = x.t;
         if (isDate(x.b)) it.b = x.b;   // b: the day the customer started the pack in use (My plan shelf)
+        if (isDate(x.u)) it.u = x.u;   // u: the day the customer said an ordered product arrived (My plans: unlocked)
+        // g: the plans (goal ids) the product was added to; absent for products added outside a plan
+        if (Array.isArray(x.g)) it.g = [...new Set(x.g.filter((c) => typeof c === 'string' && /^[a-z0-9-]{1,80}$/.test(c)))].slice(0, 6);
         return it;
       })
     : [];

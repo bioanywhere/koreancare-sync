@@ -195,3 +195,21 @@ A routine step can be ticked only once its product is unlocked. `assets/bp-plan.
 - Any stop or locked row opens the product panel: why it is in the plan, what it unlocks, add to cart, "I already
   own this".
 - A product seen unlocked for the first time gets one banner (`localStorage` `bp-plan-seen`).
+
+## Plans instead of goals plus a routine (My plans page)
+
+The page is now "My beauty plans". A plan is a goal plus the products added to it; the customer never builds a
+routine. `assets/bp-plan.js`:
+
+- **Membership.** `routine[].g` lists the plans (goal ids) a product was added to. A product without `g` (added
+  elsewhere on the site, or before this change) belongs to every plan whose concern or preference it targets, and to
+  "Essentials" when it targets none. A product in two plans is bought and applied once.
+- **Schedule.** Time of day comes from the product (`timeOf`: sunscreen in the morning, sleeping masks and
+  cleansing oils in the evening, the rest both, or the customer's own choice in the product list). Weekly-care
+  products (`bp-weekly`) are set on Wednesdays and Sundays; everything else is daily. There is no per-product
+  frequency data and no incompatibility data yet.
+- **Tabs.** Today (unlock card, next routine, checklists), Calendar (day, week, month), Products (the product list
+  drawn by `bp-subscribe.js`, each row with its state and schedule; for one plan also products to add, length,
+  pause, archive), Progress (plan cards, milestones, last 5 weeks, streaks, questions). `?tab=today|calendar|products|progress`.
+- **New plan.** Three steps: goal, products, schedule and length. Cancelling takes back the products added for it.
+- **Sync.** `profile/sync-app/api/profile.js` keeps `routine[].g` and `routine[].u`.
