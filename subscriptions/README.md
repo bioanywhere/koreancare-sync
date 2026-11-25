@@ -264,3 +264,19 @@ After the goal, New plan shows one page per step and then a last page that sugge
 left empty. Skin goals use the five routine steps. Make-up goals use Prep, Base, Conceal & set, Cheeks,
 Eyes & brows, Lips; hair and body goals use Hair care & styling, Body & hands, Fragrance, Nails. Those steps
 follow the product type, as on the home page.
+
+## Discover: the plan marketplace
+
+`/pages/discover` (`sections/bp-discover-page.liquid`, `assets/bp-discover.js`, `assets/bp-discover.css`) is the
+only place to find plans; My plans has no Discover tab. The header and phone bar link to it, and `/pages/routine`
+and `/pages/my-plan?tab=discover` redirect there.
+
+- Official plans are made in the browser from the catalogue and the beauty profile, one per goal (skin, make-up,
+  hair, body). Expert, brand and community plans are read from the app proxy (`profile/sync-app`, `?market=1`).
+- Joining copies the plan into the customer's own plans (`goals[].src` records where it came from). The copy is
+  independent: later changes to the published plan do not reach it, and changes to the copy never reach the original.
+- A plan is published from My plans, Settings. Only the goal, product handles and length are stored, plus the
+  first name if the customer ticks it. No free text. A customer tagged `bp-expert` or `bp-brand` in Shopify admin
+  publishes as an expert or brand under their display name.
+- Ratings are 1 to 5 stars plus three fixed labels, one per signed-in customer. Saved plans live in the profile
+  (`saved`). Published plans and counters are app-owned metafields on the app installation (`beauty_plans.m0..m7`).

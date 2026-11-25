@@ -1,0 +1,271 @@
+/*
+  Discover: the marketplace of beauty plans (sections/bp-discover-page.liquid, /pages/discover).
+  Browse, search and filter plans, look inside one, then join it. Joining COPIES the plan into the customer's own
+  plans (profile keys `goals` and `routine`, see assets/bp-plan.js); the published plan is never changed by that, and
+  later changes to it do not reach the copy. The copy keeps `src` (where it came from).
+
+  Where plans come from:
+    official   made here from the catalogue and the customer's beauty profile, one per goal (id "bp-<goal>")
+    expert, brand, community   published from My plans, read from the app proxy (/apps/beauty-profile?market=1,
+               profile/sync-app in the repository). A published plan holds no free text.
+  Saved plans are kept in the profile (`saved`). Ratings and join counts need a signed-in customer.
+*/
+(function () {
+  'use strict';
+  var KEY = 'bp-beauty-profile', API = '/apps/beauty-profile';
+  function profile() { try { return JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { return null; } }
+  function setProfile(fn) {
+    var p = profile() || { v: 1 };
+    fn(p);
+    p.updated = new Date().toISOString().slice(0, 10);
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+    document.dispatchEvent(new CustomEvent('bp:profile', { detail: p }));
+  }
+  function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
+  function init(el) {
+    if (el.dataset.ready) return;
+    el.dataset.ready = '1';
+    var L = JSON.parse(el.querySelector('[data-dc-labels]').textContent), body = el.querySelector('[data-dc-body]');
+    var lang = document.documentElement.lang || 'en', root = (window.Shopify && Shopify.routes && Shopify.routes.root) || '/';
+    var cache = window.BPItemCache = window.BPItemCache || {};
+    var T = function (k, o) { var s = L[k] || ''; for (var n in (o || {})) s = s.split('[' + n + ']').join(o[n]); return s; };
+    var S = { q: '', by: 'all', cat: 'all', cost: 0, sort: 'rec', open: null, rows: null, msg: '', stars: 0, tags: [], market: [], rated: {}, signedIn: !!el.querySelector('[data-dc-customer]'), busy: false };
+    var D = null, PLANS = [], SIG = '';
+    function money(c) { try { return new Intl.NumberFormat(lang, { style: 'currency', currency: (window.Shopify && Shopify.currency && Shopify.currency.active) || 'USD' }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } }
+    function load(h) {
+      if (!cache[h]) cache[h] = fetch(root + 'products/' + encodeURIComponent(h) + '?view=bp-item', { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () { delete cache[h]; return null; });
+      return cache[h];
+    }
+    function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : []; }
+    function slug(v) { return 'x-' + String(v).replace(/^attr:/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+
+    /* ---- the goals a plan can be about: skin concerns, and the make-up, hair and body preferences ---- */
+    function goalMap() {
+      var m = {};
+      (D.tax.concerns || []).forEach(function (k) { m[k.h] = { c: k.h, label: k.label, cat: 'skin', col: 5, i: k.i }; });
+      (D.tax.prefs || []).forEach(function (sec) { (sec.groups || []).forEach(function (gr) {
+        var cat = gr.k === 'hair' ? 'hair' : gr.k === 'body' ? 'body' : gr.k === 'finish' ? 'makeup' : '';
+        if (cat) (gr.options || []).forEach(function (o) { m[slug(o.v)] = { c: slug(o.v), label: o.label, cat: cat, col: 9, i: o.i, pref: o.v }; });
+      }); });
+      return m;
+    }
+    /* ---- official plans: the best product per step for each goal, by the site's matching rules ---- */
+    function official(G) {
+      var pf = profile() || {}, types = D.tax.types || [], ti = function (t) { return types.indexOf(t); };
+      var MK = ['Primer', 'Base makeup', 'Concealer & setting', 'Blush & cheek', 'Eye & brow makeup', 'Lip makeup'].map(ti), HAIR = ti('Hair care'), BODY = ti('Body care');
+      var mix = function (t) { var x = 7; for (var k = 0; k < t.length; k++) x = (x * 31 + t.charCodeAt(k)) | 0; return x; };
+      var list = [];        // every usable product once: handle, score for this profile, row
+      Object.keys(D.p).forEach(function (h) {
+        var r = D.p[h]; if (!r[3]) return;
+        var e = window.BPProfile.evaluate(h); if (!e || e.alerts.length || e.level === 'allergen') return;
+        list.push({ h: h, r: r, skin: !!e.cosmetic && e.level !== 'review', s: (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) });
+      });
+      var pick = function (ok, g, n) {          // the n best products that pass `ok`, those that match the goal first
+        return list.filter(ok).map(function (c) { return { h: c.h, s: c.s + ((c.r[g.col] || []).indexOf(g.i) >= 0 ? 3 : 0), t: (c.r[g.col] || []).indexOf(g.i) >= 0 }; })
+          .sort(function (a, b) { return b.s - a.s || mix(a.h) - mix(b.h); }).slice(0, n);
+      };
+      return Object.keys(G).map(function (c) {
+        var g = G[c], hs = [];
+        if (g.cat === 'skin') [0, 2, 3, 4].forEach(function (st) { var b = pick(function (x) { return x.skin && x.r[2] === st; }, g, 1)[0]; if (b && (b.t || st !== 2)) hs.push(b.h); });
+        else if (g.cat === 'makeup') MK.forEach(function (t) { var b = t >= 0 && pick(function (x) { return x.r[1] === t; }, g, 1)[0]; if (b) hs.push(b.h); });
+        else pick(function (x) { return x.r[1] === (g.cat === 'hair' ? HAIR : BODY); }, g, 3).forEach(function (b) { if (b.t) hs.push(b.h); });
+        return { id: 'bp-' + c, c: c, k: 'official', by: '', hs: hs, w: g.cat === 'skin' ? 12 : 8, at: '' };
+      }).filter(function (p) { return p.hs.length >= (G[p.c].cat === 'skin' ? 3 : 2); });
+    }
+    function build() {
+      var pf = profile() || {}, sig = JSON.stringify([pf.skin_type, pf.concerns, pf.avoid, pf.groups, pf.budget, pf.types, S.market.length, S.market.map(function (m) { return m.id + m.j + m.rn + m.rs; }).join()]);
+      if (sig === SIG) return;
+      SIG = sig;
+      var G = goalMap(), stat = {}; S.market.forEach(function (m) { stat[m.id] = m; });
+      var all = official(G).concat(S.market.filter(function (m) { return m.k !== 'official' && G[m.c]; }).map(function (m) {
+        return { id: m.id, c: m.c, k: m.k, by: m.by, hs: (m.hs || []).filter(function (h) { return D.p[h]; }), w: m.w, at: m.at };
+      }).filter(function (p) { return p.hs.length >= 2; }));
+      var mine = (pf.concerns || []).concat((pf.types || []).map(slug));
+      PLANS = all.map(function (p) {
+        var g = G[p.c], st = stat[p.id] || {};
+        p.label = g.label; p.cat = g.cat; p.cost = Math.round(p.hs.reduce(function (a, h) { return a + D.p[h][3]; }, 0) * 100);
+        p.title = T(p.k === 'official' || !p.by ? 'title' : 'title_by', { goal: g.label, name: p.by });
+        p.j = st.j || 0; p.rn = st.rn || 0; p.rs = st.rs || 0; p.tg = st.tg || [0, 0, 0];
+        p.fit = mine.indexOf(p.c) >= 0;
+        p.brands = p.hs.map(function (h) { return (D.tax.brands || [])[D.p[h][0]] || ''; }).join(' ');
+        return p;
+      });
+    }
+    function find(id) { return PLANS.filter(function (p) { return p.id === id; })[0] || null; }
+    function creator(p) { return p.k === 'official' ? L.by_official : p.k === 'expert' ? T('by_expert', { name: p.by }) : p.k === 'brand' ? T('by_brand', { name: p.by }) : p.by ? T('by_member', { name: p.by }) : L.by_anon; }
+    function joined(p) { return goalsOf(profile() || {}).filter(function (g) { return g.c === p.c; })[0] || null; }
+    function isSaved(id) { return ((profile() || {}).saved || []).indexOf(id) >= 0; }
+    function stars(p) { return p.rn ? '<span class="bp-dc__stars" aria-label="' + esc(T('rating_a', { n: (p.rs / p.rn).toFixed(1), c: p.rn })) + '">★ ' + (p.rs / p.rn).toFixed(1) + ' <small>(' + p.rn + ')</small></span>' : ''; }
+
+    /* ---- browse ---- */
+    function filtered() {
+      var q = S.q.trim().toLowerCase();
+      var out = PLANS.filter(function (p) {
+        if (S.by === 'saved' ? !isSaved(p.id) : S.by !== 'all' && p.k !== S.by) return false;
+        if (S.cat !== 'all' && p.cat !== S.cat) return false;
+        if (S.cost && p.cost > S.cost * 100) return false;
+        return !q || (p.title + ' ' + p.label + ' ' + creator(p) + ' ' + p.brands + ' ' + L['cat_' + p.cat]).toLowerCase().indexOf(q) >= 0;
+      });
+      var key = { rec: function (p) { return (p.fit ? 100 : 0) + (p.k === 'official' ? 5 : 0) + Math.min(20, p.j) + (p.rn ? p.rs / p.rn : 0); }, pop: function (p) { return p.j; }, top: function (p) { return p.rn ? p.rs / p.rn + Math.min(1, p.rn / 50) : 0; }, new: function (p) { return p.at ? Number(p.at.replace(/-/g, '')) : 0; }, cost: function (p) { return -p.cost; } }[S.sort];
+      return out.map(function (p, i) { return [key(p), i, p]; }).sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
+    }
+    function card(p) {
+      var mineG = joined(p);
+      return '<button type="button" class="bp-pl__tpl bp-dc__card" data-dc-open="' + esc(p.id) + '" data-k="c-' + esc(p.id) + '"><span class="bp-dc__tags"><span class="bp-pl__tag">' + esc(creator(p)) + '</span>' +
+        (mineG ? '<span class="bp-pl__tag bp-dc__tag--on">' + esc(L.in_my) + '</span>' : p.fit ? '<span class="bp-pl__tag bp-dc__tag--fit">' + esc(L.fits) + '</span>' : '') + (isSaved(p.id) ? '<span class="bp-pl__tag">' + esc(L.saved_tag) + '</span>' : '') + '</span>' +
+        '<strong>' + esc(p.title) + '</strong><span class="bp-dc__cat">' + esc(L['cat_' + p.cat]) + '</span>' +
+        '<span class="bp-dc__meta">' + esc(T('meta', { n: p.hs.length, price: money(p.cost), w: p.w })) + '</span>' +
+        '<span class="bp-dc__social">' + stars(p) + (p.j ? '<span>' + esc(T(p.j === 1 ? 'joined_1' : 'joined_n', { n: p.j })) + '</span>' : '') + '</span></button>';
+    }
+    function row(title, list, sub) { return list.length ? '<section class="bp-dc__row"><div class="bp-pl__prodh"><h2>' + esc(title) + '</h2><span>' + list.length + '</span></div>' + (sub ? '<p class="bp-pl__p">' + esc(sub) + '</p>' : '') + '<div class="bp-pl__tpls">' + list.map(card).join('') + '</div></section>' : ''; }
+    function chips(name, cur, opts) { return '<div class="bp-pl__chips bp-dc__chips" role="group" aria-label="' + esc(L['f_' + name]) + '">' + opts.map(function (o) { return '<button type="button" data-dc-f="' + name + '" data-v="' + esc(o[0]) + '" data-k="f-' + name + '-' + esc(o[0]) + '" aria-pressed="' + (String(cur) === String(o[0])) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>'; }
+    function browseHtml() {
+      var pf = profile() || {}, list = filtered(), plain = !S.q.trim() && S.by === 'all' && S.cat === 'all' && !S.cost && S.sort === 'rec';
+      var h = '<div class="bp-dc__bar"><label class="bp-dc__search"><span class="visually-hidden">' + esc(L.search) + '</span><input class="bp-pl__input" type="search" placeholder="' + esc(L.search) + '" value="' + esc(S.q) + '" data-dc-q data-k="q" autocomplete="off"></label>' +
+        '<label class="bp-dc__sel"><span>' + esc(L.f_sort) + '</span><select data-dc-sort data-k="sort">' + ['rec', 'pop', 'top', 'new', 'cost'].map(function (k) { return '<option value="' + k + '"' + (S.sort === k ? ' selected' : '') + '>' + esc(L['s_' + k]) + '</option>'; }).join('') + '</select></label>' +
+        '<label class="bp-dc__sel"><span>' + esc(L.f_cost) + '</span><select data-dc-cost data-k="cost">' + [0, 50, 100, 150].map(function (n) { return '<option value="' + n + '"' + (S.cost === n ? ' selected' : '') + '>' + esc(n ? T('cost_under', { price: money(n * 100).replace(/[.,]00$/, '') }) : L.cost_any) + '</option>'; }).join('') + '</select></label></div>' +
+        chips('cat', S.cat, [['all', L.cat_all], ['skin', L.cat_skin], ['makeup', L.cat_makeup], ['hair', L.cat_hair], ['body', L.cat_body]]) +
+        chips('by', S.by, [['all', L.by_all], ['official', L.k_official], ['expert', L.k_expert], ['brand', L.k_brand], ['community', L.k_community], ['saved', L.k_saved]]);
+      if (plain) {
+        var rec = list.filter(function (p) { return p.fit && !joined(p); }).slice(0, 4), trend = PLANS.filter(function (p) { return p.j > 0; }).sort(function (a, b) { return b.j - a.j; }).slice(0, 4);
+        var fresh = PLANS.filter(function (p) { return p.k !== 'official' && p.at; }).sort(function (a, b) { return a.at < b.at ? 1 : -1; }).slice(0, 4);
+        h += (rec.length ? row(L.r_rec, rec, L.r_rec_x) : '<div class="bp-pl__card bp-dc__hint"><p class="bp-pl__p"><b>' + esc(L.r_profile) + '</b></p><p class="bp-pl__p">' + esc(L.r_profile_x) + '</p><a class="bp-pl__btn bp-pl__btn--a" href="' + esc(L.profile_url) + '">' + esc(L.r_profile_go) + '</a></div>') +
+          row(L.r_trend, trend) + row(L.r_new, fresh) + row(L.r_feat, PLANS.filter(function (p) { return p.k === 'official'; }).slice(0, 4), L.r_feat_x) + row(L.r_all, list);
+      } else h += list.length ? row(T('r_found', { n: list.length }), list) : '<div class="bp-pl__card"><p class="bp-pl__p"><b>' + esc(S.by === 'expert' || S.by === 'brand' || S.by === 'community' ? L['none_' + S.by] : S.by === 'saved' ? L.none_saved : L.none) + '</b></p><button type="button" class="bp-pl__btn" data-dc-reset data-k="reset">' + esc(L.reset) + '</button></div>';
+      return h + '<div class="bp-pl__card bp-dc__pub"><p class="bp-pl__kick2">' + esc(L.pub_k) + '</p><p class="bp-pl__p"><b>' + esc(L.pub_h) + '</b></p><p class="bp-pl__p">' + esc(L.pub_x) + '</p><a class="bp-pl__btn bp-pl__btn--a" href="' + esc(L.plans_url) + '">' + esc(L.pub_go) + '</a></div>';
+    }
+
+    /* ---- one plan: what it is for, its products and schedule, what it costs, then Join ---- */
+    function subOf(v) {           // the subscription closest to how long the product lasts
+      var w = Number(v.weeks) || 0, best = null; (v.plans || []).forEach(function (pl) { var n = Number((/\d+/.exec(pl.name) || [0])[0]); if (!best || Math.abs(n - w) < Math.abs(best.n - w)) best = { n: n, pl: pl }; });
+      return best ? best.pl : null;
+    }
+    function timeOf(pr) { return pr.step === 5 ? 'am' : pr.type === 'Sleeping mask' || pr.type === 'Cleansing oil & balm' || pr.step === 6 ? 'pm' : 'both'; }
+    function openPlan(id, push) {
+      var p = find(id); if (!p) return;
+      S.open = id; S.rows = null; S.msg = ''; var r = S.rated[id]; S.stars = r ? r[0] : 0; S.tags = r ? (r[1] || []).slice() : [];
+      if (push) { try { history.pushState({ plan: id }, '', location.pathname + '?plan=' + encodeURIComponent(id)); } catch (e) {} }
+      render('back'); window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 120));
+      Promise.all(p.hs.map(load)).then(function (ps) {
+        if (S.open !== id) return;
+        S.rows = ps.map(function (pr) { var v = pr && (pr.variants.filter(function (q) { return q.available; })[0] || pr.variants[0]); return pr && v ? { p: pr, v: v } : null; }).filter(Boolean);
+        render();
+      });
+    }
+    function planHtml(p) {
+      var rows = S.rows, g = joined(p), full = goalsOf(profile() || {}).length >= 6, total = 0, sub = 0, subs = 0, month = 0;
+      (rows || []).forEach(function (r) { var pl = subOf(r.v); total += r.v.price; sub += pl ? pl.price : r.v.price; if (pl) subs++; month += (pl ? pl.price : r.v.price) / ((Number(r.v.weeks) || 8) / 4.33); });
+      var am = (rows || []).filter(function (r) { return timeOf(r.p) !== 'pm'; }).length, pm = (rows || []).filter(function (r) { return timeOf(r.p) !== 'am'; }).length;
+      var act = g ? '<a class="bp-pl__go bp-pl__btn--a" href="' + esc(L.plans_url + '?tab=products&plan=' + encodeURIComponent(p.c)) + '" data-k="join">' + esc(L.open_mine) + '</a>' + (g.src && g.src.id === p.id ? '' : '<button type="button" class="bp-pl__btn" data-dc-join data-k="merge"' + (rows ? '' : ' disabled') + '>' + esc(T('merge', { goal: p.label })) + '</button>')
+        : full ? '<p class="bp-pl__p"><b>' + esc(L.max) + '</b></p>' : '<button type="button" class="bp-pl__go" data-dc-join data-k="join"' + (rows ? '' : ' disabled') + '>' + esc(L.join) + '</button>';
+      var mine = S.rated[p.id];
+      return '<button type="button" class="bp-pl__link" data-dc-back data-k="back">← ' + esc(L.back) + '</button>' +
+        '<div class="bp-pl__card bp-dc__head"><span class="bp-dc__tags"><span class="bp-pl__tag">' + esc(creator(p)) + '</span><span class="bp-pl__tag">' + esc(L['cat_' + p.cat]) + '</span></span><h1 class="bp-pl__wizh">' + esc(p.title) + '</h1>' +
+        '<p class="bp-pl__p">' + esc(T(p.k === 'official' ? 'desc_official' : 'desc_shared', { goal: p.label.toLowerCase() })) + '</p>' +
+        '<p class="bp-pl__left">' + esc(rows ? T('meta', { n: rows.length, price: money(total), w: p.w }) : L.loading) + '</p>' +
+        '<p class="bp-dc__social">' + stars(p) + (p.j ? '<span>' + esc(T(p.j === 1 ? 'joined_1' : 'joined_n', { n: p.j })) + '</span>' : '') + '</p>' +
+        '<div class="bp-pl__acts">' + act + '<button type="button" class="bp-pl__link" data-dc-save data-k="save" aria-pressed="' + isSaved(p.id) + '">' + esc(isSaved(p.id) ? L.saved : L.save) + '</button><button type="button" class="bp-pl__link" data-dc-share data-k="share">' + esc(L.share) + '</button></div>' +
+        '<p class="bp-pl__status" role="status">' + esc(S.msg) + '</p><p class="bp-pl__meta">' + esc(g ? L.copy_have : L.copy_note) + '</p></div>' +
+        '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.p_products) + '</h3><span>' + (rows ? rows.length : '') + '</span></div>' + (rows ? rows.map(function (r, i) {
+          var pl = subOf(r.v), t = timeOf(r.p);
+          return '<div class="bp-pl__steprow"><a class="bp-pl__step" href="' + esc(r.p.url) + '"><span class="bp-pl__num">' + (i + 1) + '</span>' + (r.p.image ? '<img src="' + esc(r.p.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') +
+            '<span class="bp-pl__st"><b>' + esc(r.p.title) + '</b><small>' + esc([L['step_' + r.p.step] || r.p.type || '', L['t_' + t] + ' · ' + (r.p.step === 6 ? L.twice : L.daily)].filter(Boolean).join(' · ')) + '</small>' +
+            '<small>' + esc(pl ? T('sub_yes', { name: pl.name, price: money(pl.price) }) : L.sub_no) + '</small></span></a><strong class="bp-pl__price">' + esc(money(r.v.price)) + '</strong></div>'; }).join('') : '<p class="bp-pl__p">' + esc(L.loading) + '</p>') + '</div>' +
+        (rows ? '<div class="bp-pl__cols"><div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.p_cost) + '</p><p class="bp-dc__big">' + esc(money(total)) + '</p><p class="bp-pl__p">' + esc(subs ? T('cost_sub', { price: money(sub), n: subs }) : L.cost_once) + '</p><p class="bp-pl__p">' + esc(T('cost_month', { price: money(Math.round(month)) })) + '</p></div>' +
+          '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.p_sched) + '</p><p class="bp-pl__p"><b>' + esc(T('sched_am', { n: am })) + '</b></p><p class="bp-pl__p"><b>' + esc(T('sched_pm', { n: pm })) + '</b></p><p class="bp-pl__p">' + esc(T('sched_w', { w: p.w })) + '</p></div></div>' : '') +
+        '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.p_join) + '</p><p class="bp-pl__p">' + esc(L.j1) + '</p><p class="bp-pl__p">' + esc(L.j2) + '</p><p class="bp-pl__p">' + esc(L.j3) + '</p></div>' +
+        '<div class="bp-pl__card" data-dc-ratebox><div class="bp-pl__cardh"><h3>' + esc(L.p_rate) + '</h3><span>' + (p.rn ? esc(T('rating_a', { n: (p.rs / p.rn).toFixed(1), c: p.rn })) : '') + '</span></div>' +
+        (p.rn ? '<p class="bp-dc__tagsum">' + [0, 1, 2].filter(function (i) { return p.tg[i]; }).map(function (i) { return '<span class="bp-pl__tag">' + esc(L.rtags[i]) + ' · ' + p.tg[i] + '</span>'; }).join('') + '</p>' : '<p class="bp-pl__p">' + esc(L.rate_none) + '</p>') +
+        (S.signedIn ? '<p class="bp-pl__kick2">' + esc(mine ? L.rate_yours : L.rate_ask) + '</p><div class="bp-dc__starrow" role="group" aria-label="' + esc(L.rate_ask) + '">' + [1, 2, 3, 4, 5].map(function (n) { return '<button type="button" data-dc-star="' + n + '" data-k="star-' + n + '" aria-pressed="' + (S.stars >= n) + '" aria-label="' + esc(T('star_n', { n: n })) + '">★</button>'; }).join('') + '</div>' +
+          '<div class="bp-pl__chips bp-pl__chips--wrap">' + L.rtags.map(function (t, i) { return '<button type="button" data-dc-rtag="' + i + '" data-k="rt-' + i + '" aria-pressed="' + (S.tags.indexOf(i) >= 0) + '">' + esc(t) + '</button>'; }).join('') + '</div>' +
+          '<button type="button" class="bp-pl__btn" data-dc-rate data-k="rate"' + (S.stars && !S.busy ? '' : ' disabled') + '>' + esc(mine ? L.rate_update : L.rate_send) + '</button>'
+          : '<a class="bp-pl__btn bp-pl__btn--a" href="' + esc(L.login_url) + '">' + esc(L.rate_login) + '</a>') + '<p class="bp-pl__meta">' + esc(L.rate_note) + '</p></div>';
+    }
+    /* ---- join: copy the plan into the customer's own plans. An existing plan for the same goal gets the products added ---- */
+    function join(p) {
+      var rows = S.rows || [], td = new Date(), iso = td.getFullYear() + '-' + ('0' + (td.getMonth() + 1)).slice(-2) + '-' + ('0' + td.getDate()).slice(-2), G = goalMap()[p.c];
+      setProfile(function (pf) {
+        var l = goalsOf(pf).slice(), has = l.some(function (g) { return g.c === p.c; });
+        if (!has && l.length < 6) {
+          var g = { c: p.c, w: p.w, d: iso, src: { id: p.id, k: p.k } }; if (p.by) g.src.by = p.by;
+          if (G && G.pref) { pf.types = pf.types || []; if (pf.types.indexOf(G.pref) < 0) { pf.types.push(G.pref); g.a = 1; } } else if ((pf.concerns || []).indexOf(p.c) < 0) pf.concerns = (pf.concerns || []).concat(p.c);
+          l.push(g); pf.goals = l; delete pf.goal; pf.past = (pf.past || []).filter(function (o) { return o.c !== p.c; });
+        }
+        pf.routine = Array.isArray(pf.routine) ? pf.routine : [];
+        rows.forEach(function (r) {
+          var ex = pf.routine.filter(function (x) { return x.h === r.p.handle; })[0];
+          if (!ex) { if (pf.routine.length >= 30) return; ex = { h: r.p.handle, v: r.v.id, w: Number(r.v.weeks) || 0, q: 1, s: true, g: [] }; pf.routine.push(ex); }
+          else if (!Array.isArray(ex.g)) ex.g = l.filter(function (g) { return g.c !== p.c; }).map(function (g) { return g.c; }).filter(function (c) { var k = goalMap()[c]; return k && (D.p[ex.h][k.col] || []).indexOf(k.i) >= 0; });
+          if (ex.g.indexOf(p.c) < 0) ex.g.push(p.c);
+        });
+      });
+      try { sessionStorage.setItem('bp-plan-joined', p.label); sessionStorage.setItem('bp-plan-tab', 'plan'); } catch (e) {}
+      var go = function () { location.href = L.plans_url + '?tab=products&plan=' + encodeURIComponent(p.c); };
+      if (!S.signedIn) return go();
+      var done = false, end = function () { if (!done) { done = true; go(); } };
+      post({ market: 'join', id: p.id }).then(end, end); setTimeout(end, 2500);
+    }
+    function post(b) { return fetch(API, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(b) }).then(function (r) { return r.json(); }); }
+    function pull() {
+      return fetch(API + '?market=1', { credentials: 'same-origin', headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j || !Array.isArray(j.plans)) return;
+        S.market = j.plans; S.rated = j.rated || {}; if (j.signedIn) S.signedIn = true;
+      }).catch(function () {});
+    }
+    function render(focusKey) {
+      if (!D) { body.innerHTML = '<p class="bp-pl__p">' + esc(L.loading) + '</p>'; return; }
+      build();
+      var act = document.activeElement, key = focusKey || (act && el.contains(act) && act.getAttribute('data-k')) || '', pos = act && act.selectionStart;
+      var p = S.open && find(S.open);
+      if (S.open && !p) S.open = null;
+      el.classList.toggle('is-plan', !!p);
+      body.innerHTML = p ? planHtml(p) : browseHtml();
+      var f = key && body.querySelector('[data-k="' + key.replace(/"/g, '') + '"]');
+      if (f) { try { f.focus({ preventScroll: true }); if (key === 'q' && pos != null) f.setSelectionRange(pos, pos); } catch (e) {} }
+    }
+    el.addEventListener('input', function (e) { if (e.target.matches('[data-dc-q]')) { S.q = e.target.value; render(); } });
+    el.addEventListener('change', function (e) {
+      if (e.target.matches('[data-dc-sort]')) { S.sort = e.target.value; render(); }
+      if (e.target.matches('[data-dc-cost]')) { S.cost = Number(e.target.value) || 0; render(); }
+    });
+    el.addEventListener('click', function (e) {
+      var q = function (s) { return e.target.closest(s); }, b, p = S.open && find(S.open);
+      if ((b = q('[data-dc-open]'))) return openPlan(b.dataset.dcOpen, true);
+      if (q('[data-dc-back]')) { var id = S.open; S.open = null; S.rows = null; try { history.pushState({}, '', location.pathname); } catch (e2) {} return render('c-' + id); }
+      if ((b = q('[data-dc-f]'))) { S[b.dataset.dcF] = b.dataset.v; return render(); }
+      if (q('[data-dc-reset]')) { S.q = ''; S.by = 'all'; S.cat = 'all'; S.cost = 0; S.sort = 'rec'; return render('q'); }
+      if (!p) return;
+      if (q('[data-dc-join]')) return join(p);
+      if (q('[data-dc-save]')) { setProfile(function (pf) { var l = Array.isArray(pf.saved) ? pf.saved : [], i = l.indexOf(p.id); if (i >= 0) l.splice(i, 1); else l.push(p.id); pf.saved = l.slice(-60); }); return render(); }
+      if (q('[data-dc-share]')) {
+        var url = location.origin + location.pathname + '?plan=' + encodeURIComponent(p.id);
+        if (navigator.share) { navigator.share({ title: p.title, url: url }).catch(function () {}); return; }
+        var ok = function () { S.msg = L.share_done; render(); }, no = function () { S.msg = url; render(); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(ok, no); else no();
+        return;
+      }
+      if ((b = q('[data-dc-star]'))) { S.stars = Number(b.dataset.dcStar); return render(); }
+      if ((b = q('[data-dc-rtag]'))) { var t = Number(b.dataset.dcRtag), i = S.tags.indexOf(t); if (i >= 0) S.tags.splice(i, 1); else S.tags.push(t); return render(); }
+      if (q('[data-dc-rate]') && S.stars && !S.busy) {
+        S.busy = true; render();
+        post({ market: 'rate', id: p.id, stars: S.stars, tags: S.tags }).then(function (j) {
+          S.busy = false;
+          if (j && j.plan) { S.rated[p.id] = j.rated; S.market = S.market.filter(function (m) { return m.id !== j.plan.id; }).concat(j.plan); S.msg = L.rate_done; }
+          else S.msg = j && j.signedIn === false ? L.rate_login : L.rate_fail;
+          render();
+        }).catch(function () { S.busy = false; S.msg = L.rate_fail; render(); });
+      }
+    });
+    window.addEventListener('popstate', function () { var m = /[?&]plan=([a-z0-9-]+)/.exec(location.search); if (m && find(m[1])) openPlan(m[1], false); else { S.open = null; render(); } });
+    document.addEventListener('bp:profile', function () { if (D) render(); });
+    render();
+    if (window.BPProfile && window.BPProfile.ready) Promise.all([window.BPProfile.ready(), pull()]).then(function (r) {
+      D = r[0]; build();
+      var m = /[?&]plan=([a-z0-9-]+)/.exec(location.search);
+      if (m && find(m[1])) openPlan(m[1], false); else render();
+    }).catch(function () { body.innerHTML = '<p class="bp-pl__p">' + esc(L.fail) + '</p>'; });
+  }
+  function boot() { [].forEach.call(document.querySelectorAll('[data-bp-discover]'), init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  document.addEventListener('shopify:section:load', boot);
+})();

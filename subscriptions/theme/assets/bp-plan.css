@@ -360,3 +360,10 @@ html.bp-pl-lock{overflow:hidden}
   .bp-pl__tabs::-webkit-scrollbar{display:none}
   .bp-pl__tabs button{flex:none;padding:0 14px}
 }
+/* settings: share the plan on Discover */
+.bp-pl__pub{justify-items:start}
+.bp-pl__check{display:flex;align-items:center;gap:10px;min-height:44px;font-size:.9375rem;font-weight:600;cursor:pointer}
+.bp-pl__check input{width:22px;height:22px;margin:0;accent-color:var(--bp-ink)}
+.bp-pl__tag--pub{background:var(--bp-ink);color:var(--bp-bg)}
+.bp-pl__head>.bp-pl__tag{display:inline-flex}
+.bp-pl__empty .bp-pl__btn--a{justify-self:start}

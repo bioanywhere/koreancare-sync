@@ -1,0 +1,9 @@
+{
+  "sections": {
+    "main": {
+      "type": "bp-discover-page",
+      "settings": {}
+    }
+  },
+  "order": ["main"]
+}
