@@ -8,7 +8,7 @@
 /* the Routine list (snippets/bp-my-routine.liquid) is shown on the Routine tab only; its goal cards are not used here */
 .bp-plan-page .bp-mr{margin:0;padding:0;border-radius:0;background:transparent}
 .bp-plan-page .bp-mr__head,.bp-plan-page .bp-mr [data-mr-goal]{display:none}
-.bp-plan-page:not([data-bp-tab="routine"]) .bp-mr,.bp-plan-page:not([data-bp-tab="routine"]) .bp-pl--after{display:none}
+.bp-plan-page:not([data-bp-tab="routine"]) .bp-mr,.bp-plan-page:not([data-bp-tab="routine"]):not([data-bp-tab="settings"]) .bp-pl--after{display:none}
 /* title and goal list */
 .bp-pl__h{margin:0;font-family:var(--font-heading--family);font-weight:700;font-size:clamp(1.75rem,4vw,2rem);line-height:1.08;letter-spacing:-.02em}
 .bp-pl__sub{margin:8px 0 16px;color:var(--bp-ink-2);font-size:1rem;line-height:1.45}
@@ -319,3 +319,24 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__gaps{gap:16px}
 .bp-pl__gap{gap:10px;padding:20px}
 .bp-pl__gap>.bp-pl__btn{margin-top:4px}
+/* plan screen: the product list as one panel with a white card of rows, like the steps of New plan */
+.bp-plan-page .bp-mr{padding:var(--pl-pad);border-radius:var(--pl-r);background:var(--bp-band)}
+.bp-pl__mrtop{display:grid;gap:12px;margin-bottom:16px}
+.bp-pl__mrtop:empty{display:none}
+.bp-pl__mrtop .bp-pl__prodh{margin-top:0}
+.bp-pl__mrtop .bp-pl__intro{margin:0}
+.bp-pl__psteps button{background:var(--bp-bg)}
+.bp-plan-page .bp-mr__views{margin:0 0 16px;background:var(--bp-bg)}
+.bp-plan-page .bp-mr__order{margin:0 0 12px}
+.bp-plan-page .bp-mr__list{border-top:0;padding:4px var(--pl-pad);border-radius:var(--pl-r);background:var(--bp-bg)}
+.bp-plan-page .bp-mr__row{grid-template-columns:44px minmax(0,1fr) auto;gap:12px;padding:16px 0}
+.bp-plan-page .bp-mr__row:last-child{border-bottom:0}
+.bp-plan-page .bp-mr__img{width:44px;height:44px;border-radius:var(--pl-r2)}
+.bp-plan-page .bp-mr__title{font-size:.9375rem;font-weight:700;line-height:1.25}
+.bp-plan-page .bp-mr__meta{font-size:.8125rem}
+.bp-plan-page .bp-mr__foot{padding-top:20px}
+.bp-pl__seg{display:inline-flex;justify-self:start;padding:3px;border-radius:999px;background:var(--bp-band)}
+.bp-pl__seg button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:transparent;color:var(--bp-ink-2);font:inherit;font-size:.9375rem;font-weight:600;cursor:pointer}
+.bp-pl__seg button[aria-pressed="true"]{background:var(--bp-ink);color:var(--bp-bg)}
+.bp-pl__seg button:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
+.bp-plan-page .bp-mr__save{background:var(--bp-bg)}

@@ -69,7 +69,9 @@
     var page = el.closest('[data-bp-plan-page]') || el.parentNode, tabsBox = page.querySelector('[data-plan-tabs]'), panel = page.querySelector('[data-plan-panel]');
     var mrBody = page.querySelector('[data-mr-body]'), headSub = el.querySelector('[data-plan-sub]'), after = document.createElement('div');
     after.className = 'bp-pl bp-pl--after'; (panel.parentNode || page).appendChild(after);
-    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, tpl: null, tplRows: null, del: null }, TABS = ['discover', 'progress', 'calendar'], PF = null;       // S.tab is also 'plan': the screen of the plan chosen in the list, with its products
+    var mrTop = document.createElement('div'); mrTop.className = 'bp-pl bp-pl__mrtop';       // heading and step filter of the product list, kept inside the list's own box
+    if (mrBody) mrBody.parentNode.insertBefore(mrTop, mrBody);
+    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, tpl: null, tplRows: null, del: null, ptab: 'products', pstep: 'all' }, TABS = ['discover', 'progress', 'calendar'], PF = null;       // S.tab is also 'plan': the screen of the plan chosen in the list, with its products
     (function () {       // which tab to open: ?tab=, #routine / #progress, else the last one used
       var m = /[?&]tab=(today|calendar|routine|products|setup|progress|discover)/.exec(location.search), hs = location.hash.replace('#', '');
       var has = activeGoals(profile() || {}).length > 0;       // with a plan the page opens on today; without one, on Discover
@@ -243,8 +245,8 @@
       var name = goalLabel(g.c), end = addDays(fromIso(g.d), g.w * 7 + (g.p ? Math.max(0, daysSince(g.p)) : 0)), endS = iso(end).replace(/-/g, ''), nextS = iso(addDays(end, 1)).replace(/-/g, '');
       var cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(T('cal_title', { goal: name })) + '&dates=' + endS + '/' + nextS + '&details=' + encodeURIComponent(location.origin + location.pathname + '?tab=progress');
       var del = S.del === g.c ? '<div class="bp-pl__card"><p class="bp-pl__p"><b>' + esc(T('del_ask', { goal: name })) + '</b></p><div class="bp-pl__acts"><button type="button" class="bp-pl__go" data-plan-del-yes="' + esc(g.c) + '" data-k="del-yes">' + esc(L.del_yes) + '</button><button type="button" class="bp-pl__btn" data-plan-del-no data-k="su-del">' + esc(L.cancel) + '</button></div></div>' : '';
+      if (S.ptab !== 'settings') return '<div class="bp-pl__panel"><div class="bp-pl__card"><div class="bp-pl__picks" data-plan-picks="' + esc(g.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__kick2">' + esc(L.su_prod) + '</p><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div></div></div>';
       return '<div class="bp-pl__panel"><div class="bp-pl__card"><label class="bp-pl__kick2" for="bp-pl-name">' + esc(L.su_name) + '</label><div class="bp-pl__namerow"><input class="bp-pl__input" id="bp-pl-name" type="text" maxlength="40" value="' + esc(name) + '" data-plan-name data-k="su-name"><button type="button" class="bp-pl__btn" data-plan-rename="' + esc(g.c) + '" data-k="su-rename">' + esc(L.save) + '</button></div></div>' +
-        '<div class="bp-pl__card"><div class="bp-pl__picks" data-plan-picks="' + esc(g.c) + '" data-add-label="' + esc(L.add_this) + '"><p class="bp-pl__kick2">' + esc(L.su_prod) + '</p><p class="bp-pl__p">' + esc(L.no_picks) + '</p></div></div>' +
         '<div class="bp-pl__cols"><div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.su_len) + '</p><p class="bp-pl__p">' + esc(T('su_started', { n: g.w, date: fmtDate(fromIso(g.d), { day: 'numeric', month: 'short', year: 'numeric' }) })) + '</p>' +
         '<div class="bp-pl__chips bp-pl__chips--wrap">' + [4, 8, 12, 16].map(function (n) { return '<button type="button" data-plan-len="' + n + '" data-k="len-' + n + '" aria-pressed="' + (g.w === n) + '">' + esc(T('weeks', { n: n })) + '</button>'; }).join('') + '</div></div>' +
         '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.su_rev) + '</p><p class="bp-pl__p">' + esc(T('review_on', { date: fmtDate(end, { day: 'numeric', month: 'long', year: 'numeric' }) })) + '</p>' +
@@ -285,7 +287,7 @@
       if (!mrBody) return;
       var pf = profile() || {}, list = Array.isArray(pf.routine) ? pf.routine : [];
       [].forEach.call(mrBody.querySelectorAll('.bp-mr__row[data-i]'), function (li) {
-        var x = list[Number(li.dataset.i)], hide = !!(x && !inPlan(pf, x, S.goal)), r = x && rowOf(x.h);
+        var x = list[Number(li.dataset.i)], r = x && rowOf(x.h), hide = !!(x && !inPlan(pf, x, S.goal)) || !!(r && S.pstep !== 'all' && String(r.p.step) !== S.pstep);
         if (li.hidden !== hide) li.hidden = hide;
         if (!r) return;
         var st = stateOf(r), ids = planIds(pf, x), box = li.querySelector('.bp-pl__rowinfo');
@@ -294,8 +296,8 @@
         if (!box) { box = document.createElement('div'); box.className = 'bp-pl bp-pl__rowinfo'; li.appendChild(box); }
         if (box.innerHTML !== h) box.innerHTML = h;
       });
-      var rowsAll = mrBody.querySelectorAll('.bp-mr__row[data-i]'), intro = panel.querySelector('[data-plan-pintro]');       // a plan with no product yet: say so instead of showing an empty list
-      if (intro) intro.textContent = S.goal !== 'all' && rowsAll.length && !mrBody.querySelector('.bp-mr__row[data-i]:not([hidden])') ? L.none_goal_routine : L.routine_intro;
+      var rowsAll = mrBody.querySelectorAll('.bp-mr__row[data-i]'), intro = mrTop.querySelector('[data-plan-pintro]');       // a plan with no product yet: say so instead of showing an empty list
+      if (intro) intro.textContent = S.goal !== 'all' && S.pstep === 'all' && rowsAll.length && !mrBody.querySelector('.bp-mr__row[data-i]:not([hidden])') ? L.none_goal_routine : L.routine_intro;
     }
 
     /* ---- locked products: states, cart, what is new ---- */
@@ -565,7 +567,7 @@
       S.goal = t.c; S.tpl = null; S.tplRows = null; S.tab = 'plan';
       document.dispatchEvent(new CustomEvent('bp:routine'));
     }
-    function goPlan(c, focus) { S.goal = c; S.tab = 'plan'; S.tpl = null; S.tplRows = null; S.open = null; S.sheet = null; S.msg = ''; render(focus || ''); }
+    function goPlan(c, focus) { if (S.goal !== c || S.tab !== 'plan') { S.ptab = 'products'; S.pstep = 'all'; } S.goal = c; S.tab = 'plan'; S.tpl = null; S.tplRows = null; S.open = null; S.sheet = null; S.msg = ''; render(focus || ''); }
     function planHtml(pf) {            // the screen of one plan (or of all plans, or Essentials): what it is, then its products. The list itself, with delivery, quantity, total and Subscribe, is drawn by bp-subscribe.js right under this
       var g = activeGoals(pf).filter(function (x) { return x.c === S.goal; })[0], t = g && (templates() || []).filter(function (x) { return x.c === g.c; })[0];
       var rows = S.rows.filter(inGoal), total = rows.reduce(function (a, r) { return a + r.v.price * (Number(r.x.q) || 1); }, 0), have = rows.filter(unlocked).length;
@@ -574,8 +576,18 @@
         '<div class="bp-pl__card"><span class="bp-pl__tag">' + esc(g ? (t ? L.tpl_by : L.tpl_own_k) : L.pl_yours) + '</span><h2 class="bp-pl__wizh">' + esc(g ? (g.n || T('tpl_title', { goal: label })) : scopeName(pf)) + '</h2>' +
         (t && !g.n ? '<p class="bp-pl__p">' + esc(T('tpl_desc', { goal: label.toLowerCase() })) + '</p>' : '') +
         '<p class="bp-pl__left">' + esc(g ? T('tpl_meta', { n: rows.length, price: money(total), w: g.w }) : T('pl_meta', { n: rows.length, price: money(total) })) + '</p>' +
-        (rows.length ? '<p class="bp-pl__p">' + esc(T('pl_have', { n: have, t: rows.length })) + '</p>' : '') + '</div>' + lowHtml() +
-        '<div class="bp-pl__prodh"><h3>' + esc(L.t_routine) + '</h3><span>' + (rows.length || '') + '</span></div><p class="bp-pl__intro" data-plan-pintro>' + esc(L.routine_intro) + '</p>';
+        (rows.length ? '<p class="bp-pl__p">' + esc(T('pl_have', { n: have, t: rows.length })) + '</p>' : '') + '</div>' +
+        (g ? '<div class="bp-pl__seg" role="group" aria-label="' + esc(label) + '">' + ['products', 'settings'].map(function (k) { return '<button type="button" data-plan-ptab="' + k + '" data-k="pt-' + k + '" aria-pressed="' + (S.ptab === k) + '">' + esc(k === 'products' ? L.t_routine : L.pt_settings) + '</button>'; }).join('') + '</div>' : '') +
+        (S.ptab === 'settings' && g ? '' : lowHtml());
+    }
+    function mrTopHtml() {             // above the product list: heading, then one pill per step that has a product
+      var rows = S.rows.filter(inGoal), seen = {}, steps = [];
+      rows.forEach(function (r) { var k = String(r.p.step); if (!seen[k]) { seen[k] = 1; steps.push({ k: k, n: Number(r.p.step) || 99, label: stepName(r) }); } });
+      steps.sort(function (a, b) { return a.n - b.n; });
+      if (S.pstep !== 'all' && !seen[S.pstep]) S.pstep = 'all';
+      return '<div class="bp-pl__prodh"><h3>' + esc(L.t_routine) + '</h3><span>' + (rows.length || '') + '</span></div><p class="bp-pl__intro" data-plan-pintro>' + esc(L.routine_intro) + '</p>' +
+        (steps.length > 1 ? '<div class="bp-pl__chips bp-pl__psteps" role="group" aria-label="' + esc(L.ps_label) + '">' + [{ k: 'all', label: L.ps_all }].concat(steps).map(function (s) {
+          return '<button type="button" data-plan-pstep="' + esc(s.k) + '" data-k="ps-' + esc(s.k) + '" aria-pressed="' + (S.pstep === s.k) + '">' + esc(s.label) + '</button>'; }).join('') + '</div>' : '');
     }
     function discoverHtml(pf) {
       var list = templates(), mineG = {}; activeGoals(pf).forEach(function (g) { mineG[g.c] = 1; });
@@ -798,7 +810,8 @@
       var tabs = TABS;
       if (tabs.indexOf(S.tab) < 0 && S.tab !== 'plan') S.tab = 'discover';
       var shown = S.tab === 'plan' ? 'discover' : S.tab;       // the plan screen sits under Discover in the tab row
-      page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab === 'plan' ? 'routine' : S.tab);
+      if (S.ptab === 'settings' && !isPlan(pf)) S.ptab = 'products';
+      page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab === 'plan' ? (S.ptab === 'settings' ? 'settings' : 'routine') : S.tab);
       if (headSub) headSub.textContent = H.streak > 1 ? T('streak_head', { n: H.streak }) : L.sub;
       body.innerHTML = topHtml(pf);
       tabsBox.innerHTML = S.wiz ? '' : '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
@@ -813,6 +826,7 @@
       var selB = body.querySelector('.bp-pl__goals [aria-pressed="true"]'), rowB = selB && selB.parentNode;
       if (rowB && rowB.scrollWidth > rowB.clientWidth) rowB.scrollLeft = Math.max(0, selB.offsetLeft - rowB.offsetLeft - 16);
       after.innerHTML = !S.wiz && S.tab === 'plan' && isPlan(pf) ? setupHtml(pf) : '';
+      var mt = !S.wiz && S.tab === 'plan' ? mrTopHtml() : ''; if (mrTop.innerHTML !== mt) mrTop.innerHTML = mt;
       document.documentElement.classList.toggle('bp-pl-lock', !!S.play || !!S.sheet);
       applyFilter();
       var f = key && page.querySelector('[data-k="' + key.replace(/"/g, '') + '"]');
@@ -967,6 +981,8 @@
         document.dispatchEvent(new CustomEvent('bp:routine'));
         return;
       }
+      if ((b = q('[data-plan-ptab]'))) { S.ptab = b.dataset.planPtab; S.del = null; return render(); }
+      if ((b = q('[data-plan-pstep]'))) { S.pstep = b.dataset.planPstep; return render(); }
       if ((b = q('[data-plan-goal]'))) return goPlan(b.dataset.planGoal);       // a plan in the list opens that plan; Progress and Calendar then show only that plan
       if ((b = q('[data-plan-pause]'))) {
         var gc = b.dataset.planPause, td = iso(new Date());
