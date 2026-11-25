@@ -155,3 +155,11 @@ a.bp-sub__add{display:inline-flex;align-items:center;text-decoration:none}
 .bp-mr__hero-img .bp-mr__st{position:absolute;top:8px;left:8px;padding:4px 9px 4px 7px;border-radius:999px;background:#FFFFFF;color:#0E1A2B;box-shadow:0 1px 2px rgb(14 26 43 / .14)}
 .bp-mr__hero-img .bp-mr__st--great{--st:#0E1A2B}
 @media (min-width:750px){.bp-mr__hero{grid-template-columns:220px minmax(0,1fr);align-items:center}.bp-mr__ranked{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}}
+/* product page: choose the plans a product joins */
+.bp-sub__plans{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.bp-sub__plans[hidden]{display:none}
+.bp-sub__plans>span{display:contents}
+.bp-sub__plans button{min-height:44px;padding:0 16px;border:1.5px solid var(--bp-btn-line);border-radius:999px;background:transparent;color:var(--bp-btn-line);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer}
+.bp-sub__plans button[aria-pressed="true"]{background:var(--bp-ink);border-color:var(--bp-ink);color:var(--bp-bg)}
+.bp-sub__plans button:focus-visible,.bp-sub__newplan:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
+.bp-sub__newplan{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px dashed var(--bp-btn-line);border-radius:999px;color:var(--bp-btn-line);font-size:.875rem;font-weight:600;text-decoration:none}

@@ -1,10 +1,10 @@
 {%- comment -%}
   Purchase options on the product page: refill estimate, "One-time / Subscribe & save" with the delivery
-  frequency, and "Add to my routine". Rendered INSIDE the product form (blocks/buy-buttons.liquid), so the hidden
+  frequency, and "Add to a plan" (a chooser of the customer's plans). Rendered INSIDE the product form (blocks/buy-buttons.liquid), so the hidden
   `selling_plan` input is sent with Add to cart and with the express checkout buttons.
   - Refill estimate: variant metafields refill.* (refill/estimate.py in the repository), built on pack.*.
   - Subscription plans: whatever selling plans the product has in Shopify (created by the subscriptions app).
-    No plans on the product -> no picker; the estimate and the routine button still show.
+    No plans on the product -> no picker; the estimate and the plan button still show.
   Behaviour: assets/bp-subscribe.js. Styles: assets/bp-subscribe.css. Copy: the l_* assigns (English, Spanish).
 {%- endcomment -%}
 {%- liquid
@@ -25,9 +25,12 @@
     assign l_every = 'Entrega cada'
     assign l_reco = 'recomendado'
     assign l_terms = 'Pausa, salta una entrega o cancela cuando quieras desde tu cuenta. Se cobra [price] en cada entrega.'
-    assign l_add = 'Añadir a mi rutina'
-    assign l_added = 'En mi rutina'
-    assign l_view = 'Ver mi rutina'
+    assign l_add = 'Añadir a un plan'
+    assign l_added = 'En mis planes'
+    assign l_view = 'Ver mis planes'
+    assign l_new = 'Nuevo plan'
+    assign l_pick = 'Elige un plan'
+    assign l_none = 'Sin plan (Básicos)'
   else
     assign l_lasts = 'Lasts about'
     assign l_weeks = 'weeks'
@@ -40,9 +43,12 @@
     assign l_every = 'Deliver every'
     assign l_reco = 'recommended'
     assign l_terms = 'Pause, skip or cancel any time from your account. You are charged [price] at each delivery.'
-    assign l_add = 'Add to my routine'
-    assign l_added = 'In my routine'
-    assign l_view = 'View my routine'
+    assign l_add = 'Add to a plan'
+    assign l_added = 'In my plans'
+    assign l_view = 'View my plans'
+    assign l_new = 'New plan'
+    assign l_pick = 'Choose a plan'
+    assign l_none = 'No plan (Essentials)'
   endif
 -%}
 {{ 'bp-subscribe.css' | asset_url | stylesheet_tag }}
@@ -100,9 +106,13 @@
 
   {%- if rf_ok -%}
     <p class="bp-sub__routine">
-      <button type="button" class="bp-sub__add" data-bp-routine-add aria-pressed="false" data-add="{{ l_add }}" data-added="{{ l_added }}">{{ l_add }}</button>
-      <a class="bp-sub__view" href="{{ routes.root_url | append: 'pages/routine' | replace: '//pages', '/pages' }}#my-routine" data-bp-routine-view hidden>{{ l_view }}</a>
+      <button type="button" class="bp-sub__add" data-bp-routine-add aria-pressed="false" aria-expanded="false" data-add="{{ l_add }}" data-added="{{ l_added }}" data-none="{{ l_none }}">{{ l_add }}</button>
+      <a class="bp-sub__view" href="{{ routes.root_url | append: 'pages/my-plan' | replace: '//pages', '/pages' }}?tab=products" data-bp-routine-view hidden>{{ l_view }}</a>
     </p>
+    <div class="bp-sub__plans" data-bp-plan-pick role="group" aria-label="{{ l_pick }}" hidden>
+      <span data-bp-plan-list></span>
+      <a class="bp-sub__newplan" href="{{ routes.root_url | append: 'pages/my-plan' | replace: '//pages', '/pages' }}?new=1">{{ l_new }}</a>
+    </div>
   {%- endif -%}
 </div>
 <script src="{{ 'bp-subscribe.js' | asset_url }}" defer></script>

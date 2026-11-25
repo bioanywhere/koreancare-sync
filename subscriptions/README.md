@@ -214,3 +214,23 @@ routine. `assets/bp-plan.js`:
   to add, length, pause, archive). `?tab=progress|calendar|products`; the old `today` opens Calendar.
 - **New plan.** Three steps: goal, products, schedule and length. Cancelling takes back the products added for it.
 - **Sync.** `profile/sync-app/api/profile.js` keeps `routine[].g` and `routine[].u`.
+
+## One model for the whole site: plans and products (no routine)
+
+First release of the unified model. The word "routine" is gone from the customer-facing flow; a routine is now only
+the daily schedule the system works out.
+
+- **Discover** (first tab of `/pages/my-plan`, `?tab=discover`; the landing tab while the customer has no plan):
+  starter plans "By beauty plan", one per skin goal, built in the browser by `templates()` in `assets/bp-plan.js`
+  from the matching data: the best product per step (cleanse, treat, moisturise, protect) for that goal, never one
+  with an avoided ingredient. A plan can be read in full (products, schedule, cost) before "Follow this plan",
+  which creates the plan and adds its products (`routine[].g`). "Build your own plan" opens the three steps.
+- **Landing.** With a plan the page opens on Calendar (today), which also shows a "Suggested next unlock" card.
+- **Product page.** "Add to my routine" is now "Add to a plan": with plans it opens a chooser (one button per plan,
+  "No plan (Essentials)", "New plan" -> `/pages/my-plan?new=1`); without plans it adds the product on its own.
+  `snippets/bp-subscribe.liquid`, `assets/bp-subscribe.js`.
+- **Theme-only changes** (not copied in this repo): header menu and phone bottom bar show "Discover" (in place of
+  "Routine", pointing to `?tab=discover`) and "My plans"; `/pages/routine` redirects to Discover; home page hero
+  button, section heading and subscribe band copy; profile page links; About page button.
+- **Not done yet:** public and community plans, sharing links, expert plans (second phase; needs a public store
+  of plans). The shop filter label "Routine step" comes from the Search & Discovery app, not the theme.

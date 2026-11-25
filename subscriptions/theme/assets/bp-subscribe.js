@@ -72,22 +72,46 @@
       select.addEventListener('change', function () { sync(true); });
       sync(false);
     }
-    var add = box.querySelector('[data-bp-routine-add]'), view = box.querySelector('[data-bp-routine-view]');
-    if (add) {
+    var add = box.querySelector('[data-bp-routine-add]'), view = box.querySelector('[data-bp-routine-view]'), pick = box.querySelector('[data-bp-plan-pick]'), plist = box.querySelector('[data-bp-plan-list]');
+    if (add) {           // "Add to a plan": a product joins one or more of the customer's plans (routine[].g); with no plan yet it joins the list on its own
+      var plans = function () { var p = profile() || {}; return (Array.isArray(p.goals) ? p.goals : p.goal ? [p.goal] : []).filter(function (g) { return g && g.c && g.d; }); };
+      var label = function (c) {
+        var out = String(c).replace(/^x-/, '').replace(/-/g, ' '); out = out.charAt(0).toUpperCase() + out.slice(1);
+        try { var D = window.BPProfile && window.BPProfile._D; (D.tax.concerns || []).forEach(function (k) { if (k.h === c) out = k.label; }); } catch (e) {}
+        return out;
+      };
+      var item = function () { return routine().filter(function (x) { return x.h === box.dataset.handle; })[0]; };
+      var fresh = function () { return { h: box.dataset.handle, v: Number(box.dataset.variant), w: (input && input.value && select && weeksOf(select.options[select.selectedIndex].textContent)) || weeks || 0, q: 1, s: true }; };
       var paint = function () {
-        var on = routine().some(function (x) { return x.h === box.dataset.handle; });
+        var it = item(), on = !!it, pl = plans();
         add.setAttribute('aria-pressed', on ? 'true' : 'false');
         add.textContent = on ? add.dataset.added : add.dataset.add;
         if (view) view.hidden = !on;
+        if (!pick || !plist) return;
+        add.setAttribute('aria-expanded', pick.hidden ? 'false' : 'true');
+        plist.innerHTML = pl.map(function (g) { var inIt = !!it && Array.isArray(it.g) && it.g.indexOf(g.c) > -1; return '<button type="button" data-bp-plan-c="' + esc(g.c) + '" aria-pressed="' + inIt + '">' + esc(label(g.c)) + '</button>'; }).join('') +
+          '<button type="button" data-bp-plan-c="" aria-pressed="' + (!!it && !(Array.isArray(it.g) && it.g.length)) + '">' + esc(add.dataset.none) + '</button>';
       };
       add.addEventListener('click', function () {
+        if (pick && plans().length) { pick.hidden = !pick.hidden; return paint(); }      // choose among the plans
         var list = routine(), i = -1;
         list.forEach(function (x, k) { if (x.h === box.dataset.handle) i = k; });
-        if (i > -1) list.splice(i, 1);
-        else list.push({ h: box.dataset.handle, v: Number(box.dataset.variant), w: (input && input.value && select && weeksOf(select.options[select.selectedIndex].textContent)) || weeks || 0, q: 1, s: true });
+        if (i > -1) list.splice(i, 1); else list.push(fresh());
+        saveRoutine(list); paint();
+      });
+      if (pick) pick.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-bp-plan-c]'); if (!b) return;
+        var c = b.getAttribute('data-bp-plan-c'), list = routine(), i = -1, on = b.getAttribute('aria-pressed') === 'true';
+        list.forEach(function (x, k) { if (x.h === box.dataset.handle) i = k; });
+        var it = i > -1 ? list[i] : fresh();
+        if (i < 0) list.push(it);
+        var g = Array.isArray(it.g) ? it.g.slice() : [];
+        if (!c) { if (on) list.splice(list.indexOf(it), 1); else delete it.g; }                 // "No plan": in the list without a plan, or out of it
+        else { g = on ? g.filter(function (x) { return x !== c; }) : g.concat(c); if (g.length) it.g = g; else list.splice(list.indexOf(it), 1); }
         saveRoutine(list); paint();
       });
       paint();
+      if (window.BPProfile && window.BPProfile.ready) window.BPProfile.ready().then(function (D) { window.BPProfile._D = window.BPProfile._D || D; paint(); }).catch(function () {});
     }
   }
 

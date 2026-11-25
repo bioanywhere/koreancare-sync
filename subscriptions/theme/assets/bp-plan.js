@@ -3,6 +3,8 @@
   A plan is a goal plus the products added to it. There is no routine to build: each product has a time of day
   (morning, evening or both) and days of the week, and the daily schedule is worked out from all plans together.
     side list  All plans, one button per plan (products unlocked / in the plan), New plan
+    Discover   starter plans by beauty plan, one per skin goal, built from the catalog by the matching rules; a plan can
+               be read in full (products, schedule, cost) before it is followed. The landing tab while there is no plan.
     Progress   how much is unlocked, one card per plan (week, review), milestones, the last 5 weeks, streaks, questions
     Calendar   the schedule by day, week or month; today's page has the next routine, the checklists and the guided player
     Products   the product list of the selected plan (drawn by assets/bp-subscribe.js, snippets/bp-my-routine.liquid),
@@ -65,11 +67,12 @@
     var page = el.closest('[data-bp-plan-page]') || el.parentNode, tabsBox = page.querySelector('[data-plan-tabs]'), panel = page.querySelector('[data-plan-panel]');
     var mrBody = page.querySelector('[data-mr-body]'), headSub = el.querySelector('[data-plan-sub]'), after = document.createElement('div');
     after.className = 'bp-pl bp-pl--after'; (panel.parentNode || page).appendChild(after);
-    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null }, TABS = ['progress', 'calendar', 'routine'], PF = null;       // 'routine' is the Products tab
+    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, tpl: null, tplRows: null }, TABS = ['discover', 'progress', 'calendar', 'routine'], PF = null;       // 'routine' is the Products tab
     (function () {       // which tab to open: ?tab=, #routine / #progress, else the last one used
-      var m = /[?&]tab=(today|calendar|routine|products|setup|progress)/.exec(location.search), hs = location.hash.replace('#', '');
-      try { S.tab = sessionStorage.getItem('bp-plan-tab') || 'progress'; } catch (e) {}
-      if (TABS.indexOf(S.tab) < 0) S.tab = S.tab === 'today' ? 'calendar' : 'progress';
+      var m = /[?&]tab=(today|calendar|routine|products|setup|progress|discover)/.exec(location.search), hs = location.hash.replace('#', '');
+      var has = activeGoals(profile() || {}).length > 0;       // with a plan the page opens on today; without one, on Discover
+      try { S.tab = sessionStorage.getItem('bp-plan-tab') || ''; } catch (e) {}
+      if (TABS.indexOf(S.tab) < 0) S.tab = has ? 'calendar' : 'discover';
       if (hs === 'my-routine' || hs === 'routine') S.tab = 'routine';
       if (hs === 'progress' || hs === 'goals') S.tab = 'progress';
       if (m) S.tab = m[1] === 'products' || m[1] === 'setup' ? 'routine' : m[1] === 'today' ? 'calendar' : m[1];
@@ -473,6 +476,81 @@
         (can ? '<button type="button" class="bp-pl__btn" data-plan-restock data-k="restock">' + esc(T('restock', { n: can })) + '</button>' : '') + '<p class="bp-pl__status" role="status">' + esc(S.msg) + '</p></div>' : '';
     }
 
+    /* ---- Discover: starter plans by beauty plan, one per skin goal ---- */
+    var TPL = null, TPLFOR = '';
+    function templates() {             // for each goal: the best product per step (cleanse, treat, moisturise, protect) by the site's matching rules
+      var D = window.BPProfile && window.BPProfile._D; if (!D || !D.p || !D.tax || !D.tax.concerns) return null;
+      var pf = profile() || {}, sig = JSON.stringify([pf.skin_type, pf.concerns, pf.avoid, pf.groups, pf.budget]);
+      if (TPL && TPLFOR === sig) return TPL;
+      var STEPS = [0, 2, 3, 4], best = {}, any = {}, mix = function (t) { var x = 7; for (var k = 0; k < t.length; k++) x = (x * 31 + t.charCodeAt(k)) | 0; return x; };
+      var better = function (a, b) { return !b || a.s > b.s || (a.s === b.s && mix(a.h) < mix(b.h)); };
+      Object.keys(D.p).forEach(function (h) {
+        var r = D.p[h]; if (STEPS.indexOf(r[2]) < 0 || !r[3]) return;
+        var e = window.BPProfile.evaluate(h); if (!e || !e.cosmetic || e.alerts.length || e.level === 'allergen' || e.level === 'review') return;
+        var c = { h: h, s: (e.level === 'great' ? 2 : e.level === 'good' ? 1 : 0) + (r[4] === 0 ? 0.5 : 0) + (pf.budget && r[3] <= pf.budget ? 0.5 : 0) };
+        if (better(c, any[r[2]])) any[r[2]] = c;
+        (r[5] || []).forEach(function (ci) { var k = ci + ':' + r[2]; if (better(c, best[k])) best[k] = c; });
+      });
+      TPL = D.tax.concerns.map(function (k) {
+        var hs = STEPS.map(function (st) { return best[k.i + ':' + st] || (st === 2 ? null : any[st]); }).filter(Boolean).map(function (c) { return c.h; });
+        return { c: k.h, label: k.label, hs: hs, cost: hs.reduce(function (a, h) { return a + D.p[h][3]; }, 0), w: 12 };
+      }).filter(function (t) { return t.hs.length >= 3; });
+      TPLFOR = sig;
+      return TPL;
+    }
+    function openTpl(c) {
+      var t = (templates() || []).filter(function (x) { return x.c === c; })[0]; if (!t) return;
+      S.tpl = c; S.tplRows = null; render('tpl-back');
+      Promise.all(t.hs.map(load)).then(function (ps) {
+        if (S.tpl !== c) return;
+        S.tplRows = ps.map(function (pr, i) { var v = pr && (pr.variants.filter(function (q) { return q.available; })[0] || pr.variants[0]); return pr && v ? { x: { h: t.hs[i], q: 1 }, p: pr, v: v } : null; }).filter(Boolean);
+        render();
+      });
+    }
+    function followTpl() {             // the goal becomes a plan and its products join it; products the customer already has are kept as they are
+      var t = (templates() || []).filter(function (x) { return x.c === S.tpl; })[0], rows = S.tplRows || [], td = iso(new Date()); if (!t) return;
+      setProfile(function (p) {
+        var l = goalsOf(p).slice();
+        if (l.length < 6 && !l.some(function (g) { return g.c === t.c; })) { l.push({ c: t.c, w: t.w, d: td }); p.goals = l; delete p.goal; if ((p.concerns || []).indexOf(t.c) < 0) p.concerns = (p.concerns || []).concat(t.c); p.past = (p.past || []).filter(function (o) { return o.c !== t.c; }); }
+        p.routine = Array.isArray(p.routine) ? p.routine : [];
+        rows.forEach(function (r) {
+          var ex = p.routine.filter(function (x) { return x.h === r.x.h; })[0];
+          if (!ex) { ex = { h: r.x.h, v: r.v.id, w: Number(r.v.weeks) || 0, q: 1, s: true, g: [] }; p.routine.push(ex); } else ex.g = planIds(p, ex);
+          if (ex.g.indexOf(t.c) < 0) ex.g.push(t.c);
+        });
+      });
+      S.cele = { t: T('tpl_followed', { goal: t.label }), x: L.tpl_followed_x };
+      S.goal = t.c; S.tpl = null; S.tplRows = null; S.tab = 'routine';
+      try { sessionStorage.setItem('bp-plan-tab', 'routine'); } catch (e) {}
+      document.dispatchEvent(new CustomEvent('bp:routine'));
+    }
+    function discoverHtml(pf) {
+      var list = templates(), mineG = {}; activeGoals(pf).forEach(function (g) { mineG[g.c] = 1; });
+      if (!list) return '<p class="bp-pl__p">' + esc(L.no_picks) + '</p>';
+      if (S.tpl) {
+        var t = list.filter(function (x) { return x.c === S.tpl; })[0]; if (!t) { S.tpl = null; return discoverHtml(pf); }
+        var rows = S.tplRows, total = rows ? rows.reduce(function (a, r) { return a + r.v.price; }, 0) : 0, have = rows ? rows.filter(function (r) { var mine = rowOf(r.x.h); return mine && unlocked(mine); }).length : 0;
+        return '<button type="button" class="bp-pl__link" data-plan-tpl-back data-k="tpl-back">\u2190 ' + esc(L.t_discover) + '</button>' +
+          '<div class="bp-pl__card"><span class="bp-pl__tag">' + esc(L.tpl_by) + '</span><h2 class="bp-pl__wizh">' + esc(T('tpl_title', { goal: t.label })) + '</h2><p class="bp-pl__p">' + esc(T('tpl_desc', { goal: t.label.toLowerCase() })) + '</p>' +
+          '<p class="bp-pl__left">' + esc(rows ? T('tpl_meta', { n: rows.length, price: money(total), w: t.w }) : L.no_picks) + '</p>' +
+          (rows && have ? '<p class="bp-pl__p">' + esc(T('tpl_have', { n: have })) + '</p>' : '') +
+          '<div class="bp-pl__acts">' + (mineG[t.c] ? '<button type="button" class="bp-pl__go" data-plan-goal="' + esc(t.c) + '" data-k="tpl-go">' + esc(L.tpl_open) + '</button>' : '<button type="button" class="bp-pl__go" data-plan-tpl-follow data-k="tpl-go"' + (rows ? '' : ' disabled') + '>' + esc(L.tpl_follow) + '</button>') + '</div>' +
+          '<p class="bp-pl__meta">' + esc(L.tpl_free) + '</p></div>' +
+          '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.t_routine) + '</h3><span>' + (rows ? rows.length : '') + '</span></div>' + (rows ? rows.map(function (r, i) {
+            return '<div class="bp-pl__steprow"><a class="bp-pl__step" href="' + esc(r.p.url) + '"><span class="bp-pl__num">' + (i + 1) + '</span>' + (r.p.image ? '<img src="' + esc(r.p.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') +
+              '<span class="bp-pl__st"><b>' + esc(r.p.title) + '</b><small>' + esc(stepName(r) + ' \u00b7 ' + schedText(r)) + '</small></span></a><strong class="bp-pl__price">' + esc(money(r.v.price)) + '</strong></div>'; }).join('') : '<p class="bp-pl__p">' + esc(L.no_picks) + '</p>') + '</div>' +
+          '<div class="bp-pl__card"><p class="bp-pl__kick2">' + esc(L.tpl_expect) + '</p><p class="bp-pl__p">' + esc(L.tpl_e1) + '</p><p class="bp-pl__p">' + esc(L.tpl_e2) + '</p><p class="bp-pl__p">' + esc(T('tpl_e3', { w: t.w })) + '</p></div>';
+      }
+      return '<p class="bp-pl__intro">' + esc(L.discover_intro) + '</p><div class="bp-pl__tpls">' + list.map(function (t) {
+        return '<button type="button" class="bp-pl__tpl" data-plan-tpl="' + esc(t.c) + '" data-k="tpl-' + esc(t.c) + '"><span class="bp-pl__tag">' + esc(mineG[t.c] ? L.tpl_following : L.tpl_by) + '</span><strong>' + esc(T('tpl_title', { goal: t.label })) + '</strong><span>' + esc(T('tpl_meta', { n: t.hs.length, price: money(t.cost * 100), w: t.w })) + '</span></button>'; }).join('') +
+        '<button type="button" class="bp-pl__tpl bp-pl__tpl--own" data-plan-goals-open data-k="tpl-own"><span class="bp-pl__tag">' + esc(L.tpl_own_k) + '</span><strong>' + esc(L.tpl_own) + '</strong><span>' + esc(L.tpl_own_x) + '</span></button></div>';
+    }
+    function nextUnlockHtml() {        // on today's page: the locked product that would add the most to the day
+      var r = S.rows.filter(function (x) { return inGoal(x) && stateOf(x) === 'locked' && x.v.available; })[0]; if (!r) return '';
+      var n = timeOf(r) === 'both' ? 2 : 1;
+      return '<div class="bp-pl__card bp-pl__nextun"><button type="button" class="bp-pl__node" data-plan-sheet="' + esc(r.x.h) + '" data-k="n-' + esc(r.x.h) + '" aria-label="' + esc(r.p.title) + '">' + thumb(r, 'bp-pl__lock') + '</button><div><p class="bp-pl__kick2">' + esc(L.nu_k) + '</p><b>' + esc(r.p.title) + '</b><p class="bp-pl__meta">' + esc(T(n > 1 ? 'nu_x2' : 'nu_x1', {})) + '</p></div>' + actBtn(r, 'locked', 'nu') + '</div>';
+    }
+
     /* ---- Calendar tab: the schedule by day, week or month ---- */
     function planRow(r) { return '<div class="bp-pl__steprow"><div class="bp-pl__step">' + (r.p.image ? '<img src="' + esc(r.p.image) + '" alt="" width="44" height="44" loading="lazy">' : '<span class="bp-pl__noimg"></span>') + '<span class="bp-pl__st"><b>' + esc(r.p.title) + '</b><small>' + esc(stepName(r)) + '</small></span></div></div>'; }
     function stepShort(r) { return String(stepName(r)).split('\u00b7').pop().trim(); }
@@ -488,7 +566,7 @@
         h += '<div class="bp-pl__days">' + week.map(function (d) { var k = iso(d); return '<button type="button" class="' + (k === t ? 'is-today' : '') + '" data-plan-cday="' + k + '" data-k="cd-' + k + '" aria-pressed="' + (k === sel) + '"><small>' + esc(fmtDate(d, { weekday: 'short' })) + '</small><b>' + d.getDate() + '</b></button>'; }).join('') + '</div>';
         var st = sel > t ? 'future' : !H.first || sel < H.first ? 'before' : logState(log[sel]), e = log[sel];
         h += '<p class="bp-pl__p">' + esc(sel === t ? L.cal_today : sel > t ? L.cal_future : L['d_' + st] + (e && (st === 'all' || st === 'some') ? ' ' + T('d_counts', { a: e[0], at: e[1], p: e[2], pt: e[3] }) : '')) + '</p>';
-        if (sel === t) h += nextHtml(pf, I);
+        if (sel === t) h += nextHtml(pf, I) + nextUnlockHtml();
         var cols = '';
         ['am', 'pm'].forEach(function (time) {
           var rows = listFor(time, day).filter(inGoal);
@@ -624,7 +702,7 @@
       S.rows.forEach(function (r) { if (by[r.x.h]) r.x = by[r.x.h]; });
       var I = info(pf), act = document.activeElement, key = focusKey || (act && page.contains(act) && act.getAttribute('data-k')) || '', H = history(pf);
       var tabs = TABS;
-      if (tabs.indexOf(S.tab) < 0) S.tab = 'progress';
+      if (tabs.indexOf(S.tab) < 0) S.tab = 'discover';
       page.setAttribute('data-bp-tab', S.wiz ? 'new' : S.tab);
       if (headSub) headSub.textContent = H.streak > 1 ? T('streak_head', { n: H.streak }) : L.sub;
       body.innerHTML = topHtml(pf);
@@ -632,7 +710,7 @@
         return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (S.tab === t) + '" aria-controls="bp-pl-panel" tabindex="' + (S.tab === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(L['t_' + t]) + '</button>'; }).join('') + '</div>' +
         (S.tab === 'routine' ? '<p class="bp-pl__intro">' + esc(L.routine_intro) + '</p>' : S.tab === 'progress' ? '<p class="bp-pl__intro">' + esc(L.progress_intro) + '</p>' : '');
       var h = '<div class="bp-pl__panel" id="bp-pl-panel" role="tabpanel" aria-labelledby="bp-pl-tab-' + S.tab + '">' +
-        (S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'routine' ? celeHtml() + lowHtml() : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
+        (S.tab === 'discover' ? celeHtml() + discoverHtml(pf) : S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'routine' ? celeHtml() + lowHtml() : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
       if (S.wiz) h = wizHtml(pf);
       if (S.play) h += playerHtml(pf, I);
       if (S.sheet && !S.wiz) h += sheetHtml(pf);
@@ -725,6 +803,9 @@
         return;
       }
       if (q('[data-plan-cele]')) { S.cele = null; S.just = null; return render(); }
+      if ((b = q('[data-plan-tpl]'))) return openTpl(b.dataset.planTpl);
+      if (q('[data-plan-tpl-back]')) { var tb = S.tpl; S.tpl = null; S.tplRows = null; return render('tpl-' + tb); }
+      if (q('[data-plan-tpl-follow]')) return followTpl();
       if (q('[data-plan-sheet-close]')) { var back = S.sheet; S.sheet = null; S.msg = ''; return render('n-' + back); }
       if ((b = q('[data-plan-sheet]'))) { S.sheet = b.dataset.planSheet; S.msg = ''; return render(); }
       if ((b = q('[data-plan-buy]'))) { var br = rowOf(b.dataset.planBuy); if (br) buy([br], b); return; }
@@ -736,7 +817,7 @@
         document.dispatchEvent(new CustomEvent('bp:routine'));
         return;
       }
-      if ((b = q('[data-plan-goal]'))) { S.goal = b.dataset.planGoal; S.open = null; return render(); }
+      if ((b = q('[data-plan-goal]'))) { S.goal = b.dataset.planGoal; S.open = null; if (S.tab === 'discover') { S.tpl = null; S.tab = 'progress'; } return render(); }
       if ((b = q('[data-plan-pause]'))) {
         var gc = b.dataset.planPause, td = iso(new Date());
         setProfile(function (p) {
@@ -797,6 +878,7 @@
     loadCart();
     if (window.BPProfile && window.BPProfile.ready) window.BPProfile.ready().then(function (D) { window.BPProfile._D = D; render(); }).catch(function () {});
     refresh();
+    if (/[?&]new=1/.test(location.search)) openWiz('goals-add');
   }
   function boot() { [].forEach.call(document.querySelectorAll('[data-bp-my-plan]'), init); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
