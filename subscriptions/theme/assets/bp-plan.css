@@ -308,3 +308,7 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__btn.is-on{background:var(--bp-ink);border-color:var(--bp-ink);color:var(--bp-bg)}
 .bp-pl__best{font-style:normal;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bp-accent-ink,var(--bp-ink-2))}
 @media (max-width:749px){.bp-pl__wizstep .bp-pl__steprow{flex-wrap:wrap}.bp-pl__wizstep .bp-pl__btn{margin:0 0 12px 56px}}
+/* plan screen: the product list sits right under the plan card */
+.bp-pl__prodh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-top:8px}
+.bp-pl__prodh h3{margin:0;font-size:1.125rem;font-weight:700}
+.bp-pl__prodh span{font-size:.875rem;font-weight:600;color:var(--bp-ink-2)}

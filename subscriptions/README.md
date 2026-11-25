@@ -250,3 +250,17 @@ Step 2 of New plan shows, under the product picker, "Your plan is missing a step
 yet covered by a product added to this plan, the best match for the goal (else for the profile), with "Add to this
 plan" and "Add all N suggestions". `stepBest()` and `gapsHtml()` in `assets/bp-plan.js`. Skin goals only: hair,
 body and make-up plans do not get skincare steps suggested.
+
+## Plan screen (no Products tab)
+
+The tabs are Discover, Progress and Calendar. A plan in the list (or its card under Discover) opens the plan
+screen: the plan card, then the product list drawn by `bp-subscribe.js` (delivery, quantity, when it is used,
+"I already have this", Remove, today's total and Subscribe), then the plan settings. "All plans" and
+"Essentials" open the same screen for those products. `?tab=products` still works and opens it.
+
+## New plan: steps by track
+
+After the goal, New plan shows one page per step and then a last page that suggests a product for every step
+left empty. Skin goals use the five routine steps. Make-up goals use Prep, Base, Conceal & set, Cheeks,
+Eyes & brows, Lips; hair and body goals use Hair care & styling, Body & hands, Fragrance, Nails. Those steps
+follow the product type, as on the home page.
