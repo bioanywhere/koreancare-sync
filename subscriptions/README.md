@@ -234,3 +234,12 @@ the daily schedule the system works out.
   button, section heading and subscribe band copy; profile page links; About page button.
 - **Not done yet:** public and community plans, sharing links, expert plans (second phase; needs a public store
   of plans). The shop filter label "Routine step" comes from the Search & Discovery app, not the theme.
+
+## Rename and delete a plan
+
+On the Products tab with one plan selected: a "Plan name" field (stored as `goals[].n`, kept by the sync function)
+and "Delete this plan" with a confirmation. Deleting removes the plan and the products that were only in it and
+not unlocked; unlocked products stay, without a plan ("Essentials"). The product pickers of a plan say "Add to
+this plan" (`data-add-label`), and a missing-step suggestion added while a plan is selected joins that plan.
+With six plans, New plan and Follow say so instead of doing nothing. On phones the selected plan is kept in view
+in the plan row, which is redrawn on every update.

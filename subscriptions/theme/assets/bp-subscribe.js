@@ -89,7 +89,7 @@
         if (view) view.hidden = !on;
         if (!pick || !plist) return;
         add.setAttribute('aria-expanded', pick.hidden ? 'false' : 'true');
-        plist.innerHTML = pl.map(function (g) { var inIt = !!it && Array.isArray(it.g) && it.g.indexOf(g.c) > -1; return '<button type="button" data-bp-plan-c="' + esc(g.c) + '" aria-pressed="' + inIt + '">' + esc(label(g.c)) + '</button>'; }).join('') +
+        plist.innerHTML = pl.map(function (g) { var inIt = !!it && Array.isArray(it.g) && it.g.indexOf(g.c) > -1; return '<button type="button" data-bp-plan-c="' + esc(g.c) + '" aria-pressed="' + inIt + '">' + esc(g.n || label(g.c)) + '</button>'; }).join('') +
           '<button type="button" data-bp-plan-c="" aria-pressed="' + (!!it && !(Array.isArray(it.g) && it.g.length)) + '">' + esc(add.dataset.none) + '</button>';
       };
       add.addEventListener('click', function () {
@@ -300,13 +300,13 @@
         if (hero) html += '<div class="bp-mr__hero"><a class="bp-mr__hero-img" href="' + esc(hero.p.url) + '">' + (hero.p.image ? '<img src="' + esc(hero.p.image) + '" alt="" loading="lazy" width="240" height="240">' : '') + st(hero.k) + '</a>' +
           '<div class="bp-mr__hero-main"><p class="bp-mr__hero-k">' + esc(L.pick_best) + '</p><a class="bp-mr__title" href="' + esc(hero.p.url) + '">' + esc(hero.p.title) + '</a><p class="bp-mr__meta">' + meta(hero) + '</p>' +
           '<ul class="bp-mr__why" role="list">' + hero.k.e.reasons.slice(0, 3).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
-          '<button type="button" class="bp-btn bp-mr__hero-add" ' + add(hero) + '>' + esc(L.gap_add) + '</button></div></div>';
+          '<button type="button" class="bp-btn bp-mr__hero-add" ' + add(hero) + '>' + esc(box.getAttribute('data-add-label') || L.gap_add) + '</button></div></div>';
         if (rows.length) html += '<ul class="bp-mr__ranked" role="list">' + rows.map(function (r) {
           var n = note(r.k);
           return '<li><a class="bp-mr__img" href="' + esc(r.p.url) + '">' + (r.p.image ? '<img src="' + esc(r.p.image) + '" alt="" loading="lazy" width="56" height="56">' : '') + '</a>' +
             '<div class="bp-mr__main">' + st(r.k) + '<a class="bp-mr__title" href="' + esc(r.p.url) + '">' + esc(r.p.title) + '</a><p class="bp-mr__meta">' + meta(r) + '</p>' +
             '<p class="bp-mr__picknote' + (n ? ' is-flag' : '') + '">' + esc(n || r.k.e.reasons[0] || '') + '</p></div>' +
-            '<button type="button" class="bp-mr__plus" ' + add(r) + ' aria-label="' + esc(L.gap_add + ': ' + r.p.title) + '">+</button></li>'; }).join('') + '</ul>';
+            '<button type="button" class="bp-mr__plus" ' + add(r) + ' aria-label="' + esc((box.getAttribute('data-add-label') || L.gap_add) + ': ' + r.p.title) + '">+</button></li>'; }).join('') + '</ul>';
         box.innerHTML = html;
       };
       if (!cand.length) { box.innerHTML = '<p class="bp-mr__picknote">' + esc(L.pick_none) + '</p>'; return; }

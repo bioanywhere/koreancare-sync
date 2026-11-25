@@ -79,6 +79,7 @@ function clean(p) {
     if (['better', 'same', 'worse'].includes(g.r)) { o.r = g.r; if (isDate(g.rd)) o.rd = g.rd; }
     if (isDate(g.p)) o.p = g.p;
     if (g.a === 1) o.a = 1;
+    if (typeof g.n === 'string' && g.n.trim()) o.n = g.n.trim().slice(0, 40);   // n: the name the customer gave the plan
     return o;
   });
   out.past = (Array.isArray(p.past) ? p.past : []).filter((g) => isGoal(g) && !seen.has(g.c) && seen.add(g.c)).slice(0, 12).map((g) => ({ c: g.c, w: int(g.w, 1, 52, 12) }));
