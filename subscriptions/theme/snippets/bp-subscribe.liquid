@@ -107,11 +107,11 @@
   {%- if rf_ok -%}
     <p class="bp-sub__routine">
       <button type="button" class="bp-sub__add" data-bp-routine-add aria-pressed="false" aria-expanded="false" data-add="{{ l_add }}" data-added="{{ l_added }}" data-none="{{ l_none }}">{{ l_add }}</button>
-      <a class="bp-sub__view" href="{{ routes.root_url | append: 'pages/my-plan' | replace: '//pages', '/pages' }}?tab=products" data-bp-routine-view hidden>{{ l_view }}</a>
+      <a class="bp-sub__view" href="{{ routes.root_url | append: '/pages/my-plan' | replace: '//pages', '/pages' }}?tab=products" data-bp-routine-view hidden>{{ l_view }}</a>
     </p>
     <div class="bp-sub__plans" data-bp-plan-pick role="group" aria-label="{{ l_pick }}" hidden>
       <span data-bp-plan-list></span>
-      <a class="bp-sub__newplan" href="{{ routes.root_url | append: 'pages/my-plan' | replace: '//pages', '/pages' }}?new=1">{{ l_new }}</a>
+      <a class="bp-sub__newplan" href="{{ routes.root_url | append: '/pages/my-plan' | replace: '//pages', '/pages' }}?new=1">{{ l_new }}</a>
     </div>
   {%- endif -%}
 </div>

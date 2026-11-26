@@ -29,7 +29,8 @@
     var lang = document.documentElement.lang || 'en', root = (window.Shopify && Shopify.routes && Shopify.routes.root) || '/';
     var cache = window.BPItemCache = window.BPItemCache || {};
     var T = function (k, o) { var s = L[k] || ''; for (var n in (o || {})) s = s.split('[' + n + ']').join(o[n]); return s; };
-    var S = { q: '', by: 'all', cat: 'all', cost: 0, sort: 'rec', open: null, rows: null, msg: '', stars: 0, tags: [], market: [], rated: {}, signedIn: !!el.querySelector('[data-dc-customer]'), busy: false };
+    var S = { q: '', by: 'all', cat: 'all', cost: 0, sort: 'rec', open: null, rows: null, msg: '', stars: 0, tags: [], market: [], rated: {}, signedIn: !!el.querySelector('[data-dc-customer]'), busy: false, view: 'a', io: null };
+    try { var vw = localStorage.getItem('bp-dc-view'); if (vw === 'b' || vw === 'd') S.view = vw; } catch (e) {}
     var D = null, PLANS = [], SIG = '';
     function money(c) { try { return new Intl.NumberFormat(lang, { style: 'currency', currency: (window.Shopify && Shopify.currency && Shopify.currency.active) || 'USD' }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } }
     function load(h) {
@@ -109,21 +110,55 @@
       var key = { rec: function (p) { return (p.fit ? 100 : 0) + (p.k === 'official' ? 5 : 0) + Math.min(20, p.j) + (p.rn ? p.rs / p.rn : 0); }, pop: function (p) { return p.j; }, top: function (p) { return p.rn ? p.rs / p.rn + Math.min(1, p.rn / 50) : 0; }, new: function (p) { return p.at ? Number(p.at.replace(/-/g, '')) : 0; }, cost: function (p) { return -p.cost; } }[S.sort];
       return out.map(function (p, i) { return [key(p), i, p]; }).sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; }).map(function (x) { return x[2]; });
     }
-    function card(p) {
-      var mineG = joined(p);
-      return '<button type="button" class="bp-pl__tpl bp-dc__card" data-dc-open="' + esc(p.id) + '" data-k="c-' + esc(p.id) + '"><span class="bp-dc__tags"><span class="bp-pl__tag">' + esc(creator(p)) + '</span>' +
-        (mineG ? '<span class="bp-pl__tag bp-dc__tag--on">' + esc(L.in_my) + '</span>' : p.fit ? '<span class="bp-pl__tag bp-dc__tag--fit">' + esc(L.fits) + '</span>' : '') + (isSaved(p.id) ? '<span class="bp-pl__tag">' + esc(L.saved_tag) + '</span>' : '') + '</span>' +
-        '<strong>' + esc(p.title) + '</strong><span class="bp-dc__cat">' + esc(L['cat_' + p.cat]) + '</span>' +
-        '<span class="bp-dc__meta">' + esc(T('meta', { n: p.hs.length, price: money(p.cost), w: p.w })) + '</span>' +
-        '<span class="bp-dc__social">' + stars(p) + (p.j ? '<span>' + esc(T(p.j === 1 ? 'joined_1' : 'joined_n', { n: p.j })) + '</span>' : '') + '</span></button>';
+    /* ---- cards: three looks the visitor can switch between (S.view): a = shelf (default), b = poster, d = detailed.
+       Every card is illustrated with the routine's own products (first three), tinted in its area's colour ---- */
+    var ICON = { skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>', hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
+      makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>', body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>' };
+    function icon(cat) { return '<svg class="bp-dc__ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + (ICON[cat] || ICON.skin) + '</svg>'; }
+    var IMG = {};                 // handle -> image url, once loaded
+    function pic(h, cls, big) { var u = IMG[h]; return '<img class="' + cls + '" data-dc-img="' + esc(h) + '"' + (big ? ' data-big' : '') + (u ? ' src="' + esc(big ? u.replace(/width=\d+/, 'width=480') : u) + '"' : '') + ' alt="" loading="lazy">'; }
+    function steps(p) {           // what the routine involves, in a few words
+      var seen = [], out = [];
+      if (p.cat === 'skin') p.hs.map(function (h) { return D.p[h][2]; }).sort().forEach(function (i) { if (seen.indexOf(i) < 0) { seen.push(i); out.push(String(L['step_' + (i + 1)] || '').replace(/^[^·]*·\s*/, '')); } });
+      else if (p.cat === 'makeup') { var MK = ['Primer', 'Base makeup', 'Concealer & setting', 'Blush & cheek', 'Eye & brow makeup', 'Lip makeup'], ty = D.tax.types || [];
+        p.hs.forEach(function (h) { var i = MK.indexOf(ty[D.p[h][1]]); if (i >= 0 && seen.indexOf(i) < 0) { seen.push(i); out.push(L.mk[i]); } }); }
+      else { p.hs.forEach(function (h) { var b = (D.tax.brands || [])[D.p[h][0]]; if (b && out.indexOf(b) < 0) out.push(b); }); return out.length ? T('with', { b: out.join(', ') }) : ''; }
+      return out.filter(Boolean).join(' · ');
     }
-    function row(title, list, sub) { return list.length ? '<section class="bp-dc__row"><div class="bp-pl__prodh"><h2>' + esc(title) + '</h2><span>' + list.length + '</span></div>' + (sub ? '<p class="bp-pl__p">' + esc(sub) + '</p>' : '') + '<div class="bp-pl__tpls">' + list.map(card).join('') + '</div></section>' : ''; }
+    function card(p) {
+      var mineG = joined(p), v = S.view, sv = isSaved(p.id), soc = stars(p) + (p.j ? '<span>' + esc(T(p.j === 1 ? 'joined_1' : 'joined_n', { n: p.j })) + '</span>' : '');
+      var tags = '<span class="bp-dc__tags"><span class="bp-pl__tag">' + esc(creator(p)) + '</span>' + (mineG ? '<span class="bp-pl__tag bp-dc__tag--on">' + esc(L.in_my) + '</span>' : p.fit ? '<span class="bp-pl__tag bp-dc__tag--fit">' + esc(L.fits) + '</span>' : '') + '</span>';
+      var chip = '<span class="bp-dc__chip">' + icon(p.cat) + esc(L['cat_' + p.cat]) + '</span>', meta = '<span class="bp-dc__meta">' + esc(T('meta', { n: p.hs.length, price: money(p.cost), w: p.w })) + '</span>';
+      var three = p.hs.slice(0, 3), more = p.hs.length > 3 ? '+' + (p.hs.length - 3) : '', inner;
+      if (v === 'b') inner = '<span class="bp-dc__cover">' + chip + pic(p.hs[0], 'bp-dc__hero', true) + '<span class="bp-dc__scrim"><span class="bp-dc__by">' + esc(creator(p)) + (mineG ? ' · ' + esc(L.in_my) : p.fit ? ' · ' + esc(L.fits) : '') + '</span><strong>' + esc(p.title) + '</strong>' + meta + '<span class="bp-dc__social">' + soc + '</span></span></span>';
+      else if (v === 'd') inner = '<span class="bp-dc__band">' + chip + '<span class="bp-dc__dots">' + three.map(function (h) { return '<span class="bp-dc__dot">' + pic(h, '') + '</span>'; }).join('') + (more ? '<span class="bp-dc__dot bp-dc__dot--n">' + more + '</span>' : '') + '</span></span>' +
+        '<span class="bp-dc__txt">' + tags + '<strong>' + esc(p.title) + '</strong><span class="bp-dc__steps">' + esc(steps(p)) + '</span>' + meta + '<span class="bp-dc__social">' + soc + '</span></span>';
+      else inner = '<span class="bp-dc__cover">' + chip + '<span class="bp-dc__shelf">' + three.map(function (h) { return pic(h, ''); }).join('') + '</span></span>' +
+        '<span class="bp-dc__txt">' + tags + '<strong>' + esc(p.title) + '</strong>' + meta + '<span class="bp-dc__social">' + soc + '</span></span>';
+      return '<div class="bp-dc__c bp-dc__c--' + v + ' bp-dc__c--' + p.cat + '"><button type="button" class="bp-dc__card" data-dc-open="' + esc(p.id) + '" data-k="c-' + esc(p.id) + '">' + inner + '</button>' +
+        '<button type="button" class="bp-dc__fav" data-dc-fav="' + esc(p.id) + '" data-k="fav-' + esc(p.id) + '" aria-pressed="' + sv + '" aria-label="' + esc((sv ? L.saved : L.save) + ': ' + p.title) + '"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>';
+    }
+    function row(title, list, sub) { return list.length ? '<section class="bp-dc__row"><div class="bp-pl__prodh"><h2>' + esc(title) + '</h2><span>' + list.length + '</span></div>' + (sub ? '<p class="bp-pl__p">' + esc(sub) + '</p>' : '') + '<div class="bp-dc__grid bp-dc__grid--' + S.view + '">' + list.map(card).join('') + '</div></section>' : ''; }
+    function views() { return '<div class="bp-dc__views" role="group" aria-label="' + esc(L.v_label) + '">' + [['a', '<rect x="4" y="4" width="16" height="9" rx="2"/><path d="M4 17h16M4 20h10"/>'], ['b', '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 15h14"/>'], ['d', '<rect x="4" y="4" width="16" height="6" rx="2"/><circle cx="8" cy="13" r="2"/><circle cx="13" cy="13" r="2"/><path d="M4 18h16"/>']].map(function (o) {
+      return '<button type="button" data-dc-view="' + o[0] + '" data-k="view-' + o[0] + '" aria-pressed="' + (S.view === o[0]) + '"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + o[1] + '</svg><span>' + esc(L['v_' + o[0]]) + '</span></button>'; }).join('') + '</div>'; }
+    function hydrate() {          // fill in product photos as cards come into view
+      var imgs = [].filter.call(body.querySelectorAll('img[data-dc-img]'), function (i) { return !i.getAttribute('src'); });
+      if (!imgs.length) return;
+      var fill = function (img) { var h = img.getAttribute('data-dc-img'); load(h).then(function (it) {
+        var u = it && it.image; if (!u) { img.classList.add('is-none'); return; } IMG[h] = u;
+        [].forEach.call(body.querySelectorAll('img[data-dc-img="' + h.replace(/"/g, '') + '"]'), function (x) { if (!x.getAttribute('src')) x.src = x.hasAttribute('data-big') ? u.replace(/width=\d+/, 'width=480') : u; });
+      }); };
+      if (!('IntersectionObserver' in window)) return imgs.forEach(fill);
+      if (S.io) S.io.disconnect();
+      S.io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { S.io.unobserve(e.target); fill(e.target); } }); }, { rootMargin: '400px' });
+      imgs.forEach(function (i) { S.io.observe(i); });
+    }
     function chips(name, cur, opts) { return '<div class="bp-pl__chips bp-dc__chips" role="group" aria-label="' + esc(L['f_' + name]) + '">' + opts.map(function (o) { return '<button type="button" data-dc-f="' + name + '" data-v="' + esc(o[0]) + '" data-k="f-' + name + '-' + esc(o[0]) + '" aria-pressed="' + (String(cur) === String(o[0])) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>'; }
     function browseHtml() {
       var pf = profile() || {}, list = filtered(), plain = !S.q.trim() && S.by === 'all' && S.cat === 'all' && !S.cost && S.sort === 'rec';
       var h = '<div class="bp-dc__bar"><label class="bp-dc__search"><span class="visually-hidden">' + esc(L.search) + '</span><input class="bp-pl__input" type="search" placeholder="' + esc(L.search) + '" value="' + esc(S.q) + '" data-dc-q data-k="q" autocomplete="off"></label>' +
         '<label class="bp-dc__sel"><span>' + esc(L.f_sort) + '</span><select data-dc-sort data-k="sort">' + ['rec', 'pop', 'top', 'new', 'cost'].map(function (k) { return '<option value="' + k + '"' + (S.sort === k ? ' selected' : '') + '>' + esc(L['s_' + k]) + '</option>'; }).join('') + '</select></label>' +
-        '<label class="bp-dc__sel"><span>' + esc(L.f_cost) + '</span><select data-dc-cost data-k="cost">' + [0, 50, 100, 150].map(function (n) { return '<option value="' + n + '"' + (S.cost === n ? ' selected' : '') + '>' + esc(n ? T('cost_under', { price: money(n * 100).replace(/[.,]00$/, '') }) : L.cost_any) + '</option>'; }).join('') + '</select></label></div>' +
+        '<label class="bp-dc__sel"><span>' + esc(L.f_cost) + '</span><select data-dc-cost data-k="cost">' + [0, 50, 100, 150].map(function (n) { return '<option value="' + n + '"' + (S.cost === n ? ' selected' : '') + '>' + esc(n ? T('cost_under', { price: money(n * 100).replace(/[.,]00$/, '') }) : L.cost_any) + '</option>'; }).join('') + '</select></label>' + views() + '</div>' +
         chips('cat', S.cat, [['all', L.cat_all], ['skin', L.cat_skin], ['makeup', L.cat_makeup], ['hair', L.cat_hair], ['body', L.cat_body]]) +
         chips('by', S.by, [['all', L.by_all], ['official', L.k_official], ['expert', L.k_expert], ['brand', L.k_brand], ['community', L.k_community], ['saved', L.k_saved]]);
       if (plain) {
@@ -205,6 +240,7 @@
       var done = false, end = function () { if (!done) { done = true; go(); } };
       post({ market: 'join', id: p.id }).then(end, end); setTimeout(end, 2500);
     }
+    function toggleSave(id) { setProfile(function (pf) { var l = Array.isArray(pf.saved) ? pf.saved : [], i = l.indexOf(id); if (i >= 0) l.splice(i, 1); else l.push(id); pf.saved = l.slice(-60); }); }
     function post(b) { return fetch(API, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(b) }).then(function (r) { return r.json(); }); }
     function pull() {
       return fetch(API + '?market=1', { credentials: 'same-origin', headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) {
@@ -220,6 +256,7 @@
       if (S.open && !p) S.open = null;
       el.classList.toggle('is-plan', !!p);
       body.innerHTML = p ? planHtml(p) : browseHtml();
+      if (!p) hydrate();
       var f = key && body.querySelector('[data-k="' + key.replace(/"/g, '') + '"]');
       if (f) { try { f.focus({ preventScroll: true }); if (key === 'q' && pos != null) f.setSelectionRange(pos, pos); } catch (e) {} }
     }
@@ -230,13 +267,15 @@
     });
     el.addEventListener('click', function (e) {
       var q = function (s) { return e.target.closest(s); }, b, p = S.open && find(S.open);
+      if ((b = q('[data-dc-fav]'))) return toggleSave(b.dataset.dcFav);
+      if ((b = q('[data-dc-view]'))) { S.view = b.dataset.dcView; try { localStorage.setItem('bp-dc-view', S.view); } catch (e2) {} return render('view-' + S.view); }
       if ((b = q('[data-dc-open]'))) return openPlan(b.dataset.dcOpen, true);
       if (q('[data-dc-back]')) { var id = S.open; S.open = null; S.rows = null; try { history.pushState({}, '', location.pathname); } catch (e2) {} return render('c-' + id); }
       if ((b = q('[data-dc-f]'))) { S[b.dataset.dcF] = b.dataset.v; return render(); }
       if (q('[data-dc-reset]')) { S.q = ''; S.by = 'all'; S.cat = 'all'; S.cost = 0; S.sort = 'rec'; return render('q'); }
       if (!p) return;
       if (q('[data-dc-join]')) return join(p);
-      if (q('[data-dc-save]')) { setProfile(function (pf) { var l = Array.isArray(pf.saved) ? pf.saved : [], i = l.indexOf(p.id); if (i >= 0) l.splice(i, 1); else l.push(p.id); pf.saved = l.slice(-60); }); return render(); }
+      if (q('[data-dc-save]')) return toggleSave(p.id);
       if (q('[data-dc-share]')) {
         var url = location.origin + location.pathname + '?plan=' + encodeURIComponent(p.id);
         if (navigator.share) { navigator.share({ title: p.title, url: url }).catch(function () {}); return; }
