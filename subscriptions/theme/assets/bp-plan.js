@@ -71,7 +71,7 @@
     after.className = 'bp-pl bp-pl--after'; (panel.parentNode || page).appendChild(after);
     var mrTop = document.createElement('div'); mrTop.className = 'bp-pl bp-pl__mrtop';       // heading and step filter of the product list, kept inside the list's own box
     if (mrBody) mrBody.parentNode.insertBefore(mrTop, mrBody);
-    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, del: null, pstep: 'all', ppage: 0, fcat: 'all', fopen: null, pubMsg: '', pubName: false }, TABS = ['plan', 'progress', 'calendar', 'settings'], PF = null, DISCOVER = root + 'pages/discover', SIGNED = !!el.querySelector('[data-plan-orders]');       // S.tab is also 'plan': the screen of the plan chosen in the list, with its products
+    var S = { tab: 'progress', rows: [], goal: 'all', open: null, sel: null, asked: [], play: null, msg: '', cart: {}, cartN: 0, sheet: null, cele: null, just: null, cview: 'day', cday: null, del: null, pstep: 'all', ppage: 0, fcat: 'all', fsel: [], fopen: null, pubMsg: '', pubName: false }, TABS = ['plan', 'progress', 'calendar', 'settings'], PF = null, DISCOVER = root + 'pages/discover', SIGNED = !!el.querySelector('[data-plan-orders]');       // S.tab is also 'plan': the screen of the plan chosen in the list, with its products
     (function () {       // which tab to open: ?tab=, #routine / #progress, else the last one used
       var m = /[?&]tab=(today|calendar|routine|products|setup|progress|discover)/.exec(location.search), hs = location.hash.replace('#', '');
       var has = activeGoals(profile() || {}).length > 0;       // with a plan the page opens on today; without one, on Discover
@@ -324,7 +324,7 @@
       });
       var foot = mrBody.querySelector('.bp-mr__foot');       // say which plan the total and the button cover
       if (foot) {
-        var nb = S.rows.filter(function (r) { return inGoal(r) && fIn(r) && !r.x.o && r.v.available; }).length, st2 = T(nb === 1 ? 'sub_scope_1' : 'sub_scope_n', { name: isPlan(pf) ? T('tpl_title', { goal: scopeName(pf) }) : S.goal === 'all' && S.fcat && S.fcat !== 'all' ? L.all_goals + ' \u00b7 ' + L['f_' + S.fcat] : scopeName(pf), n: nb });
+        var nb = S.rows.filter(function (r) { return inGoal(r) && fIn(r) && !r.x.o && r.v.available; }).length, st2 = T(nb === 1 ? 'sub_scope_1' : 'sub_scope_n', { name: isPlan(pf) ? T('tpl_title', { goal: scopeName(pf) }) : S.goal === 'all' && ((S.fcat && S.fcat !== 'all') || (S.fsel || []).length) ? (function () { var vis = (S.fsel || []).filter(function (c) { return c === 'base' || !S.fcat || S.fcat === 'all' || areaOfGoal(c) === S.fcat; }); return vis.length ? vis.map(function (c) { return c === 'base' ? L.base_plan : goalLabel(c); }).join(', ') : L.all_goals; })() + (S.fcat && S.fcat !== 'all' ? ' \u00b7 ' + L['f_' + S.fcat] : '') : scopeName(pf), n: nb });
         var sl = foot.querySelector('.bp-pl__scope'); if (!sl) { sl = document.createElement('p'); sl.className = 'bp-pl__scope'; foot.insertBefore(sl, foot.firstChild); }
         if (sl.textContent !== st2) sl.textContent = st2;
       }
@@ -622,46 +622,59 @@
       if (a === 'makeup') return (L.mk_steps || [])[i] || '';
       return (L.hb_steps || [])[a === 'hair' ? 0 : i + 1] || '';
     }
-    function fIn(r) { return S.goal !== 'all' || !S.fcat || S.fcat === 'all' || areaStep(r)[0] === S.fcat; }
-    function fData() {
-      var pf = PF || profile() || {}, gl = activeGoals(pf), plansIn = {}, have = {};
-      gl.forEach(function (g) { var a = areaOfGoal(g.c); if (a) (plansIn[a] = plansIn[a] || []).push(g); });
-      S.rows.forEach(function (r) { var as = areaStep(r); have[as[0]] = have[as[0]] || {}; (have[as[0]][as[1]] = have[as[0]][as[1]] || []).push(r); });
+    function fSel(r) {                 // the routines picked with the pills (none picked: all of them); 'base' is Essentials
+      var sel = S.fsel || []; if (!sel.length) return true;
+      var ids = planIds(PF || profile() || {}, r.x);
+      return ids.length ? ids.some(function (c) { return sel.indexOf(c) >= 0; }) : sel.indexOf('base') >= 0;
+    }
+    function fIn(r) { return S.goal !== 'all' || ((!S.fcat || S.fcat === 'all' || areaStep(r)[0] === S.fcat) && fSel(r)); }
+    function fData(useSel) {
+      var pf = PF || profile() || {}, gl = activeGoals(pf), plansIn = {}, have = {}, sel = useSel ? S.fsel || [] : [];
+      gl.forEach(function (g) { var a = areaOfGoal(g.c); if (a && (!sel.length || sel.indexOf(g.c) >= 0)) (plansIn[a] = plansIn[a] || []).push(g); });
+      S.rows.forEach(function (r) { if (useSel && !fSel(r)) return; var as = areaStep(r); have[as[0]] = have[as[0]] || {}; (have[as[0]][as[1]] = have[as[0]][as[1]] || []).push(r); });
       var areas = AREAS.filter(function (a) { return plansIn[a] || have[a]; });
       var pend = {}; areas.forEach(function (a) { pend[a] = plansIn[a] ? NEED[a].filter(function (i) { return !(have[a] && have[a][i]); }) : []; });
       return { pf: pf, plansIn: plansIn, have: have, areas: areas, pend: pend };
     }
     function fHtml() {
-      var F = fData(), pf = F.pf;
+      var F = fData(false), pf = F.pf;
+      S.fsel = (S.fsel || []).filter(function (c) { return c === 'base' || activeGoals(pf).some(function (g) { return g.c === c; }); });
+      var G = fData(true), sel = S.fsel;
       if (S.fcat && S.fcat !== 'all' && F.areas.indexOf(S.fcat) < 0) S.fcat = 'all';
       var cat = S.fcat || 'all', inScope = cat === 'all' ? F.areas : [cat], totalPend = 0;
-      F.areas.forEach(function (a) { totalPend += F.pend[a].length; });
+      F.areas.forEach(function (a) { totalPend += (G.pend[a] || []).length; });
       var tabs = F.areas.length > 1 ? '<div class="bp-pl__chips bp-pl__fcats" role="group" aria-label="' + esc(L.f_label) + '">' + ['all'].concat(F.areas).map(function (a) {
-        var np = a === 'all' ? activeGoals(pf).length : (F.plansIn[a] || []).length, pd = a === 'all' ? totalPend : F.pend[a].length;
+        var np = a === 'all' ? activeGoals(pf).length : (F.plansIn[a] || []).length, pd = a === 'all' ? totalPend : (G.pend[a] || []).length;
         return '<button type="button" data-plan-fcat="' + a + '" data-k="fc-' + a + '" aria-pressed="' + (cat === a) + '">' + esc(L['f_' + a]) + (np ? '<span class="bp-pl__fn">' + np + '</span>' : '') +
           (pd ? '<span class="bp-pl__fpend" aria-label="' + esc(T(pd === 1 ? 'ps_left_1' : 'ps_left_n', { n: pd })) + '">' + pd + '</span>' : '') + '</button>'; }).join('') + '</div>' : '';
-      var gls = activeGoals(pf).filter(function (g) { return inScope.indexOf(areaOfGoal(g.c)) >= 0; }), ess = S.rows.some(function (r) { return fIn(r) && !planIds(pf, r.x).length; });
-      var legend = '<div class="bp-pl__flegend">' + gls.map(function (g) { return '<span><i style="background:' + planCol(g.c) + '"></i>' + esc(goalLabel(g.c)) + '</span>'; }).join('') + (ess ? '<span><i style="background:#8E9BB0"></i>' + esc(L.base_plan) + '</span>' : '') + '</div>';
+      // one pill per routine in the area: picking pills narrows everything below to those routines, combined, each product once
+      var inArea = function (r) { return cat === 'all' || areaStep(r)[0] === cat; };
+      var gls = activeGoals(pf).filter(function (g) { return inScope.indexOf(areaOfGoal(g.c)) >= 0; }), essN = S.rows.filter(function (r) { return inArea(r) && !planIds(pf, r.x).length; }).length;
+      var pill = function (c, label, col, n) { var on = sel.indexOf(c) >= 0;
+        return '<button type="button" class="bp-pl__rpill" style="--rc:' + col + '" data-plan-fsel="' + esc(c) + '" data-k="fs-' + esc(c) + '" aria-pressed="' + on + '"><i aria-hidden="true"></i>' + esc(label) + '<span class="bp-pl__rn">' + n + '</span></button>'; };
+      var legend = gls.length + (essN ? 1 : 0) > 1 ? '<div class="bp-pl__rpills" role="group" aria-label="' + esc(L.f_pick) + '"><span class="bp-pl__kick2">' + esc(sel.length ? T(sel.length === 1 ? 'f_sel_1' : 'f_sel_n', { n: sel.length }) : L.f_pick) + '</span>' +
+        gls.map(function (g) { return pill(g.c, goalLabel(g.c), planCol(g.c), S.rows.filter(function (r) { return inArea(r) && planIds(pf, r.x).indexOf(g.c) >= 0; }).length); }).join('') + (essN ? pill('base', L.base_plan, '#8E9BB0', essN) : '') +
+        (sel.length ? '<button type="button" class="bp-pl__link" data-plan-fclear data-k="fs-clear">' + esc(L.f_clear) + '</button>' : '') + '</div>' : '';
       var open = '', om = /^([a-z]+)(\d+)$/.exec(S.fopen || '');
-      if (om && inScope.indexOf(om[1]) >= 0 && F.pend[om[1]].indexOf(Number(om[2])) >= 0) {
-        var oa = om[1], oi = Number(om[2]), pls = (F.plansIn[oa] || []).map(function (g) { return g.c; });
+      if (om && inScope.indexOf(om[1]) >= 0 && (G.pend[om[1]] || []).indexOf(Number(om[2])) >= 0) {
+        var oa = om[1], oi = Number(om[2]), pls = (G.plansIn[oa] || []).map(function (g) { return g.c; });
         open = pendingHtml(oa === 'body' ? 1 : oi, pls[0], pls, T('f_miss_t', { step: areaStepName(oa, oi) }));
       } else S.fopen = null;
       var cols = [['am', L.f_am], ['pm', L.f_pm]].map(function (t) {
         var items = '', n = 0, from = {};
         inScope.forEach(function (a) {
-          var h = '', steps = [], have = F.have[a] || {};
-          Object.keys(have).forEach(function (k) { steps.push(Number(k)); }); F.pend[a].forEach(function (i) { if (steps.indexOf(i) < 0) steps.push(i); });
+          var h = '', steps = [], have = G.have[a] || {}, pendA = G.pend[a] || [];
+          Object.keys(have).forEach(function (k) { steps.push(Number(k)); }); pendA.forEach(function (i) { if (steps.indexOf(i) < 0) steps.push(i); });
           steps.sort(function (x, y) { return x - y; }).forEach(function (i) {
-            if (F.pend[a].indexOf(i) >= 0) {
-              var amOnly = a === 'makeup' || (a === 'skin' && i === 4), lack = F.plansIn[a] || [];
+            if (pendA.indexOf(i) >= 0) {
+              var amOnly = a === 'makeup' || (a === 'skin' && i === 4), lack = G.plansIn[a] || [];
               if (t[0] === 'pm' && amOnly) return;
               h += '<button type="button" class="bp-pl__fmiss" data-plan-fopen="' + a + i + '" data-k="fo-' + t[0] + a + i + '" aria-expanded="' + (S.fopen === a + i) + '"><span class="bp-pl__fnode is-miss" aria-hidden="true">+</span><span>' + esc(T('f_miss', { step: areaStepName(a, i), area: L['f_' + a].toLowerCase() })) + '</span><small>' + esc(lack.length > 1 ? T('f_need_n', { n: lack.length }) : T('f_need_1', { plan: lack[0] ? goalLabel(lack[0].c) : '' })) + '</small></button>';
               return;
             }
             (have[i] || []).forEach(function (r) {
               var tm = timeOf(r); if (tm !== 'both' && tm !== t[0]) return;
-              var ids = planIds(pf, r.x), st = stateOf(r); n++; ids.forEach(function (c) { from[c] = 1; });
+              var ids = planIds(pf, r.x).filter(function (c) { return !sel.length || sel.indexOf(c) >= 0; }), st = stateOf(r); n++; ids.forEach(function (c) { from[c] = 1; });
               h += '<div class="bp-pl__frow"><span class="bp-pl__fnode' + (unlocked(r) ? ' is-on' : '') + '" aria-hidden="true">' + n + '</span><button type="button" class="bp-pl__fimg" data-plan-sheet="' + esc(r.x.h) + '" data-k="fi-' + t[0] + esc(r.x.h) + '" aria-label="' + esc(r.p.title) + '">' + thumb(r, 'bp-pl__lock') + '</button>' +
                 '<span class="bp-pl__ft"><span class="bp-pl__kick2">' + esc(areaStepName(a, i)) + (r.p.step === 6 ? ' · ' + esc(L.f_twice) : '') + '</span><b>' + esc(r.p.title) + '</b><span class="bp-pl__fdots">' + (ids.length ? ids : ['']).map(function (c) { return '<i style="background:' + (c ? planCol(c) : '#8E9BB0') + '" title="' + esc(c ? goalLabel(c) : L.base_plan) + '"></i>'; }).join('') +
                 '<small>' + esc(ids.length > 1 ? T('f_plans_n', { n: ids.length }) : ids.length ? goalLabel(ids[0]) : L.base_plan) + '</small></span></span>' + actBtn(r, st, 'f' + t[0], true) + '</div>';
@@ -1079,6 +1092,8 @@
         return;
       }
       if ((b = q('[data-plan-pstep]'))) { S.pstep = b.dataset.planPstep; S.ppage = 0; return render(); }
+      if ((b = q('[data-plan-fsel]'))) { var fc = b.dataset.planFsel, fl = (S.fsel || []).slice(), fi = fl.indexOf(fc); if (fi >= 0) fl.splice(fi, 1); else fl.push(fc); S.fsel = fl; S.fopen = null; render(b.getAttribute('data-k')); document.dispatchEvent(new CustomEvent('bp:routine')); return; }
+      if (q('[data-plan-fclear]')) { S.fsel = []; S.fopen = null; render('fs-clear'); document.dispatchEvent(new CustomEvent('bp:routine')); return; }
       if ((b = q('[data-plan-fcat]'))) { S.fcat = b.dataset.planFcat; S.fopen = null; S.ppage = 0; render(); document.dispatchEvent(new CustomEvent('bp:routine')); return; }
       if ((b = q('[data-plan-fopen]'))) { S.fopen = S.fopen === b.dataset.planFopen ? null : b.dataset.planFopen; S.ppage = 0; return render(b.getAttribute('data-k')); }
       if ((b = q('[data-plan-ppage]'))) { S.ppage = (S.ppage || 0) + Number(b.dataset.planPpage); return render(); }

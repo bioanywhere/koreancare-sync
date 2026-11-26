@@ -410,3 +410,16 @@ html.bp-pl-lock{overflow:hidden}
 .bp-plan-page[data-bp-scope="all"] .bp-mr__gaps{display:none}
 @media (max-width:749px){.bp-pl__frow{flex-wrap:wrap}.bp-pl__frow>.bp-pl__btn{margin-left:38px}}
 @media (max-width:749px){.bp-pl__ft{flex:1 1 160px}}
+/* All routines: selectable routine pills, each in its routine's colour */
+.bp-pl__rpills{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.bp-pl__rpills>.bp-pl__kick2{flex:1 1 100%}
+.bp-pl__rpill{--rc:#8E9BB0;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px 0 10px;border:1.5px solid color-mix(in srgb,var(--rc) 55%,var(--bp-line));border-radius:999px;background:var(--bp-bg);color:var(--bp-ink);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer;transition:background-color .15s ease,border-color .15s ease}
+.bp-pl__rpill i{flex:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--rc);box-sizing:border-box;background:transparent}
+.bp-pl__rpill .bp-pl__rn{min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--bp-band);font-size:.75rem;display:inline-grid;place-items:center;box-sizing:border-box}
+.bp-pl__rpill:hover{border-color:var(--rc)}
+.bp-pl__rpill[aria-pressed="true"]{border-color:var(--rc);background:color-mix(in srgb,var(--rc) 22%,var(--bp-bg))}
+.bp-pl__rpill[aria-pressed="true"] i{background:var(--rc)}
+.bp-pl__rpill[aria-pressed="true"] .bp-pl__rn{background:var(--rc);color:#FFFFFF}
+.bp-pl__rpill:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
+.bp-pl__rpills .bp-pl__link{min-height:40px}
+@media (prefers-reduced-motion:reduce){.bp-pl__rpill{transition:none}}

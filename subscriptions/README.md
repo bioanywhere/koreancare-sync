@@ -307,3 +307,11 @@ Customer-facing copy calls plans "routines" (Spanish "rutinas"): My routines, Ne
 "Add to a routine", and so on. The brand "beauty plan" stays, and so do page addresses (/pages/my-plan,
 /pages/discover), code names (data-plan-*, bp-plan.*), profile keys and the word "plan" used as a verb.
 Shopify "selling plans" (subscription plans) are a different thing and keep their name.
+
+## All routines: routine pills
+
+Under All routines, one pill per routine in the selected area (in the routine's colour, with its product count,
+plus Essentials when there are products outside any routine) replaces the colour legend. With no pill picked,
+every routine shows. Picking pills narrows the morning and evening sequences, the missing steps, the delivery
+list, the total and Subscribe to those routines combined; a product shared by several picked routines appears
+once. "Show all" clears the pick. The pick is kept while moving between areas.
