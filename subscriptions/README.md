@@ -300,3 +300,10 @@ area: the five skin steps, the six make-up steps, hair care, body & hands.
 A step that no plan of the area covers is a dashed row in the sequence (make-up and sunscreen in the morning only).
 Opening it lists the products for that step, best match first; adding one puts it in every plan of the area that
 lacked it. Below the two sequences, the delivery list, the total and Subscribe follow the selected area.
+
+## Naming: routines
+
+Customer-facing copy calls plans "routines" (Spanish "rutinas"): My routines, New routine, Discover routines,
+"Add to a routine", and so on. The brand "beauty plan" stays, and so do page addresses (/pages/my-plan,
+/pages/discover), code names (data-plan-*, bp-plan.*), profile keys and the word "plan" used as a verb.
+Shopify "selling plans" (subscription plans) are a different thing and keep their name.
