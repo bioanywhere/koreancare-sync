@@ -139,8 +139,7 @@
         '<button type="button" class="bp-dc__fav" data-dc-fav="' + esc(p.id) + '" data-k="fav-' + esc(p.id) + '" aria-pressed="' + sv + '" aria-label="' + esc((sv ? L.saved : L.save) + ': ' + p.title) + '"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>';
     }
     function row(title, list, sub) { return list.length ? '<section class="bp-dc__row"><div class="bp-pl__prodh"><h2>' + esc(title) + '</h2><span>' + list.length + '</span></div>' + (sub ? '<p class="bp-pl__p">' + esc(sub) + '</p>' : '') + '<div class="bp-dc__grid bp-dc__grid--' + S.view + '">' + list.map(card).join('') + '</div></section>' : ''; }
-    function views() { return '<div class="bp-dc__views" role="group" aria-label="' + esc(L.v_label) + '">' + [['a', '<rect x="4" y="4" width="16" height="9" rx="2"/><path d="M4 17h16M4 20h10"/>'], ['b', '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 15h14"/>'], ['d', '<rect x="4" y="4" width="16" height="6" rx="2"/><circle cx="8" cy="13" r="2"/><circle cx="13" cy="13" r="2"/><path d="M4 18h16"/>']].map(function (o) {
-      return '<button type="button" data-dc-view="' + o[0] + '" data-k="view-' + o[0] + '" aria-pressed="' + (S.view === o[0]) + '"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + o[1] + '</svg><span>' + esc(L['v_' + o[0]]) + '</span></button>'; }).join('') + '</div>'; }
+    function views() { return '<label class="bp-dc__sel bp-dc__sel--view"><span>' + esc(L.v_label) + '</span><select data-dc-view data-k="view">' + ['a', 'b', 'd'].map(function (k) { return '<option value="' + k + '"' + (S.view === k ? ' selected' : '') + '>' + esc(L['v_' + k]) + '</option>'; }).join('') + '</select></label>'; }
     function hydrate() {          // fill in product photos as cards come into view
       var imgs = [].filter.call(body.querySelectorAll('img[data-dc-img]'), function (i) { return !i.getAttribute('src'); });
       if (!imgs.length) return;
@@ -264,11 +263,11 @@
     el.addEventListener('change', function (e) {
       if (e.target.matches('[data-dc-sort]')) { S.sort = e.target.value; render(); }
       if (e.target.matches('[data-dc-cost]')) { S.cost = Number(e.target.value) || 0; render(); }
+      if (e.target.matches('[data-dc-view]')) { S.view = /^[abd]$/.test(e.target.value) ? e.target.value : 'a'; try { localStorage.setItem('bp-dc-view', S.view); } catch (e2) {} render('view'); }
     });
     el.addEventListener('click', function (e) {
       var q = function (s) { return e.target.closest(s); }, b, p = S.open && find(S.open);
       if ((b = q('[data-dc-fav]'))) return toggleSave(b.dataset.dcFav);
-      if ((b = q('[data-dc-view]'))) { S.view = b.dataset.dcView; try { localStorage.setItem('bp-dc-view', S.view); } catch (e2) {} return render('view-' + S.view); }
       if ((b = q('[data-dc-open]'))) return openPlan(b.dataset.dcOpen, true);
       if (q('[data-dc-back]')) { var id = S.open; S.open = null; S.rows = null; try { history.pushState({}, '', location.pathname); } catch (e2) {} return render('c-' + id); }
       if ((b = q('[data-dc-f]'))) { S[b.dataset.dcF] = b.dataset.v; return render(); }

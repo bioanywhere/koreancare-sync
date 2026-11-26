@@ -282,7 +282,7 @@ only place to find plans; My plans has no Discover tab. The header and phone bar
   (`saved`). Published plans and counters are app-owned metafields on the app installation (`beauty_plans.m0..m7`).
 - Cards show the routine's own products (its first three, photos loaded as the card scrolls into view from
   `/products/<handle>?view=bp-item`), tinted in the area's colour (skin blue, hair sand, make-up rose, body sage;
-  the photo areas stay pastel in dark mode). A switch next to the filters picks the look: Shelf (default: the
+  the photo areas stay pastel in dark mode). A "Card style" dropdown next to the sort and cost filters (beside the search box on a phone) picks the look: Shelf (default: the
   products side by side on the tinted cover), Poster (one large product, title over a deep gradient; two columns
   on a phone) or Detailed (patterned band, products as round photos, and the steps spelled out: skin and make-up
   steps, or the brands for hair and body). The choice is kept in the browser (`localStorage` `bp-dc-view`). The
