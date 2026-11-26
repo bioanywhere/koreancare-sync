@@ -288,3 +288,15 @@ hair or body step the goal needs). A step with no product yet is a dashed pill; 
 that step, best match first, eight to a page. Adding one turns the pill solid and the list shows that step. The
 old "Your plans are missing a step" block is hidden for a single plan, and the "For this goal" list is gone, since
 both jobs are done inside the pending steps. "All plans" and "Essentials" keep the block and the routine steps.
+
+## All plans: morning and evening (design F)
+
+With "All plans" selected, the Products tab shows every plan merged into one morning and one evening sequence.
+Area tabs (All, Skin, Hair, Makeup, Body) show only the areas the customer has plans or products in, with the
+number of plans and a dashed count of pending steps. Each product appears once, with a coloured dot for every plan
+it belongs to (colours follow the order of the plans; grey is Essentials). Steps follow the routine order of each
+area: the five skin steps, the six make-up steps, hair care, body & hands.
+
+A step that no plan of the area covers is a dashed row in the sequence (make-up and sunscreen in the morning only).
+Opening it lists the products for that step, best match first; adding one puts it in every plan of the area that
+lacked it. Below the two sequences, the delivery list, the total and Subscribe follow the selected area.
