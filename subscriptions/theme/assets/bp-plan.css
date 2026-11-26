@@ -377,3 +377,5 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__pending .bp-pl__wizstep{background:var(--bp-bg)}
 .bp-plan-page.is-pending-step .bp-mr [data-mr-body]{display:none}
 .bp-plan-page[data-bp-scope="plan"] .bp-mr__gaps{display:none}
+/* which plan the total and Subscribe cover */
+.bp-pl__scope{margin:0;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bp-ink-2)}

@@ -308,6 +308,7 @@
           return '<button type="button" class="bp-pl__btn" data-plan-review="' + k + '" data-c="' + esc(g.c) + '" data-k="rv-' + k + '-' + esc(g.c) + '">' + esc(L[k]) + '</button>'; }).join('') + '</div>';
         return h + '</div>'; }).join('') + '</div>';
     }
+    window.BPPlanScope = function (x) { var pf = profile() || {}, c = S.goal; if (c !== 'all' && c !== 'base' && !activeGoals(pf).some(function (g) { return g.c === c; })) c = 'all'; return inPlan(pf, x, c); };       // read by bp-subscribe.js: which products the total and Subscribe cover
     function applyFilter() {          // the product list is drawn by bp-subscribe.js: show the rows of the selected plan, each with its state and schedule
       if (!mrBody) return;
       var pf = profile() || {}, list = Array.isArray(pf.routine) ? pf.routine : [];
@@ -321,6 +322,12 @@
         if (!box) { box = document.createElement('div'); box.className = 'bp-pl bp-pl__rowinfo'; li.appendChild(box); }
         if (box.innerHTML !== h) box.innerHTML = h;
       });
+      var foot = mrBody.querySelector('.bp-mr__foot');       // say which plan the total and the button cover
+      if (foot) {
+        var nb = S.rows.filter(function (r) { return inGoal(r) && !r.x.o && r.v.available; }).length, st2 = T(nb === 1 ? 'sub_scope_1' : 'sub_scope_n', { name: isPlan(pf) ? T('tpl_title', { goal: scopeName(pf) }) : scopeName(pf), n: nb });
+        var sl = foot.querySelector('.bp-pl__scope'); if (!sl) { sl = document.createElement('p'); sl.className = 'bp-pl__scope'; foot.insertBefore(sl, foot.firstChild); }
+        if (sl.textContent !== st2) sl.textContent = st2;
+      }
       var rowsAll = mrBody.querySelectorAll('.bp-mr__row[data-i]'), intro = mrTop.querySelector('[data-plan-pintro]');       // a plan with no product yet: say so instead of showing an empty list
       if (intro) intro.textContent = S.goal !== 'all' && S.pstep === 'all' && rowsAll.length && !mrBody.querySelector('.bp-mr__row[data-i]:not([hidden])') ? L.none_goal_routine : L.routine_intro;
     }
@@ -546,8 +553,10 @@
 
     /* ---- Discover: starter plans by beauty plan, one per skin goal ---- */
     function goPlan(c, focus, keep) {  // choose a plan. From the list the open tab stays (Products, Progress, Calendar or Settings); from Discover it opens on Products
-      if (S.goal !== c) S.pstep = 'all';
-      S.goal = c; if (!keep) S.tab = 'plan'; S.open = null; S.pubMsg = ''; S.sheet = null; S.msg = ''; render(focus || ''); }
+      var changed = S.goal !== c; if (changed) S.pstep = 'all';
+      S.goal = c; if (!keep) S.tab = 'plan'; S.open = null; S.pubMsg = ''; S.sheet = null; S.msg = ''; render(focus || '');
+      if (changed) document.dispatchEvent(new CustomEvent('bp:routine'));       // the product list recounts its total and its order for this plan
+    }
     function headHtml(pf) {            // above the tabs: the plan chosen in the list (or all plans, or Essentials)
       var g = activeGoals(pf).filter(function (x) { return x.c === S.goal; })[0], src = g && g.src, t = src && src.k === 'official';       // src: the Discover plan this one was copied from
       var rows = S.rows.filter(inGoal), total = rows.reduce(function (a, r) { return a + r.v.price * (Number(r.x.q) || 1); }, 0), have = rows.filter(unlocked).length;
@@ -1054,6 +1063,7 @@
     document.addEventListener('bp:routine', refresh);
     loadCart();
     if (window.BPProfile && window.BPProfile.ready) window.BPProfile.ready().then(function (D) { window.BPProfile._D = D; render(); }).catch(function () {});
+    if (S.goal !== 'all') document.dispatchEvent(new CustomEvent('bp:routine'));       // opened on one plan: the product list counts for it
     refresh();
     if (/[?&]new=1/.test(location.search)) openWiz('goals-add');
   }

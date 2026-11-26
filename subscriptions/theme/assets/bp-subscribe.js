@@ -170,9 +170,11 @@
         });
         rows.sort(function (a, b) { return orderOf(a.p) - orderOf(b.p) || a.i - b.i; });
         var shown = rows.filter(function (r) { var t = timeOf(r); return view === 'all' || t === 'both' || t === view; });
-        var anyPlans = rows.some(function (r) { return r.v.plans.length && !r.x.o; }), now = 0, subs = 0, saveNow = 0, saveYear = 0, buy = 0;
+        // on the My plans page the total and the order follow the plan chosen there (assets/bp-plan.js sets BPPlanScope); a product shared by several plans is one list entry, so it is counted once
+        var scope = typeof window.BPPlanScope === 'function' ? window.BPPlanScope : function () { return true; };
+        var anyPlans = rows.some(function (r) { return r.v.plans.length && !r.x.o && scope(r.x); }), now = 0, subs = 0, saveNow = 0, saveYear = 0, buy = 0;
         rows.forEach(function (r) {
-          if (r.x.o || !r.v.available) return;
+          if (r.x.o || !r.v.available || !scope(r.x)) return;
           var q = r.x.q || 1; buy++;
           now += (r.plan ? r.plan.price : r.v.price) * q;
           if (r.plan) { subs++; var s = (r.v.price - r.plan.price) * q; if (s > 0 && r.plan.weeks) { saveNow += s; saveYear += s * 52 / r.plan.weeks; } }
@@ -511,7 +513,8 @@
       var rv = q('[data-goal-review]');
       if (rv && gix > -1) setGoals(function (l) { var g = l[gix]; if (g) { g.r = rv.dataset.goalReview; g.rd = today(); } });
       if (go) {
-        var items = (body._rows || []).filter(function (r) { return r.v.available && !r.x.o; }).map(function (r) {
+        var inScope = typeof window.BPPlanScope === 'function' ? window.BPPlanScope : function () { return true; };
+        var items = (body._rows || []).filter(function (r) { return r.v.available && !r.x.o && inScope(r.x); }).map(function (r) {
           var it = { id: r.v.id, quantity: r.x.q || 1, properties: { _routine: '1' } };
           if (r.plan) it.selling_plan = r.plan.id;
           return it;
