@@ -268,8 +268,8 @@ follow the product type, as on the home page.
 ## Discover: the plan marketplace
 
 `/pages/discover` (`sections/bp-discover-page.liquid`, `assets/bp-discover.js`, `assets/bp-discover.css`) is the
-only place to find plans; My plans has no Discover tab. The header and phone bar link to it, and `/pages/routine`
-and `/pages/my-plan?tab=discover` redirect there.
+only place to find plans; My plans has no Discover tab. The header and phone bar link to it, and `/pages/my-plan?tab=discover` redirects there.
+`/pages/routine` (old address) now opens My routines (/pages/my-plan); the footer links straight to My routines.
 
 - Official plans are made in the browser from the catalogue and the beauty profile, one per goal (skin, make-up,
   hair, body). Expert, brand and community plans are read from the app proxy (`profile/sync-app`, `?market=1`).
