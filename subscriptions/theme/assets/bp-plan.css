@@ -367,3 +367,13 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__tag--pub{background:var(--bp-ink);color:var(--bp-bg)}
 .bp-pl__head>.bp-pl__tag{display:inline-flex}
 .bp-pl__empty .bp-pl__btn--a{justify-self:start}
+/* plan steps: a step with no product yet is a dashed pill; its suggestions open inside the product panel */
+.bp-pl__psteps button.is-pending{position:relative;border-style:dashed;background:transparent;gap:6px;display:inline-flex;align-items:center}
+.bp-pl__psteps button.is-pending i{font-style:normal;font-weight:700}
+.bp-pl__psteps button.is-pending[aria-pressed="true"]{background:var(--bp-ink);border-style:solid;color:var(--bp-bg)}
+.bp-pl__pleft{margin:0}
+.bp-pl__pending{display:grid;gap:12px;padding:var(--pl-pad);border:1.5px dashed var(--bp-btn-line);border-radius:var(--pl-r)}
+.bp-pl__pending h3{margin:0;font-size:1.125rem;font-weight:700}
+.bp-pl__pending .bp-pl__wizstep{background:var(--bp-bg)}
+.bp-plan-page.is-pending-step .bp-mr [data-mr-body]{display:none}
+.bp-plan-page[data-bp-scope="plan"] .bp-mr__gaps{display:none}

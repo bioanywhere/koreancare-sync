@@ -280,3 +280,11 @@ and `/pages/my-plan?tab=discover` redirect there.
   publishes as an expert or brand under their display name.
 - Ratings are 1 to 5 stars plus three fixed labels, one per signed-in customer. Saved plans live in the profile
   (`saved`). Published plans and counters are app-owned metafields on the app installation (`beauty_plans.m0..m7`).
+
+## Pending steps in a plan
+
+On a plan's Products tab the step pills follow the plan's track (five skin steps, six make-up steps, or the one
+hair or body step the goal needs). A step with no product yet is a dashed pill; opening it shows the products for
+that step, best match first, eight to a page. Adding one turns the pill solid and the list shows that step. The
+old "Your plans are missing a step" block is hidden for a single plan, and the "For this goal" list is gone, since
+both jobs are done inside the pending steps. "All plans" and "Essentials" keep the block and the routine steps.
