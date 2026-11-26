@@ -652,7 +652,7 @@
       var gls = activeGoals(pf).filter(function (g) { return inScope.indexOf(areaOfGoal(g.c)) >= 0; }), essN = S.rows.filter(function (r) { return inArea(r) && !planIds(pf, r.x).length; }).length;
       var pill = function (c, label, col, n) { var on = sel.indexOf(c) >= 0;
         return '<button type="button" class="bp-pl__rpill" style="--rc:' + col + '" data-plan-fsel="' + esc(c) + '" data-k="fs-' + esc(c) + '" aria-pressed="' + on + '"><i aria-hidden="true"></i>' + esc(label) + '<span class="bp-pl__rn">' + n + '</span></button>'; };
-      var legend = gls.length + (essN ? 1 : 0) > 1 ? '<div class="bp-pl__rpills" role="group" aria-label="' + esc(L.f_pick) + '"><span class="bp-pl__kick2">' + esc(sel.length ? T(sel.length === 1 ? 'f_sel_1' : 'f_sel_n', { n: sel.length }) : L.f_pick) + '</span>' +
+      var legend = gls.length + (essN ? 1 : 0) > 1 ? '<div class="bp-pl__rpills" role="group" aria-label="' + esc(L.f_pick) + '"><span class="bp-pl__kick2">' + esc((function () { var nv = sel.filter(function (c) { return c === 'base' || gls.some(function (g) { return g.c === c; }); }).length; return nv ? T(nv === 1 ? 'f_sel_1' : 'f_sel_n', { n: nv }) : L.f_pick; })()) + '</span>' +
         gls.map(function (g) { return pill(g.c, goalLabel(g.c), planCol(g.c), S.rows.filter(function (r) { return inArea(r) && planIds(pf, r.x).indexOf(g.c) >= 0; }).length); }).join('') + (essN ? pill('base', L.base_plan, '#8E9BB0', essN) : '') +
         (sel.length ? '<button type="button" class="bp-pl__link" data-plan-fclear data-k="fs-clear">' + esc(L.f_clear) + '</button>' : '') + '</div>' : '';
       var open = '', om = /^([a-z]+)(\d+)$/.exec(S.fopen || '');
