@@ -409,3 +409,4 @@ html.bp-pl-lock{overflow:hidden}
 .bp-pl__fmanage{margin-top:16px}
 .bp-plan-page[data-bp-scope="all"] .bp-mr__gaps{display:none}
 @media (max-width:749px){.bp-pl__frow{flex-wrap:wrap}.bp-pl__frow>.bp-pl__btn{margin-left:38px}}
+@media (max-width:749px){.bp-pl__ft{flex:1 1 160px}}
