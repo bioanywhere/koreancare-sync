@@ -30,6 +30,7 @@
     var cache = window.BPItemCache = window.BPItemCache || {};
     var T = function (k, o) { var s = L[k] || ''; for (var n in (o || {})) s = s.split('[' + n + ']').join(o[n]); return s; };
     var S = { q: '', by: 'all', cat: 'all', cost: 0, sort: 'rec', open: null, rows: null, msg: '', stars: 0, tags: [], market: [], rated: {}, signedIn: !!el.querySelector('[data-dc-customer]'), busy: false, view: 'a', io: null, sheet: null, back: '' };
+    var mq = /[?&]q=([^&#]*)/.exec(location.search); if (mq) { try { S.q = decodeURIComponent(mq[1].replace(/\+/g, ' ')).slice(0, 80); } catch (e) {} }
     try { var vw = localStorage.getItem('bp-dc-view'); if (vw === 'b' || vw === 'd') S.view = vw; } catch (e) {}
     var D = null, PLANS = [], SIG = '';
     function money(c) { try { return new Intl.NumberFormat(lang, { style: 'currency', currency: (window.Shopify && Shopify.currency && Shopify.currency.active) || 'USD' }).format(c / 100); } catch (e) { return (c / 100).toFixed(2); } }

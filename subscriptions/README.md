@@ -330,3 +330,23 @@ plus Essentials when there are products outside any routine) replaces the colour
 every routine shows. Picking pills narrows the morning and evening sequences, the missing steps, the delivery
 list, the total and Subscribe to those routines combined; a product shared by several picked routines appears
 once. "Show all" clears the pick. The pick is kept while moving between areas.
+
+## Store search
+
+`snippets/bp-search.liquid` (rendered in `layout/theme.liquid` after the tab bar), `assets/bp-search.js`,
+`assets/bp-search.css`. One panel for every search entry point: the phone tab bar's Search, the header search button
+(it takes over Horizon's `#search-modal`) and the desktop top-bar field. Full screen on phones; a panel under the
+header on desktop, in two columns. Test hook: `?bp_search=1`.
+
+- Before typing: recent searches (kept in the browser, removable), "What would you like to solve?" concern tiles,
+  trending searches, category tiles and popular brands.
+- While typing: Shopify predictive search (`/search/suggest.json`) for suggested searches, products (photo, brand,
+  price, "Fits you", quick add) and collections, plus brands and ingredients from the beauty-profile data and the
+  ingredient index, and "Routines for … in Discover" (`/pages/discover?q=…`, which pre-fills Discover's search).
+  "See all results" opens the normal search page.
+- A concern tile shows a one-line explanation, a link to that concern's routine in Discover (`?plan=bp-<concern>`)
+  and the best products for it grouped by step (from the beauty-profile data).
+- "Fits my profile" (on by default when a beauty profile exists; the choice is kept in the browser) puts products that
+  suit the profile first and marks them. Without a profile the bar links to the beauty profile instead.
+- Quick add uses the first available variant and tells the header cart icon the new count
+  (`shopify:cart:lines-update`). Copy for both languages is in the snippet's two JSON blocks.
