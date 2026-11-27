@@ -561,7 +561,7 @@ html.bp-pl-lock{overflow:hidden}
 .bp-plan-page[data-bp-scope="plan"] :is(.bp-pl--panel,.bp-pl--after) .bp-pl__card,.bp-plan-page[data-bp-scope="plan"] .bp-mr{background:var(--bp-bg);border:1px solid var(--bp-line)}
 .bp-plan-page[data-bp-scope="plan"] .bp-mr__list{padding:0;background:transparent}
 .bp-plan-page[data-bp-scope="plan"] .bp-pl__bar{height:6px;background:color-mix(in srgb,var(--bp-ink) 10%,transparent)}
-.bp-plan-page[data-bp-scope="plan"] .bp-mr__field select,.bp-plan-page[data-bp-scope="plan"] .bp-pl--after :is(input[type="text"],select){border:1px solid var(--bp-line);border-radius:999px;background:var(--bp-band);padding:0 16px}
+.bp-plan-page[data-bp-scope="plan"] .bp-mr__field select,.bp-plan-page[data-bp-scope="plan"] .bp-pl--after :is(input[type="text"],select){border:1px solid var(--bp-line);border-radius:999px;background:var(--bp-bg);padding:0 16px}
 .bp-plan-page[data-bp-scope="plan"] .bp-mr__save{background:var(--bp-band);border-radius:var(--pl-r2)}
 .bp-plan-page[data-bp-scope="plan"] .bp-pl--after .bp-pl__chips button[aria-pressed="true"],.bp-plan-page[data-bp-scope="plan"] .bp-mr__views button[aria-pressed="true"]{background:var(--bp-ink);color:var(--bp-bg);border-color:var(--bp-ink)}
 .bp-plan-page[data-bp-scope="plan"] .bp-pl__tabs{margin-top:4px}
