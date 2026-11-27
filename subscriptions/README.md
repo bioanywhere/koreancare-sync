@@ -287,17 +287,17 @@ only place to find plans; My plans has no Discover tab. The header and phone bar
   on a phone) or Detailed (patterned band, products as round photos, and the steps spelled out: skin and make-up
   steps, or the brands for hair and body). The choice is kept in the browser (`localStorage` `bp-dc-view`). The
   heart on each card saves or unsaves the routine.
-- On phones (under 750 px) the controls are one compact block: a "Discover" title line with a search icon and a
+- On every screen size the controls are one compact block: a "Discover" title line with a search icon and a
   card-style icon, category tabs, and one slim line with the routine count, Sort and Filter (with a count of
   applied filters). The tabs and that line stay under the store header while scrolling. Search, Sort, Filter (cost
   and creator, with Clear all and "Show N routines") and Card style open a bottom sheet (Escape or the scrim closes
-  it; focus returns to the button that opened it). The page heading stays for screen readers. Desktop keeps the
-  full bar.
+  it; focus returns to the button that opened it); on larger screens the panels open as centred dialogs. The page
+  heading stays for screen readers.
 - Search on phones (the search icon on the Discover title line) is a full-screen panel: area chips under the field;
   before typing, recent searches (kept in the browser), "What would you like to solve?" goal tiles, popular routines and creators,
   all following the chosen area chip (All takes the areas in turn); while typing, suggestions (goals, creators, brands), matching routines as
   compact rows (first product photo, creator and area, cost, Fits you / In my routines) and creators; "Show N routines"
-  closes it with the page filtered. Tapping a routine opens it. Desktop keeps the search field in the bar.
+  closes it with the page filtered. Tapping a routine opens it. On larger screens it opens as a centred dialog.
 - Page links are built as `routes.root_url | append: '/pages/…' | replace: '//pages', '/pages'`, so they work on
   the Spanish site (`/es/pages/…`) as well as the English one.
 

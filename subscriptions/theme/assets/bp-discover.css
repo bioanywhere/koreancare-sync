@@ -91,15 +91,18 @@ html[data-bp-theme="dark"] .bp-dc__c--body{--dc-tint:#CCDDC8}
 .bp-dc__c .bp-dc__card:hover{transform:none}
 @media (prefers-reduced-motion:reduce){.bp-dc__c{transition:none}}
 @media (max-width:749px){.bp-dc__search{flex:1 1 160px}.bp-dc__sel--view{flex:0 0 132px;order:1}.bp-dc__bar>.bp-dc__sel:not(.bp-dc__sel--view){order:2}}
-/* Phones: title line with icons, category tabs and a slim result line (sticky); sort, filter, search and card style
-   open a bottom sheet. Desktop keeps the full bar (.bp-dc__desk). */
-.bp-dc__mob{display:none}
-@media (max-width:749px){
-  .bp-dc__desk{display:none}
-  .bp-dc:not(.is-plan)>.bp-pl__h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .bp-dc:not(.is-plan)>.bp-pl__sub{display:none}
-  .bp-dc:not(.is-plan){padding-top:16px}
-  .bp-dc__mob{display:contents}
+/* Browse controls on every screen size: a title line with search and card-style icons, category tabs and a slim
+   result line (sticky under the store header); sort, filter, search and card style open a panel (a bottom sheet on
+   phones, a centred dialog on larger screens). The page heading stays for screen readers. */
+.bp-dc:not(.is-plan)>.bp-pl__h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bp-dc:not(.is-plan)>.bp-pl__sub{display:none}
+@media (max-width:749px){.bp-dc:not(.is-plan){padding-top:16px}}
+.bp-dc__mob{display:contents}
+@media (min-width:750px){
+  .bp-dc__mtitle{font-size:2.25rem}
+  .bp-dc__mbar{margin-inline:0 !important;padding-inline:0 !important}
+  .bp-dc__tabs{gap:28px}
+  .bp-dc__tabs button{font-size:1rem}
 }
 .bp-dc__mhead{display:flex;align-items:center;gap:4px}
 .bp-dc__mtitle{flex:1;margin:0;font-family:var(--font-heading--family);font-size:1.75rem;font-weight:700;line-height:1.1;letter-spacing:-.02em}
@@ -185,3 +188,5 @@ html.bp-dc-lock,html.bp-dc-lock body{overflow:hidden}
 .bp-dc__spfoot{flex:none;padding:10px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--bp-line-strong)}
 .bp-dc__spfoot .bp-pl__go{width:100%}
 .bp-dc__sp button:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
+@media (max-width:749px){.bp-dc__spscrim{display:none}}
+@media (min-width:750px){.bp-dc__sheet{top:50%;bottom:auto;transform:translate(-50%,-50%)}}

@@ -154,8 +154,8 @@
       imgs.forEach(function (i) { S.io.observe(i); });
     }
     function chips(name, cur, opts) { return '<div class="bp-pl__chips bp-dc__chips" role="group" aria-label="' + esc(L['f_' + name]) + '">' + opts.map(function (o) { return '<button type="button" data-dc-f="' + name + '" data-v="' + esc(o[0]) + '" data-k="f-' + name + '-' + esc(o[0]) + '" aria-pressed="' + (String(cur) === String(o[0])) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>'; }
-    /* ---- phones: a title line with search and card-style icons, category tabs, and one slim line with the count, Sort and Filter.
-       Sort, Filter, Search and Card style open a bottom sheet (S.sheet). Desktop keeps the full bar (.bp-dc__desk) ---- */
+    /* ---- browse controls (every screen size): a title line with search and card-style icons, category tabs, and one slim line with the count, Sort and Filter.
+       Sort, Filter, Search and Card style open a panel (S.sheet): a bottom sheet on phones, a centred dialog on larger screens ---- */
     var SORTS = ['rec', 'pop', 'top', 'new', 'cost'], COSTS = [0, 50, 100, 150], BYS = ['all', 'official', 'expert', 'brand', 'community', 'saved'];
     function ico(d, n) { return '<svg width="' + (n || 22) + '" height="' + (n || 22) + '" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; }
     var IC = { clock: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', search: '<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', sort: '<path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/>',
@@ -184,16 +184,16 @@
     function recent() { try { return JSON.parse(localStorage.getItem(RKEY)) || []; } catch (e) { return []; } }
     function remember(q) { q = String(q || '').trim(); if (!q) return; var r = recent().filter(function (x) { return x.toLowerCase() !== q.toLowerCase(); }); r.unshift(q); try { localStorage.setItem(RKEY, JSON.stringify(r.slice(0, 4))); } catch (e) {} }
     function markq(t, q) { var s = String(t), i = q ? s.toLowerCase().indexOf(q.toLowerCase()) : -1; return i < 0 ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(s.slice(i, i + q.length)) + '</mark>' + esc(s.slice(i + q.length)); }
-    function byName(p) { return p.k === 'official' || !p.by ? 'beauty plan' : p.by; }
+    function byOf(p) { return p.k === 'official' || !p.by ? 'beauty plan' : p.by; }   // a routine's creator, as a search word
     function srow(p, q) {
       var g = joined(p);
       return '<button type="button" class="bp-dc__srow bp-dc__c--' + p.cat + '" data-dc-open="' + esc(p.id) + '" data-k="s-' + esc(p.id) + '"><span class="bp-dc__sthumb">' + pic(p.hs[0], '') + '</span><span class="bp-dc__stx"><b>' + markq(p.title, q) + '</b>' +
-        '<small>' + esc(byName(p) + ' · ' + L['cat_' + p.cat]) + '</small><small>' + esc(T('meta', { n: p.hs.length, price: money(p.cost), w: p.w })) + (g ? ' <span class="bp-dc__sbadge bp-dc__sbadge--on">' + esc(L.in_my) + '</span>' : p.fit ? ' <span class="bp-dc__sbadge">' + esc(L.sp_fit) + '</span>' : '') + '</small></span></button>';
+        '<small>' + esc(byOf(p) + ' · ' + L['cat_' + p.cat]) + '</small><small>' + esc(T('meta', { n: p.hs.length, price: money(p.cost), w: p.w })) + (g ? ' <span class="bp-dc__sbadge bp-dc__sbadge--on">' + esc(L.in_my) + '</span>' : p.fit ? ' <span class="bp-dc__sbadge">' + esc(L.sp_fit) + '</span>' : '') + '</small></span></button>';
     }
     function ssec(t, inner, right) { return '<section class="bp-dc__ssec"><div class="bp-dc__ssech"><h3>' + esc(t) + '</h3>' + (right || '') + '</div>' + inner + '</section>'; }
     function creators() {
       var seen = {}, out = [];
-      PLANS.filter(function (p) { return S.cat === 'all' || p.cat === S.cat; }).forEach(function (p) { var n = byName(p); if (seen[n]) return; seen[n] = 1; var kd = p.k === 'official' ? L.k_official : L['k_' + p.k] || ''; out.push([n, kd.toLowerCase() === n.toLowerCase() ? '' : kd]); });
+      PLANS.filter(function (p) { return S.cat === 'all' || p.cat === S.cat; }).forEach(function (p) { var n = byOf(p); if (seen[n]) return; seen[n] = 1; var kd = p.k === 'official' ? L.k_official : L['k_' + p.k] || ''; out.push([n, kd.toLowerCase() === n.toLowerCase() ? '' : kd]); });
       return out;
     }
     function mix(arr) {          // keep the order inside each area, but take the areas in turn so every area shows up
@@ -219,7 +219,7 @@
         return h;
       }
       var ql = q.toLowerCase(), terms = [], add = function (t) { if (t && t.toLowerCase() !== ql && t.toLowerCase().indexOf(ql) >= 0 && terms.indexOf(t) < 0) terms.push(t); };
-      PLANS.forEach(function (p) { add(p.label); add(byName(p)); });
+      PLANS.forEach(function (p) { add(p.label); add(byOf(p)); });
       PLANS.forEach(function (p) { p.hs.forEach(function (x) { add((D.tax.brands || [])[D.p[x][0]]); }); });
       if (terms.length) h += '<ul class="bp-dc__slist">' + terms.slice(0, 4).map(function (t, i) { return '<li><button type="button" class="bp-dc__sline" data-dc-sq="' + esc(t) + '" data-k="sg-' + i + '">' + ico(IC.search, 18) + '<span>' + markq(t, q) + '</span></button></li>'; }).join('') + '</ul>';
       if (list.length) h += ssec(L.sp_routines, list.slice(0, 8).map(function (p) { return srow(p, q); }).join(''), '<span class="bp-dc__scount">' + list.length + '</span>');
@@ -230,7 +230,7 @@
     }
     function searchPanel(list) {
       var q = S.q.trim();
-      return '<div class="bp-dc__sp" role="dialog" aria-modal="true" aria-label="' + esc(L.m_search) + '"><div class="bp-dc__sphead"><button type="button" class="bp-dc__ibtn" data-dc-close data-k="sh-close" aria-label="' + esc(L.m_close) + '">' + ico('<path d="M15 5l-7 7 7 7"/>', 22) + '</button>' +
+      return '<div class="bp-dc__scrim2 bp-dc__spscrim" data-dc-close></div><div class="bp-dc__sp" role="dialog" aria-modal="true" aria-label="' + esc(L.m_search) + '"><div class="bp-dc__sphead"><button type="button" class="bp-dc__ibtn" data-dc-close data-k="sh-close" aria-label="' + esc(L.m_close) + '">' + ico('<path d="M15 5l-7 7 7 7"/>', 22) + '</button>' +
         '<label class="bp-dc__spfield"><span class="visually-hidden">' + esc(L.search) + '</span>' + ico(IC.search, 18) + '<input type="search" placeholder="' + esc(L.sp_ph) + '" value="' + esc(S.q) + '" data-dc-q data-k="mq" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">' +
         (q ? '<button type="button" class="bp-dc__ibtn bp-dc__ibtn--s" data-dc-clearq data-k="sp-clearq" aria-label="' + esc(L.m_clearq) + '">' + ico(IC.x, 18) + '</button>' : '') + '</label></div>' +
         '<div class="bp-dc__spcats" role="group" aria-label="' + esc(L.f_cat) + '">' + [['all', L.m_all], ['skin', L.cat_skin], ['makeup', L.cat_makeup], ['hair', L.cat_hair], ['body', L.cat_body]].map(function (o) { return '<button type="button" data-dc-f="cat" data-v="' + o[0] + '" data-k="sp-cat-' + o[0] + '" aria-pressed="' + (S.cat === o[0]) + '">' + esc(o[1]) + '</button>'; }).join('') + '</div>' +
@@ -251,11 +251,7 @@
     }
     function browseHtml() {
       var pf = profile() || {}, list = filtered(), plain = !S.q.trim() && S.by === 'all' && S.cat === 'all' && !S.cost && S.sort === 'rec';
-      var h = mobHtml(list) + '<div class="bp-dc__desk"><div class="bp-dc__bar"><label class="bp-dc__search"><span class="visually-hidden">' + esc(L.search) + '</span><input class="bp-pl__input" type="search" placeholder="' + esc(L.search) + '" value="' + esc(S.q) + '" data-dc-q data-k="q" autocomplete="off"></label>' +
-        '<label class="bp-dc__sel"><span>' + esc(L.f_sort) + '</span><select data-dc-sort data-k="sort">' + ['rec', 'pop', 'top', 'new', 'cost'].map(function (k) { return '<option value="' + k + '"' + (S.sort === k ? ' selected' : '') + '>' + esc(L['s_' + k]) + '</option>'; }).join('') + '</select></label>' +
-        '<label class="bp-dc__sel"><span>' + esc(L.f_cost) + '</span><select data-dc-cost data-k="cost">' + [0, 50, 100, 150].map(function (n) { return '<option value="' + n + '"' + (S.cost === n ? ' selected' : '') + '>' + esc(n ? T('cost_under', { price: money(n * 100).replace(/[.,]00$/, '') }) : L.cost_any) + '</option>'; }).join('') + '</select></label>' + views() + '</div>' +
-        chips('cat', S.cat, [['all', L.cat_all], ['skin', L.cat_skin], ['makeup', L.cat_makeup], ['hair', L.cat_hair], ['body', L.cat_body]]) +
-        chips('by', S.by, [['all', L.by_all], ['official', L.k_official], ['expert', L.k_expert], ['brand', L.k_brand], ['community', L.k_community], ['saved', L.k_saved]]) + '</div>';
+      var h = mobHtml(list);
       if (plain) {
         var rec = list.filter(function (p) { return p.fit && !joined(p); }).slice(0, 4), trend = PLANS.filter(function (p) { return p.j > 0; }).sort(function (a, b) { return b.j - a.j; }).slice(0, 4);
         var fresh = PLANS.filter(function (p) { return p.k !== 'official' && p.at; }).sort(function (a, b) { return a.at < b.at ? 1 : -1; }).slice(0, 4);
