@@ -588,3 +588,18 @@ html.bp-pl-lock{overflow:hidden}
   .bp-pl__goals{flex-direction:row;overflow-x:auto}
   .bp-pl__goals button{width:auto}
 }
+/* a routine's page opened from My routines, like a routine opened from Discover: no page title, the back link, then a
+   tinted header with the product photos, tags, the routine name, description, products · price · weeks and progress */
+.bp-plan-page[data-bp-scope="plan"] .bp-pl__h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bp-db__rhead{--hc:#5B8DEF;display:grid;gap:10px;justify-items:start;margin-top:4px;padding:var(--pl-pad);border-radius:var(--pl-r);background:color-mix(in srgb,var(--hc) 12%,var(--bp-band))}
+.bp-db__rhead.bp-db--hair{--hc:#E0A030}.bp-db__rhead.bp-db--makeup{--hc:#D97FA0}.bp-db__rhead.bp-db--body{--hc:#3FB28F}
+.bp-db__rhead.bp-db--skin,.bp-db__rhead.bp-db--hair,.bp-db__rhead.bp-db--makeup,.bp-db__rhead.bp-db--body{background:color-mix(in srgb,var(--hc) 12%,var(--bp-band))}
+.bp-db__rcover{display:flex}
+.bp-db__rcover img{width:56px;height:56px;border-radius:12px;object-fit:cover;background:var(--bp-bg);border:2px solid color-mix(in srgb,var(--hc) 12%,var(--bp-band))}
+.bp-db__rcover img+img{margin-left:-20px}
+.bp-db__rtags{display:flex;flex-wrap:wrap;gap:6px}
+.bp-db__rhead .bp-pl__tag{background:var(--bp-bg)}
+.bp-db__rtitle{margin:0;font-family:var(--font-heading--family);font-size:clamp(1.5rem,3vw,1.75rem);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.bp-db__rdesc{margin:0;color:var(--bp-ink-2);font-size:.9375rem;line-height:1.45;max-width:70ch}
+.bp-db__rmeta{margin:0;font-weight:700;font-size:.9375rem}
+.bp-db__rhead .bp-db__bar{justify-self:stretch;max-width:420px}

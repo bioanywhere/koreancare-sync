@@ -1025,10 +1025,19 @@
       h += '<button type="button" class="bp-db__prodh" data-db-fold="products" data-k="db-f-products" aria-expanded="' + !!DB_OPEN.products + '"><b>' + esc(L.db_products) + '</b><span>' + esc(T('db_prod_n', { n: rows.length })) + '</span>' + dbIcon(DBI.arrow, 18) + '</button>';
       return h;
     }
-    function routineHead(pf) {      // the routine page: back to the dashboard, the routine's cover, week, review date and progress
+    function routineHead(pf) {      // the routine page, like a routine opened from Discover: photos, tags, name, description, products · price · weeks, progress
       var g = activeGoals(pf).filter(function (x) { return x.c === S.goal; })[0]; if (!g) return '';
-      var rows = S.rows.filter(function (r) { return planIds(pf, r.x).indexOf(g.c) >= 0; }), w = dbWeek(g), own = rows.filter(unlocked).length;
-      return '<div class="bp-db__one bp-db__one--page bp-db--' + dbArea(g.c) + '">' + dbCover(rows, 'bp-db__onecover') + '<span class="bp-db__ct"><b>' + esc(goalLabel(g.c)) + '</b><small>' + esc(w.txt + ' · ' + T('db_review', { date: w.review }) + ' · ' + T('db_owned', { n: own, t: rows.length })) + '</small><span class="bp-db__bar"><i style="width:' + w.pct + '%;background:' + planCol(g.c) + '"></i></span></span></div>';
+      var rows = S.rows.filter(function (r) { return planIds(pf, r.x).indexOf(g.c) >= 0; }), w = dbWeek(g), own = rows.filter(unlocked).length, a = dbArea(g.c), src = g.src, label = goalLabel(g.c);
+      var total = rows.reduce(function (t, r) { return t + r.v.price * (Number(r.x.q) || 1); }, 0);
+      var tag = src && src.k === 'official' ? L.tpl_by : src ? T('src_from', { name: src.by || L.src_comm }) : L.tpl_own_k;
+      var cover = rows.filter(function (r) { return r.p.image; }).slice(0, 3).map(function (r) { return '<img src="' + esc(r.p.image) + '" alt="" loading="lazy">'; }).join('');
+      return '<div class="bp-db__rhead bp-db--' + a + '">' + (cover ? '<span class="bp-db__rcover">' + cover + '</span>' : '') +
+        '<span class="bp-db__rtags"><span class="bp-pl__tag">' + esc(tag) + '</span><span class="bp-pl__tag">' + esc(L['f_' + a] || a) + '</span>' + (g.pub ? '<span class="bp-pl__tag">' + esc(L.pub_tag) + '</span>' : '') + '</span>' +
+        '<h2 class="bp-db__rtitle">' + esc(g.n || T('tpl_title', { goal: label })) + '</h2>' +
+        (src && src.k === 'official' && !g.n ? '<p class="bp-db__rdesc">' + esc(T('tpl_desc', { goal: label.toLowerCase() })) + '</p>' : '') +
+        '<p class="bp-db__rmeta">' + esc(T('tpl_meta', { n: rows.length, price: money(total), w: g.w })) + '</p>' +
+        '<p class="bp-db__rdesc">' + esc(w.txt + ' · ' + T('db_review', { date: w.review }) + ' · ' + T('db_owned', { n: own, t: rows.length })) + '</p>' +
+        '<span class="bp-db__bar"><i style="width:' + w.pct + '%;background:' + planCol(g.c) + '"></i></span></div>';
     }
     function render(focusKey) {
       var pf = profile() || {}, by = {};
