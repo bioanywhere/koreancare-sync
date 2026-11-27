@@ -122,6 +122,19 @@ progress (up to 3) and the companion reports every goal.
 
 ## My beauty plan page (/pages/my-plan)
 
+**Dashboard (design J, current).** "All routines" is a dashboard (`dashHtml` in `bp-plan.js`, `.bp-db__*` in
+`bp-plan.css`). Routine pills right under the title (several at a time; none = all, kept in `S.fsel` and
+sessionStorage `bp-db-sel`) scope everything: the scope line, the four tiles (Today %, Streak, Routines, To get), the
+folding sections Today (morning/evening checklist with ticks, locked products and missing steps), Your routines (cards;
+a card selects that routine), Calendar (month grid: all done / some done / missed, a dot per routine when several are
+picked, the picked day's detail, a summary count) and Progress (14-day strip, a bar per routine), the buying bar and
+Products and deliveries (the existing product list, shown only when open). With one routine picked a header shows its
+covers, week, review date and progress with **Manage routine**, which opens that routine's page: the tabs Steps /
+Progress / Calendar / About and a back link to the dashboard. Open sections are kept in sessionStorage `bp-db-open`.
+Ticking a step also saves `p.logr[date] = { goalId: [done, steps] }` (last 45 days; kept by the sync server's
+`clean()`), so the calendar and streak can follow the pills. Days before this existed show as not tracked for a
+picked routine; "All routines" uses the overall `p.log`.
+
 My plan and My routine now live on one dedicated page: `theme/sections/bp-plan-page.liquid`,
 `theme/templates/page.my-plan.json` (Shopify page "My beauty plan", handle `my-plan`). The routine page keeps only
 the planner plus a link to the new page. Layout: title and goal filter in a side column (top on phones), then

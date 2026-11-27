@@ -102,6 +102,20 @@ function clean(p) {
       if (Array.isArray(e) && e.length === 4 && e.every((n) => Number.isInteger(n) && n >= 0 && n <= 30)) out.log[k] = e;
     });
   }
+  // logr: per day, per routine (goal id) [steps done, steps], last 45 days; only routines the profile still has.
+  if (p.logr && typeof p.logr === 'object' && !Array.isArray(p.logr)) {
+    const ids = new Set((out.goals || []).map((g) => g.c)), lr = {};
+    Object.keys(p.logr).filter(isDate).sort().slice(-45).forEach((k) => {
+      const e = p.logr[k], o = {};
+      if (!e || typeof e !== 'object' || Array.isArray(e)) return;
+      Object.keys(e).filter((c) => ids.has(c)).slice(0, 6).forEach((c) => {
+        const v = e[c];
+        if (Array.isArray(v) && v.length === 2 && v.every((n) => Number.isInteger(n) && n >= 0 && n <= 30)) o[c] = v;
+      });
+      if (Object.keys(o).length) lr[k] = o;
+    });
+    if (Object.keys(lr).length) out.logr = lr;
+  }
   return out;
 }
 
