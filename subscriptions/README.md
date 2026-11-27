@@ -337,6 +337,8 @@ once. "Show all" clears the pick. The pick is kept while moving between areas.
 `assets/bp-search.css`. One panel for every search entry point: the phone tab bar's Search, the header search button
 (it takes over Horizon's `#search-modal`) and the desktop top-bar field. Full screen on phones; a panel under the
 header on desktop, in two columns. Test hook: `?bp_search=1`.
+On phones a search bar sits in the header under the logo / currency / cart row (theme-only: `sections/header.liquid`,
+styles in `assets/bp-topbar.css`, `data-bp-search-bar`); it stays pinned with the header and opens the same panel.
 
 - Before typing: recent searches (kept in the browser, removable), "What would you like to solve?" concern tiles,
   trending searches, category tiles and popular brands.

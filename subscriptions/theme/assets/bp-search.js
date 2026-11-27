@@ -235,7 +235,7 @@
   if (window.customElements && customElements.whenDefined) customElements.whenDefined('dialog-component').then(hook).catch(function () {});
   window.addEventListener('load', hook);
   document.addEventListener('click', function (e) {
-    var t = e.target.closest && e.target.closest('[on\\:click="#search-modal/showDialog"],[data-bp-search-open]');
+    var t = e.target.closest && e.target.closest('[on\\:click="#search-modal/showDialog"],[data-bp-search-open],[data-bp-search-bar]');
     if (t) { e.preventDefault(); e.stopImmediatePropagation(); open(t); }
   }, true);
   var top = document.getElementById('bp-topbar-q');
