@@ -193,3 +193,27 @@ html.bp-dc-lock,html.bp-dc-lock body{overflow:hidden}
 /* no separator lines under the category tabs or under the results / sort / filter line (the active tab keeps its underline) */
 .bp-dc__tabs{border-bottom:0}
 .bp-dc__mbar{box-shadow:none}
+/* a routine opened from Discover, in the My routines look: back link, tinted header with product photos, white outlined
+   cards, product rows with the step above the name (no numbers), the price on the right */
+.bp-dc.is-plan{gap:12px}
+.bp-dc__back{justify-self:start;display:inline-flex;align-items:center;gap:4px;min-height:44px;margin:-8px 0 0 -6px;padding:0 8px 0 2px;border:0;background:transparent;color:var(--bp-ink);font:inherit;font-weight:700;cursor:pointer}
+.bp-dc__back:hover{text-decoration:underline}
+.bp-dc.is-plan .bp-pl__card{background:var(--bp-bg);border:1px solid var(--bp-line)}
+.bp-dc.is-plan .bp-dc__head{--hc:#5B8DEF;border:0;background:color-mix(in srgb,var(--hc) 12%,var(--bp-band))}
+.bp-dc__head--hair{--hc:#E0A030}.bp-dc__head--makeup{--hc:#D97FA0}.bp-dc__head--body{--hc:#3FB28F}
+.bp-dc.is-plan .bp-dc__head .bp-pl__tag{background:var(--bp-bg)}
+.bp-dc__hcover{display:flex}
+.bp-dc__hcover img{width:56px;height:56px;border-radius:12px;object-fit:cover;background:var(--bp-bg);border:2px solid color-mix(in srgb,var(--hc) 12%,var(--bp-band))}
+.bp-dc__hcover img+img{margin-left:-20px}
+.bp-dc.is-plan .bp-pl__steprow{border-top:1px solid var(--bp-line);padding:0}
+.bp-dc.is-plan .bp-pl__cardh+.bp-pl__steprow{border-top:0}
+.bp-dc.is-plan .bp-pl__step{gap:12px;padding:10px 0;min-height:64px}
+.bp-dc.is-plan .bp-pl__num{display:none}
+.bp-dc.is-plan .bp-pl__step img,.bp-dc.is-plan .bp-pl__step .bp-pl__noimg{width:48px;height:48px;border-radius:12px;object-fit:cover;background:var(--bp-band);flex:none}
+.bp-dc.is-plan .bp-pl__st{gap:2px}
+.bp-dc.is-plan .bp-pl__st b{font-size:.9375rem;font-weight:600;line-height:1.25}
+.bp-dc.is-plan .bp-pl__st small{font-size:.75rem;color:var(--bp-ink-2)}
+.bp-dc__stepk{font-weight:600}
+.bp-dc.is-plan .bp-pl__price{font-size:.9375rem}
+.bp-dc.is-plan .bp-pl__cardh h3{font-size:1.0625rem}
+.bp-dc.is-plan .bp-pl__cardh span{font-size:.8125rem;color:var(--bp-ink-2)}
