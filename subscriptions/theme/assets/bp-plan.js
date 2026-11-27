@@ -1063,7 +1063,7 @@
         return;
       }
       var back = S.wiz || S.goal === 'all' || !activeGoals(pf).length ? '' : '<button type="button" class="bp-db__back" data-plan-goal="all" data-k="db-back">' + dbIcon(DBI.back, 18) + esc(L.db_back) + '</button>';
-      body.innerHTML = back ? back + (isPlan(pf) ? routineHead(pf) : '') : top;
+      body.innerHTML = S.wiz ? '' : back ? back + (isPlan(pf) ? routineHead(pf) : '') : top;       // New routine: the form alone, no routine list above it
       tabsBox.innerHTML = S.wiz ? '' : (isPlan(pf) ? '' : headHtml(pf)) + '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
         return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (shown === t) + '" aria-controls="bp-pl-panel" tabindex="' + (shown === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(t === 'plan' ? (isPlan(pf) ? L.db_t_steps : L.t_routine) : t === 'settings' ? L.db_t_about : L['t_' + t]) + '</button>'; }).join('') + '</div>' +
         (S.tab === 'progress' ? '<p class="bp-pl__intro">' + esc(L.progress_intro) + '</p>' : '');
