@@ -561,7 +561,19 @@ html.bp-pl-lock{overflow:hidden}
 .bp-plan-page[data-bp-scope="plan"] :is(.bp-pl--panel,.bp-pl--after) .bp-pl__card,.bp-plan-page[data-bp-scope="plan"] .bp-mr{background:var(--bp-bg);border:1px solid var(--bp-line)}
 .bp-plan-page[data-bp-scope="plan"] .bp-mr__list{padding:0;background:transparent}
 .bp-plan-page[data-bp-scope="plan"] .bp-pl__bar{height:6px;background:color-mix(in srgb,var(--bp-ink) 10%,transparent)}
-.bp-plan-page[data-bp-scope="plan"] .bp-mr__field select,.bp-plan-page[data-bp-scope="plan"] .bp-pl--after :is(input[type="text"],select){border:1px solid var(--bp-line);border-radius:999px;background:var(--bp-bg);padding:0 16px}
+.bp-plan-page[data-bp-scope="plan"] .bp-mr__field select,.bp-plan-page[data-bp-scope="plan"] .bp-pl--after :is(input[type="text"],select){border:1px solid var(--bp-line);border-radius:999px;background:var(--bp-bg);padding:0 10px 0 14px}
 .bp-plan-page[data-bp-scope="plan"] .bp-mr__save{background:var(--bp-band);border-radius:var(--pl-r2)}
 .bp-plan-page[data-bp-scope="plan"] .bp-pl--after .bp-pl__chips button[aria-pressed="true"],.bp-plan-page[data-bp-scope="plan"] .bp-mr__views button[aria-pressed="true"]{background:var(--bp-ink);color:var(--bp-bg);border-color:var(--bp-ink)}
 .bp-plan-page[data-bp-scope="plan"] .bp-pl__tabs{margin-top:4px}
+/* dashboard: Products and deliveries opens like Progress - one white outlined card, its header on top, the product list inside */
+.bp-plan-page[data-bp-dash] .bp-pl--after:empty{display:none}
+.bp-plan-page[data-bp-dash] .bp-db__prodh{background:var(--bp-bg)}
+.bp-plan-page[data-bp-dash] .bp-db__prodh[aria-expanded="true"]{border-bottom:0;border-radius:var(--pl-r) var(--pl-r) 0 0}
+.bp-plan-page[data-bp-dash] .bp-mr{margin-top:calc(-1 * var(--pl-gap));padding:0 16px 16px;background:var(--bp-bg);border:1px solid var(--bp-line);border-top:0;border-radius:0 0 var(--pl-r) var(--pl-r)}
+.bp-plan-page[data-bp-dash] .bp-mr__list{padding:0;background:transparent}
+.bp-plan-page[data-bp-dash] .bp-pl__mrtop{margin-bottom:12px}
+.bp-plan-page[data-bp-dash] .bp-pl__mrtop .bp-pl__intro{font-size:.8125rem}
+.bp-plan-page[data-bp-dash] .bp-mr__views{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;margin:0 0 12px;background:var(--bp-band)}
+.bp-plan-page[data-bp-dash] .bp-mr__views button{font-size:.875rem}
+.bp-plan-page[data-bp-dash] .bp-mr__views button[aria-pressed="true"]{background:var(--bp-bg);color:var(--bp-ink);box-shadow:0 1px 3px rgb(0 0 0 / .12)}
+.bp-plan-page[data-bp-dash] .bp-mr__field select{border:1px solid var(--bp-line);border-radius:999px;background:var(--bp-bg);padding:0 10px 0 14px}
