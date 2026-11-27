@@ -577,3 +577,14 @@ html.bp-pl-lock{overflow:hidden}
 .bp-plan-page[data-bp-dash] .bp-mr__views button{font-size:.875rem}
 .bp-plan-page[data-bp-dash] .bp-mr__views button[aria-pressed="true"]{background:var(--bp-bg);color:var(--bp-ink);box-shadow:0 1px 3px rgb(0 0 0 / .12)}
 .bp-plan-page[data-bp-dash] .bp-mr__field select{border:1px solid var(--bp-line);border-radius:999px;background:var(--bp-bg);padding:0 10px 0 14px}
+/* title like Discover: one column at every width (no side column), the heading alone at Discover's size, no subtitle */
+.bp-plan-page{gap:var(--pl-gap)}
+.bp-plan-page .bp-pl__h{font-size:1.75rem;line-height:1.1}
+.bp-plan-page .bp-plan-side .bp-pl__sub{display:none}
+@media (max-width:749px){.bp-plan-page{padding-top:16px}}
+@media (min-width:750px){.bp-plan-page .bp-pl__h{font-size:2.25rem}}
+@media (min-width:990px){
+  .bp-plan-page{grid-template-columns:minmax(0,1fr);gap:var(--pl-gap)}
+  .bp-pl__goals{flex-direction:row;overflow-x:auto}
+  .bp-pl__goals button{width:auto}
+}
