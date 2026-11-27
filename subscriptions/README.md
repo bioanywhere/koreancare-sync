@@ -120,7 +120,7 @@ Resume (paused weeks do not count: the start date moves forward on resume) and A
 favour products for skin goals in progress, the first in priority most. My plan shows one ring per goal in
 progress (up to 3) and the companion reports every goal.
 
-## My beauty plan page (/pages/my-plan)
+## My beauty plan page (/pages/my-beauty-routines)
 
 **Dashboard (design J, current).** "All routines" is a dashboard (`dashHtml` in `bp-plan.js`, `.bp-db__*` in
 `bp-plan.css`). Routine pills right under the title (several at a time; none = all, kept in `S.fsel` and
@@ -140,7 +140,7 @@ and bar, then the review/pause card, unlocks, milestones and the assistant. On t
 the About forms use the dashboard's white outlined style (`[data-bp-scope="plan"]` rules at the end of `bp-plan.css`).
 
 My plan and My routine now live on one dedicated page: `theme/sections/bp-plan-page.liquid`,
-`theme/templates/page.my-plan.json` (Shopify page "My beauty plan", handle `my-plan`). The routine page keeps only
+`theme/templates/page.my-plan.json` (Shopify page "My beauty plan", handle `my-beauty-routines`). The routine page keeps only
 the planner plus a link to the new page. Layout: title and goal filter in a side column (top on phones), then
 three tabs. Opens on a tab with `?tab=today|routine|progress`.
 
@@ -168,7 +168,7 @@ price. "See all n" opens `/collections/all` with the shop filter for that kind o
 
 ## Goal setup apart from progress
 
-On `/pages/my-plan` goal setup is separate from results, and all of it is drawn by `bp-plan.js`; the goal cards of
+On `/pages/my-beauty-routines` goal setup is separate from results, and all of it is drawn by `bp-plan.js`; the goal cards of
 `bp-subscribe.js` are not used on this page (`goalCard` returns early inside `[data-bp-plan-page]`).
 
 - **Add a goal** (under the goal filter) shows four short steps in the main column, in place of the tabs: what, how
@@ -237,14 +237,14 @@ routine. `assets/bp-plan.js`:
 First release of the unified model. The word "routine" is gone from the customer-facing flow; a routine is now only
 the daily schedule the system works out.
 
-- **Discover** (first tab of `/pages/my-plan`, `?tab=discover`; the landing tab while the customer has no plan):
+- **Discover** (first tab of `/pages/my-beauty-routines`, `?tab=discover`; the landing tab while the customer has no plan):
   starter plans "By beauty plan", one per skin goal, built in the browser by `templates()` in `assets/bp-plan.js`
   from the matching data: the best product per step (cleanse, treat, moisturise, protect) for that goal, never one
   with an avoided ingredient. A plan can be read in full (products, schedule, cost) before "Follow this plan",
   which creates the plan and adds its products (`routine[].g`). "Build your own plan" opens the three steps.
 - **Landing.** With a plan the page opens on Calendar (today), which also shows a "Suggested next unlock" card.
 - **Product page.** "Add to my routine" is now "Add to a plan": with plans it opens a chooser (one button per plan,
-  "No plan (Essentials)", "New plan" -> `/pages/my-plan?new=1`); without plans it adds the product on its own.
+  "No plan (Essentials)", "New plan" -> `/pages/my-beauty-routines?new=1`); without plans it adds the product on its own.
   `snippets/bp-subscribe.liquid`, `assets/bp-subscribe.js`.
 - **Theme-only changes** (not copied in this repo): header menu and phone bottom bar show "Discover" (in place of
   "Routine", pointing to `?tab=discover`) and "My plans"; `/pages/routine` redirects to Discover; home page hero
@@ -285,8 +285,8 @@ follow the product type, as on the home page.
 ## Discover: the plan marketplace
 
 `/pages/discover` (`sections/bp-discover-page.liquid`, `assets/bp-discover.js`, `assets/bp-discover.css`) is the
-only place to find plans; My plans has no Discover tab. The header and phone bar link to it, and `/pages/my-plan?tab=discover` redirects there.
-`/pages/routine` (old address) now opens My routines (/pages/my-plan); the footer links straight to My routines.
+only place to find plans; My plans has no Discover tab. The header and phone bar link to it, and `/pages/my-beauty-routines?tab=discover` redirects there.
+`/pages/routine` (old address) now opens My routines (/pages/my-beauty-routines); the footer links straight to My routines.
 
 - Official plans are made in the browser from the catalogue and the beauty profile, one per goal (skin, make-up,
   hair, body). Expert, brand and community plans are read from the app proxy (`profile/sync-app`, `?market=1`).
@@ -341,7 +341,7 @@ lacked it. Below the two sequences, the delivery list, the total and Subscribe f
 ## Naming: routines
 
 Customer-facing copy calls plans "routines" (Spanish "rutinas"): My routines, New routine, Discover routines,
-"Add to a routine", and so on. The brand "beauty plan" stays, and so do page addresses (/pages/my-plan,
+"Add to a routine", and so on. The brand "beauty plan" stays, and so do page addresses (/pages/my-beauty-routines,
 /pages/discover), code names (data-plan-*, bp-plan.*), profile keys and the word "plan" used as a verb.
 Shopify "selling plans" (subscription plans) are a different thing and keep their name.
 
