@@ -190,3 +190,6 @@ html.bp-dc-lock,html.bp-dc-lock body{overflow:hidden}
 .bp-dc__sp button:focus-visible{outline:2px solid var(--bp-ink);outline-offset:2px}
 @media (max-width:749px){.bp-dc__spscrim{display:none}}
 @media (min-width:750px){.bp-dc__sheet{top:50%;bottom:auto;transform:translate(-50%,-50%)}}
+/* no separator lines under the category tabs or under the results / sort / filter line (the active tab keeps its underline) */
+.bp-dc__tabs{border-bottom:0}
+.bp-dc__mbar{box-shadow:none}
