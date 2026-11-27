@@ -193,7 +193,7 @@
     function ssec(t, inner, right) { return '<section class="bp-dc__ssec"><div class="bp-dc__ssech"><h3>' + esc(t) + '</h3>' + (right || '') + '</div>' + inner + '</section>'; }
     function creators() {
       var seen = {}, out = [];
-      PLANS.forEach(function (p) { var n = byName(p); if (seen[n]) return; seen[n] = 1; var kd = p.k === 'official' ? L.k_official : L['k_' + p.k] || ''; out.push([n, kd.toLowerCase() === n.toLowerCase() ? '' : kd]); });
+      PLANS.filter(function (p) { return S.cat === 'all' || p.cat === S.cat; }).forEach(function (p) { var n = byName(p); if (seen[n]) return; seen[n] = 1; var kd = p.k === 'official' ? L.k_official : L['k_' + p.k] || ''; out.push([n, kd.toLowerCase() === n.toLowerCase() ? '' : kd]); });
       return out;
     }
     function mix(arr) {          // keep the order inside each area, but take the areas in turn so every area shows up
@@ -208,11 +208,12 @@
         var r = recent();
         if (r.length) h += ssec(L.sp_recent, '<ul class="bp-dc__slist">' + r.map(function (t, i) { return '<li><button type="button" class="bp-dc__sline" data-dc-sq="' + esc(t) + '" data-k="sr-' + i + '">' + ico(IC.clock, 18) + '<span>' + esc(t) + '</span></button></li>'; }).join('') + '</ul>', '<button type="button" class="bp-pl__link" data-dc-srclear data-k="sr-clear">' + esc(L.m_clear) + '</button>');
         var gs = {}, goals = [];
-        PLANS.forEach(function (p) { if (!gs[p.c]) { gs[p.c] = { c: p.c, label: p.label, cat: p.cat, fit: p.fit, j: 0 }; goals.push(gs[p.c]); } gs[p.c].j += p.j; gs[p.c].fit = gs[p.c].fit || p.fit; });
+        var inArea = PLANS.filter(function (p) { return S.cat === 'all' || p.cat === S.cat; });
+        inArea.forEach(function (p) { if (!gs[p.c]) { gs[p.c] = { c: p.c, label: p.label, cat: p.cat, fit: p.fit, j: 0 }; goals.push(gs[p.c]); } gs[p.c].j += p.j; gs[p.c].fit = gs[p.c].fit || p.fit; });
         goals.sort(function (a, b) { return (b.fit ? 1 : 0) - (a.fit ? 1 : 0) || b.j - a.j; });
-        goals = mix(goals);
-        h += ssec(L.sp_solve, '<div class="bp-dc__stiles">' + goals.slice(0, 6).map(function (g) { return '<button type="button" class="bp-dc__stile bp-dc__c--' + g.cat + '" data-dc-sq="' + esc(g.label) + '" data-k="st-' + esc(g.c) + '"><b>' + esc(g.label) + '</b><small>' + esc(L['cat_' + g.cat]) + '</small></button>'; }).join('') + '</div>');
-        var pop = mix(PLANS.slice().sort(function (a, b) { return (b.fit ? 1 : 0) - (a.fit ? 1 : 0) || b.j - a.j; })).slice(0, 3);
+        if (S.cat === 'all') goals = mix(goals);
+        h += ssec(L.sp_solve, '<div class="bp-dc__stiles">' + goals.slice(0, S.cat === 'all' ? 6 : 8).map(function (g) { return '<button type="button" class="bp-dc__stile bp-dc__c--' + g.cat + '" data-dc-sq="' + esc(g.label) + '" data-k="st-' + esc(g.c) + '"><b>' + esc(g.label) + '</b><small>' + esc(L['cat_' + g.cat]) + '</small></button>'; }).join('') + '</div>');
+        var pop = (S.cat === 'all' ? mix : function (x) { return x; })(inArea.slice().sort(function (a, b) { return (b.fit ? 1 : 0) - (a.fit ? 1 : 0) || b.j - a.j; })).slice(0, 3);
         h += ssec(L.sp_popular, pop.map(function (p) { return srow(p, ''); }).join(''));
         h += ssec(L.sp_creators, '<div class="bp-dc__schips">' + creators().map(function (c, i) { return '<button type="button" class="bp-dc__schip" data-dc-sq="' + esc(c[0]) + '" data-k="sc-' + i + '">' + esc(c[0]) + (c[1] ? '<small>' + esc(c[1]) + '</small>' : '') + '</button>'; }).join('') + '</div>');
         return h;

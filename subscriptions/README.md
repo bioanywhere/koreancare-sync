@@ -294,8 +294,8 @@ only place to find plans; My plans has no Discover tab. The header and phone bar
   it; focus returns to the button that opened it). The page heading stays for screen readers. Desktop keeps the
   full bar.
 - Search on phones (the search icon on the Discover title line) is a full-screen panel: area chips under the field;
-  before typing, recent searches (kept in the browser), "What would you like to solve?" goal tiles (taking the areas in
-  turn), popular routines and creators; while typing, suggestions (goals, creators, brands), matching routines as
+  before typing, recent searches (kept in the browser), "What would you like to solve?" goal tiles, popular routines and creators,
+  all following the chosen area chip (All takes the areas in turn); while typing, suggestions (goals, creators, brands), matching routines as
   compact rows (first product photo, creator and area, cost, Fits you / In my routines) and creators; "Show N routines"
   closes it with the page filtered. Tapping a routine opens it. Desktop keeps the search field in the bar.
 - Page links are built as `routes.root_url | append: '/pages/…' | replace: '//pages', '/pages'`, so they work on
