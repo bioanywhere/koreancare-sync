@@ -638,9 +638,9 @@
     }
     function fIn(r) { return S.goal !== 'all' || ((!S.fcat || S.fcat === 'all' || areaStep(r)[0] === S.fcat) && fSel(r)); }
     function fData(useSel) {
-      var pf = PF || profile() || {}, gl = activeGoals(pf), plansIn = {}, have = {}, sel = useSel ? S.fsel || [] : [];
+      var pf = PF || profile() || {}, gl = activeGoals(pf), plansIn = {}, have = {}, one = useSel && S.goal !== 'all', sel = one ? [S.goal] : useSel ? S.fsel || [] : [];
       gl.forEach(function (g) { var a = areaOfGoal(g.c); if (a && (!sel.length || sel.indexOf(g.c) >= 0)) (plansIn[a] = plansIn[a] || []).push(g); });
-      S.rows.forEach(function (r) { if (useSel && !fSel(r)) return; var as = areaStep(r); have[as[0]] = have[as[0]] || {}; (have[as[0]][as[1]] = have[as[0]][as[1]] || []).push(r); });
+      S.rows.forEach(function (r) { if (one ? planIds(pf, r.x).indexOf(S.goal) < 0 : useSel && !fSel(r)) return; var as = areaStep(r); have[as[0]] = have[as[0]] || {}; (have[as[0]][as[1]] = have[as[0]][as[1]] || []).push(r); });
       var areas = AREAS.filter(function (a) { return plansIn[a] || have[a]; });
       var pend = {}; areas.forEach(function (a) { pend[a] = plansIn[a] ? NEED[a].filter(function (i) { return !(have[a] && have[a][i]); }) : []; });
       return { pf: pf, plansIn: plansIn, have: have, areas: areas, pend: pend };
@@ -907,7 +907,7 @@
        at a time; none = all) scope everything: the tiles, Today, Your routines, Calendar, Progress, the product list and
        the buying bar. One routine picked: its header with "Manage routine", which opens that routine's own page (the
        tabs Steps / Progress / Calendar / About, S.goal = the routine). Per-routine days come from p.logr (see tick). ---- */
-    function dbSel(pf) { var gl = activeGoals(pf); S.fsel = (S.fsel || []).filter(function (c) { return gl.some(function (g) { return g.c === c; }); }); return S.fsel; }
+    function dbSel(pf) { var gl = activeGoals(pf); if (S.goal !== 'all') return gl.some(function (g) { return g.c === S.goal; }) ? [S.goal] : []; S.fsel = (S.fsel || []).filter(function (c) { return gl.some(function (g) { return g.c === c; }); }); return S.fsel; }
     function dbIds(pf) { var s = dbSel(pf); return s.length ? s : activeGoals(pf).map(function (g) { return g.c; }); }
     function dbIn(pf, r) { var s = dbSel(pf); if (!s.length) return true; var ids = planIds(pf, r.x); return ids.some(function (c) { return s.indexOf(c) >= 0; }); }
     function dbArea(c) { return areaOfGoal(c) || 'skin'; }
@@ -929,7 +929,8 @@
     function dbStreak(pf) { var n = 0, d = new Date(), st = dbDay(pf, iso(d)); if (st === 'all' || st === 'some') n++; for (var i = 1; i < 400; i++) { st = dbDay(pf, iso(addDays(d, -i))); if (st === 'all' || st === 'some') n++; else break; } return n; }
     function dbCover(rows, cls) { return '<span class="' + cls + '">' + rows.filter(function (r) { return r.p.image; }).slice(0, 3).map(function (r) { return '<img src="' + esc(r.p.image) + '" alt="" loading="lazy">'; }).join('') + '</span>'; }
     function dbWeek(g) { var w = weekOf(g); return { txt: g.r ? L.g_reviewed : T(g.p ? 'g_paused' : 'g_week', { w: w.w, n: g.w }), pct: Math.max(3, Math.round(w.pct)), review: fmtDate(addDays(fromIso(g.d), g.w * 7)) }; }
-    function dbSec(k, title, meta, inner) {
+    function dbSec(k, title, meta, inner, fixed) {
+      if (fixed) return '<section class="bp-db__sec"><div class="bp-db__sech"><b>' + esc(title) + '</b><span>' + esc(meta) + '</span></div><div class="bp-db__secb">' + inner + '</div></section>';
       var op = !!DB_OPEN[k];
       return '<section class="bp-db__sec"><button type="button" class="bp-db__sech" data-db-fold="' + k + '" data-k="db-f-' + k + '" aria-expanded="' + op + '"><b>' + esc(title) + '</b><span>' + esc(meta) + '</span>' + dbIcon(DBI.arrow, 18) + '</button>' + (op ? '<div class="bp-db__secb">' + inner + '</div>' : '') + '</section>';
     }
@@ -957,6 +958,8 @@
           (have[i] || []).forEach(function (r) { var tm = timeOf(r); if ((tm === 'both' || tm === t) && onDay(r, new Date())) items.push(dbRow(pf, r, t, d)); });
         });
       });
+      var left = listFor(t).filter(function (r) { return counted(r) && dbIn(pf, r) && d[t === 'am' ? 'a' : 'p'].indexOf(r.x.h) < 0; }).length;
+      if (left) h += '<button type="button" class="bp-pl__go bp-db__start" data-plan-start="' + t + '" data-k="db-start">' + dbIcon(DBI.arrow, 18) + esc(T('db_start', { n: left, time: (t === 'am' ? L.f_am : L.f_pm).toLowerCase() })) + '</button>';
       return h + open + (items.length ? '<div class="bp-db__list">' + items.join('') + '</div>' : '<p class="bp-pl__p">' + esc(L.db_none_time) + '</p>');
     }
     function dbCards(pf) {
@@ -990,6 +993,15 @@
         var g = activeGoals(pf).filter(function (x) { return x.c === c; })[0], w = dbWeek(g);
         return '<div class="bp-db__pline"><span><b><i style="background:' + planCol(c) + '"></i>' + esc(goalLabel(c)) + '</b><em>' + esc(w.txt) + '</em></span><span class="bp-db__bar"><i style="width:' + w.pct + '%;background:' + planCol(c) + '"></i></span></div>'; }).join('');
     }
+    function dbTiles(pf) {          // Today, Streak, Routines (on a routine's page: its products) and To get, for the routines in scope
+      var ids = dbIds(pf), rows = S.rows.filter(function (r) { return dbIn(pf, r); }), G = fData(true), miss = 0, one = S.goal !== 'all';
+      G.areas.forEach(function (a) { if (!one || a === dbArea(S.goal)) miss += (G.pend[a] || []).length; });
+      var tn = dbToday(pf), pct = tn[1] ? Math.round(tn[0] * 100 / tn[1]) : 0, u = unlockStats(rows), stk = dbStreak(pf);
+      var areasTxt = AREAS.map(function (a) { var n = ids.filter(function (c) { return dbArea(c) === a; }).length; return n ? n + ' ' + (L['f_' + a] || a).toLowerCase() : ''; }).filter(Boolean).join(' · ');
+      var third = one ? ['plan', L.db_prod_k, String(rows.filter(unlocked).length), T('db_of_n', { n: rows.length })] : ['routines', ids.length === 1 ? L.db_routine1 : L.db_routines, String(ids.length), areasTxt];
+      return '<div class="bp-db__tiles">' + [['today', L.t_today, pct + '%', T('db_steps', { n: tn[0], t: tn[1] }), 1], ['progress', L.db_streak_k, String(stk), stk === 1 ? L.db_day1 : L.db_days], third, ['today', L.db_toget, String(u.buy.length + u.cart.length), miss ? T(miss === 1 ? 'db_miss1' : 'db_missn', { n: miss }) : L.db_nomiss]].map(function (x) {
+        return '<button type="button" class="bp-db__tile' + (x[4] ? ' is-dark' : '') + '" data-db-tile="' + x[0] + '" data-k="db-tile-' + x[0] + x[1] + '"><small>' + esc(x[1]) + '</small><b>' + esc(x[2]) + '</b><span>' + esc(x[3]) + '</span></button>'; }).join('') + '</div>';
+    }
     function dashHtml(pf) {
       var gl = activeGoals(pf), sel = dbSel(pf), ids = dbIds(pf), rows = S.rows.filter(function (r) { return dbIn(pf, r); });
       var G = fData(true), miss = 0; G.areas.forEach(function (a) { miss += (G.pend[a] || []).length; });
@@ -1003,8 +1015,7 @@
         h += '<div class="bp-db__one bp-db--' + dbArea(sel[0]) + '">' + dbCover(r1, 'bp-db__onecover') + '<span class="bp-db__ct"><b>' + esc(goalLabel(sel[0])) + '</b><small>' + esc(w1.txt + ' · ' + T('db_review', { date: w1.review })) + '</small><span class="bp-db__bar"><i style="width:' + w1.pct + '%;background:' + planCol(sel[0]) + '"></i></span></span>' +
           '<button type="button" class="bp-pl__go" data-db-manage="' + esc(sel[0]) + '" data-k="db-manage">' + esc(L.db_manage) + dbIcon(DBI.arrow, 16) + '</button></div>';
       }
-      h += '<div class="bp-db__tiles">' + [['today', L.t_today, pct + '%', T('db_steps', { n: tn[0], t: tn[1] }), 1], ['progress', L.db_streak_k, String(stk), stk === 1 ? L.db_day1 : L.db_days], ['routines', ids.length === 1 ? L.db_routine1 : L.db_routines, String(ids.length), areasTxt], ['today', L.db_toget, String(u.buy.length + u.cart.length), miss ? T(miss === 1 ? 'db_miss1' : 'db_missn', { n: miss }) : L.db_nomiss]].map(function (x) {
-        return '<button type="button" class="bp-db__tile' + (x[4] ? ' is-dark' : '') + '" data-db-tile="' + x[0] + '" data-k="db-tile-' + x[0] + x[1] + '"><small>' + esc(x[1]) + '</small><b>' + esc(x[2]) + '</b><span>' + esc(x[3]) + '</span></button>'; }).join('') + '</div>';
+      h += dbTiles(pf);
       var td = dayOf(pf), tt = S.dtime || (new Date().getHours() < 15 ? 'am' : 'pm'), tl = listFor(tt).filter(function (r) { return counted(r) && dbIn(pf, r); });
       h += '<div class="bp-db__cols"><div>' + dbSec('today', L.t_today, T('db_done', { n: tl.filter(function (r) { return td[tt === 'am' ? 'a' : 'p'].indexOf(r.x.h) >= 0; }).length, t: tl.length }), dbTodayHtml(pf)) + dbSec('calendar', L.t_calendar, T('db_cal_short', { n: (function () { var n = 0, now = new Date(); for (var i = 1; i <= 30; i++) if (dbDay(pf, iso(addDays(now, -i))) === 'all') n++; return n; })() }), dbCal(pf)) + '</div>' +
         '<div>' + dbSec('routines', ids.length === 1 ? L.db_routine1 : L.db_your, T(ids.length === 1 ? 'db_rn1' : 'db_rnn', { n: ids.length }), dbCards(pf)) + dbSec('progress', L.t_progress, T('db_streak', { n: stk }), dbProgress(pf)) + '</div></div>';
@@ -1057,7 +1068,7 @@
         return '<button type="button" role="tab" id="bp-pl-tab-' + t + '" aria-selected="' + (shown === t) + '" aria-controls="bp-pl-panel" tabindex="' + (shown === t ? 0 : -1) + '" data-plan-tab="' + t + '" data-k="tab-' + t + '">' + esc(t === 'plan' ? (isPlan(pf) ? L.db_t_steps : L.t_routine) : t === 'settings' ? L.db_t_about : L['t_' + t]) + '</button>'; }).join('') + '</div>' +
         (S.tab === 'progress' ? '<p class="bp-pl__intro">' + esc(L.progress_intro) + '</p>' : '');
       var h = '<div class="bp-pl__panel" id="bp-pl-panel" role="tabpanel" aria-labelledby="bp-pl-tab-' + shown + '">' +
-        (S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'plan' ? celeHtml() + (!S.rows.length && !activeGoals(pf).length ? emptyHtml() : lowHtml()) : S.tab === 'settings' ? '' : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
+        (S.tab === 'calendar' && isPlan(pf) ? celeHtml() + '<div class="bp-db bp-db--page">' + dbSec('today', L.t_today, '', dbTodayHtml(pf), true) + dbSec('calendar', L.t_calendar, '', dbCal(pf), true) + '</div>' : S.tab === 'progress' && isPlan(pf) ? celeHtml() + '<div class="bp-db bp-db--page">' + dbTiles(pf) + dbSec('progress', L.t_progress, T('db_streak', { n: dbStreak(pf) }), dbProgress(pf), true) + trackHtml(pf, I) + unlockHtml(pf) + milestonesHtml(H) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div></div>' : S.tab === 'calendar' ? calendarHtml(pf, I) : S.tab === 'plan' ? celeHtml() + (!S.rows.length && !activeGoals(pf).length ? emptyHtml() : lowHtml()) : S.tab === 'settings' ? '' : !S.rows.length && !activeGoals(pf).length ? emptyHtml() : celeHtml() + unlockHtml(pf) + trackHtml(pf, I) + milestonesHtml(H) + calHtml(pf) + '<div class="bp-pl__card"><div class="bp-pl__cardh"><h3>' + esc(L.ask_h) + '</h3></div>' + chatHtml(pf, I) + '</div>') + '</div>';
       if (S.wiz) h = wizHtml(pf);
       if (S.play) h += playerHtml(pf, I);
       if (S.sheet && !S.wiz) h += sheetHtml(pf);
@@ -1241,6 +1252,7 @@
       if (q('[data-db-all]')) { S.fsel = []; S.fopen = null; S.dday = null; render('db-p-all'); document.dispatchEvent(new CustomEvent('bp:routine')); return; }
       if ((b = q('[data-db-only]'))) { S.fsel = [b.dataset.dbOnly]; S.fopen = null; render('db-p-' + b.dataset.dbOnly); document.dispatchEvent(new CustomEvent('bp:routine')); window.scrollTo({ top: Math.max(0, page.getBoundingClientRect().top + window.scrollY - 80), behavior: 'smooth' }); return; }
       if ((b = q('[data-db-manage]'))) { S.fsel = []; S.pstep = 'all'; goPlan(b.dataset.dbManage, 'db-back'); window.scrollTo(0, 0); return; }
+      if ((b = q('[data-db-tile]')) && S.goal !== 'all') return setTab({ today: 'calendar', progress: 'progress', plan: 'plan' }[b.dataset.dbTile] || 'calendar', true);
       if ((b = q('[data-db-fold]')) || (b = q('[data-db-tile]'))) {
         var fk = b.dataset.dbFold || b.dataset.dbTile; DB_OPEN[fk] = b.dataset.dbTile ? true : !DB_OPEN[fk];
         try { sessionStorage.setItem('bp-db-open', JSON.stringify(DB_OPEN)); } catch (e) {}
@@ -1270,7 +1282,7 @@
       if ((b = q('[data-plan-more]'))) { S.open = S.open === b.dataset.planMore ? null : b.dataset.planMore; return render(); }
       if ((b = q('[data-plan-start]'))) {
         var time = b.dataset.planStart, d = dayOf(profile() || {})[time === 'am' ? 'a' : 'p'];
-        var list = listFor(time).filter(function (r) { return counted(r) && d.indexOf(r.x.h) < 0; }).map(function (r) { return r.x.h; });
+        var pf0 = profile() || {}, list = listFor(time).filter(function (r) { return counted(r) && dbIn(pf0, r) && d.indexOf(r.x.h) < 0; }).map(function (r) { return r.x.h; });
         if (list.length) { S.play = { time: time, list: list, i: 0 }; render(); }
         return;
       }

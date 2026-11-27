@@ -134,6 +134,10 @@ Progress / Calendar / About and a back link to the dashboard. Open sections are 
 Ticking a step also saves `p.logr[date] = { goalId: [done, steps] }` (last 45 days; kept by the sync server's
 `clean()`), so the calendar and streak can follow the pills. Days before this existed show as not tracked for a
 picked routine; "All routines" uses the overall `p.log`.
+The routine page reuses the dashboard parts scoped to that routine: Calendar = the Today checklist (with a button
+that starts the guided player for that routine only) and the month calendar; Progress = the tiles, the 14-day strip
+and bar, then the review/pause card, unlocks, milestones and the assistant. On that page cards, the product list and
+the About forms use the dashboard's white outlined style (`[data-bp-scope="plan"]` rules at the end of `bp-plan.css`).
 
 My plan and My routine now live on one dedicated page: `theme/sections/bp-plan-page.liquid`,
 `theme/templates/page.my-plan.json` (Shopify page "My beauty plan", handle `my-plan`). The routine page keeps only
