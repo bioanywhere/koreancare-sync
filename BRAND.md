@@ -16,6 +16,7 @@
   theme `assets/bp-theme.css`. Small labels and badges stay bold.
 - Selected pills, the active side of switches and numbered step circles use the button blue #0047A0 with white text
   (outlined circles: blue outline), in light and dark mode; rule at the end of theme `assets/bp-theme.css`.
+  Everything inside a blue fill (subtitles, numbers, small print) is light too: never dark text on the Korean blue.
 - Live theme: "koreancare.ai" (a copy of the "beauty plan" theme, published 28 Nov 2026).
 
 Earlier notes (beauty plan):
