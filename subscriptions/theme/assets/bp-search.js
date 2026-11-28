@@ -117,12 +117,15 @@
     var p = profile() || {}, sk = (S.D && p.skin_type && S.D.tax.skinBy && S.D.tax.skinBy[p.skin_type]) ? S.D.tax.skinBy[p.skin_type].label : '', cs = (p.concerns || []).map(function (h) { var k = S.D && S.D.tax.conBy && S.D.tax.conBy[h]; return k ? k.label : ''; }).filter(Boolean).slice(0, 2).join(', ');
     return '<button type="button" class="bp-srch__switch" role="switch" aria-checked="' + S.fit + '" data-bs-fit><span class="bp-srch__track" aria-hidden="true"><i></i></span>' + esc(L.fit) + '</button>' + (sk || cs ? '<span class="bp-srch__fitsum">' + esc([sk, cs].filter(Boolean).join(' · ')) + '</span>' : '');
   }
+  /* Category icons, the same drawings as the area chips on Discover (drop, lipstick, hair strands, leaf). */
+  var CAT_ICON = { skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>', hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>', makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>', body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>' };
+  function catIcon(a) { return '<svg class="bp-srch__catico" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + (CAT_ICON[a] || CAT_ICON.skin) + '</svg>'; }
   function zero() {
     var r = recent(), h = '';
     if (r.length) h += sec(L.recent, '<button type="button" class="bp-srch__link" data-bs-recent-clear>' + esc(L.clear_all) + '</button>', '<ul class="bp-srch__list">' + r.map(function (t) { return '<li><button type="button" class="bp-srch__row" data-bs-q-set="' + esc(t) + '">' + ico(IC.clock, 18) + '<span>' + esc(t) + '</span></button><button type="button" class="bp-srch__ib bp-srch__rm" data-bs-recent-rm="' + esc(t) + '" aria-label="' + esc(T('remove_a', { q: t })) + '">' + ico(IC.x, 16) + '</button></li>'; }).join('') + '</ul>');
     h += sec(L.solve, '', '<div class="bp-srch__conc">' + C.concerns.map(function (k) { return '<button type="button" class="bp-srch__ctile bp-srch__ctile--' + esc(k.area) + '" data-bs-concern="' + esc(k.h) + '"><b>' + esc(k.name) + '</b><small>' + esc(k.sub) + '</small></button>'; }).join('') + '</div>');
     h += sec(L.trending, '', '<div class="bp-srch__chips">' + C.trending.map(function (t) { return chip('data-bs-q-set="' + esc(t) + '"', '<span class="bp-srch__acc">' + ico(IC.trend, 16) + '</span>' + esc(t)); }).join('') + '</div>');
-    h += sec(L.categories, '', '<div class="bp-srch__cats">' + C.categories.map(function (k) { return '<a class="bp-srch__cat bp-srch__cat--' + esc(k.area) + '" href="' + esc(k.url) + '"><span><img src="' + esc(img(k.img, 200)) + '" alt="" loading="lazy" width="64" height="64"></span>' + esc(k.name) + '</a>'; }).join('') + '</div>');
+    h += sec(L.categories, '', '<div class="bp-srch__cats">' + C.categories.map(function (k) { return '<a class="bp-srch__cat bp-srch__cat--' + esc(k.area) + '" href="' + esc(k.url) + '"><span>' + catIcon(k.area) + '</span>' + esc(k.name) + '</a>'; }).join('') + '</div>');
     h += sec(L.brands, '', '<div class="bp-srch__chips bp-srch__chips--row">' + C.brands_top.map(function (b) { return '<a class="bp-srch__chip" href="' + esc(C.root + 'collections/' + slug(b)) + '">' + esc(b) + '</a>'; }).join('') + '</div>');
     return h;
   }

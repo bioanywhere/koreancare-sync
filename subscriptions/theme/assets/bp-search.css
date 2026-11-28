@@ -101,3 +101,6 @@ html[data-bp-theme="dark"] .bp-srch__ctile--body,html[data-bp-theme="dark"] .bp-
 .bp-srch__toast[hidden]{display:none}
 @media (min-width:750px){.bp-srch__toast{left:auto;right:24px;bottom:84px;max-width:360px}}
 @media (prefers-reduced-motion:reduce){.bp-srch__panel{animation:none}.bp-srch__track,.bp-srch__track i{transition:none}}
+/* Shop by category: the area icon (same as Discover) in the area colour, instead of a product photo. */
+.bp-srch__cat--skin{--bs-ico:#24589A}.bp-srch__cat--makeup{--bs-ico:#A63A55}.bp-srch__cat--hair{--bs-ico:#8A5426}.bp-srch__cat--body{--bs-ico:#3E7A47}
+.bp-srch__catico{width:44%;height:44%;color:var(--bs-ico)}
