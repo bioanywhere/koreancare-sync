@@ -1071,6 +1071,16 @@
         if (f0 && (key || S.play || S.sheet)) { try { f0.focus({ preventScroll: true }); } catch (e) { f0.focus(); } }
         return;
       }
+      if (!S.wiz && !activeGoals(pf).length && !S.rows.length) {        // nothing yet: only the "Start with a routine" card (no pills, tabs or empty lists)
+        page.removeAttribute('data-bp-dash'); page.setAttribute('data-bp-tab', 'empty');
+        body.innerHTML = ''; tabsBox.innerHTML = ''; after.innerHTML = '';
+        var eh = '<div class="bp-pl__panel" id="bp-pl-panel">' + celeHtml() + emptyHtml() + '</div>';
+        if (S.play) eh += playerHtml(pf, I);
+        if (S.sheet) eh += sheetHtml(pf);
+        panel.innerHTML = eh; if (mrTop.innerHTML) mrTop.innerHTML = '';
+        document.documentElement.classList.toggle('bp-pl-lock', !!S.play || !!S.sheet);
+        return;
+      }
       var back = S.wiz || S.goal === 'all' || !activeGoals(pf).length ? '' : '<button type="button" class="bp-db__back" data-plan-goal="all" data-k="db-back">' + dbIcon(DBI.back, 18) + esc(L.db_back) + '</button>';
       body.innerHTML = S.wiz ? '' : back ? back + (isPlan(pf) ? routineHead(pf) : '') : top;       // New routine: the form alone, no routine list above it
       tabsBox.innerHTML = S.wiz ? '' : (isPlan(pf) ? '' : headHtml(pf)) + '<div class="bp-pl__tabs" role="tablist" aria-label="' + esc(L.h) + '">' + tabs.map(function (t) {
