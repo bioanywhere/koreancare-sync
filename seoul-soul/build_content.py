@@ -18,8 +18,8 @@ A, K, W, D, I, Q = C["art_of_happiness"], C["kpop"], C["wellness"], C["discover_
 
 concepts = []
 for c in A["cards"]:
-    hangul = c["term"] if c.get("romanisation") else "의식"
-    concepts.append({"hangul": hangul if c.get("romanisation") else "", "roman": c.get("romanisation") or "",
+    hangul = c.get("hangul") or (c["term"] if c.get("romanisation") else "")
+    concepts.append({"hangul": hangul, "roman": c.get("roman") or c.get("romanisation") or "",
                      "title": c["meaning"][:1].upper() + c["meaning"][1:] if c.get("romanisation") else c["term"],
                      "copy": c["copy"] + (" " + c["self_care_link"] if c.get("self_care_link") else "")})
 
