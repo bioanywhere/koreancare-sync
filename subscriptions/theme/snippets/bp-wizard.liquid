@@ -1,0 +1,28 @@
+{%- doc -%}
+  Homepage routine wizards (sections/bp-routine.liquid): Skin, Makeup and Hair & body as three separate wizards.
+  Tiles first; a tile turns the section into that wizard (step counter with arrows, step cards in a slider, the
+  open step's products below). Script: assets/bp-wizard.js. Styles: assets/bp-wizard.css.
+  /pages/routine and the phone Routine sheet keep snippets/bp-routine-planner.liquid.
+{%- enddoc -%}
+{{ 'bp-wizard.css' | asset_url | stylesheet_tag }}
+<div class="bp-wz" data-bp-wz>
+  <script type="application/json" data-bp-wz-cfg>
+    {
+      "lang": {{ request.locale.iso_code | json }},
+      "root": {{ routes.root_url | json }},
+      "cart": {{ routes.cart_url | json }},
+      "am": {{ 'bp_routine.am' | t | json }},
+      "pm": {{ 'bp_routine.pm' | t | json }},
+      "time_label": {{ 'bp_routine.time_label' | t | json }},
+      "needs_label": {{ 'bp_routine.needs_label' | t | json }},
+      "needs": {
+        {%- assign needs = 'all,dry,sens,dull,lines,oily,blem' | split: ',' -%}
+        {%- for nk in needs -%}{%- assign nkey = 'bp_routine.need_' | append: nk -%}{{ nk | json }}: {{ nkey | t | json }}{% unless forloop.last %},{% endunless %}{%- endfor -%}
+      }
+    }
+  </script>
+  <div data-bp-wz-app>
+    <p><a href="{{ routes.root_url | append: '/pages/routine' | replace: '//', '/' }}">{{ 'bp_routine.shop_step' | t }}</a></p>
+  </div>
+</div>
+<script src="{{ 'bp-wizard.js' | asset_url }}" defer></script>
