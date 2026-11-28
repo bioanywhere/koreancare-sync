@@ -5,9 +5,11 @@
   equal halves: Korean flag red #CD2E3A on top, flag blue #0047A0 below (on dark backgrounds #FF5C68 / #5B9BFF). Footer version
   adds a thin half-red, half-blue line between the two names (design 7F). Markup: theme `snippets/bp-wordmark.liquid`,
   styles `.bp-wm7` in `assets/bp-topbar.css`; the Hangul uses Noto Sans KR Bold (loaded in `layout/theme.liquid`).
-- Icon (design K1): the wordmark's "k" + the same drop, on white. Files: `brand/kc-favicon-32.png`, `kc-favicon-48.png`,
-  `kc-apple-touch-icon-180.png`, `kc-icon-192.png`, `kc-icon-512.png` (also theme assets, linked in `layout/theme.liquid`;
-  the favicon setting in Theme settings is no longer used).
+- Favicon (browser tab): the drop alone, transparent background: `brand/kc-favicon-32.png`, `kc-favicon-48.png`.
+- App icon (design K1, home screens): the wordmark's "k" + the same drop, on white: `kc-apple-touch-icon-180.png`,
+  `kc-icon-192.png`, `kc-icon-512.png`. All are theme assets linked in `layout/theme.liquid` (the favicon setting in Theme settings is no longer used).
+- Accent colour across the site: Korean flag blue #0047A0 (`--bp-accent` in theme `assets/bp-theme.css`, white text on it);
+  in dark mode the accent is #5B9BFF and primary buttons are #0047A0. It replaced the persimmon orange (#FF5A36 / #C5613F).
 - Live theme: "koreancare.ai" (a copy of the "beauty plan" theme, published 28 Nov 2026).
 
 Earlier notes (beauty plan):

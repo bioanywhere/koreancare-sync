@@ -181,7 +181,7 @@ html.bp-dc-lock,html.bp-dc-lock body{overflow:hidden}
 .bp-dc__stx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
 .bp-dc__stx b{font-size:.9375rem;line-height:1.25}
 .bp-dc__stx small{font-size:.75rem;color:var(--bp-ink-2)}
-.bp-dc__sbadge{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;background:var(--bp-accent,#ff5a36);color:#0E1A2B;font-size:.6875rem;font-weight:700}
+.bp-dc__sbadge{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;background:var(--bp-accent,#0047A0);color:var(--bp-on-accent,#FFFFFF);font-size:.6875rem;font-weight:700}
 .bp-dc__sbadge--on{background:var(--bp-ink);color:var(--bp-bg)}
 .bp-dc__snone{display:grid;gap:6px}
 .bp-dc__snone p{margin:0;font-size:.875rem;color:var(--bp-ink-2)}
