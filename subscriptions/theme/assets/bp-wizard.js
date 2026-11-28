@@ -1,5 +1,5 @@
 /* Homepage routine wizards (snippets/bp-wizard.liquid, styles assets/bp-wizard.css).
-   Three separate wizards: Skin, Makeup, Hair & body. The section opens on three tiles; a tile turns the section
+   Five separate wizards: Skin, Makeup, Hair, Body and Wellness. The section opens on five tiles; a tile turns the section
    into that wizard: step counter with arrows, a row of step cards (a slider when they don't fit; dotted while a
    step is empty), and the open step's products below (type chips, pick one or more, Top pick, Next step).
    Products come from the step collections' products.json (kind = collection, or parent collection + tag).
@@ -29,6 +29,7 @@
   var ICON = {
     skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>',
     makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>',
+    body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>', well: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
@@ -58,18 +59,24 @@
       ST('eyes', 'Eyes & brows', 'Ojos y cejas', 'Shadows, liners, mascaras and brows.', 'Sombras, delineadores, máscaras y cejas.', [K('Eyeshadows', 'Sombras', 'makeup-eyes-brows/bp-kind-eyeshadow'), K('Eyeliners', 'Delineadores', 'makeup-eyes-brows/bp-kind-eyeliner'), K('Mascaras', 'Máscaras', 'makeup-eyes-brows/bp-kind-mascara'), K('Brows', 'Cejas', 'makeup-eyes-brows/bp-kind-brow')]),
       ST('lenses', 'Colour lenses', 'Lentes de color', 'Coloured contact lenses to finish the eye look.', 'Lentes de contacto de color para completar la mirada.', [K('Colour lenses', 'Lentes de color', 'color-lenses')], OPT),
       ST('lips', 'Lips', 'Labios', 'Tints, glosses and lipsticks.', 'Tintes, brillos y barras de labios.', [K('Lip tints', 'Tintes de labios', 'makeup-lips/bp-kind-lip-tint'), K('Glosses', 'Brillos', 'makeup-lips/bp-kind-lip-gloss'), K('Lipsticks', 'Barras de labios', 'makeup-lips/bp-kind-lipstick')]),
+      ST('nails', 'Nails', 'Uñas', 'Nail colours and nail care.', 'Esmaltes y cuidado de uñas.', [K('Nails', 'Uñas', 'nails')], OPT),
       ST('tools', 'Tools & puffs', 'Herramientas', 'Puffs, brushes, devices and accessories.', 'Esponjas, brochas, dispositivos y accesorios.', [K('Tools', 'Herramientas', 'also-tools')], OPT),
       ST('remove', 'Take it off', 'Desmaquillar', 'In the evening, an oil or balm cleanser melts makeup off.', 'Por la noche, un aceite o bálsamo limpiador retira el maquillaje.', [K('Oils & balms', 'Aceites y bálsamos', 'routine-first-cleanse')], OPT)
     ] },
-    { k: 'hair', n: t('Hair & body', 'Cabello y cuerpo'), title: t('Hair & body care', 'Cuidado de cabello y cuerpo'), sub: t('Hair, body, fragrance, nails and wellness.', 'Cabello, cuerpo, fragancia, uñas y bienestar.'), word: t('hair & body', 'cabello y cuerpo'), steps: [
-      ST('hwash', 'Wash hair', 'Lavar el cabello', 'Shampoos that cleanse the scalp.', 'Champús que limpian el cuero cabelludo.', [K('Shampoos', 'Champús', 'hair-body-hair/shampoo')]),
-      ST('htreat', 'Treat & style hair', 'Tratar y peinar', 'Masks, essences and oils for the lengths, then styling.', 'Mascarillas, esencias y aceites para las puntas, y luego peinado.', [K('Masks', 'Mascarillas', 'hair-body-hair/hairtreatment'), K('Essences & oils', 'Esencias y aceites', 'hair-body-hair/hairessence'), K('Styling', 'Peinado', 'hair-body-hair/hairstyling')]),
+    { k: 'hair', n: t('Hair', 'Cabello'), title: t('Build your hair routine', 'Crea tu rutina capilar'), sub: t('Cleanse, treat and nourish, from scalp to ends.', 'Limpia, trata y nutre, del cuero cabelludo a las puntas.'), word: t('hair', 'cabello'), steps: [
+      ST('hwash', 'Cleanse scalp & hair', 'Limpiar cuero cabelludo', 'Shampoos and scalp cleansers.', 'Champús y limpiadores del cuero cabelludo.', [K('Shampoos', 'Champús', 'hair-body-hair/shampoo')]),
+      ST('htreat', 'Treat', 'Tratar', 'Hair masks and treatments that repair the lengths.', 'Mascarillas y tratamientos que reparan las puntas.', [K('Masks & treatments', 'Mascarillas y tratamientos', 'hair-body-hair/hairtreatment')]),
+      ST('hnour', 'Nourish & style', 'Nutrir y peinar', 'Essences and oils for shine, then styling.', 'Esencias y aceites para dar brillo, y luego peinado.', [K('Essences & oils', 'Esencias y aceites', 'hair-body-hair/hairessence'), K('Styling', 'Peinado', 'hair-body-hair/hairstyling')])
+    ] },
+    { k: 'body', n: t('Body', 'Cuerpo'), title: t('Build your body routine', 'Crea tu rutina corporal'), sub: t('Wash and moisturise, with extra care for hands and feet.', 'Lava e hidrata, con cuidado extra para manos y pies.'), word: t('body', 'cuerpo'), steps: [
       ST('bwash', 'Body wash', 'Gel de baño', 'Body washes and soaps.', 'Geles de baño y jabones.', [K('Body washes', 'Geles de baño', 'hair-body-body-hands/bodywash')]),
-      ST('bcare', 'Moisturise body', 'Hidratar el cuerpo', 'Moisturise while skin is damp; hands and feet need it most.', 'Hidrata con la piel aún húmeda; manos y pies lo necesitan más.', [K('Lotions & creams', 'Lociones y cremas', 'hair-body-body-hands/bodylotion'), K('Hand & foot', 'Manos y pies', 'hair-body-body-hands/handfoot')]),
-      ST('fragrance', 'Fragrance', 'Fragancia', 'A last touch on the pulse points.', 'Un último toque en los puntos de pulso.', [K('Fragrance', 'Fragancia', 'fragrance')], OPT),
-      ST('nails', 'Nails', 'Uñas', 'Nail colours and nail care.', 'Esmaltes y cuidado de uñas.', [K('Nails', 'Uñas', 'nails')], OPT),
-      ST('oral', 'Oral care', 'Cuidado bucal', 'Toothpastes and mouth care.', 'Pastas de dientes y cuidado bucal.', [K('Oral care', 'Cuidado bucal', 'oral-care')], OPT),
-      ST('inner', 'Inner beauty', 'Belleza interior', 'Supplements that care for skin from within.', 'Suplementos que cuidan la piel desde dentro.', [K('Supplements', 'Suplementos', 'inner-beauty')], OPT)
+      ST('bcare', 'Moisturise body', 'Hidratar el cuerpo', 'Lotions and creams, best on still-damp skin.', 'Lociones y cremas, mejor con la piel aún húmeda.', [K('Lotions & creams', 'Lociones y cremas', 'hair-body-body-hands/bodylotion')]),
+      ST('hands', 'Hands & feet', 'Manos y pies', 'Hand creams and foot care.', 'Cremas de manos y cuidado de pies.', [K('Hand & foot', 'Manos y pies', 'hair-body-body-hands/handfoot')], OPT)
+    ] },
+    { k: 'well', n: t('Wellness', 'Bienestar'), title: t('Build your wellness routine', 'Crea tu rutina de bienestar'), sub: t('Fragrance, oral care and inner beauty.', 'Fragancia, cuidado bucal y belleza interior.'), word: t('wellness', 'bienestar'), steps: [
+      ST('fragrance', 'Fragrance', 'Fragancia', 'A last touch on the pulse points.', 'Un último toque en los puntos de pulso.', [K('Fragrance', 'Fragancia', 'fragrance')]),
+      ST('oral', 'Oral care', 'Cuidado bucal', 'Toothpastes and mouth care.', 'Pastas de dientes y cuidado bucal.', [K('Oral care', 'Cuidado bucal', 'oral-care')]),
+      ST('inner', 'Inner beauty', 'Belleza interior', 'Supplements that care for skin from within.', 'Suplementos que cuidan la piel desde dentro.', [K('Supplements', 'Suplementos', 'inner-beauty')])
     ] }
   ];
   var NEEDS = ['all', 'dry', 'sens', 'dull', 'lines', 'oily', 'blem'];
@@ -77,6 +84,12 @@
   var KEY = 'bp-wizard-1';
   var S = { need: '', time: 'am', A: {} };
   try { var sv = JSON.parse(localStorage.getItem(KEY)); if (sv && sv.A) S = sv; } catch (e) {}
+  (function migrate() {   // picks saved when Hair & body was one wizard move to the Body, Wellness and Makeup wizards
+    var h = S.A.hair, map = { bwash: 'body', bcare: 'body', fragrance: 'well', oral: 'well', inner: 'well', nails: 'makeup' };
+    if (!h || !h.sel || S.v === 2) { S.v = 2; return; }
+    for (var k in map) if (h.sel[k]) { var to = S.A[map[k]] || (S.A[map[k]] = { sel: {}, cur: null, kind: {} }); to.sel[k] = h.sel[k]; delete h.sel[k]; }
+    if (map[h.cur]) h.cur = null; S.v = 2;
+  })();
   if (!S.need) { S.need = 'all'; try { var pf = JSON.parse(localStorage.getItem('bp-beauty-profile')); if (pf) { var have = [].concat(pf.skin_type || [], pf.concerns || []).join(' '); for (var nk in FIL) { if (FIL[nk].some(function (tg) { return have.indexOf(tg) > -1 || have.indexOf(tg.replace(/^(skin|concern)-/, '')) > -1; })) { S.need = nk; break; } } } } catch (e) {} }
   var view = null, msg = {}, lastCur = {};
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
@@ -150,7 +163,7 @@
   /* ---------- views ---------- */
   function tile(a) {
     var A = area(a), T = req(a).length, O = steps(a).length - T, n = done(a), ps = picks(a);
-    return '<button type="button" class="bp-wz__tile bp-wz--' + a + '" data-wz="open" data-a="' + a + '"><span class="bp-wz__ti">' + ic(a, 22) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + T + ' ' + L.steps + (O ? ' + ' + O + ' ' + L.opt_n : '') + ' · ' + esc(A.sub) + '</small></span><span class="bp-wz__tb">' +
+    return '<button type="button" class="bp-wz__tile bp-wz--' + a + '" data-wz="open" data-a="' + a + '"><span class="bp-wz__ti">' + ic(a, 22) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + T + ' ' + L.steps + (O ? ' + ' + O + ' ' + (O === 1 ? L.opt.toLowerCase() : L.opt_n) : '') + ' · ' + esc(A.sub) + '</small></span><span class="bp-wz__tb">' +
       (ps.length ? '<span class="bp-wz__thumbs">' + ps.slice(0, 4).map(function (p) { return '<span class="bp-wz__th"><img src="' + esc(img(p.img, 96)) + '" alt="" width="34" height="34" loading="lazy"></span>'; }).join('') + '</span>' : '') +
       '<span class="bp-wz__mini" aria-hidden="true"><i style="width:' + (n / T * 100) + '%"></i></span><span class="bp-wz__go">' + (n === T ? L.ready + ' ✓' : n ? L.cont : L.start) + ' ' + ic('arr', 14) + '</span></span></button>';
   }

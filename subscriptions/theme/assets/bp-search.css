@@ -68,7 +68,7 @@ html[data-bp-theme="dark"] .bp-srch__ctile--skin,html[data-bp-theme="dark"] .bp-
 html[data-bp-theme="dark"] .bp-srch__ctile--makeup,html[data-bp-theme="dark"] .bp-srch__cat--makeup{--bs-tint:#EACBD0}
 html[data-bp-theme="dark"] .bp-srch__ctile--hair,html[data-bp-theme="dark"] .bp-srch__cat--hair{--bs-tint:#DFD0BE}
 html[data-bp-theme="dark"] .bp-srch__ctile--body,html[data-bp-theme="dark"] .bp-srch__cat--body{--bs-tint:#CCDDC8}
-.bp-srch__cats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bp-srch__cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .bp-srch__cat{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--bp-ink);font-size:.8125rem;font-weight:600;text-decoration:none}
 .bp-srch__cat span{display:grid;place-items:center;width:100%;aspect-ratio:1;max-width:96px;border-radius:16px;background:var(--bs-tint);overflow:hidden}
 .bp-srch__cat img{width:72%;height:72%;object-fit:contain;mix-blend-mode:multiply}
@@ -104,3 +104,6 @@ html[data-bp-theme="dark"] .bp-srch__ctile--body,html[data-bp-theme="dark"] .bp-
 /* Shop by category: the area icon (same as Discover) in the area colour, instead of a product photo. */
 .bp-srch__cat--skin{--bs-ico:#24589A}.bp-srch__cat--makeup{--bs-ico:#A63A55}.bp-srch__cat--hair{--bs-ico:#8A5426}.bp-srch__cat--body{--bs-ico:#3E7A47}
 .bp-srch__catico{width:44%;height:44%;color:var(--bs-ico)}
+.bp-srch__cat--well{--bs-tint:#ECE6F5;--bs-ico:#5E4A8C}
+html[data-bp-theme="dark"] .bp-srch__cat--well{--bs-tint:#DCD2EC}
+@media (max-width:480px){.bp-srch__cats{grid-template-columns:repeat(3,minmax(0,1fr))}}

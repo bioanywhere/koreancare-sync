@@ -118,7 +118,7 @@
     return '<button type="button" class="bp-srch__switch" role="switch" aria-checked="' + S.fit + '" data-bs-fit><span class="bp-srch__track" aria-hidden="true"><i></i></span>' + esc(L.fit) + '</button>' + (sk || cs ? '<span class="bp-srch__fitsum">' + esc([sk, cs].filter(Boolean).join(' · ')) + '</span>' : '');
   }
   /* Category icons, the same drawings as the area chips on Discover (drop, lipstick, hair strands, leaf). */
-  var CAT_ICON = { skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>', hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>', makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>', body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>' };
+  var CAT_ICON = { skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>', hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>', makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>', body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>', well: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>' };
   function catIcon(a) { return '<svg class="bp-srch__catico" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + (CAT_ICON[a] || CAT_ICON.skin) + '</svg>'; }
   function zero() {
     var r = recent(), h = '';
