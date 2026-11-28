@@ -1,4 +1,4 @@
-/* Discover: the marketplace of beauty plans (sections/bp-discover-page.liquid). Builds on assets/bp-plan.css. */
+/* Discover: the marketplace of Korean Cares (sections/bp-discover-page.liquid). Builds on assets/bp-plan.css. */
 .bp-dc{--pl-pad:16px;--pl-gap:12px;--pl-r:20px;--pl-r2:12px;display:grid;gap:var(--pl-gap);padding-block:clamp(24px,4vw,48px) 64px;color:var(--bp-ink)}
 @media (min-width:750px){.bp-dc{--pl-pad:24px;--pl-gap:16px}}
 .bp-dc.is-plan>.bp-pl__h,.bp-dc.is-plan>.bp-pl__sub{display:none}

@@ -1,5 +1,5 @@
 /*
-  beauty plan: purchase options and "My routine".
+  Korean Care: purchase options and "My routine".
   1. Product page (snippets/bp-subscribe.liquid): One-time / Subscribe switch, delivery frequency with the
      recommended refill interval pre-selected, and the "Add to my routine" button.
   2. Routine page (snippets/bp-my-routine.liquid): the customer's own routine, one product per line, each with its
@@ -320,7 +320,7 @@
     }
     function goalsOf(p) { return Array.isArray(p.goals) ? p.goals : (p.goal ? [p.goal] : []); }
     function setGoals(fn) { setProfile(function (p) { var l = goalsOf(p).slice(); fn(l, p); p.goals = l; delete p.goal; }); }
-    /* For the My beauty plan page (assets/bp-plan.js): the goal lists and the ranked products of a goal. */
+    /* For the My Korean Care page (assets/bp-plan.js): the goal lists and the ranked products of a goal. */
     window.BPGoals = {
       list: function () { return window.BPProfile.ready().then(function (D) { return goalList(D.tax); }); },
       find: function (id) { return window.BPProfile.ready().then(function (D) { return goalFind(D.tax, id); }); },

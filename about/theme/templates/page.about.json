@@ -3,9 +3,9 @@
     "main": {
       "type": "bp-about",
       "settings": {
-        "eyebrow": "About beauty plan",
+        "eyebrow": "About Korean Care",
         "heading": "We help you plan K-beauty around your skin.",
-        "intro": "<p>beauty plan is an independent online K-beauty store, founded in 2026 in Armenia, Colombia. We bring more than 3,300 Korean skincare and beauty products from over 150 brands together in one place, with the tools to choose them well: a step-by-step routine planner and an ingredient library of more than 3,000 entries.</p><p>We don't make our own products. We choose them: we curate Korean brands, from heritage names to young labs, and source authentic products from Korea through an established wholesale partner.</p>",
+        "intro": "<p>Korean Care is an independent online K-beauty store, founded in 2026 in Armenia, Colombia. We bring more than 3,300 Korean skincare and beauty products from over 150 brands together in one place, with the tools to choose them well: a step-by-step routine planner and an ingredient library of more than 3,000 entries.</p><p>We don't make our own products. We choose them: we curate Korean brands, from heritage names to young labs, and source authentic products from Korea through an established wholesale partner.</p>",
         "collection": "routine-tone",
         "fact1_figure": "3,300+",
         "fact1_label": "Korean beauty products",
@@ -21,11 +21,11 @@
         "vision_label": "Our vision",
         "vision": "To be where people start their K-beauty routine, with every product showing its step, its ingredients and a clear reason to choose it.",
         "story_heading": "Our story",
-        "story_text": "<p>Korean skincare has a reputation for long routines, and choosing products can be hard: thousands of products, unfamiliar ingredient names, and a lot of conflicting advice. beauty plan started with a simple idea: shopping for K-beauty should work like planning a routine.</p><p>So we built the store around the steps of a routine and the ingredients inside each product, not around a list of bestsellers. We're new, and we're growing in the open: everything below is where we are today.</p>",
+        "story_text": "<p>Korean skincare has a reputation for long routines, and choosing products can be hard: thousands of products, unfamiliar ingredient names, and a lot of conflicting advice. Korean Care started with a simple idea: shopping for K-beauty should work like planning a routine.</p><p>So we built the store around the steps of a routine and the ingredients inside each product, not around a list of bestsellers. We're new, and we're growing in the open: everything below is where we are today.</p>",
         "brands_heading": "Our brand portfolio",
         "brands_text": "Over 150 Korean beauty brands, from heritage houses to small labs. Use the arrows or swipe, and open any brand to see its products in our store.",
         "brands_all_label": "Show all brands",
-        "brands_note": "Brand names and logos are trademarks of their respective owners and are shown to identify the brands we sell. beauty plan is an independent retailer and is not affiliated with or endorsed by these brands.",
+        "brands_note": "Brand names and logos are trademarks of their respective owners and are shown to identify the brands we sell. Korean Care is an independent retailer and is not affiliated with or endorsed by these brands.",
         "values_heading": "What we stand for",
         "diff_heading": "What makes us different",
         "reach_heading": "From Korea to 31 countries",
@@ -51,7 +51,7 @@
           "settings": {
             "when": "2026",
             "title": "Founded in Armenia, Colombia",
-            "text": "beauty plan opens as an independent online store dedicated to Korean beauty."
+            "text": "Korean Care opens as an independent online store dedicated to Korean beauty."
           }
         },
         "ms2": {

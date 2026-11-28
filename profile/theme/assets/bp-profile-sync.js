@@ -1,6 +1,6 @@
 /*
   My Beauty Profile: account storage.
-  Signed-in customers: the profile lives on their beauty plan account. Every save goes to the account by itself
+  Signed-in customers: the profile lives on their Korean Care account. Every save goes to the account by itself
   (no switch), the account copy is loaded on every device where they sign in, and the copy this browser keeps for
   speed is removed when they sign out. Guests: the profile stays in this browser until they sign in; then it is
   saved to the account.

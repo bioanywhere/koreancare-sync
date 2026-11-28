@@ -1,5 +1,5 @@
 /*
-  Discover: the marketplace of beauty plans (sections/bp-discover-page.liquid, /pages/discover).
+  Discover: the marketplace of Korean Cares (sections/bp-discover-page.liquid, /pages/discover).
   Browse, search and filter plans, look inside one, then join it. Joining COPIES the plan into the customer's own
   plans (profile keys `goals` and `routine`, see assets/bp-plan.js); the published plan is never changed by that, and
   later changes to it do not reach the copy. The copy keeps `src` (where it came from).
@@ -184,7 +184,7 @@
     function recent() { try { return JSON.parse(localStorage.getItem(RKEY)) || []; } catch (e) { return []; } }
     function remember(q) { q = String(q || '').trim(); if (!q) return; var r = recent().filter(function (x) { return x.toLowerCase() !== q.toLowerCase(); }); r.unshift(q); try { localStorage.setItem(RKEY, JSON.stringify(r.slice(0, 4))); } catch (e) {} }
     function markq(t, q) { var s = String(t), i = q ? s.toLowerCase().indexOf(q.toLowerCase()) : -1; return i < 0 ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(s.slice(i, i + q.length)) + '</mark>' + esc(s.slice(i + q.length)); }
-    function byOf(p) { return p.k === 'official' || !p.by ? 'beauty plan' : p.by; }   // a routine's creator, as a search word
+    function byOf(p) { return p.k === 'official' || !p.by ? 'Korean Care' : p.by; }   // a routine's creator, as a search word
     function srow(p, q) {
       var g = joined(p);
       return '<button type="button" class="bp-dc__srow bp-dc__c--' + p.cat + '" data-dc-open="' + esc(p.id) + '" data-k="s-' + esc(p.id) + '"><span class="bp-dc__sthumb">' + pic(p.hs[0], '') + '</span><span class="bp-dc__stx"><b>' + markq(p.title, q) + '</b>' +

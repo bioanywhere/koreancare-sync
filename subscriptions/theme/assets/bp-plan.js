@@ -1,9 +1,9 @@
 /*
-  beauty plan: "My beauty plans" page (sections/bp-plan-page.liquid, snippets/bp-my-plan.liquid).
+  Korean Care: "My Korean Cares" page (sections/bp-plan-page.liquid, snippets/bp-my-plan.liquid).
   A plan is a goal plus the products added to it. There is no routine to build: each product has a time of day
   (morning, evening or both) and days of the week, and the daily schedule is worked out from all plans together.
     side list  All plans, one button per plan (products unlocked / in the plan), New plan
-    Discover   starter plans by beauty plan, one per skin goal, built from the catalog by the matching rules; a plan can
+    Discover   starter plans by Korean Care, one per skin goal, built from the catalog by the matching rules; a plan can
                be read in full (products, schedule, cost) before it is followed. The landing tab while there is no plan.
     Progress   how much is unlocked, one card per plan (week, review), milestones, the last 5 weeks, streaks, questions
     Calendar   the schedule by day, week or month; today's page has the next routine, the checklists and the guided player
@@ -560,7 +560,7 @@
         (can ? '<button type="button" class="bp-pl__btn" data-plan-restock data-k="restock">' + esc(T('restock', { n: can })) + '</button>' : '') + '<p class="bp-pl__status" role="status">' + esc(S.msg) + '</p></div>' : '';
     }
 
-    /* ---- Discover: starter plans by beauty plan, one per skin goal ---- */
+    /* ---- Discover: starter plans by Korean Care, one per skin goal ---- */
     function goPlan(c, focus, keep) {  // choose a plan. From the list the open tab stays (Products, Progress, Calendar or Settings); from Discover it opens on Products
       var changed = S.goal !== c; if (changed) S.pstep = 'all';
       S.goal = c; if (!keep) S.tab = 'plan'; S.open = null; S.pubMsg = ''; S.sheet = null; S.msg = ''; render(focus || '');

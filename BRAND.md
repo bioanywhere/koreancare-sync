@@ -1,6 +1,7 @@
 # Brand
 
-- Name: **koreancare.ai** (lowercase, one word with the .ai ending). Korean name: **코리안케어**. Earlier name: beauty plan.
+- Brand name in text: **Korean Care** (two words, capitalised). Logo and domain: **koreancare.ai**. Korean name: **코리안케어**.
+  Earlier names: beauty plan, Beauty Planner. Legal entity: Forward S.A.S. (NIT 900.169.778-2), trading as Korean Care.
 - Logo (design 7E): "koreancare" + the level-line drop + "ai", with 코리안케어 in bold below. The drop is split straight across into
   equal halves: Korean flag red #CD2E3A on top, flag blue #0047A0 below (on dark backgrounds #FF5C68 / #5B9BFF). Footer version
   adds a thin half-red, half-blue line between the two names (design 7F). Markup: theme `snippets/bp-wordmark.liquid`,
@@ -9,7 +10,8 @@
 - App icon (design K1, home screens): the wordmark's "k" + the same drop, on white: `kc-apple-touch-icon-180.png`,
   `kc-icon-192.png`, `kc-icon-512.png`. All are theme assets linked in `layout/theme.liquid` (the favicon setting in Theme settings is no longer used).
 - Accent colour across the site: Korean flag blue #0047A0 (`--bp-accent` in theme `assets/bp-theme.css`, white text on it);
-  in dark mode the accent is #5B9BFF and primary buttons are #0047A0. It replaced the persimmon orange (#FF5A36 / #C5613F).
+  in dark mode the accent is #5B9BFF. Primary buttons are #0047A0 in both modes (light: `--bp-btn-bg` and the
+  Horizon `--color-primary-button-*` overrides at the end of `bp-theme.css`, not Theme settings). It replaced the persimmon orange (#FF5A36 / #C5613F).
 - Live theme: "koreancare.ai" (a copy of the "beauty plan" theme, published 28 Nov 2026).
 
 Earlier notes (beauty plan):

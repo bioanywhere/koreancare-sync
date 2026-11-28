@@ -1,4 +1,4 @@
-/* My beauty plan page: layout, goal list, tabs, Today, Progress, Setup, the new-goal steps and the guided player.
+/* My Korean Care page: layout, goal list, tabs, Today, Progress, Setup, the new-goal steps and the guided player.
    Colours: --bp-* tokens only (assets/bp-theme.css).
    Spacing: one scale (8, 12, 16, 24, 32, 40). Every card uses --pl-pad inside and --pl-gap to its neighbours;
    corners are --pl-r for cards and --pl-r2 for what sits inside a card; controls are at least 44px tall. */
