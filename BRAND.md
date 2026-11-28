@@ -14,6 +14,8 @@
   Horizon `--color-primary-button-*` overrides at the end of `bp-theme.css`, not Theme settings). It replaced the persimmon orange (#FF5A36 / #C5613F).
 - Buttons and choice pills: body font (Instrument Sans) at regular weight, like Horizon's Add to cart; rule at the end of
   theme `assets/bp-theme.css`. Small labels and badges stay bold.
+- Selected pills, the active side of switches and numbered step circles use the button blue #0047A0 with white text
+  (outlined circles: blue outline), in light and dark mode; rule at the end of theme `assets/bp-theme.css`.
 - Live theme: "koreancare.ai" (a copy of the "beauty plan" theme, published 28 Nov 2026).
 
 Earlier notes (beauty plan):
