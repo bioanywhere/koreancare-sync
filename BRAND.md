@@ -1,5 +1,16 @@
 # Brand
 
+- Name: **koreancare.ai** (lowercase, one word with the .ai ending). Korean name: **코리안케어**. Earlier name: beauty plan.
+- Logo (design 7E): "koreancare" + the level-line drop + "ai", with 코리안케어 in bold below. The drop is split straight across into
+  equal halves: Korean flag red #CD2E3A on top, flag blue #0047A0 below (on dark backgrounds #FF5C68 / #5B9BFF). Footer version
+  adds a thin half-red, half-blue line between the two names (design 7F). Markup: theme `snippets/bp-wordmark.liquid`,
+  styles `.bp-wm7` in `assets/bp-topbar.css`; the Hangul uses Noto Sans KR Bold (loaded in `layout/theme.liquid`).
+- Icon (design K1): the wordmark's "k" + the same drop, on white. Files: `brand/kc-favicon-32.png`, `kc-favicon-48.png`,
+  `kc-apple-touch-icon-180.png`, `kc-icon-192.png`, `kc-icon-512.png` (also theme assets, linked in `layout/theme.liquid`;
+  the favicon setting in Theme settings is no longer used).
+- Live theme: "koreancare.ai" (a copy of the "beauty plan" theme, published 28 Nov 2026).
+
+Earlier notes (beauty plan):
 - Official name: **beauty plan** (always lowercase; never "Beauty Planner", "BeautyPlan" or other variants)
 - Website: **beautyplan.ai** (written as one word with the .ai ending)
 - Legal entity: Forward S.A.S. (NIT 900.169.778-2), trading as beauty plan
