@@ -201,29 +201,49 @@
     if (n === T) h += '<div class="bp-wz__done"><div><b>' + L.complete.replace('{a}', esc(A.word)) + '</b><small>' + plural(ps.length) + ' · ' + money(total(ps)) + ' · ' + L.every + '</small></div><div class="bp-wz__acts"><button type="button" class="bp-wz__btn bp-wz__btn--line" data-wz="reset">' + L.edit + '</button><button type="button" class="bp-wz__btn" data-wz="cart">' + L.add_all + ' ' + ic('arr', 16) + '</button></div></div>';
     return '<div class="bp-wz--' + a + '">' + h + '</div>';
   }
+  /* Card slider: the scroller element is kept between renders (only its cards are swapped), so its scroll
+     position never resets; it only scrolls, smoothly, when the current step's card is out of view. */
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function slider() {
     var sl = app.querySelector('.bp-wz__slider'); if (!sl) return;
-    var c = sl.querySelector('.bp-wz__cards'), pv = sl.querySelector('.bp-wz__sa--l'), nx = sl.querySelector('.bp-wz__sa--r'), dw = sl.querySelector('.bp-wz__dots'), dots = dw.querySelectorAll('i');
-    function up() {
+    var c = sl.querySelector('.bp-wz__cards');
+    c._up = function () {
+      var pv = sl.querySelector('.bp-wz__sa--l'), nx = sl.querySelector('.bp-wz__sa--r'), dw = sl.querySelector('.bp-wz__dots'), dots = dw.querySelectorAll('i');
       var over = c.scrollWidth > c.clientWidth + 2;
       pv.hidden = !over || c.scrollLeft < 4; nx.hidden = !over || c.scrollLeft > c.scrollWidth - c.clientWidth - 4; dw.hidden = !over;
       var f = c.firstElementChild, w = f ? f.getBoundingClientRect().width + 10 : 1, vis = Math.max(1, Math.round(c.clientWidth / w)), st = Math.round(c.scrollLeft / w);
       for (var i = 0; i < dots.length; i++) dots[i].className = i >= st && i < st + vis ? 'is-on' : '';
-    }
-    c.addEventListener('scroll', up, { passive: true });
+    };
+    if (!c._wz) { c._wz = 1; c.addEventListener('scroll', function () { c._up(); }, { passive: true }); }
     var on = c.querySelector('.is-on');
     if (on && lastCur[view] !== W(view).cur) {
       var l = on.offsetLeft - c.offsetLeft, r = l + on.offsetWidth;
-      if (l < c.scrollLeft || r > c.scrollLeft + c.clientWidth) c.scrollLeft = Math.max(0, l - 12);
+      if (l < c.scrollLeft || r > c.scrollLeft + c.clientWidth) c.scrollTo({ left: Math.max(0, l - 12), behavior: reduce || lastCur[view] === undefined ? 'auto' : 'smooth' });
     }
     lastCur[view] = W(view).cur;
-    up();
+    c._up();
   }
-  var keepX = 0;
+  var FA = ['data-wz', 'data-s', 'data-h', 'data-k', 'data-n', 'data-t', 'data-a', 'data-sl'];
   function render() {
-    var c0 = app.querySelector('.bp-wz__cards'); keepX = c0 ? c0.scrollLeft : 0;
-    app.innerHTML = view ? wizard(view) : home();
-    var c1 = app.querySelector('.bp-wz__cards'); if (c1) c1.scrollLeft = keepX;
+    var key = view ? view + ':' + (view === 'skin' ? S.time : '') : '', oldC = app.querySelector('.bp-wz__cards');
+    var ae = document.activeElement, fsel = '';
+    if (ae && ae !== app && app.contains(ae)) FA.forEach(function (n) { var v = ae.getAttribute(n); if (v != null) fsel += '[' + n + '="' + v.replace(/"/g, '\\"') + '"]'; });
+    var tmp = document.createElement('div'); tmp.innerHTML = view ? wizard(view) : home();
+    var nc = tmp.querySelector('.bp-wz__cards');
+    var A2 = Array.prototype.slice;
+    if (oldC && nc && key && app.getAttribute('data-wz-k') === key && oldC.children.length === nc.children.length) {
+      // Keep the scroller in the page (a detached element loses its scroll offset): swap its cards, then everything around it.
+      A2.call(nc.children).forEach(function (ch, i) { oldC.replaceChild(ch, oldC.children[i]); });
+      var oSl = oldC.parentNode, oW = oSl.parentNode, nSl = nc.parentNode, nW = nSl.parentNode, pre = true;
+      A2.call(oW.childNodes).forEach(function (x) { if (x !== oSl) oW.removeChild(x); });
+      A2.call(nW.childNodes).forEach(function (x) { if (x === nSl) { pre = false; return; } if (pre) oW.insertBefore(x, oSl); else oW.appendChild(x); });
+      oW.className = nW.className;
+    } else {
+      while (app.firstChild) app.removeChild(app.firstChild);
+      while (tmp.firstChild) app.appendChild(tmp.firstChild);
+    }
+    app.setAttribute('data-wz-k', key);
+    if (fsel) { var f = app.querySelector(fsel); if (f) f.focus({ preventScroll: true }); }
     slider();
   }
   function top() { var r = root.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .5) root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
