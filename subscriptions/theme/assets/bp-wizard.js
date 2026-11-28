@@ -18,7 +18,7 @@
     choose: t('Choose products', 'Elegir productos'), choosing: t('Choosing…', 'Eligiendo…'),
     product: t('product', 'producto'), products: t('products', 'productos'), all: t('All', 'Todo'),
     top: t('Top pick', 'Recomendado'), loading: t('Loading products…', 'Cargando productos…'),
-    none: t('No products for this skin need here yet.', 'Aún no hay productos para esta necesidad aquí.'), show_all: t('Show all', 'Ver todo'), show_more: t('Show more products', 'Ver más productos'),
+    none: t('No products for this skin need here yet.', 'Aún no hay productos para esta necesidad aquí.'), show_all: t('Show all', 'Ver todo'), show_more: t('Show more products', 'Ver más productos'), fit: t('Fits my profile', 'Encaja con mi perfil'), fits_you: t('Fits you', 'Para ti'), fit_need: t('Tell us about your skin, hair and the ingredients you avoid to see products that fit you.', 'Cuéntanos sobre tu piel, tu cabello y los ingredientes que evitas para ver productos que encajan contigo.'), fit_go: t('Complete my beauty profile', 'Completar mi perfil de belleza'), fit_on: t('Products that fit your beauty profile come first; ones with ingredients you avoid are hidden.', 'Los productos que encajan con tu perfil de belleza aparecen primero; se ocultan los que tienen ingredientes que evitas.'), opt: t('Optional', 'Opcional'), skip: t('Skip', 'Omitir'), skip_req: t('Skip for now', 'Omitir por ahora'), opt_n: t('optional', 'opcionales'),
     pick1: t('Pick one or more products', 'Elige uno o más productos'), sel_more: t('selected · tap more to add, tap again to remove', 'seleccionados · toca más para añadir, toca de nuevo para quitar'),
     done_b: t('Done', 'Listo'), add: t('Add {n} to cart', 'Añadir {n} al carrito'), adding: t('Adding…', 'Añadiendo…'), added: t('Added to cart', 'Añadido al carrito'),
     view_cart: t('View cart', 'Ver carrito'), err: t('Could not add to cart. Please try again.', 'No se pudo añadir al carrito. Inténtalo de nuevo.'),
@@ -31,32 +31,45 @@
     makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>',
     hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
-    l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
+    user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
   };
   function ic(k, w) { return '<svg viewBox="0 0 24 24" width="' + (w || 16) + '" height="' + (w || 16) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + ICON[k] + '</svg>'; }
-  function K(en, sp, h, when) { return { n: t(en, sp), h: h, when: when }; }
-  function ST(k, en, sp, den, dsp, kinds, when) { return { k: k, n: t(en, sp), d: t(den, dsp), kinds: kinds, when: when }; }
+  function K(en, sp, h) { return { n: t(en, sp), h: h }; }
+  function ST(k, en, sp, den, dsp, kinds, o) { o = o || {}; return { k: k, n: t(en, sp), d: t(den, dsp), kinds: kinds, when: o.when, opt: !!o.opt, tip: o.tip }; }
+  var OPT = { opt: true };
   var AREAS = [
-    { k: 'skin', n: t('Skin', 'Piel'), title: t('Build your skin routine', 'Crea tu rutina de piel'), sub: t('Cleanse to SPF, matched to your skin.', 'De la limpieza al SPF, según tu piel.'), word: t('skin', 'piel'), steps: [
-      ST('cleanse', 'Cleanse', 'Limpieza', 'Start clean: oil or balm first in the evening, then a gentle foam or gel.', 'Empieza limpia: aceite o bálsamo por la noche y luego una espuma o gel suave.', [K('Oil & balm', 'Aceite y bálsamo', 'routine-first-cleanse', 'pm'), K('Foams & gels', 'Espumas y geles', 'routine-second-cleanse')]),
+    { k: 'skin', n: t('Skin', 'Piel'), title: t('Build your skin routine', 'Crea tu rutina de piel'), sub: t('Cleanse to SPF, morning or evening, matched to your skin.', 'De la limpieza al SPF, de mañana o de noche, según tu piel.'), word: t('skin', 'piel'), steps: [
+      ST('cleanse', 'Cleanse', 'Limpieza', 'A gentle foam or gel to start the day fresh.', 'Una espuma o gel suave para empezar el día.', [K('Foams & gels', 'Espumas y geles', 'routine-second-cleanse')], { when: 'am' }),
+      ST('cleanse1', 'First cleanse', 'Primera limpieza', 'Oil, balm or water to melt off SPF and makeup.', 'Aceite, bálsamo o agua para retirar el SPF y el maquillaje.', [K('Oils & balms', 'Aceites y bálsamos', 'routine-first-cleanse')], { when: 'pm' }),
+      ST('cleanse2', 'Second cleanse', 'Segunda limpieza', 'A foam or gel to wash away what is left.', 'Una espuma o gel para quitar lo que queda.', [K('Foams & gels', 'Espumas y geles', 'routine-second-cleanse')], { when: 'pm' }),
       ST('tone', 'Tone', 'Tónico', 'Toners, pads and mists that prep and balance.', 'Tónicos, discos y brumas que preparan y equilibran.', [K('Toners', 'Tónicos', 'routine-toners'), K('Toner pads', 'Discos', 'routine-toner-pads'), K('Mists', 'Brumas', 'mists')]),
-      ST('treat', 'Treat', 'Tratamiento', 'Serums, ampoules, eye and spot care.', 'Sérums, ampollas, contorno de ojos y granitos.', [K('Serums & ampoules', 'Sérums y ampollas', 'routine-serums'), K('Eye care', 'Contorno de ojos', 'routine-eye-care'), K('Spot care', 'Granitos', 'routine-spot-care')]),
-      ST('moisturise', 'Moisturise', 'Hidratación', 'Creams, lotions and face oils.', 'Cremas, lociones y aceites faciales.', [K('Creams', 'Cremas', 'routine-creams'), K('Lotions', 'Lociones', 'routine-lotions'), K('Face oils', 'Aceites faciales', 'routine-face-oils')]),
-      ST('protect', 'Protect', 'Protección', 'Daily SPF: creams, sticks and cushions.', 'SPF diario: cremas, barras y cushions.', [K('Sun cream', 'Crema solar', 'routine-sun-cream'), K('Sun sticks', 'Barras solares', 'routine-sun-sticks'), K('Sun cushions', 'Cushions solares', 'sun-cushion')], 'am')
+      ST('essence', 'Essence', 'Esencia', 'A light, watery layer that preps skin for treatments.', 'Una capa ligera y acuosa que prepara la piel para los tratamientos.', [K('Essences', 'Esencias', 'routine-essence')], OPT),
+      ST('treat', 'Treat', 'Tratamiento', 'Serums, ampoules, eye and spot care.', 'Sérums, ampollas, contorno de ojos y granitos.', [K('Serums & ampoules', 'Sérums y ampollas', 'routine-serums'), K('Eye care', 'Contorno de ojos', 'routine-eye-care'), K('Spot care', 'Granitos', 'routine-spot-care')], { tip: { pm: t('Using retinol or acids tonight? Wear SPF tomorrow morning.', '¿Usas retinol o ácidos esta noche? Usa SPF mañana por la mañana.') } }),
+      ST('moisturise', 'Moisturise', 'Hidratación', 'Creams, lotions, face oils and lip care that seal everything in.', 'Cremas, lociones, aceites faciales y cuidado de labios que lo sellan todo.', [K('Creams', 'Cremas', 'routine-creams'), K('Lotions', 'Lociones', 'routine-lotions'), K('Face oils', 'Aceites faciales', 'routine-face-oils'), K('Lip care', 'Cuidado de labios', 'routine-lip-care')]),
+      ST('sleeping', 'Sleeping mask', 'Mascarilla de noche', 'A final overnight layer, a few nights a week.', 'Una última capa para la noche, algunas noches por semana.', [K('Sleeping masks', 'Mascarillas de noche', 'routine-sleeping-masks')], { when: 'pm', opt: true }),
+      ST('protect', 'Protect', 'Protección', 'Daily SPF: creams, sticks and cushions.', 'SPF diario: cremas, barras y cushions.', [K('Sun cream', 'Crema solar', 'routine-sun-cream'), K('Sun sticks', 'Barras solares', 'routine-sun-sticks'), K('Sun cushions', 'Cushions solares', 'sun-cushion')], { when: 'am' }),
+      ST('weekly', 'Weekly care', 'Cuidado semanal', 'Masks, peels and patches, 1 to 3 times a week.', 'Mascarillas, exfoliantes y parches, de 1 a 3 veces por semana.', [K('Sheet masks', 'Mascarillas de tela', 'weekly-sheet-masks'), K('Wash-off masks', 'Mascarillas con enjuague', 'weekly-wash-off-masks'), K('Peels & scrubs', 'Exfoliantes', 'weekly-peels-scrubs'), K('Patches', 'Parches', 'weekly-patches')], OPT)
     ] },
-    { k: 'makeup', n: t('Makeup', 'Maquillaje'), title: t('Build your makeup look', 'Crea tu look de maquillaje'), sub: t('From prep to lips, one step at a time.', 'De la preparación a los labios, paso a paso.'), word: t('makeup', 'maquillaje'), steps: [
-      ST('prep', 'Prep', 'Preparación', 'Primers and tone-up bases.', 'Prebases y bases iluminadoras.', [K('Primers', 'Prebases', 'makeup-prep')]),
-      ST('base', 'Base', 'Base', 'Cushions, foundations and skin tints.', 'Cushions, bases y tintes de piel.', [K('Cushions', 'Cushions', 'makeup-base/bp-kind-cushion'), K('Foundations & tints', 'Bases y tintes', 'makeup-base/bp-kind-foundation')]),
+    { k: 'makeup', n: t('Makeup', 'Maquillaje'), title: t('Build your makeup look', 'Crea tu look de maquillaje'), sub: t('From prep to lips, after your skincare and SPF.', 'De la preparación a los labios, después de tu skincare y SPF.'), word: t('makeup', 'maquillaje'), steps: [
+      ST('prep', 'Prep', 'Preparación', 'Primers and tone-up bases that smooth and help makeup last.', 'Prebases y bases iluminadoras que alisan y fijan el maquillaje.', [K('Primers', 'Prebases', 'makeup-prep')]),
+      ST('base', 'Base', 'Base', 'Cushions, foundations and skin tints.', 'Cushions, bases y tintes de piel.', [K('Cushions', 'Cushions', 'makeup-base/bp-kind-cushion'), K('Foundations & tints', 'Bases y tintes', 'makeup-base/bp-kind-foundation'), K('With SPF', 'Con SPF', 'makeup-base/bp-type-spf-makeup')]),
       ST('conceal', 'Conceal & set', 'Corrector y fijación', 'Concealers, powders and setting sprays.', 'Correctores, polvos y fijadores.', [K('Concealers', 'Correctores', 'makeup-conceal-set/bp-kind-concealer'), K('Powders', 'Polvos', 'makeup-conceal-set/bp-kind-powder'), K('Setting sprays', 'Fijadores', 'makeup-conceal-set/bp-kind-setting-spray')]),
       ST('cheeks', 'Cheeks', 'Mejillas', 'Blush, highlighter and contour.', 'Colorete, iluminador y contorno.', [K('Blush', 'Colorete', 'makeup-cheeks/bp-kind-blush'), K('Highlighters', 'Iluminadores', 'makeup-cheeks/bp-kind-highlighter'), K('Contour', 'Contorno', 'makeup-cheeks/bp-kind-contour')]),
       ST('eyes', 'Eyes & brows', 'Ojos y cejas', 'Shadows, liners, mascaras and brows.', 'Sombras, delineadores, máscaras y cejas.', [K('Eyeshadows', 'Sombras', 'makeup-eyes-brows/bp-kind-eyeshadow'), K('Eyeliners', 'Delineadores', 'makeup-eyes-brows/bp-kind-eyeliner'), K('Mascaras', 'Máscaras', 'makeup-eyes-brows/bp-kind-mascara'), K('Brows', 'Cejas', 'makeup-eyes-brows/bp-kind-brow')]),
-      ST('lips', 'Lips', 'Labios', 'Tints, glosses and lipsticks.', 'Tintes, brillos y barras de labios.', [K('Lip tints', 'Tintes de labios', 'makeup-lips/bp-kind-lip-tint'), K('Glosses', 'Brillos', 'makeup-lips/bp-kind-lip-gloss'), K('Lipsticks', 'Barras de labios', 'makeup-lips/bp-kind-lipstick')])
+      ST('lenses', 'Colour lenses', 'Lentes de color', 'Coloured contact lenses to finish the eye look.', 'Lentes de contacto de color para completar la mirada.', [K('Colour lenses', 'Lentes de color', 'color-lenses')], OPT),
+      ST('lips', 'Lips', 'Labios', 'Tints, glosses and lipsticks.', 'Tintes, brillos y barras de labios.', [K('Lip tints', 'Tintes de labios', 'makeup-lips/bp-kind-lip-tint'), K('Glosses', 'Brillos', 'makeup-lips/bp-kind-lip-gloss'), K('Lipsticks', 'Barras de labios', 'makeup-lips/bp-kind-lipstick')]),
+      ST('tools', 'Tools & puffs', 'Herramientas', 'Puffs, brushes, devices and accessories.', 'Esponjas, brochas, dispositivos y accesorios.', [K('Tools', 'Herramientas', 'also-tools')], OPT),
+      ST('remove', 'Take it off', 'Desmaquillar', 'In the evening, an oil or balm cleanser melts makeup off.', 'Por la noche, un aceite o bálsamo limpiador retira el maquillaje.', [K('Oils & balms', 'Aceites y bálsamos', 'routine-first-cleanse')], OPT)
     ] },
-    { k: 'hair', n: t('Hair & body', 'Cabello y cuerpo'), title: t('Hair & body care', 'Cuidado de cabello y cuerpo'), sub: t('Hair, body, fragrance and nails.', 'Cabello, cuerpo, fragancia y uñas.'), word: t('hair & body', 'cabello y cuerpo'), steps: [
-      ST('hair', 'Hair care & styling', 'Cabello', 'Shampoo, essences and oils, masks and styling.', 'Champú, esencias y aceites, mascarillas y peinado.', [K('Shampoos', 'Champús', 'hair-body-hair/shampoo'), K('Essences & oils', 'Esencias y aceites', 'hair-body-hair/hairessence'), K('Masks', 'Mascarillas', 'hair-body-hair/hairtreatment'), K('Styling', 'Peinado', 'hair-body-hair/hairstyling')]),
-      ST('body', 'Body & hands', 'Cuerpo y manos', 'Wash, then moisturise while skin is damp.', 'Lava y luego hidrata con la piel aún húmeda.', [K('Body washes', 'Geles de baño', 'hair-body-body-hands/bodywash'), K('Lotions & creams', 'Lociones y cremas', 'hair-body-body-hands/bp-kind-body-moisturiser'), K('Hand & foot', 'Manos y pies', 'hair-body-body-hands/handfoot')]),
-      ST('fragrance', 'Fragrance', 'Fragancia', 'A last touch on the pulse points.', 'Un último toque en los puntos de pulso.', [K('Fragrance', 'Fragancia', 'fragrance')]),
-      ST('nails', 'Nails', 'Uñas', 'Nail colours and nail care.', 'Esmaltes y cuidado de uñas.', [K('Nails', 'Uñas', 'nails')])
+    { k: 'hair', n: t('Hair & body', 'Cabello y cuerpo'), title: t('Hair & body care', 'Cuidado de cabello y cuerpo'), sub: t('Hair, body, fragrance, nails and wellness.', 'Cabello, cuerpo, fragancia, uñas y bienestar.'), word: t('hair & body', 'cabello y cuerpo'), steps: [
+      ST('hwash', 'Wash hair', 'Lavar el cabello', 'Shampoos that cleanse the scalp.', 'Champús que limpian el cuero cabelludo.', [K('Shampoos', 'Champús', 'hair-body-hair/shampoo')]),
+      ST('htreat', 'Treat & style hair', 'Tratar y peinar', 'Masks, essences and oils for the lengths, then styling.', 'Mascarillas, esencias y aceites para las puntas, y luego peinado.', [K('Masks', 'Mascarillas', 'hair-body-hair/hairtreatment'), K('Essences & oils', 'Esencias y aceites', 'hair-body-hair/hairessence'), K('Styling', 'Peinado', 'hair-body-hair/hairstyling')]),
+      ST('bwash', 'Body wash', 'Gel de baño', 'Body washes and soaps.', 'Geles de baño y jabones.', [K('Body washes', 'Geles de baño', 'hair-body-body-hands/bodywash')]),
+      ST('bcare', 'Moisturise body', 'Hidratar el cuerpo', 'Moisturise while skin is damp; hands and feet need it most.', 'Hidrata con la piel aún húmeda; manos y pies lo necesitan más.', [K('Lotions & creams', 'Lociones y cremas', 'hair-body-body-hands/bodylotion'), K('Hand & foot', 'Manos y pies', 'hair-body-body-hands/handfoot')]),
+      ST('fragrance', 'Fragrance', 'Fragancia', 'A last touch on the pulse points.', 'Un último toque en los puntos de pulso.', [K('Fragrance', 'Fragancia', 'fragrance')], OPT),
+      ST('nails', 'Nails', 'Uñas', 'Nail colours and nail care.', 'Esmaltes y cuidado de uñas.', [K('Nails', 'Uñas', 'nails')], OPT),
+      ST('oral', 'Oral care', 'Cuidado bucal', 'Toothpastes and mouth care.', 'Pastas de dientes y cuidado bucal.', [K('Oral care', 'Cuidado bucal', 'oral-care')], OPT),
+      ST('inner', 'Inner beauty', 'Belleza interior', 'Supplements that care for skin from within.', 'Suplementos que cuidan la piel desde dentro.', [K('Supplements', 'Suplementos', 'inner-beauty')], OPT)
     ] }
   ];
   var NEEDS = ['all', 'dry', 'sens', 'dull', 'lines', 'oily', 'blem'];
@@ -74,7 +87,8 @@
   function kinds(a, s) { return s.kinds.filter(function (k) { return a !== 'skin' || timeOK(k); }); }
   function sel(a, k) { return W(a).sel[k] || []; }
   function has(a, k) { return sel(a, k).length > 0; }
-  function done(a) { return steps(a).filter(function (s) { return has(a, s.k); }).length; }
+  function req(a) { return steps(a).filter(function (s) { return !s.opt; }); }
+  function done(a) { return req(a).filter(function (s) { return has(a, s.k); }).length; }
   function picks(a) { var o = []; steps(a).forEach(function (s) { o = o.concat(sel(a, s.k)); }); return o; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function rate() { var c = window.Shopify && Shopify.currency; return c && c.rate ? Number(c.rate) : 1; }
@@ -103,7 +117,7 @@
     if (m) { brand = m[1]; title = m[2]; }
     var tg = tags(p), f = [];
     for (var k in FIL) if (FIL[k].some(function (x) { return tg.indexOf(x) > -1; })) f.push(k);
-    return { h: p.handle, id: v.id, t: title, b: brand, img: p.images[0].src, pr: Number(v.price), kind: kn, f: f };
+    return { h: p.handle, id: v.id, t: title, b: brand, img: p.images[0].src, pr: Number(v.price), kinds: [kn], f: f };
   }
   function stepProducts(a, s) {
     var key = a + ':' + s.k + ':' + (a === 'skin' ? S.time : '');
@@ -112,18 +126,31 @@
     prodCache[key] = { loading: true, list: [] };
     Promise.all(ks.map(function (k) { return kindProducts(k.h); })).then(function (res) {
       var seen = {}, list = [];
-      res.forEach(function (ps, i) { var c = 0; ps.forEach(function (p) { if (c >= 24 || seen[p.handle]) return; var n = norm(p, ks[i].n); if (!n) return; var g = (n.b + '|' + n.t.replace(/\s*(#|\(|\s-|\d+\s*(ml|g|ea|mL)\b).*$/i, '')).toLowerCase(); if (seen[g]) return; seen[p.handle] = 1; seen[g] = 1; c++; list.push(n); }); });
+      res.forEach(function (ps, i) { var c = 0; ps.forEach(function (p) { var kn = ks[i].n, x = seen[p.handle]; if (x) { if (x.kinds.indexOf(kn) < 0) x.kinds.push(kn); return; } if (c >= 24) return; var n = norm(p, kn); if (!n) return; var g = (n.b + '|' + n.t.replace(/\s*(#|\(|\s-|\d+\s*(ml|g|ea|mL)\b).*$/i, '')).toLowerCase(); if (seen[g]) { seen[p.handle] = seen[g]; if (seen[g].kinds.indexOf(kn) < 0) seen[g].kinds.push(kn); return; } seen[p.handle] = n; seen[g] = n; c++; list.push(n); }); });
       prodCache[key] = { loading: false, list: list };
       if (view === a) render();
     });
     return prodCache[key];
   }
-  function fOK(a, p) { return a !== 'skin' || S.need === 'all' || p.f.indexOf(S.need) > -1; }
+  var PF = null, PFready = false;
+  try { PF = JSON.parse(localStorage.getItem('bp-beauty-profile')); } catch (e) {}
+  function pfFilled() { var p = PF; return !!(p && (p.skin_type || p.sensitivity || (p.concerns || []).length || (p.groups || []).length || (p.avoid || []).length || (p.brands || []).length || (p.types || []).length || p.budget)); }
+  function profileLoad() { if (!pfFilled() || !window.BPProfile || !BPProfile.ready) return; BPProfile.ready().then(function (D) { BPProfile._D = BPProfile._D || D; PFready = true; render(); }).catch(function () {}); }
+  document.addEventListener('bp:profile', function (e) { PF = e.detail || null; PFready = false; profileLoad(); render(); });
+  function fits(a, p) {
+    if (!PFready) return false;
+    var e; try { e = BPProfile.evaluate(p.h); } catch (x) { return false; }
+    if (!e || (e.alerts && e.alerts.length) || e.level === 'allergen' || e.level === 'review' || e.level === 'unverified') return false;
+    return a === 'skin' ? (e.level === 'great' || e.level === 'good') : true;
+  }
+  function strong(p) { if (!PFready) return false; var e; try { e = BPProfile.evaluate(p.h); } catch (x) { return false; } return !!e && !(e.alerts && e.alerts.length) && (e.level === 'great' || e.level === 'good'); }
+  function fOK(a, p) { return (a !== 'skin' || S.need === 'all' || p.f.indexOf(S.need) > -1) && (!S.fit || !PFready || fits(a, p)); }
+
 
   /* ---------- views ---------- */
   function tile(a) {
-    var A = area(a), T = steps(a).length, n = done(a), ps = picks(a);
-    return '<button type="button" class="bp-wz__tile bp-wz--' + a + '" data-wz="open" data-a="' + a + '"><span class="bp-wz__ti">' + ic(a, 22) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + T + ' ' + L.steps + ' · ' + esc(A.sub) + '</small></span><span class="bp-wz__tb">' +
+    var A = area(a), T = req(a).length, O = steps(a).length - T, n = done(a), ps = picks(a);
+    return '<button type="button" class="bp-wz__tile bp-wz--' + a + '" data-wz="open" data-a="' + a + '"><span class="bp-wz__ti">' + ic(a, 22) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + T + ' ' + L.steps + (O ? ' + ' + O + ' ' + L.opt_n : '') + ' · ' + esc(A.sub) + '</small></span><span class="bp-wz__tb">' +
       (ps.length ? '<span class="bp-wz__thumbs">' + ps.slice(0, 4).map(function (p) { return '<span class="bp-wz__th"><img src="' + esc(img(p.img, 96)) + '" alt="" width="34" height="34" loading="lazy"></span>'; }).join('') + '</span>' : '') +
       '<span class="bp-wz__mini" aria-hidden="true"><i style="width:' + (n / T * 100) + '%"></i></span><span class="bp-wz__go">' + (n === T ? L.ready + ' ✓' : n ? L.cont : L.start) + ' ' + ic('arr', 14) + '</span></span></button>';
   }
@@ -131,42 +158,44 @@
   function card(a, s, i, cur) {
     var ps = sel(a, s.k), ok = ps.length > 0, on = s.k === cur;
     var lab = ps.length === 1 ? esc(ps[0].t) : plural(ps.length) + ' · ' + money(total(ps));
-    return '<button type="button" class="bp-wz__card' + (ok ? ' is-ok' : '') + (on ? ' is-on' : '') + '" data-wz="go" data-s="' + s.k + '"' + (on ? ' aria-current="step"' : '') + '><span class="bp-wz__ch"><span class="bp-wz__num">' + (ok ? ic('check', 16) : i + 1) + '</span><b>' + esc(s.n) + '</b>' + (ps.length > 1 ? '<span class="bp-wz__cnt">' + ps.length + '</span>' : '') + '</span>' +
+    return '<button type="button" class="bp-wz__card' + (s.opt ? ' is-opt' : '') + (ok ? ' is-ok' : '') + (on ? ' is-on' : '') + '" data-wz="go" data-s="' + s.k + '"' + (on ? ' aria-current="step"' : '') + '><span class="bp-wz__ch"><span class="bp-wz__num">' + (ok ? ic('check', 16) : i + 1) + '</span><b>' + esc(s.n) + '</b>' + (s.opt && !ok ? '<span class="bp-wz__opt">' + L.opt + '</span>' : '') + (ps.length > 1 ? '<span class="bp-wz__cnt">' + ps.length + '</span>' : '') + '</span>' +
       (ok ? '<span class="bp-wz__pick"><span class="bp-wz__stack">' + ps.slice(0, 3).map(function (p) { return '<span class="bp-wz__th"><img src="' + esc(img(p.img, 96)) + '" alt="" width="40" height="40" loading="lazy"></span>'; }).join('') + '</span><span>' + lab + '</span></span>'
         : '<small>' + esc(s.d) + '</small><span class="bp-wz__cta">' + (on ? L.choosing : L.choose) + '</span>') + '</button>';
   }
   function pcard(a, s, p, top) {
     var on = sel(a, s.k).some(function (x) { return x.h === p.h; });
-    return '<button type="button" class="bp-wz__pc' + (on ? ' is-on' : '') + (top ? ' is-top' : '') + '" data-wz="pick" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-pressed="' + on + '">' + (top ? '<span class="bp-wz__top">' + ic('star', 10) + L.top + '</span>' : '') + '<span class="bp-wz__ck">' + ic('check', 14) + '</span><span class="bp-wz__im"><img src="' + esc(img(p.img, 300)) + '" alt="" width="150" height="150" loading="lazy"></span><span class="bp-wz__br">' + esc(p.b) + '</span><span class="bp-wz__tt">' + esc(p.t) + '</span><span class="bp-wz__pr">' + money(p.pr) + '</span></button>';
+    return '<button type="button" class="bp-wz__pc' + (on ? ' is-on' : '') + (top ? ' is-top' : '') + '" data-wz="pick" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-pressed="' + on + '">' + (top ? '<span class="bp-wz__top">' + ic('star', 10) + L.top + '</span>' : '') + '<span class="bp-wz__ck">' + ic('check', 14) + '</span>' + (strong(p) ? '<span class="bp-wz__fit">' + ic('user', 11) + L.fits_you + '</span>' : '') + '<span class="bp-wz__im"><img src="' + esc(img(p.img, 300)) + '" alt="" width="150" height="150" loading="lazy"></span><span class="bp-wz__br">' + esc(p.b) + '</span><span class="bp-wz__tt">' + esc(p.t) + '</span><span class="bp-wz__pr">' + money(p.pr) + '</span></button>';
   }
   function panel(a, s) {
     var w = W(a); w.more = w.more || {}; var data = stepProducts(a, s), ks = kinds(a, s), kc = w.kind[s.k] || 'all';
     if (kc !== 'all' && !ks.some(function (k) { return k.n === kc; })) kc = 'all';
     var vis = data.list.filter(function (p) { return fOK(a, p); });
+    if (PFready) vis = vis.map(function (p, i) { return [p, i, strong(p) ? 0 : fits(a, p) ? 1 : 2]; }).sort(function (x, y) { return x[2] - y[2] || x[1] - y[1]; }).map(function (x) { return x[0]; });
     var top = vis.length ? vis[0].h : '';
-    var shown = vis.filter(function (p) { return kc === 'all' || p.kind === kc; }), cap = window.innerWidth < 750 ? 8 : 12, more = shown.length > cap && !w.more[s.k + kc]; if (more) shown = shown.slice(0, cap);
-    var chips = ks.length > 1 && !data.loading ? '<div class="bp-wz__kinds" role="group">' + [{ n: 'all', l: L.all }].concat(ks.map(function (k) { return { n: k.n, l: k.n }; })).map(function (k) { var c = vis.filter(function (p) { return k.n === 'all' || p.kind === k.n; }).length; return '<button type="button" class="bp-wz__kind" data-wz="kind" data-s="' + s.k + '" data-k="' + esc(k.n) + '" aria-pressed="' + (kc === k.n) + '">' + esc(k.l) + ' <small>' + c + '</small></button>'; }).join('') + '</div>' : '';
+    var shown = vis.filter(function (p) { return kc === 'all' || p.kinds.indexOf(kc) > -1; }), cap = window.innerWidth < 750 ? 8 : 12, more = shown.length > cap && !w.more[s.k + kc]; if (more) shown = shown.slice(0, cap);
+    var chips = ks.length > 1 && !data.loading ? '<div class="bp-wz__kinds" role="group">' + [{ n: 'all', l: L.all }].concat(ks.map(function (k) { return { n: k.n, l: k.n }; })).map(function (k) { var c = vis.filter(function (p) { return k.n === 'all' || p.kinds.indexOf(k.n) > -1; }).length; return '<button type="button" class="bp-wz__kind" data-wz="kind" data-s="' + s.k + '" data-k="' + esc(k.n) + '" aria-pressed="' + (kc === k.n) + '">' + esc(k.l) + ' <small>' + c + '</small></button>'; }).join('') + '</div>' : '';
     var body = data.loading ? '<div class="bp-wz__grid">' + [0, 1, 2, 3, 4].map(function () { return '<span class="bp-wz__sk"></span>'; }).join('') + '</div><p class="visually-hidden" role="status">' + L.loading + '</p>'
       : shown.length ? '<div class="bp-wz__grid">' + shown.map(function (p) { return pcard(a, s, p, p.h === top); }).join('') + '</div>' + (more ? '<button type="button" class="bp-wz__btn bp-wz__btn--line bp-wz__more" data-wz="more" data-s="' + s.k + '" data-k="' + esc(kc) + '">' + L.show_more + '</button>' : '')
       : '<p class="bp-wz__empty">' + L.none + (a === 'skin' && S.need !== 'all' ? ' <button type="button" class="bp-wz__link" data-wz="need" data-n="all">' + L.show_all + '</button>' : '') + '</p>';
-    var n = sel(a, s.k).length, L2 = steps(a), i = L2.indexOf(s), last = i === L2.length - 1;
-    return '<div class="bp-wz__panel"><div class="bp-wz__ph"><b>' + esc(s.n) + (data.loading ? '' : ' · ' + plural(vis.length)) + '</b><small>' + esc(s.d) + '</small></div>' + chips + body +
-      '<div class="bp-wz__foot"><small>' + (n ? plural(n) + ' ' + L.sel_more : L.pick1) + '</small>' + (n ? '<button type="button" class="bp-wz__btn" data-wz="next" data-s="' + s.k + '">' + (last && done(a) === L2.length ? L.done_b : L.next_s) + ' ' + ic('arr', 15) + '</button>' : '') + '</div></div>';
+    var n = sel(a, s.k).length, L2 = steps(a), i = L2.indexOf(s), last = i === L2.length - 1, tip = s.tip && s.tip[S.time] && a === 'skin' ? '<p class="bp-wz__note bp-wz__note--box">' + esc(s.tip[S.time]) + '</p>' : '';
+    return '<div class="bp-wz__panel"><div class="bp-wz__ph"><b>' + esc(s.n) + (data.loading ? '' : ' · ' + plural(vis.length)) + '</b><small>' + esc(s.d) + '</small></div>' + tip + chips + body +
+      '<div class="bp-wz__foot"><small>' + (n ? plural(n) + ' ' + L.sel_more : L.pick1) + '</small>' + (n ? '<button type="button" class="bp-wz__btn" data-wz="next" data-s="' + s.k + '">' + (last ? L.done_b : L.next_s) + ' ' + ic('arr', 15) + '</button>' : (!last ? '<button type="button" class="bp-wz__link" data-wz="next" data-s="' + s.k + '">' + (s.opt ? L.skip : L.skip_req) + '</button>' : '')) + '</div></div>';
   }
   function wizard(a) {
-    var A = area(a), w = W(a), L2 = steps(a), T = L2.length, n = done(a), ps = picks(a);
+    var A = area(a), w = W(a), L2 = steps(a), T = req(a).length, n = done(a), ps = picks(a);
     if (!w.cur || !L2.some(function (s) { return s.k === w.cur; })) { var f = L2.filter(function (s) { return !has(a, s.k); })[0]; w.cur = (f || L2[0]).k; }
     var s = L2.filter(function (x) { return x.k === w.cur; })[0], i = L2.indexOf(s);
     var h = '<button type="button" class="bp-wz__back" data-wz="home">' + ic('back', 16) + L.all_r + '</button>' +
       '<div class="bp-wz__hd"><span class="bp-wz__ti">' + ic(a, 20) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + esc(A.sub) + '</small></span>' +
       (a === 'skin' ? '<div class="bp-wz__seg" role="group" aria-label="' + esc(C.time_label || '') + '"><button type="button" data-wz="time" data-t="am" aria-pressed="' + (S.time === 'am') + '">' + esc(C.am || 'Morning') + '</button><button type="button" data-wz="time" data-t="pm" aria-pressed="' + (S.time === 'pm') + '">' + esc(C.pm || 'Evening') + '</button></div>' : '') + '</div>';
-    if (a === 'skin') h += '<div class="bp-wz__needs"><span class="bp-wz__nl" id="bp-wz-nl">' + esc(C.needs_label || '') + '</span><div class="bp-wz__chips" role="group" aria-labelledby="bp-wz-nl">' + NEEDS.map(function (k) { return '<button type="button" class="bp-wz__chip" data-wz="need" data-n="' + k + '" aria-pressed="' + (S.need === k) + '">' + esc(needName(k)) + '</button>'; }).join('') + '</div></div>' + (S.need !== 'all' ? '<p class="bp-wz__note">' + L.showing.replace('{n}', esc(needName(S.need).toLowerCase())) + '</p>' : '');
+    var fitChip = '<button type="button" class="bp-wz__chip bp-wz__chip--fit" data-wz="fit" aria-pressed="' + !!S.fit + '">' + ic('user', 14) + L.fit + '</button>';
+    h += '<div class="bp-wz__needs">' + fitChip + (a === 'skin' ? '<span class="bp-wz__sep" aria-hidden="true"></span><span class="bp-wz__nl" id="bp-wz-nl">' + esc(C.needs_label || '') + '</span>' : '') + (a === 'skin' ? '<div class="bp-wz__chips" role="group" aria-labelledby="bp-wz-nl">' + NEEDS.map(function (k) { return '<button type="button" class="bp-wz__chip" data-wz="need" data-n="' + k + '" aria-pressed="' + (S.need === k) + '">' + esc(needName(k)) + '</button>'; }).join('') + '</div>' : '') + '</div>' + (a === 'skin' && S.need !== 'all' ? '<p class="bp-wz__note">' + L.showing.replace('{n}', esc(needName(S.need).toLowerCase())) + '</p>' : '') + (S.fit ? (pfFilled() ? '<p class="bp-wz__note">' + L.fit_on + '</p>' : '<p class="bp-wz__note bp-wz__note--box">' + L.fit_need + ' <a href="' + esc(C.profile || base + 'pages/my-beauty-profile') + '">' + L.fit_go + '</a></p>') : '');
     var m = msg[a] || '';
     h += '<div class="bp-wz__prog"><div class="bp-wz__bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + T + '" aria-valuenow="' + n + '"><i style="width:' + (n / T * 100) + '%"></i></div><span class="bp-wz__ptx"><b>' + n + ' ' + L.of + ' ' + T + ' ' + L.steps + '</b> · ' + plural(ps.length) + ' · ' + money(total(ps)) + '</span>' +
       (ps.length ? '<button type="button" class="bp-wz__btn bp-wz__btn--line" data-wz="cart">' + (m === 'adding' ? L.adding : L.add.replace('{n}', ps.length)) + '</button>' : '') + '</div>';
     if (m === 'added') h += '<p class="bp-wz__msg" role="status">' + L.added + ' · <a href="' + esc(C.cart || base + 'cart') + '">' + L.view_cart + '</a></p>';
     if (m === 'err') h += '<p class="bp-wz__msg is-err" role="alert">' + L.err + '</p>';
-    h += '<div class="bp-wz__stc"><b>' + L.step + ' ' + (i + 1) + ' ' + L.of + ' ' + T + ' · ' + esc(s.n) + '</b><span class="bp-wz__ar"><button type="button" data-wz="go" data-s="' + (i ? L2[i - 1].k : '') + '"' + (i ? '' : ' disabled') + ' aria-label="' + L.prev + '">' + ic('l', 18) + '</button><button type="button" data-wz="go" data-s="' + (i < T - 1 ? L2[i + 1].k : '') + '"' + (i < T - 1 ? '' : ' disabled') + ' aria-label="' + L.next_s + '">' + ic('r', 18) + '</button></span></div>';
+    h += '<div class="bp-wz__stc"><b>' + L.step + ' ' + (i + 1) + ' ' + L.of + ' ' + L2.length + ' · ' + esc(s.n) + (s.opt ? ' <span class="bp-wz__opt">' + L.opt + '</span>' : '') + '</b><span class="bp-wz__ar"><button type="button" data-wz="go" data-s="' + (i ? L2[i - 1].k : '') + '"' + (i ? '' : ' disabled') + ' aria-label="' + L.prev + '">' + ic('l', 18) + '</button><button type="button" data-wz="go" data-s="' + (i < L2.length - 1 ? L2[i + 1].k : '') + '"' + (i < L2.length - 1 ? '' : ' disabled') + ' aria-label="' + L.next_s + '">' + ic('r', 18) + '</button></span></div>';
     h += '<div class="bp-wz__slider"><button type="button" class="bp-wz__sa bp-wz__sa--l" data-sl="-1" aria-label="' + L.back_s + '" hidden>' + ic('l', 18) + '</button><div class="bp-wz__cards">' + L2.map(function (x, k) { return card(a, x, k, w.cur); }).join('') + '</div><button type="button" class="bp-wz__sa bp-wz__sa--r" data-sl="1" aria-label="' + L.more + '" hidden>' + ic('r', 18) + '</button><div class="bp-wz__dots" aria-hidden="true" hidden>' + L2.map(function () { return '<i></i>'; }).join('') + '</div></div>';
     h += panel(a, s);
     if (n === T) h += '<div class="bp-wz__done"><div><b>' + L.complete.replace('{a}', esc(A.word)) + '</b><small>' + plural(ps.length) + ' · ' + money(total(ps)) + ' · ' + L.every + '</small></div><div class="bp-wz__acts"><button type="button" class="bp-wz__btn bp-wz__btn--line" data-wz="reset">' + L.edit + '</button><button type="button" class="bp-wz__btn" data-wz="cart">' + L.add_all + ' ' + ic('arr', 16) + '</button></div></div>';
@@ -218,6 +247,7 @@
     else if (act === 'kind') { w.kind[s] = b.getAttribute('data-k'); }
     else if (act === 'more') { w.more = w.more || {}; w.more[s + b.getAttribute('data-k')] = 1; }
     else if (act === 'need') { S.need = b.getAttribute('data-n'); }
+    else if (act === 'fit') { S.fit = !S.fit; if (S.fit) profileLoad(); }
     else if (act === 'time') { S.time = b.getAttribute('data-t'); }
     else if (act === 'pick') {
       var data = stepProducts(a, steps(a).filter(function (x) { return x.k === s; })[0]), h = b.getAttribute('data-h');
@@ -228,10 +258,10 @@
     }
     else if (act === 'next') {
       var L2 = steps(a), i = L2.map(function (x) { return x.k; }).indexOf(s);
-      var nx = L2.slice(i + 1).concat(L2.slice(0, i)).filter(function (x) { return !has(a, x.k); })[0];
+      var nx = L2.slice(i + 1).filter(function (x) { return !has(a, x.k); })[0] || L2.slice(0, i).filter(function (x) { return !x.opt && !has(a, x.k); })[0];
       if (nx) w.cur = nx.k; else if (i < L2.length - 1) w.cur = L2[i + 1].k;
       save(); render();
-      if (!nx && done(a) === L2.length) { var d = app.querySelector('.bp-wz__done'); if (d) d.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+      if (!nx && done(a) === req(a).length) { var d = app.querySelector('.bp-wz__done'); if (d) d.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
       else { var st = app.querySelector('.bp-wz__stc'); if (st && st.getBoundingClientRect().top < 0) st.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
       return;
     }
@@ -239,5 +269,6 @@
     else if (act === 'cart') { cart(a); return; }
     save(); render();
   });
+  profileLoad();
   render();
 })();

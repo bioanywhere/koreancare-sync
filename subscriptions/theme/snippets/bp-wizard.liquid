@@ -11,6 +11,7 @@
       "lang": {{ request.locale.iso_code | json }},
       "root": {{ routes.root_url | json }},
       "cart": {{ routes.cart_url | json }},
+      "profile": {{ routes.root_url | append: '/pages/my-beauty-profile' | replace: '//pages', '/pages' | json }},
       "am": {{ 'bp_routine.am' | t | json }},
       "pm": {{ 'bp_routine.pm' | t | json }},
       "time_label": {{ 'bp_routine.time_label' | t | json }},
