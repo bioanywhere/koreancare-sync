@@ -246,3 +246,33 @@ html[data-bp-theme="dark"] .bp-wz__ax{background:rgb(255 255 255 / .1)}
   .bp-wz__popf .bp-wz__btn{flex:1;justify-content:center;padding:11px}
 }
 @keyframes bp-wz-up{from{transform:translateY(40px);opacity:0}}
+/* Apple gray (approved prototype "Gray, white products"): soft gray fills instead of lines for Close, step cards and
+   the progress track; the product area has no panel fill and its cards, filter pills and page buttons are gray.
+   Selection is a 2px blue ring. The five coloured routine cards and the Morning / Evening cards keep their look. */
+.bp-wz{--wz-g1:#F5F5F7;--wz-g2:#E8E8ED}
+html[data-bp-theme="dark"] .bp-wz{--wz-g1:#1C1C1E;--wz-g2:#2C2C2E}
+.bp-wz .bp-wz__back{background:var(--wz-g1);border-radius:999px;padding:7px 14px}
+.bp-wz .bp-wz__bar,.bp-wz-hero .bp-wz__bar{background:var(--wz-g2);border-color:transparent}
+.bp-wz .bp-wz__card,.bp-wz-hero .bp-wz__card:not(.is-ok),.bp-wz [class*="bp-wz--"] .bp-wz__card.is-ok{border:0;background:var(--wz-g1);box-shadow:none}
+.bp-wz .bp-wz__card:not(.is-ok),.bp-wz-hero .bp-wz__card:not(.is-ok){background:transparent;box-shadow:inset 0 0 0 1.5px var(--wz-g2)}
+.bp-wz .bp-wz__card:not(.is-ok) .bp-wz__num{background:var(--wz-g1);box-shadow:none}
+.bp-wz .bp-wz__card.is-ok:hover{background:var(--wz-g2)}
+.bp-wz .bp-wz__card:not(.is-ok):hover{background:var(--wz-g1)}
+.bp-wz .bp-wz__card.is-on,.bp-wz-hero .bp-wz__card.is-on:not(.is-ok),.bp-wz [class*="bp-wz--"] .bp-wz__card.is-ok.is-on{box-shadow:inset 0 0 0 2px var(--wz-acc)}
+.bp-wz .bp-wz__pick .bp-wz__th{box-shadow:none}
+.bp-wz .bp-wz__panel{background:transparent;border:0;border-radius:0;padding:6px 0 0;margin:0}
+.bp-wz .bp-wz__sw,.bp-wz .bp-wz__fp{border-color:transparent;background:var(--wz-g1)}
+.bp-wz .bp-wz__sw:hover,.bp-wz .bp-wz__fp:hover{background:var(--wz-g2)}
+.bp-wz .bp-wz__fp[data-on]{background:var(--wz-ink);color:var(--wz-bg)}
+.bp-wz .bp-wz__fp[aria-expanded="true"]:not([data-on]){background:var(--wz-g2)}
+.bp-wz .bp-wz__pc,.bp-wz [class*="bp-wz--"] .bp-wz__pc{border-color:transparent;background:var(--wz-g1);box-shadow:none}
+.bp-wz .bp-wz__pc:hover{background:var(--wz-g2);border-color:transparent}
+.bp-wz .bp-wz__pc.is-on,.bp-wz [class*="bp-wz--"] .bp-wz__pc.is-on{border-color:transparent;box-shadow:inset 0 0 0 2px var(--wz-acc)}
+.bp-wz [class*="bp-wz--"] .bp-wz__ck{background:var(--wz-btn);color:var(--wz-btn-ink)}
+.bp-wz .bp-wz__im{background:transparent}
+.bp-wz .bp-wz__im img{mix-blend-mode:multiply}
+html[data-bp-theme="dark"] .bp-wz .bp-wz__im{background:#fff}
+html[data-bp-theme="dark"] .bp-wz .bp-wz__im img{mix-blend-mode:normal}
+.bp-wz .bp-wz__foot{border-top:1px solid var(--wz-g2);padding-top:14px}
+.bp-wz .bp-wz__empty{border:0;background:var(--wz-g1)}
+@media (min-width:750px){.bp-wz .bp-wz__pager button{border-color:transparent;background:var(--wz-g1)}.bp-wz .bp-wz__pager button[aria-current="page"]{background:var(--wz-ink);color:var(--wz-bg)}}
