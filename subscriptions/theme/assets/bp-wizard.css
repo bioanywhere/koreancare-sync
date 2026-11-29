@@ -154,12 +154,8 @@ html[data-bp-theme="dark"] .bp-wz__fit{color:#8FD6A6;background:#16301F}
 .bp-wz__tile.is-active{box-shadow:0 0 0 2px var(--ai);transform:none}
 .bp-wz__tiles+div{margin-top:clamp(20px,3vw,32px)}
 /* Inside an open routine, finished, open and picked states take the routine's colour instead of blue. */
-.bp-wz [class*="bp-wz--"] .bp-wz__card.is-ok{background:var(--at);border-color:transparent}
-.bp-wz [class*="bp-wz--"] .bp-wz__card.is-on,.bp-wz [class*="bp-wz--"] .bp-wz__card.is-ok.is-on{border-color:var(--ai)}
-.bp-wz [class*="bp-wz--"] .is-ok .bp-wz__num,.bp-wz [class*="bp-wz--"] .bp-wz__cnt,.bp-wz [class*="bp-wz--"] .bp-wz__ck{background:var(--ai);color:#fff}
-html[data-bp-theme="dark"] .bp-wz [class*="bp-wz--"] .is-ok .bp-wz__num,html[data-bp-theme="dark"] .bp-wz [class*="bp-wz--"] .bp-wz__cnt,html[data-bp-theme="dark"] .bp-wz [class*="bp-wz--"] .bp-wz__ck{color:#121212}
-.bp-wz [class*="bp-wz--"] .bp-wz__cta{color:var(--ai)}
-.bp-wz [class*="bp-wz--"] .bp-wz__pick .bp-wz__th{box-shadow:0 0 0 2px var(--at)}
+.bp-wz [class*="bp-wz--"] .bp-wz__ck{background:var(--ai);color:#fff}
+html[data-bp-theme="dark"] .bp-wz [class*="bp-wz--"] .bp-wz__ck{color:#121212}
 .bp-wz [class*="bp-wz--"] .bp-wz__pc.is-on{border-color:var(--ai);box-shadow:0 0 0 3px color-mix(in srgb,var(--ai) 18%,transparent)}
 /* Header row of an open routine: Close on the left, Morning/Evening (skin) on the right; no repeated title. */
 .bp-wz__hd{justify-content:space-between}
