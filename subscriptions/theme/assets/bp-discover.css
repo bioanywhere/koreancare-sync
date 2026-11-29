@@ -38,10 +38,10 @@
 @media (prefers-reduced-motion:reduce){.bp-dc__card{transition:none}}
 /* Cards with product photos: three looks (.bp-dc__c--a shelf, --b poster, --d detailed), each area in its own colour.
    The photo areas stay pastel in dark mode so white packshots sit cleanly on them. */
-.bp-dc__c--skin{--dc-tint:#E3EEF9;--dc-ink:#24589A;--dc-deep:31,63,107}
-.bp-dc__c--hair{--dc-tint:#F3E8DB;--dc-ink:#8A5426;--dc-deep:91,58,30}
-.bp-dc__c--makeup{--dc-tint:#F9E3E6;--dc-ink:#A63A55;--dc-deep:110,35,56}
-.bp-dc__c--body{--dc-tint:#E5F0E2;--dc-ink:#3E7A47;--dc-deep:36,74,43}
+.bp-dc__c--skin{--dc-tint:#EEF4FB;--dc-ink:#24589A;--dc-deep:31,63,107}
+.bp-dc__c--hair{--dc-tint:#F8F1E9;--dc-ink:#8A5426;--dc-deep:91,58,30}
+.bp-dc__c--makeup{--dc-tint:#FBEEF0;--dc-ink:#A63A55;--dc-deep:110,35,56}
+.bp-dc__c--body{--dc-tint:#EFF6ED;--dc-ink:#3E7A47;--dc-deep:36,74,43}
 html[data-bp-theme="dark"] .bp-dc__c--skin{--dc-tint:#C9D9EC}
 html[data-bp-theme="dark"] .bp-dc__c--hair{--dc-tint:#DFD0BE}
 html[data-bp-theme="dark"] .bp-dc__c--makeup{--dc-tint:#EACBD0}

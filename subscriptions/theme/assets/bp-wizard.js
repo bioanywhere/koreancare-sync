@@ -201,6 +201,13 @@
     if (!r._wz) { r._wz = 1; r.addEventListener('scroll', up, { passive: true }); }
     up();
   }
+  /* Page numbers: all of them up to 7 pages; otherwise first, last and the pages around the current one, with … between. */
+  function pgList(n, c) {
+    if (n <= 7) return Array.apply(null, Array(n)).map(function (x, j) { return j; });
+    var k = [0, n - 1, c - 1, c, c + 1].filter(function (j, i, a) { return j >= 0 && j < n && a.indexOf(j) === i; }).sort(function (x, y) { return x - y; }), o = [];
+    k.forEach(function (j, i) { if (i && j - k[i - 1] > 1) o.push(-1); o.push(j); });
+    return o;
+  }
   function ddHtml(k, lab, n, rows) {
     return '<span class="bp-wz__dd"><button type="button" class="bp-wz__fp" data-wz="pop" data-k="' + k + '" aria-expanded="' + (pop === k) + '" aria-haspopup="true"' + (n ? ' data-on' : '') + '>' + lab + (n ? '<span class="bp-wz__fn">' + n + '</span>' : '') + ic('dn', 14) + '</button>' +
       (pop === k ? '<span class="bp-wz__scrim" data-wz="pop" data-k="' + k + '"></span><div class="bp-wz__pop' + (popNew ? ' is-new' : '') + '" role="group" aria-label="' + esc(lab) + '"><b class="bp-wz__poph">' + lab + '</b>' + rows + '<div class="bp-wz__popf"><button type="button" class="bp-wz__link" data-wz="clr" data-k="' + k + '">' + L.clear + '</button><button type="button" class="bp-wz__btn" data-wz="pop" data-k="' + k + '">' + L.done_b + '</button></div></div>' : '') + '</span>';
@@ -217,7 +224,7 @@
     var kc = ty.join('|') + '#' + nd.join('|'), cap = window.innerWidth < 750 ? 8 : 12, pages = Math.max(1, Math.ceil(shown.length / cap));
     w.pg = w.pg || {}; var pg = Math.min(pages - 1, w.pg[s.k + kc] || 0); shown = shown.slice(pg * cap, pg * cap + cap);
     var pager = pages > 1 ? '<nav class="bp-wz__pager" aria-label="' + L.pages + '"><button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + (pg - 1) + '"' + (pg ? '' : ' disabled') + ' aria-label="' + L.pg_prev + '">' + ic('l', 16) + '</button>' +
-      Array.apply(null, Array(pages)).map(function (x, j) { return '<button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + j + '"' + (j === pg ? ' aria-current="page"' : '') + '>' + (j + 1) + '</button>'; }).join('') +
+      pgList(pages, pg).map(function (j) { return j < 0 ? '<span class="bp-wz__gap" aria-hidden="true">…</span>' : '<button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + j + '"' + (j === pg ? ' aria-current="page"' : '') + '>' + (j + 1) + '</button>'; }).join('') +
       '<button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + (pg + 1) + '"' + (pg < pages - 1 ? '' : ' disabled') + ' aria-label="' + L.pg_next + '">' + ic('r', 16) + '</button></nav>' : '';
     var bar = '<div class="bp-wz__fbar" role="group" aria-label="' + L.f_bar + '"><button type="button" class="bp-wz__sw" role="switch" data-wz="fit" aria-checked="' + !!S.fit + '"><i></i>' + L.fit + '</button>';
     if (ks.length > 1 && !data.loading) bar += ddHtml('type', L.f_type, ty.length, ks.map(function (k) { var c = vis.filter(function (p) { return p.kinds.indexOf(k.n) > -1; }).length; return row('tk', k.n, k.n, ty.indexOf(k.n) > -1, c); }).join(''));

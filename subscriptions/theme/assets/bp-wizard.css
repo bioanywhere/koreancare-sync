@@ -3,7 +3,7 @@
 .bp-wz{--wz-ok:#EEF3FB;--wz-dash:#B8B8BE;--wz-acc:var(--bp-accent,#0047A0);--wz-bg:var(--bp-bg,#fff);--wz-ink:var(--bp-ink,#1D1D1F);--wz-ink2:var(--bp-ink-2,#5F5F66);--wz-line:var(--bp-line-soft,#E5E5EA);
   --wz-btn:var(--bp-btn-bg,#0047A0);--wz-btn-ink:var(--bp-btn-ink,#fff);--wz-top:#CD2E3A;--wz-topbg:#FCEFF0;margin-top:clamp(24px,3.4vw,44px);color:var(--wz-ink);font-size:15px}
 html[data-bp-theme="dark"] .bp-wz{--wz-ok:#14213A;--wz-dash:#4A4A4E;--wz-top:#FF6B76;--wz-topbg:#2A1518}
-.bp-wz--skin{--at:#E3EEF9;--ai:#24589A}.bp-wz--makeup{--at:#F9E3E6;--ai:#A63A55}.bp-wz--hair{--at:#F3E8DB;--ai:#8A5426}.bp-wz--body{--at:#E5F0E2;--ai:#3E7A47}.bp-wz--well{--at:#ECE6F5;--ai:#5E4A8C}
+.bp-wz--skin{--at:#EEF4FB;--ai:#24589A}.bp-wz--makeup{--at:#FBEEF0;--ai:#A63A55}.bp-wz--hair{--at:#F8F1E9;--ai:#8A5426}.bp-wz--body{--at:#EFF6ED;--ai:#3E7A47}.bp-wz--well{--at:#F4F0F9;--ai:#5E4A8C}
 html[data-bp-theme="dark"] .bp-wz--skin{--at:#1F2A3B;--ai:#9EC2FF}html[data-bp-theme="dark"] .bp-wz--makeup{--at:#3A2229;--ai:#FFA3B5}html[data-bp-theme="dark"] .bp-wz--hair{--at:#352A20;--ai:#E0B98A}html[data-bp-theme="dark"] .bp-wz--body{--at:#223126;--ai:#9FD3A8}html[data-bp-theme="dark"] .bp-wz--well{--at:#2A2438;--ai:#C7B6F0}
 .bp-wz button{font:inherit;color:inherit;cursor:pointer}
 .bp-wz button:focus-visible,.bp-wz a:focus-visible{outline:2px solid var(--wz-acc);outline-offset:2px}
@@ -295,4 +295,13 @@ html[data-bp-theme="dark"] .bp-wz__rsa{background:var(--wz-g2,#2C2C2E)}
 @media (max-width:749px){
   .bp-wz__row{grid-auto-columns:44%;gap:8px;margin:0 -14px;padding:2px 14px;scroll-padding:0 14px}
   .bp-wz__fbar .bp-wz__lay{margin-left:4px}
+}
+/* Page numbers on phones too (instead of dots), compact: arrows, numbers and … for long lists. */
+.bp-wz__gap{min-width:16px;text-align:center;color:var(--wz-ink2)}
+@media (max-width:749px){
+  .bp-wz .bp-wz__pager{gap:3px;flex-wrap:nowrap}
+  .bp-wz .bp-wz__pager button{min-width:31px;width:auto;height:32px;padding:0 5px;font-size:13.5px;border:0;background:var(--wz-g1,#F5F5F7);border-radius:999px}
+  .bp-wz .bp-wz__pager button[aria-label]{display:inline-grid}
+  .bp-wz .bp-wz__pager button::before{content:none}
+  .bp-wz .bp-wz__pager button[aria-current="page"]{background:var(--wz-ink);color:var(--wz-bg)}
 }
