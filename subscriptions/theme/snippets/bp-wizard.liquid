@@ -5,7 +5,7 @@
   /pages/routine and the phone Routine sheet keep snippets/bp-routine-planner.liquid.
 {%- enddoc -%}
 {{ 'bp-wizard.css' | asset_url | stylesheet_tag }}
-<div class="bp-wz" data-bp-wz>
+<div class="bp-wz{% if hero %} bp-wz-hero{% endif %}" data-bp-wz{% if hero %} id="bp-routine"{% endif %}>
   <script type="application/json" data-bp-wz-cfg>
     {
       "lang": {{ request.locale.iso_code | json }},

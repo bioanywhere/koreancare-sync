@@ -147,3 +147,5 @@ html[data-bp-theme="dark"] .bp-wz__fit{color:#8FD6A6;background:#16301F}
 /* Hero copy of the routine cards (sections/bp-hero.liquid): on the white hero, the cards' white parts turn light gray. */
 .bp-wz-hero{margin-top:clamp(32px,5vw,64px);--wz-bg:var(--bp-band,#F5F5F7)}
 .bp-wz-hero .bp-wz__mini{background:var(--bp-band,#F5F5F7)}
+/* Builder on the white hero: chips inside the light-gray panel stay white so they read as buttons. */
+.bp-wz-hero .bp-wz__kind{background:var(--bp-bg,#fff)}
