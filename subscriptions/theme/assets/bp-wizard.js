@@ -24,7 +24,8 @@
     view_cart: t('View cart', 'Ver carrito'), err: t('Could not add to cart. Please try again.', 'No se pudo añadir al carrito. Inténtalo de nuevo.'),
     complete: t('Your {a} routine is complete', 'Tu rutina de {a} está completa'), every: t('every step covered', 'todos los pasos cubiertos'),
     add_all: t('Add all to cart', 'Añadir todo al carrito'), edit: t('Start over', 'Empezar de nuevo'),
-    showing: t('Showing products for {n} in every step; the Top pick follows your choice.', 'Mostramos productos para {n} en cada paso; el Recomendado sigue tu elección.')
+    showing: t('Showing products for {n} in every step; the Top pick follows your choice.', 'Mostramos productos para {n} en cada paso; el Recomendado sigue tu elección.'),
+    f_type: t('Product type', 'Tipo de producto'), f_need: t('Skin need', 'Necesidad de la piel'), f_bar: t('Filter products', 'Filtrar productos'), clear: t('Clear', 'Borrar'), clear_all: t('Clear all', 'Borrar todo'), remove: t('Remove filter', 'Quitar filtro'), none_f: t('No products match these filters.', 'Ningún producto coincide con estos filtros.')
   };
   var ICON = {
     skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>',
@@ -32,7 +33,7 @@
     body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>', well: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
-    user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
+    dn: '<path d="M6 9l6 6 6-6"/>', user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
   };
   var TIC = {        // time of day: small icons on step cards, and the art on the Morning / Evening cards
     am: '<svg viewBox="0 0 24 24" fill="none" stroke="#E8931A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#FFC44D"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>',
@@ -98,9 +99,10 @@
     if (map[h.cur]) h.cur = null; S.v = 2;
   })();
   if (!S.need) { S.need = 'all'; try { var pf = JSON.parse(localStorage.getItem('bp-beauty-profile')); if (pf) { var have = [].concat(pf.skin_type || [], pf.concerns || []).join(' '); for (var nk in FIL) { if (FIL[nk].some(function (tg) { return have.indexOf(tg) > -1 || have.indexOf(tg.replace(/^(skin|concern)-/, '')) > -1; })) { S.need = nk; break; } } } } catch (e) {} }
-  var view = null, msg = {}, lastCur = {}, swapT = false;
+  if (!Array.isArray(S.needs)) S.needs = S.need && S.need !== 'all' ? [S.need] : [];       // skin needs: several at once (was one)
+  var view = null, msg = {}, lastCur = {}, swapT = false, pop = null, popNew = false;       // pop: the open filter dropdown ('type' or 'need'); popNew: animate it only as it opens
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
-  function W(a) { return S.A[a] || (S.A[a] = { sel: {}, cur: null, kind: {} }); }
+  function W(a) { var w = S.A[a] || (S.A[a] = { sel: {}, cur: null, kind: {} }); w.ks = w.ks || {}; return w; }
   function area(a) { return AREAS.filter(function (x) { return x.k === a; })[0]; }
   function timeOK(x) { return !x.when || S.time === x.when; }
   function steps(a) { return area(a).steps.filter(function (s) { return a !== 'skin' || timeOK(s); }); }
@@ -164,7 +166,9 @@
     return a === 'skin' ? (e.level === 'great' || e.level === 'good') : true;
   }
   function strong(p) { if (!PFready) return false; var e; try { e = BPProfile.evaluate(p.h); } catch (x) { return false; } return !!e && !(e.alerts && e.alerts.length) && (e.level === 'great' || e.level === 'good'); }
-  function fOK(a, p) { return (a !== 'skin' || S.need === 'all' || p.f.indexOf(S.need) > -1) && (!S.fit || !PFready || fits(a, p)); }
+  function needOK(a, p, nd) { return a !== 'skin' || !nd.length || nd.some(function (n) { return p.f.indexOf(n) > -1; }); }
+  function fitOK(a, p) { return !S.fit || !PFready || fits(a, p); }
+  function typeOK(p, ty) { return !ty.length || ty.some(function (k) { return p.kinds.indexOf(k) > -1; }); }
 
 
   /* ---------- views ---------- */
@@ -186,23 +190,40 @@
     var on = sel(a, s.k).some(function (x) { return x.h === p.h; });
     return '<button type="button" class="bp-wz__pc' + (on ? ' is-on' : '') + (top ? ' is-top' : '') + '" data-wz="pick" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-pressed="' + on + '">' + (top ? '<span class="bp-wz__top">' + ic('star', 10) + L.top + '</span>' : '') + '<span class="bp-wz__ck">' + ic('check', 14) + '</span>' + (strong(p) ? '<span class="bp-wz__fit">' + ic('user', 11) + L.fits_you + '</span>' : '') + '<span class="bp-wz__im"><img src="' + esc(img(p.img, 300)) + '" alt="" width="150" height="150" loading="lazy"></span><span class="bp-wz__br">' + esc(p.b) + '</span><span class="bp-wz__tt">' + esc(p.t) + '</span><span class="bp-wz__pr">' + money(p.pr) + '</span></button>';
   }
+  /* Product filters (design 2, Sephora style): a "Fits my profile" switch, then "Product type" and "Skin need" pills
+     that open a checklist with counts (a bottom sheet on phones). Several choices per group (any of them matches);
+     the groups combine. Active filters repeat as removable chips with Clear all. */
+  function ddHtml(k, lab, n, rows) {
+    return '<span class="bp-wz__dd"><button type="button" class="bp-wz__fp" data-wz="pop" data-k="' + k + '" aria-expanded="' + (pop === k) + '" aria-haspopup="true"' + (n ? ' data-on' : '') + '>' + lab + (n ? '<span class="bp-wz__fn">' + n + '</span>' : '') + ic('dn', 14) + '</button>' +
+      (pop === k ? '<span class="bp-wz__scrim" data-wz="pop" data-k="' + k + '"></span><div class="bp-wz__pop' + (popNew ? ' is-new' : '') + '" role="group" aria-label="' + esc(lab) + '"><b class="bp-wz__poph">' + lab + '</b>' + rows + '<div class="bp-wz__popf"><button type="button" class="bp-wz__link" data-wz="clr" data-k="' + k + '">' + L.clear + '</button><button type="button" class="bp-wz__btn" data-wz="pop" data-k="' + k + '">' + L.done_b + '</button></div></div>' : '') + '</span>';
+  }
+  function row(act, v, lab, on, c) { return '<button type="button" class="bp-wz__opt2" role="checkbox" data-wz="' + act + '" data-n="' + esc(v) + '" aria-checked="' + on + '"' + (c || on ? '' : ' data-zero') + '><i>' + ic('check', 12) + '</i>' + esc(lab) + '<small>' + c + '</small></button>'; }
   function panel(a, s) {
-    var w = W(a); w.more = w.more || {}; var data = stepProducts(a, s), ks = kinds(a, s), kc = w.kind[s.k] || 'all';
-    if (kc !== 'all' && !ks.some(function (k) { return k.n === kc; })) kc = 'all';
-    var vis = data.list.filter(function (p) { return fOK(a, p); });
+    var w = W(a); var data = stepProducts(a, s), ks = kinds(a, s);
+    var ty = (w.ks[s.k] || []).filter(function (n) { return ks.some(function (k) { return k.n === n; }); });
+    var nd = a === 'skin' ? S.needs : [];
+    var base0 = data.list.filter(function (p) { return fitOK(a, p); });
+    var vis = base0.filter(function (p) { return needOK(a, p, nd); });
     if (PFready) vis = vis.map(function (p, i) { return [p, i, strong(p) ? 0 : fits(a, p) ? 1 : 2]; }).sort(function (x, y) { return x[2] - y[2] || x[1] - y[1]; }).map(function (x) { return x[0]; });
-    var top = vis.length ? vis[0].h : '';
-    var shown = vis.filter(function (p) { return kc === 'all' || p.kinds.indexOf(kc) > -1; }), cap = window.innerWidth < 750 ? 8 : 12, pages = Math.max(1, Math.ceil(shown.length / cap));
+    var shown = vis.filter(function (p) { return typeOK(p, ty); }), top = shown.length ? shown[0].h : '', total0 = shown.length;
+    var kc = ty.join('|') + '#' + nd.join('|'), cap = window.innerWidth < 750 ? 8 : 12, pages = Math.max(1, Math.ceil(shown.length / cap));
     w.pg = w.pg || {}; var pg = Math.min(pages - 1, w.pg[s.k + kc] || 0); shown = shown.slice(pg * cap, pg * cap + cap);
     var pager = pages > 1 ? '<nav class="bp-wz__pager" aria-label="' + L.pages + '"><button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + (pg - 1) + '"' + (pg ? '' : ' disabled') + ' aria-label="' + L.pg_prev + '">' + ic('l', 16) + '</button>' +
       Array.apply(null, Array(pages)).map(function (x, j) { return '<button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + j + '"' + (j === pg ? ' aria-current="page"' : '') + '>' + (j + 1) + '</button>'; }).join('') +
       '<button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + (pg + 1) + '"' + (pg < pages - 1 ? '' : ' disabled') + ' aria-label="' + L.pg_next + '">' + ic('r', 16) + '</button></nav>' : '';
-    var chips = ks.length > 1 && !data.loading ? '<div class="bp-wz__kinds" role="group">' + [{ n: 'all', l: L.all }].concat(ks.map(function (k) { return { n: k.n, l: k.n }; })).map(function (k) { var c = vis.filter(function (p) { return k.n === 'all' || p.kinds.indexOf(k.n) > -1; }).length; return '<button type="button" class="bp-wz__kind" data-wz="kind" data-s="' + s.k + '" data-k="' + esc(k.n) + '" aria-pressed="' + (kc === k.n) + '">' + esc(k.l) + ' <small>' + c + '</small></button>'; }).join('') + '</div>' : '';
+    var bar = '<div class="bp-wz__fbar" role="group" aria-label="' + L.f_bar + '"><button type="button" class="bp-wz__sw" role="switch" data-wz="fit" aria-checked="' + !!S.fit + '"><i></i>' + L.fit + '</button>';
+    if (ks.length > 1 && !data.loading) bar += ddHtml('type', L.f_type, ty.length, ks.map(function (k) { var c = vis.filter(function (p) { return p.kinds.indexOf(k.n) > -1; }).length; return row('tk', k.n, k.n, ty.indexOf(k.n) > -1, c); }).join(''));
+    if (a === 'skin') bar += ddHtml('need', L.f_need, nd.length, NEEDS.slice(1).map(function (k) { var c = base0.filter(function (p) { return typeOK(p, ty) && p.f.indexOf(k) > -1; }).length; return row('nk', k, needName(k), nd.indexOf(k) > -1, c); }).join(''));
+    bar += '</div>';
+    var x = function (act, v, lab) { return '<button type="button" class="bp-wz__ax" data-wz="' + act + '" data-n="' + esc(v) + '" aria-label="' + esc(L.remove + ': ' + lab) + '">' + esc(lab) + ic('x', 12) + '</button>'; };
+    var nAct = (S.fit ? 1 : 0) + ty.length + nd.length;
+    var act = nAct ? '<div class="bp-wz__act">' + (S.fit ? x('fit', '', L.fit) : '') + ty.map(function (k) { return x('tk', k, k); }).join('') + nd.map(function (k) { return x('nk', k, needName(k)); }).join('') + '<button type="button" class="bp-wz__link" data-wz="clrall">' + L.clear_all + '</button></div>' : '';
+    var fitBox = S.fit && !pfFilled() ? '<p class="bp-wz__note bp-wz__note--box">' + L.fit_need + ' <a href="' + esc(C.profile || base + 'pages/my-beauty-profile') + '">' + L.fit_go + '</a></p>' : '';
     var body = data.loading ? '<div class="bp-wz__grid">' + [0, 1, 2, 3, 4].map(function () { return '<span class="bp-wz__sk"></span>'; }).join('') + '</div><p class="visually-hidden" role="status">' + L.loading + '</p>'
       : shown.length ? '<div class="bp-wz__grid">' + shown.map(function (p) { return pcard(a, s, p, p.h === top); }).join('') + '</div>' + pager
-      : '<p class="bp-wz__empty">' + L.none + (a === 'skin' && S.need !== 'all' ? ' <button type="button" class="bp-wz__link" data-wz="need" data-n="all">' + L.show_all + '</button>' : '') + '</p>';
+      : '<p class="bp-wz__empty">' + (nAct ? L.none_f + ' <button type="button" class="bp-wz__link" data-wz="clrall">' + L.clear_all + '</button>' : L.none) + '</p>';
     var n = sel(a, s.k).length, L2 = steps(a), i = L2.indexOf(s), last = i === L2.length - 1, tip = s.tip && s.tip[S.time] && a === 'skin' ? '<p class="bp-wz__note bp-wz__note--box">' + esc(s.tip[S.time]) + '</p>' : '';
-    return '<div class="bp-wz__panel"><div class="bp-wz__ph"><b>' + esc(s.n) + (data.loading ? '' : ' · ' + plural(vis.length)) + '</b><small>' + esc(s.d) + '</small></div>' + tip + chips + body +
+    return '<div class="bp-wz__panel"><div class="bp-wz__ph"><b>' + esc(s.n) + (data.loading ? '' : ' · ' + plural(total0)) + '</b><small>' + esc(s.d) + '</small></div>' + tip + bar + act + fitBox + body +
       '<div class="bp-wz__foot"><small>' + (n ? plural(n) + ' ' + L.sel_more : L.pick1) + '</small>' + (n ? '<button type="button" class="bp-wz__btn" data-wz="next" data-s="' + s.k + '">' + (last ? L.done_b : L.next_s) + ' ' + ic('arr', 15) + '</button>' : (!last ? '<button type="button" class="bp-wz__link" data-wz="next" data-s="' + s.k + '">' + (s.opt ? L.skip : L.skip_req) + '</button>' : '')) + '</div></div>';
   }
   function timesHtml() {         // Skin: the Morning and Evening routines as two cards; the chosen one fills warm cream or night indigo
@@ -216,13 +237,11 @@
     var s = L2.filter(function (x) { return x.k === w.cur; })[0], i = L2.indexOf(s);
     var h = '<div class="bp-wz__hd" aria-label="' + esc(A.title) + '"><button type="button" class="bp-wz__back" data-wz="home">' + ic('x', 16) + L.all_r + '</button>' +       // the open card above names the routine, so no title here
       '</div>' + (a === 'skin' ? timesHtml() : '');
-    var fitChip = '<button type="button" class="bp-wz__chip bp-wz__chip--fit" data-wz="fit" aria-pressed="' + !!S.fit + '">' + ic('user', 14) + L.fit + '</button>';
-    var filt = '<div class="bp-wz__needs">' + fitChip + (a === 'skin' ? '<span class="bp-wz__sep" aria-hidden="true"></span><span class="bp-wz__nl" id="bp-wz-nl">' + esc(C.needs_label || '') + '</span>' : '') + (a === 'skin' ? '<div class="bp-wz__chips" role="group" aria-labelledby="bp-wz-nl">' + NEEDS.map(function (k) { return '<button type="button" class="bp-wz__chip" data-wz="need" data-n="' + k + '" aria-pressed="' + (S.need === k) + '">' + esc(needName(k)) + '</button>'; }).join('') + '</div>' : '') + '</div>' + (a === 'skin' && S.need !== 'all' ? '<p class="bp-wz__note">' + L.showing.replace('{n}', esc(needName(S.need).toLowerCase())) + '</p>' : '') + (S.fit ? (pfFilled() ? '<p class="bp-wz__note">' + L.fit_on + '</p>' : '<p class="bp-wz__note bp-wz__note--box">' + L.fit_need + ' <a href="' + esc(C.profile || base + 'pages/my-beauty-profile') + '">' + L.fit_go + '</a></p>') : '');
     var m = msg[a] || '';
     h += '<div class="bp-wz__prog"><div class="bp-wz__bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + T + '" aria-valuenow="' + n + '" aria-label="' + esc(n + ' ' + L.of + ' ' + T + ' ' + L.steps + ' · ' + plural(ps.length) + ' · ' + money(total(ps))) + '"><i style="width:' + (n / T * 100) + '%"></i></div></div>';
     if (m === 'added') h += '<p class="bp-wz__msg" role="status">' + L.added + ' · <a href="' + esc(C.cart || base + 'cart') + '">' + L.view_cart + '</a></p>';
     if (m === 'err') h += '<p class="bp-wz__msg is-err" role="alert">' + L.err + '</p>';
-    h += filt + '<div class="bp-wz__stc"><b>' + L.step + ' ' + (i + 1) + ' ' + L.of + ' ' + L2.length + ' · ' + esc(s.n) + (s.opt ? ' <span class="bp-wz__opt">' + L.opt + '</span>' : '') + '</b></div>';       // filters sit right above the step title; steps move by the cards and Next step
+    h += '<div class="bp-wz__stc"><b>' + L.step + ' ' + (i + 1) + ' ' + L.of + ' ' + L2.length + ' · ' + esc(s.n) + (s.opt ? ' <span class="bp-wz__opt">' + L.opt + '</span>' : '') + '</b></div>';       // filters sit right above the step title; steps move by the cards and Next step
     h += '<div class="bp-wz__slider"><button type="button" class="bp-wz__sa bp-wz__sa--l" data-sl="-1" aria-label="' + L.back_s + '" hidden>' + ic('l', 18) + '</button><div class="bp-wz__cards">' + L2.map(function (x, k) { return card(a, x, k, w.cur); }).join('') + '</div><button type="button" class="bp-wz__sa bp-wz__sa--r" data-sl="1" aria-label="' + L.more + '" hidden>' + ic('r', 18) + '</button><div class="bp-wz__dots" aria-hidden="true" hidden>' + L2.map(function () { return '<i></i>'; }).join('') + '</div></div>';
     h += panel(a, s);
     if (n === T) h += '<div class="bp-wz__done"><div><b>' + L.complete.replace('{a}', esc(A.word)) + '</b><small>' + plural(ps.length) + ' · ' + money(total(ps)) + ' · ' + L.every + '</small></div><div class="bp-wz__acts"><button type="button" class="bp-wz__btn bp-wz__btn--line" data-wz="reset">' + L.edit + '</button><button type="button" class="bp-wz__btn" data-wz="cart">' + L.add_all + ' ' + ic('arr', 16) + '</button></div></div>';
@@ -294,10 +313,13 @@
     if (a) msg[a] = msg[a] === 'adding' ? 'adding' : '';
     if (act === 'open') { var na = b.getAttribute('data-a'); view = view === na ? null : na; render(); if (view) toWiz(); return; }
     if (act === 'home') { view = null; render(); var ts = app.querySelector('.bp-wz__tiles'); if (ts && ts.getBoundingClientRect().top < 0) ts.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+    if (act !== 'tk' && act !== 'nk' && act !== 'clr' && act !== 'pop') pop = null;
     if (act === 'go') { if (s) w.cur = s; }
-    else if (act === 'kind') { w.kind[s] = b.getAttribute('data-k'); }
+    else if (act === 'pop') { pop = pop === b.getAttribute('data-k') ? null : b.getAttribute('data-k'); popNew = !!pop; render(); popNew = false; if (pop) { var o = app.querySelector('.bp-wz__pop [role="checkbox"]'); if (o) o.focus({ preventScroll: true }); } else { var pb = app.querySelector('.bp-wz__fp[data-k="' + b.getAttribute('data-k') + '"]'); if (pb) pb.focus({ preventScroll: true }); } return; }
+    else if (act === 'tk' || act === 'nk') { var v = b.getAttribute('data-n'), cs = act === 'tk' ? (w.ks[w.cur] || []) : S.needs, j = cs.indexOf(v); cs = j > -1 ? cs.filter(function (x) { return x !== v; }) : cs.concat(v); if (act === 'tk') w.ks[w.cur] = cs; else S.needs = cs; }
+    else if (act === 'clr') { if (b.getAttribute('data-k') === 'type') w.ks[w.cur] = []; else S.needs = []; }
+    else if (act === 'clrall') { S.fit = false; S.needs = []; w.ks[w.cur] = []; pop = null; }
     else if (act === 'pg') { w.pg = w.pg || {}; w.pg[s + b.getAttribute('data-k')] = +b.getAttribute('data-p'); save(); render(); var pn = app.querySelector('.bp-wz__panel'); if (pn && pn.getBoundingClientRect().top < 0) pn.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); return; }
-    else if (act === 'need') { S.need = b.getAttribute('data-n'); }
     else if (act === 'fit') { S.fit = !S.fit; if (S.fit) profileLoad(); }
     else if (act === 'time') { if (S.time !== b.getAttribute('data-t')) swapT = true; S.time = b.getAttribute('data-t'); }
     else if (act === 'pick') {
@@ -316,10 +338,12 @@
       else { var st = app.querySelector('.bp-wz__stc'); if (st && st.getBoundingClientRect().top < 0) st.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
       return;
     }
-    else if (act === 'reset') { S.A[a] = { sel: {}, cur: null, kind: {} }; }
+    else if (act === 'reset') { S.A[a] = { sel: {}, cur: null, kind: {}, ks: {} }; }
     else if (act === 'cart') { cart(a); return; }
     save(); render();
   });
+  document.addEventListener('click', function (e) { if (pop && !e.target.closest('.bp-wz__dd')) { pop = null; render(); } });
+  app.addEventListener('keydown', function (e) { if (e.key === 'Escape' && pop) { var k = pop; pop = null; render(); var pb = app.querySelector('.bp-wz__fp[data-k="' + k + '"]'); if (pb) pb.focus(); } });
   function heroRender() { if (hero) hero.innerHTML = AREAS.map(function (A) { return tile(A.k); }).join(''); }
   if (hero) hero.addEventListener('click', function (e) {        // a hero card opens its routine in the section below
     var b = e.target.closest('[data-wz="open"]'); if (!b) return;
