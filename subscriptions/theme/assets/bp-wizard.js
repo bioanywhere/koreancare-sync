@@ -6,7 +6,7 @@
    Picks, the skin need and morning/evening are kept in this browser only (localStorage "bp-wizard-1"). */
 (function () {
   var root = document.querySelector('[data-bp-wz]'); if (!root) return;
-  var app = root.querySelector('[data-bp-wz-app]');
+  var app = root.querySelector('[data-bp-wz-app]'), hero = document.querySelector('[data-bp-wz-hero]');       // hero: the same routine cards at the top of the home page
   var C = {}; try { C = JSON.parse(root.querySelector('[data-bp-wz-cfg]').textContent); } catch (e) {}
   var es = C.lang === 'es', base = (C.root || '/').replace(/\/?$/, '/');
   function t(en, sp) { return es ? sp : en; }
@@ -257,6 +257,7 @@
     }
     app.setAttribute('data-wz-k', key);
     if (fsel) { var f = app.querySelector(fsel); if (f) f.focus({ preventScroll: true }); }
+    heroRender();
     slider();
   }
   function top() { var r = root.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .5) root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
@@ -301,6 +302,12 @@
     else if (act === 'reset') { S.A[a] = { sel: {}, cur: null, kind: {} }; }
     else if (act === 'cart') { cart(a); return; }
     save(); render();
+  });
+  function heroRender() { if (hero) hero.innerHTML = AREAS.map(function (A) { return tile(A.k); }).join(''); }
+  if (hero) hero.addEventListener('click', function (e) {        // a hero card opens its routine in the section below
+    var b = e.target.closest('[data-wz="open"]'); if (!b) return;
+    e.preventDefault(); view = b.getAttribute('data-a'); render();
+    (document.getElementById('bp-routine') || root).scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
   });
   profileLoad();
   render();
