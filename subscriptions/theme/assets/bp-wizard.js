@@ -18,7 +18,7 @@
     choose: t('Choose products', 'Elegir productos'), choosing: t('Choosing…', 'Eligiendo…'),
     product: t('product', 'producto'), products: t('products', 'productos'), all: t('All', 'Todo'),
     top: t('Top pick', 'Recomendado'), loading: t('Loading products…', 'Cargando productos…'),
-    none: t('No products for this skin need here yet.', 'Aún no hay productos para esta necesidad aquí.'), show_all: t('Show all', 'Ver todo'), pages: t('Product pages', 'Páginas de productos'), pg_prev: t('Previous page', 'Página anterior'), pg_next: t('Next page', 'Página siguiente'), fit: t('Fits my profile', 'Encaja con mi perfil'), fits_you: t('Fits you', 'Para ti'), fit_need: t('Tell us about your skin, hair and the ingredients you avoid to see products that fit you.', 'Cuéntanos sobre tu piel, tu cabello y los ingredientes que evitas para ver productos que encajan contigo.'), fit_go: t('Complete my beauty profile', 'Completar mi perfil de belleza'), fit_on: t('Products that fit your beauty profile come first; ones with ingredients you avoid are hidden.', 'Los productos que encajan con tu perfil de belleza aparecen primero; se ocultan los que tienen ingredientes que evitas.'), opt: t('Optional', 'Opcional'), skip: t('Skip', 'Omitir'), skip_req: t('Skip for now', 'Omitir por ahora'), opt_n: t('optional', 'opcionales'),
+    none: t('No products for this skin need here yet.', 'Aún no hay productos para esta necesidad aquí.'), show_all: t('Show all', 'Ver todo'), pages: t('Product pages', 'Páginas de productos'), pg_prev: t('Previous page', 'Página anterior'), pg_next: t('Next page', 'Página siguiente'), fit: t('Fits my profile', 'Encaja con mi perfil'), fits_you: t('Fits you', 'Para ti'), fit_need: t('Tell us about your skin, hair and the ingredients you avoid to see products that fit you.', 'Cuéntanos sobre tu piel, tu cabello y los ingredientes que evitas para ver productos que encajan contigo.'), fit_go: t('Complete my beauty profile', 'Completar mi perfil de belleza'), fit_on: t('Products that fit your beauty profile come first; ones with ingredients you avoid are hidden.', 'Los productos que encajan con tu perfil de belleza aparecen primero; se ocultan los que tienen ingredientes que evitas.'), opt: t('Optional', 'Opcional'), skip: t('Skip', 'Omitir'), skip_req: t('Skip for now', 'Omitir por ahora'), opt_n: t('optional', 'opcionales'), t_am: t('Morning routine', 'Rutina de mañana'), t_pm: t('Evening routine', 'Rutina de noche'), t_am_x: t('ends with SPF', 'termina con SPF'), t_pm_x: t('double cleanse', 'doble limpieza'), w_am: t('Morning', 'Mañana'), w_pm: t('Evening', 'Noche'), w_both: t('Morning & evening', 'Mañana y noche'),
     pick1: t('Pick one or more products', 'Elige uno o más productos'), sel_more: t('selected · tap more to add, tap again to remove', 'seleccionados · toca más para añadir, toca de nuevo para quitar'),
     done_b: t('Done', 'Listo'), add: t('Add {n} to cart', 'Añadir {n} al carrito'), adding: t('Adding…', 'Añadiendo…'), added: t('Added to cart', 'Añadido al carrito'),
     view_cart: t('View cart', 'Ver carrito'), err: t('Could not add to cart. Please try again.', 'No se pudo añadir al carrito. Inténtalo de nuevo.'),
@@ -33,6 +33,13 @@
     hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
+  };
+  var TIC = {        // time of day: small icons on step cards, and the art on the Morning / Evening cards
+    am: '<svg viewBox="0 0 24 24" fill="none" stroke="#E8931A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#FFC44D"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>',
+    pm: '<svg viewBox="0 0 24 24" fill="none" stroke="#5B5FC7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="#C9CDF2"/></svg>',
+    both: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7.5" cy="12" r="3" fill="#FFC44D" stroke="#E8931A"/><path d="M7.5 6.5v1.2M7.5 16.3v1.2M2 12h1.2" stroke="#E8931A"/><path d="M21 14a5 5 0 0 1-6.6-6.6A5.5 5.5 0 1 0 21 14Z" fill="#C9CDF2" stroke="#5B5FC7"/></svg>',
+    sunrise: '<svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M4 30h32" stroke="#E8931A" stroke-width="2" stroke-linecap="round"/><path d="M11 30a9 9 0 0 1 18 0" fill="#FFC44D"/><path d="M20 9v4M9 14l3 3M31 14l-3 3" stroke="#E8931A" stroke-width="2" stroke-linecap="round"/></svg>',
+    night: '<svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M30 24A12 12 0 0 1 15 9a12 12 0 1 0 15 15Z" fill="#C9CDF2"/><circle cx="29" cy="9" r="1.4" fill="#E9ECFF"/><circle cx="33" cy="16" r="1" fill="#E9ECFF"/><circle cx="24" cy="5" r="1" fill="#E9ECFF"/></svg>'
   };
   function ic(k, w) { return '<svg viewBox="0 0 24 24" width="' + (w || 16) + '" height="' + (w || 16) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + ICON[k] + '</svg>'; }
   function K(en, sp, h) { return { n: t(en, sp), h: h }; }
@@ -91,7 +98,7 @@
     if (map[h.cur]) h.cur = null; S.v = 2;
   })();
   if (!S.need) { S.need = 'all'; try { var pf = JSON.parse(localStorage.getItem('bp-beauty-profile')); if (pf) { var have = [].concat(pf.skin_type || [], pf.concerns || []).join(' '); for (var nk in FIL) { if (FIL[nk].some(function (tg) { return have.indexOf(tg) > -1 || have.indexOf(tg.replace(/^(skin|concern)-/, '')) > -1; })) { S.need = nk; break; } } } } catch (e) {} }
-  var view = null, msg = {}, lastCur = {};
+  var view = null, msg = {}, lastCur = {}, swapT = false;
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   function W(a) { return S.A[a] || (S.A[a] = { sel: {}, cur: null, kind: {} }); }
   function area(a) { return AREAS.filter(function (x) { return x.k === a; })[0]; }
@@ -171,7 +178,7 @@
   function card(a, s, i, cur) {
     var ps = sel(a, s.k), ok = ps.length > 0, on = s.k === cur;
     var lab = ps.length === 1 ? esc(ps[0].t) : plural(ps.length) + ' · ' + money(total(ps));
-    return '<button type="button" class="bp-wz__card' + (s.opt ? ' is-opt' : '') + (ok ? ' is-ok' : '') + (on ? ' is-on' : '') + '" data-wz="go" data-s="' + s.k + '"' + (on ? ' aria-current="step"' : '') + '><span class="bp-wz__ch"><span class="bp-wz__num">' + (ok ? ic('check', 16) : i + 1) + '</span><b>' + esc(s.n) + '</b>' + (s.opt && !ok ? '<span class="bp-wz__opt">' + L.opt + '</span>' : '') + (ps.length > 1 ? '<span class="bp-wz__cnt">' + ps.length + '</span>' : '') + '</span>' +
+    return '<button type="button" class="bp-wz__card' + (s.opt ? ' is-opt' : '') + (ok ? ' is-ok' : '') + (on ? ' is-on' : '') + '" data-wz="go" data-s="' + s.k + '"' + (on ? ' aria-current="step"' : '') + '><span class="bp-wz__ch"><span class="bp-wz__num">' + (ok ? ic('check', 16) : i + 1) + '</span><b>' + esc(s.n) + '</b>' + (s.opt && !ok ? '<span class="bp-wz__opt">' + L.opt + '</span>' : '') + (ps.length > 1 ? '<span class="bp-wz__cnt">' + ps.length + '</span>' : '') + '</span>' + (a === 'skin' ? '<span class="bp-wz__when">' + TIC[s.when || 'both'] + L['w_' + (s.when || 'both')] + '</span>' : '') +
       (ok ? '<span class="bp-wz__pick"><span class="bp-wz__stack">' + ps.slice(0, 3).map(function (p) { return '<span class="bp-wz__th"><img src="' + esc(img(p.img, 96)) + '" alt="" width="40" height="40" loading="lazy"></span>'; }).join('') + '</span><span>' + lab + '</span></span>'
         : '<small>' + esc(s.d) + '</small><span class="bp-wz__cta">' + (on ? L.choosing : L.choose) + '</span>') + '</button>';
   }
@@ -198,12 +205,17 @@
     return '<div class="bp-wz__panel"><div class="bp-wz__ph"><b>' + esc(s.n) + (data.loading ? '' : ' · ' + plural(vis.length)) + '</b><small>' + esc(s.d) + '</small></div>' + tip + chips + body +
       '<div class="bp-wz__foot"><small>' + (n ? plural(n) + ' ' + L.sel_more : L.pick1) + '</small>' + (n ? '<button type="button" class="bp-wz__btn" data-wz="next" data-s="' + s.k + '">' + (last ? L.done_b : L.next_s) + ' ' + ic('arr', 15) + '</button>' : (!last ? '<button type="button" class="bp-wz__link" data-wz="next" data-s="' + s.k + '">' + (s.opt ? L.skip : L.skip_req) + '</button>' : '')) + '</div></div>';
   }
+  function timesHtml() {         // Skin: the Morning and Evening routines as two cards; the chosen one fills warm cream or night indigo
+    var all = area('skin').steps, cnt = function (w) { var l = all.filter(function (x) { return !x.when || x.when === w; }), r = l.filter(function (x) { return !x.opt; }).length, o = l.length - r; return r + ' ' + L.steps + (o ? ' + ' + o + ' ' + (o === 1 ? L.opt.toLowerCase() : L.opt_n) : ''); };
+    return '<div class="bp-wz__times" role="group" aria-label="' + esc(C.time_label || '') + '">' + [['am', L.t_am, L.t_am_x, 'sunrise'], ['pm', L.t_pm, L.t_pm_x, 'night']].map(function (x) {
+      return '<button type="button" class="bp-wz__tm bp-wz__tm--' + x[0] + '" data-wz="time" data-t="' + x[0] + '" aria-pressed="' + (S.time === x[0]) + '"><span class="bp-wz__tma">' + TIC[x[3]] + '</span><b>' + x[1] + '</b><small>' + cnt(x[0]) + ' · ' + x[2] + '</small><span class="bp-wz__tmk">' + ic('check', 13) + '</span></button>'; }).join('') + '</div>';
+  }
   function wizard(a) {
     var A = area(a), w = W(a), L2 = steps(a), T = req(a).length, n = done(a), ps = picks(a);
     if (!w.cur || !L2.some(function (s) { return s.k === w.cur; })) { var f = L2.filter(function (s) { return !has(a, s.k); })[0]; w.cur = (f || L2[0]).k; }
     var s = L2.filter(function (x) { return x.k === w.cur; })[0], i = L2.indexOf(s);
     var h = '<div class="bp-wz__hd" aria-label="' + esc(A.title) + '"><button type="button" class="bp-wz__back" data-wz="home">' + ic('x', 16) + L.all_r + '</button>' +       // the open card above names the routine, so no title here
-      (a === 'skin' ? '<div class="bp-wz__seg" role="group" aria-label="' + esc(C.time_label || '') + '"><button type="button" data-wz="time" data-t="am" aria-pressed="' + (S.time === 'am') + '">' + esc(C.am || 'Morning') + '</button><button type="button" data-wz="time" data-t="pm" aria-pressed="' + (S.time === 'pm') + '">' + esc(C.pm || 'Evening') + '</button></div>' : '') + '</div>';
+      '</div>' + (a === 'skin' ? timesHtml() : '');
     var fitChip = '<button type="button" class="bp-wz__chip bp-wz__chip--fit" data-wz="fit" aria-pressed="' + !!S.fit + '">' + ic('user', 14) + L.fit + '</button>';
     var filt = '<div class="bp-wz__needs">' + fitChip + (a === 'skin' ? '<span class="bp-wz__sep" aria-hidden="true"></span><span class="bp-wz__nl" id="bp-wz-nl">' + esc(C.needs_label || '') + '</span>' : '') + (a === 'skin' ? '<div class="bp-wz__chips" role="group" aria-labelledby="bp-wz-nl">' + NEEDS.map(function (k) { return '<button type="button" class="bp-wz__chip" data-wz="need" data-n="' + k + '" aria-pressed="' + (S.need === k) + '">' + esc(needName(k)) + '</button>'; }).join('') + '</div>' : '') + '</div>' + (a === 'skin' && S.need !== 'all' ? '<p class="bp-wz__note">' + L.showing.replace('{n}', esc(needName(S.need).toLowerCase())) + '</p>' : '') + (S.fit ? (pfFilled() ? '<p class="bp-wz__note">' + L.fit_on + '</p>' : '<p class="bp-wz__note bp-wz__note--box">' + L.fit_need + ' <a href="' + esc(C.profile || base + 'pages/my-beauty-profile') + '">' + L.fit_go + '</a></p>') : '');
     var m = msg[a] || '';
@@ -262,6 +274,7 @@
     if (fsel) { var f = app.querySelector(fsel); if (f) f.focus({ preventScroll: true }); }
     heroRender();
     slider();
+    if (swapT) { swapT = false; app.classList.add('is-swap'); setTimeout(function () { app.classList.remove('is-swap'); }, 800); }      // steps slide in when morning / evening changes
   }
   function toWiz() { var w = app.querySelector('.bp-wz__back'), r = w && w.getBoundingClientRect(); if (r && (r.top < 0 || r.top > window.innerHeight * .6)) w.scrollIntoView({ block: 'start', behavior: 'smooth' }); }      // bring the opened routine into view
   function top() { var r = root.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .5) root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
@@ -286,7 +299,7 @@
     else if (act === 'pg') { w.pg = w.pg || {}; w.pg[s + b.getAttribute('data-k')] = +b.getAttribute('data-p'); save(); render(); var pn = app.querySelector('.bp-wz__panel'); if (pn && pn.getBoundingClientRect().top < 0) pn.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); return; }
     else if (act === 'need') { S.need = b.getAttribute('data-n'); }
     else if (act === 'fit') { S.fit = !S.fit; if (S.fit) profileLoad(); }
-    else if (act === 'time') { S.time = b.getAttribute('data-t'); }
+    else if (act === 'time') { if (S.time !== b.getAttribute('data-t')) swapT = true; S.time = b.getAttribute('data-t'); }
     else if (act === 'pick') {
       var data = stepProducts(a, steps(a).filter(function (x) { return x.k === s; })[0]), h = b.getAttribute('data-h');
       var p = data.list.filter(function (x) { return x.h === h; })[0], cur = sel(a, s).slice(), k = -1;
