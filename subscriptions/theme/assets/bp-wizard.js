@@ -319,13 +319,41 @@
   }
   function toWiz() { var w = app.querySelector('.bp-wz__back'), r = w && w.getBoundingClientRect(); if (r && (r.top < 0 || r.top > window.innerHeight * .6)) w.scrollIntoView({ block: 'start', behavior: 'smooth' }); }      // bring the opened routine into view
   function top() { var r = root.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .5) root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+  /* Add all to cart, the same way the shop's Add to cart works: product pictures fly to the cart icon, and the theme's
+     cart event (CartLinesUpdateEvent from @shopify/events) updates the cart count and drawer straight away. */
+  function fly(ps) {
+    var icon = document.querySelector('.header-actions__cart-icon'); if (!icon || !customElements.get('fly-to-cart') || reduce) return;
+    ps.slice(0, 4).forEach(function (p, i) {
+      setTimeout(function () {
+        var th = app.querySelector('.bp-wz__pc[data-h="' + p.h + '"] img') || app.querySelector('.bp-wz__card .bp-wz__th img[src*="' + (p.img || '').split('?')[0].split('/').pop() + '"]') || app.querySelector('[data-wz="cart"]');
+        if (!th) return;
+        var f = document.createElement('fly-to-cart');
+        f.classList.add('fly-to-cart--main'); f.style.setProperty('background-image', 'url(' + img(p.img, 200) + ')'); f.style.setProperty('--start-opacity', '0');
+        f.source = th; f.destination = icon; document.body.appendChild(f);
+      }, i * 140);
+    });
+  }
   function cart(a) {
     var ps = picks(a); if (!ps.length) return;
-    msg[a] = 'adding'; render();
-    fetch(base + 'cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, credentials: 'same-origin', body: JSON.stringify({ items: ps.map(function (p) { return { id: p.id, quantity: 1 }; }) }) })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function () { msg[a] = 'added'; render(); document.dispatchEvent(new CustomEvent('cart:update', { bubbles: true })); })
-      .catch(function () { msg[a] = 'err'; render(); });
+    msg[a] = 'adding'; render(); fly(ps);
+    var secs = [].map.call(document.querySelectorAll('cart-items-component'), function (c) { return c.dataset.sectionId; }).filter(Boolean).join(',');
+    var lines = ps.map(function (p) { return { id: p.id, quantity: 1 }; });
+    var evs = import('@shopify/events').catch(function () { return null; });
+    function cartJson() { var ci = document.querySelector('cart-items-component'); return ci && ci.fetchCartData ? ci.fetchCartData() : fetch(base + 'cart.js', { credentials: 'same-origin', headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }); }
+    evs.then(function (E) {
+      var d = E && E.CartLinesUpdateEvent && E.CartLinesUpdateEvent.createPromise ? E.CartLinesUpdateEvent.createPromise() : null;
+      if (d) document.dispatchEvent(new E.CartLinesUpdateEvent({ action: 'add', context: 'product', lines: lines.map(function (l) { return { merchandiseId: String(l.id), quantity: 1 }; }), promise: d.promise }));
+      return fetch(base + 'cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, credentials: 'same-origin', body: JSON.stringify({ items: lines, sections: secs }) })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok && !j.status, j: j }; }); })
+        .then(function (res) {
+          return cartJson().then(function (c) {
+            if (d) d.resolve({ cart: E.CartLinesUpdateEvent.createCartFromAjaxResponse(c), detail: { items: c.items, source: 'product-form-component', sourceId: 'bp-wizard', itemCount: lines.length, sections: res.j.sections, didError: !res.ok } });
+            if (!res.ok) throw 0;
+            msg[a] = 'added'; render(); document.dispatchEvent(new CustomEvent('cart:update', { bubbles: true }));
+          });
+        })
+        .catch(function (e) { if (d) d.reject(e || new Error('add failed')); msg[a] = 'err'; render(); });
+    });
   }
   app.addEventListener('click', function (e) {
     var sb = e.target.closest('[data-sl]');
