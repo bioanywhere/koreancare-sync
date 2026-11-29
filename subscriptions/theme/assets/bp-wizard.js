@@ -333,12 +333,26 @@
       }, i * 140);
     });
   }
+  /* The theme's cart events module, loaded through a small module script: Shopify's asset minifier rewrites import()
+     in this file, so it can't be imported here directly. Loaded once, early, so it's ready by the time Add all is pressed. */
+  var evP = null;
+  function shopEvents() {
+    if (window.BPShopEvents) return Promise.resolve(window.BPShopEvents);
+    if (!evP) evP = new Promise(function (res) {
+      document.addEventListener('bp:shop-events', function () { res(window.BPShopEvents || null); }, { once: true });
+      setTimeout(function () { res(window.BPShopEvents || null); }, 4000);
+      var m = document.createElement('script'); m.type = 'module';
+      m.textContent = "import * as E from '@shopify/events'; window.BPShopEvents = E; document.dispatchEvent(new CustomEvent('bp:shop-events'));";
+      document.head.appendChild(m);
+    });
+    return evP;
+  }
   function cart(a) {
     var ps = picks(a); if (!ps.length) return;
     msg[a] = 'adding'; render(); fly(ps);
     var secs = [].map.call(document.querySelectorAll('cart-items-component'), function (c) { return c.dataset.sectionId; }).filter(Boolean).join(',');
     var lines = ps.map(function (p) { return { id: p.id, quantity: 1 }; });
-    var evs = import('@shopify/events').catch(function () { return null; });
+    var evs = shopEvents();
     function cartJson() { var ci = document.querySelector('cart-items-component'); return ci && ci.fetchCartData ? ci.fetchCartData() : fetch(base + 'cart.js', { credentials: 'same-origin', headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }); }
     evs.then(function (E) {
       var d = E && E.CartLinesUpdateEvent && E.CartLinesUpdateEvent.createPromise ? E.CartLinesUpdateEvent.createPromise() : null;
@@ -402,4 +416,5 @@
   });
   profileLoad();
   render();
+  shopEvents();
 })();
