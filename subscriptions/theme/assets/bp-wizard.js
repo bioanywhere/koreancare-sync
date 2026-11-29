@@ -269,6 +269,20 @@
     lastCur[view] = W(view).cur;
     c._up();
   }
+  /* morph(o, n): bring the live node o in line with the freshly built n, keeping o (and its children) wherever the
+     element type matches. Returns o, or n when o has to be swapped out. */
+  function morph(o, n) {
+    if (o.nodeType !== n.nodeType || o.nodeName !== n.nodeName) return n;
+    if (o.nodeType !== 1) { if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue; return o; }
+    if (o.isEqualNode(n)) return o;
+    if (o.nodeName === 'IMG' && o.getAttribute('src') !== n.getAttribute('src')) return n;
+    var sl = Array.prototype.slice, oc = sl.call(o.childNodes), ncs = sl.call(n.childNodes);
+    ncs.forEach(function (c, i) { if (i >= oc.length) { o.appendChild(c); return; } var r = morph(oc[i], c); if (r !== oc[i]) o.replaceChild(r, oc[i]); });       // shared leading children are kept
+    for (var k = oc.length - 1; k >= ncs.length; k--) o.removeChild(oc[k]);
+    sl.call(o.attributes).forEach(function (a) { if (!n.hasAttribute(a.name)) o.removeAttribute(a.name); });
+    sl.call(n.attributes).forEach(function (a) { if (o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value); });
+    return o;
+  }
   var FA = ['data-wz', 'data-s', 'data-h', 'data-k', 'data-n', 'data-t', 'data-a', 'data-sl'];
   function render() {
     var key = view ? view + ':' + (view === 'skin' ? S.time : '') : '', oldC = app.querySelector('.bp-wz__cards');
@@ -279,12 +293,20 @@
     var A2 = Array.prototype.slice;
     if (oldC && nc && key && app.getAttribute('data-wz-k') === key && oldC.children.length === nc.children.length) {
       // Keep the scroller in the page (a detached element loses its scroll offset): swap its cards, then everything around it.
-      A2.call(nc.children).forEach(function (ch, i) { oldC.replaceChild(ch, oldC.children[i]); });
-      var oSl = oldC.parentNode, oW = oSl.parentNode, nSl = nc.parentNode, nW = nSl.parentNode, pre = true;
-      A2.call(oW.childNodes).forEach(function (x) { if (x !== oSl) oW.removeChild(x); });
-      A2.call(nW.childNodes).forEach(function (x) { if (x === nSl) { pre = false; return; } if (pre) oW.insertBefore(x, oSl); else oW.appendChild(x); });
+      // Only what changed is touched (morph), so finished steps don't replay their check animation and pictures don't reload.
+      A2.call(nc.children).forEach(function (ch, i) { var o = oldC.children[i], r = morph(o, ch); if (r !== o) oldC.replaceChild(r, o); });
+      var oSl = oldC.parentNode, oW = oSl.parentNode, nSl = nc.parentNode, nW = nSl.parentNode, used = [];
+      var olds = A2.call(oW.children).filter(function (x) { return x !== oSl; });
+      var want = A2.call(nW.children).map(function (x) {
+        if (x === nSl) return oSl;
+        var o = olds.filter(function (y) { return used.indexOf(y) < 0 && y.nodeName === x.nodeName && y.className === x.className; })[0];
+        if (!o) return x;
+        used.push(o); return morph(o, x);
+      });
+      want.forEach(function (x, i) { if (oW.children[i] !== x) oW.insertBefore(x, oW.children[i] || null); });       // kept nodes already in place are not moved (moving restarts animations)
+      while (oW.children.length > want.length) oW.removeChild(oW.children[want.length]);
       oW.className = nW.className;
-      var ot = app.querySelector('.bp-wz__tiles'), nt = tmp.querySelector('.bp-wz__tiles'); if (ot && nt) ot.parentNode.replaceChild(nt, ot);
+      var ot = app.querySelector('.bp-wz__tiles'), nt = tmp.querySelector('.bp-wz__tiles'); if (ot && nt) { var rt = morph(ot, nt); if (rt !== ot) ot.parentNode.replaceChild(rt, ot); }
     } else {
       while (app.firstChild) app.removeChild(app.firstChild);
       while (tmp.firstChild) app.appendChild(tmp.firstChild);
@@ -342,7 +364,7 @@
     else if (act === 'cart') { cart(a); return; }
     save(); render();
   });
-  document.addEventListener('click', function (e) { if (pop && !e.target.closest('.bp-wz__dd')) { pop = null; render(); } });
+  document.addEventListener('click', function (e) { if (pop && e.target.isConnected && !e.target.closest('.bp-wz__dd')) { pop = null; render(); } });
   app.addEventListener('keydown', function (e) { if (e.key === 'Escape' && pop) { var k = pop; pop = null; render(); var pb = app.querySelector('.bp-wz__fp[data-k="' + k + '"]'); if (pb) pb.focus(); } });
   function heroRender() { if (hero) hero.innerHTML = AREAS.map(function (A) { return tile(A.k); }).join(''); }
   if (hero) hero.addEventListener('click', function (e) {        // a hero card opens its routine in the section below
