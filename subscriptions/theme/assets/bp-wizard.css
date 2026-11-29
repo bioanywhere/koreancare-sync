@@ -169,3 +169,13 @@ html[data-bp-theme="dark"] .bp-wz [class*="bp-wz--"] .is-ok .bp-wz__num,html[dat
 .bp-wz__pager button{min-width:36px;height:36px;padding:0 6px;border-radius:999px;border:1px solid var(--wz-line);background:var(--wz-bg);font-size:14px;display:inline-grid;place-items:center}
 .bp-wz__pager button[aria-current="page"]{background:var(--wz-ink);border-color:var(--wz-ink);color:var(--wz-bg)}
 .bp-wz__pager button:disabled{opacity:.35;cursor:default}
+/* Phones: product pages as dots (numbers and arrows hidden; each dot keeps a 28px tap target). */
+@media (max-width:749px){
+  .bp-wz__pager{gap:2px}
+  .bp-wz__pager button{min-width:28px;width:28px;height:28px;padding:0;border:0;background:none;font-size:0;position:relative}
+  .bp-wz__pager button[aria-label]{display:none}
+  .bp-wz__pager button::before{content:"";width:8px;height:8px;border-radius:9px;background:var(--wz-line);transition:width .2s}
+  .bp-wz__pager button[aria-current="page"]{background:none;border:0}
+  .bp-wz__pager button[aria-current="page"]::before{width:18px;background:var(--wz-ink)}
+}
+.bp-wz__stc{min-height:36px}
