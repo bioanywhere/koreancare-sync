@@ -144,8 +144,9 @@ html[data-bp-theme="dark"] .bp-wz__fit{color:#8FD6A6;background:#16301F}
 .bp-wz__chip--fit{flex:none}
 @media (max-width:749px){.bp-wz__sep{display:none}.bp-wz__needs{gap:8px}.bp-wz__nl{width:100%}}
 @media (max-width:749px){.bp-wz__tile,.bp-wz__tile:nth-child(n+4){grid-column:auto}}
-/* Hero copy of the routine cards (sections/bp-hero.liquid): on the white hero, the cards' white parts turn light gray. */
-.bp-wz-hero{margin-top:clamp(32px,5vw,64px);--wz-bg:var(--bp-band,#F5F5F7)}
-.bp-wz-hero .bp-wz__mini{background:var(--bp-band,#F5F5F7)}
-/* Builder on the white hero: chips inside the light-gray panel stay white so they read as buttons. */
+/* Routine builder on the white hero (sections/bp-hero.liquid), colour option 2: tinted cards with white details; white step cards, panel and product cards with hairlines. */
+.bp-wz-hero{margin-top:clamp(32px,5vw,64px)}
+.bp-wz-hero .bp-wz__card:not(.is-ok){background:var(--wz-bg)}
+.bp-wz-hero .bp-wz__bar{background:var(--bp-band,#F5F5F7);border-color:transparent}
+/* Product-type chips in the white panel: white with a hairline. */
 .bp-wz-hero .bp-wz__kind{background:var(--bp-bg,#fff)}
