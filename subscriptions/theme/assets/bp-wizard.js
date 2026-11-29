@@ -13,7 +13,7 @@
   var L = {
     tiles_h: t('What would you like to build?', '¿Qué quieres crear?'),
     steps: t('steps', 'pasos'), start: t('Start', 'Empezar'), cont: t('Continue', 'Continuar'), ready: t('Ready', 'Lista'),
-    all_r: t('All routines', 'Todas las rutinas'), step: t('Step', 'Paso'), of: t('of', 'de'),
+    all_r: t('Close', 'Cerrar'), step: t('Step', 'Paso'), of: t('of', 'de'),
     prev: t('Previous step', 'Paso anterior'), next_s: t('Next step', 'Siguiente paso'), more: t('More steps', 'Más pasos'), back_s: t('Earlier steps', 'Pasos anteriores'),
     choose: t('Choose products', 'Elegir productos'), choosing: t('Choosing…', 'Eligiendo…'),
     product: t('product', 'producto'), products: t('products', 'productos'), all: t('All', 'Todo'),
@@ -31,7 +31,7 @@
     makeup: '<path d="M9 21h6V11H9zM10 11V7l4-3v7"/>',
     body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>', well: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
-    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
   };
   function ic(k, w) { return '<svg viewBox="0 0 24 24" width="' + (w || 16) + '" height="' + (w || 16) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + ICON[k] + '</svg>'; }
@@ -163,7 +163,7 @@
   /* ---------- views ---------- */
   function tile(a) {
     var A = area(a), T = req(a).length, O = steps(a).length - T, n = done(a), ps = picks(a);
-    return '<button type="button" class="bp-wz__tile bp-wz--' + a + '" data-wz="open" data-a="' + a + '"><span class="bp-wz__ti">' + ic(a, 22) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + T + ' ' + L.steps + (O ? ' + ' + O + ' ' + (O === 1 ? L.opt.toLowerCase() : L.opt_n) : '') + ' · ' + esc(A.sub) + '</small></span><span class="bp-wz__tb">' +
+    return '<button type="button" class="bp-wz__tile bp-wz--' + a + (view === a ? ' is-active' : '') + '" data-wz="open" data-a="' + a + '" aria-expanded="' + (view === a) + '"><span class="bp-wz__ti">' + ic(a, 22) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + T + ' ' + L.steps + (O ? ' + ' + O + ' ' + (O === 1 ? L.opt.toLowerCase() : L.opt_n) : '') + ' · ' + esc(A.sub) + '</small></span><span class="bp-wz__tb">' +
       (ps.length ? '<span class="bp-wz__thumbs">' + ps.slice(0, 4).map(function (p) { return '<span class="bp-wz__th"><img src="' + esc(img(p.img, 96)) + '" alt="" width="34" height="34" loading="lazy"></span>'; }).join('') + '</span>' : '') +
       '<span class="bp-wz__mini" aria-hidden="true"><i style="width:' + (n / T * 100) + '%"></i></span><span class="bp-wz__go">' + (n === T ? L.ready + ' ✓' : n ? L.cont : L.start) + ' ' + ic('arr', 14) + '</span></span></button>';
   }
@@ -198,7 +198,7 @@
     var A = area(a), w = W(a), L2 = steps(a), T = req(a).length, n = done(a), ps = picks(a);
     if (!w.cur || !L2.some(function (s) { return s.k === w.cur; })) { var f = L2.filter(function (s) { return !has(a, s.k); })[0]; w.cur = (f || L2[0]).k; }
     var s = L2.filter(function (x) { return x.k === w.cur; })[0], i = L2.indexOf(s);
-    var h = '<button type="button" class="bp-wz__back" data-wz="home">' + ic('back', 16) + L.all_r + '</button>' +
+    var h = '<button type="button" class="bp-wz__back" data-wz="home">' + ic('x', 16) + L.all_r + '</button>' +
       '<div class="bp-wz__hd"><span class="bp-wz__ti">' + ic(a, 20) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + esc(A.sub) + '</small></span>' +
       (a === 'skin' ? '<div class="bp-wz__seg" role="group" aria-label="' + esc(C.time_label || '') + '"><button type="button" data-wz="time" data-t="am" aria-pressed="' + (S.time === 'am') + '">' + esc(C.am || 'Morning') + '</button><button type="button" data-wz="time" data-t="pm" aria-pressed="' + (S.time === 'pm') + '">' + esc(C.pm || 'Evening') + '</button></div>' : '') + '</div>';
     var fitChip = '<button type="button" class="bp-wz__chip bp-wz__chip--fit" data-wz="fit" aria-pressed="' + !!S.fit + '">' + ic('user', 14) + L.fit + '</button>';
@@ -241,7 +241,7 @@
     var key = view ? view + ':' + (view === 'skin' ? S.time : '') : '', oldC = app.querySelector('.bp-wz__cards');
     var ae = document.activeElement, fsel = '';
     if (ae && ae !== app && app.contains(ae)) FA.forEach(function (n) { var v = ae.getAttribute(n); if (v != null) fsel += '[' + n + '="' + v.replace(/"/g, '\\"') + '"]'; });
-    var tmp = document.createElement('div'); tmp.innerHTML = view ? wizard(view) : home();
+    var tmp = document.createElement('div'); tmp.innerHTML = home() + (view ? wizard(view) : '');       // the cards stay; the chosen routine opens below them
     var nc = tmp.querySelector('.bp-wz__cards');
     var A2 = Array.prototype.slice;
     if (oldC && nc && key && app.getAttribute('data-wz-k') === key && oldC.children.length === nc.children.length) {
@@ -251,6 +251,7 @@
       A2.call(oW.childNodes).forEach(function (x) { if (x !== oSl) oW.removeChild(x); });
       A2.call(nW.childNodes).forEach(function (x) { if (x === nSl) { pre = false; return; } if (pre) oW.insertBefore(x, oSl); else oW.appendChild(x); });
       oW.className = nW.className;
+      var ot = app.querySelector('.bp-wz__tiles'), nt = tmp.querySelector('.bp-wz__tiles'); if (ot && nt) ot.parentNode.replaceChild(nt, ot);
     } else {
       while (app.firstChild) app.removeChild(app.firstChild);
       while (tmp.firstChild) app.appendChild(tmp.firstChild);
@@ -260,6 +261,7 @@
     heroRender();
     slider();
   }
+  function toWiz() { var w = app.querySelector('.bp-wz__back'), r = w && w.getBoundingClientRect(); if (r && (r.top < 0 || r.top > window.innerHeight * .6)) w.scrollIntoView({ block: 'start', behavior: 'smooth' }); }      // bring the opened routine into view
   function top() { var r = root.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .5) root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   function cart(a) {
     var ps = picks(a); if (!ps.length) return;
@@ -275,8 +277,8 @@
     var b = e.target.closest('[data-wz]'); if (!b || b.disabled) return;
     var act = b.getAttribute('data-wz'), a = view, s = b.getAttribute('data-s'), w = a ? W(a) : null;
     if (a) msg[a] = msg[a] === 'adding' ? 'adding' : '';
-    if (act === 'open') { view = b.getAttribute('data-a'); render(); top(); return; }
-    if (act === 'home') { view = null; render(); top(); return; }
+    if (act === 'open') { var na = b.getAttribute('data-a'); view = view === na ? null : na; render(); if (view) toWiz(); return; }
+    if (act === 'home') { view = null; render(); var ts = app.querySelector('.bp-wz__tiles'); if (ts && ts.getBoundingClientRect().top < 0) ts.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
     if (act === 'go') { if (s) w.cur = s; }
     else if (act === 'kind') { w.kind[s] = b.getAttribute('data-k'); }
     else if (act === 'more') { w.more = w.more || {}; w.more[s + b.getAttribute('data-k')] = 1; }

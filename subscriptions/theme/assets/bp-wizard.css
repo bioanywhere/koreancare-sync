@@ -150,3 +150,6 @@ html[data-bp-theme="dark"] .bp-wz__fit{color:#8FD6A6;background:#16301F}
 .bp-wz-hero .bp-wz__bar{background:var(--bp-band,#F5F5F7);border-color:transparent}
 /* Product-type chips in the white panel: white with a hairline. */
 .bp-wz-hero .bp-wz__kind{background:var(--bp-bg,#fff)}
+/* The open routine's card stays in the row, outlined in its colour; the wizard opens below the cards. */
+.bp-wz__tile.is-active{box-shadow:0 0 0 2px var(--ai);transform:none}
+.bp-wz__tiles+div{margin-top:clamp(20px,3vw,32px)}
