@@ -30,11 +30,14 @@ def _fresh_token(force=False):
         if not sec:
             sys.stderr.write('token request skipped: KC_SHOPIFY_CLIENT_SECRET is not set (using the saved token, if any)\n')
             return False
-        r = _session.post('https://%s/admin/oauth/access_token' % SHOP, timeout=60,
+        # a separate connection: the token endpoint sets admin login cookies, and API calls that carry them
+        # get a login page (HTML, status 200) instead of data
+        r = requests.post('https://%s/admin/oauth/access_token' % SHOP, timeout=60,
                           data={'grant_type': 'client_credentials', 'client_id': CLIENT_ID, 'client_secret': sec})
         t = r.json().get('access_token') if r.status_code == 200 else None
     except (requests.RequestException, ValueError):
         t = None
+    _session.cookies.clear()
     if t:
         HEADERS['X-Shopify-Access-Token'] = t
         _tok['ok'] = True
@@ -66,7 +69,12 @@ def gql(query, variables=None, tries=8):
                 continue
         if r.status_code != 200:
             raise RuntimeError('HTTP %d: %s' % (r.status_code, r.text[:500]))
-        j = r.json()
+        try:
+            j = r.json()
+        except ValueError:       # an empty or cut-off 200 reply: retry like a transport error
+            sys.stderr.write('HTTP 200 without JSON (%d bytes), retry in %.0fs\n' % (len(r.content), wait))
+            time.sleep(wait); wait = min(wait * 2, 60)
+            continue
         thr = (j.get('extensions') or {}).get('cost', {}).get('throttleStatus')
         errs = j.get('errors')
         if errs and any((e.get('extensions') or {}).get('code') == 'THROTTLED' for e in errs):

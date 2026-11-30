@@ -29,6 +29,9 @@ sys.path.insert(0, str(HERE))
 from build_routine_review import detect_type  # noqa: E402  (the classifier; read-only)
 
 PREFIX = "bp-"
+# bp- tags that other nightly jobs own and this script must never add or remove:
+# bp-refill (refill/tag_eligible.py) and bp-subscribe (subscriptions/tag_subscribable.py).
+OTHER_OWNERS = {"bp-refill", "bp-subscribe"}
 
 # ------------------------------------------------------------------ skin care: kind -> tags
 SKIN = {
@@ -220,7 +223,7 @@ def plan(products):
     rows = []
     for p in products:
         tags = list(p["tags"])
-        have = sorted(t for t in tags if t.startswith(PREFIX))
+        have = sorted(t for t in tags if t.startswith(PREFIX) and t not in OTHER_OWNERS)
         ty, group, want = bp_tags(p["title"], tags)
         if p["status"] != "ACTIVE":
             want = have  # leave drafts / archived products exactly as they are
