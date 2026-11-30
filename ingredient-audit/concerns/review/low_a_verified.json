@@ -1,0 +1,331 @@
+[
+  {
+    "handle": "medicube-red-clear-capsule-body-lotion-230ml",
+    "title": "[Medicube] Red Clear Capsule Body Lotion 230ml",
+    "verdict": "adjust",
+    "concerns": [
+      "blemish-prone-skin",
+      "rough-texture",
+      "dryness"
+    ],
+    "skin_types": [],
+    "source": "https://medicube.us/products/red-clear-capsule-body-lotion",
+    "note": "Body blemishes/back acne, chicken skin; dead skin and hydration claims"
+  },
+  {
+    "handle": "apieu-deep-clean-foam-cleanser-whipping-130ml",
+    "title": "[Apieu] DEEP CLEAN FOAM CLEANSER [WHIPPING] 130ml",
+    "verdict": "confirm",
+    "concerns": [
+      "rough-texture"
+    ],
+    "skin_types": [],
+    "source": "https://www.stylekorean.com/shop/a-pieu-deep-clean-foam-cleanser-whipping-130ml/1709166685/",
+    "note": "Removes dead skin cells, smooths skin texture"
+  },
+  {
+    "handle": "dr-ceuracle-pro-balance-creamy-deep-cleansing-foam-150g",
+    "title": "[Dr.Ceuracle] Pro Balance Creamy Deep Cleansing Foam 150g",
+    "verdict": "confirm",
+    "concerns": [
+      "dryness"
+    ],
+    "skin_types": [],
+    "source": "https://www.dodoskin.com/products/dr-ceuracle-pro-balance-creamy-deep-cleansing-foam-150ml",
+    "note": "Deep cleansing with intensive moisturizing, hyaluronic acid, no tightness"
+  },
+  {
+    "handle": "dr-g-ph-cleansing-gel-foam-200ml",
+    "title": "[Dr.G] pH Cleansing Gel Foam 200ml",
+    "verdict": "confirm",
+    "concerns": [
+      "weakened-skin-barrier",
+      "rough-texture"
+    ],
+    "skin_types": [],
+    "source": "https://www.dodoskin.com/products/dr-g-ph-cleansing-gel-foam-200ml",
+    "note": "Low-pH probiotic cleanser; barrier strengthening and dead skin care"
+  },
+  {
+    "handle": "iope-men-perfect-clean-all-in-one-cleanser-125ml",
+    "title": "[IOPE]  Men Perfect Clean All In One Cleanser 125ml",
+    "verdict": "confirm",
+    "concerns": [
+      "rough-texture"
+    ],
+    "skin_types": [],
+    "source": "https://skin-seoul.com/product/iope-man-perfect-clean-all-in-one-cleanser-125g-1pc",
+    "note": "Natural scrub capsules remove corneous skin cells"
+  },
+  {
+    "handle": "isoi-acni-1st-cleansing-130ml",
+    "title": "[ISOI] Acni 1st Cleansing 130ml",
+    "verdict": "confirm",
+    "concerns": [
+      "blemish-prone-skin"
+    ],
+    "skin_types": [],
+    "source": "https://www.stylekorean.com/shop/isoi-acni-dr.-1st-cleansing-130ml/1758770463/",
+    "note": "Gentle cleanser designed for sensitive, blemish-prone skin"
+  },
+  {
+    "handle": "isntree-onion-newpair-cleansing-foam-150ml",
+    "title": "[Isntree] Onion NewPair Cleansing Foam 150ml",
+    "verdict": "adjust",
+    "concerns": [
+      "blemish-prone-skin",
+      "redness-and-sensitivity",
+      "dullness-and-uneven-tone"
+    ],
+    "skin_types": [],
+    "source": "https://www.stylekorean.com/shop/isntree-onion-newpair-cleansing-foam-150ml/1635131529/",
+    "note": "Blemish spot care, soothes sensitive skin, brightens tone; no pigmentation claim"
+  },
+  {
+    "handle": "isntree-yam-root-vegan-milk-cleanser-220ml",
+    "title": "[Isntree] Yam Root Vegan Milk Cleanser 220ml",
+    "verdict": "confirm",
+    "concerns": [
+      "weakened-skin-barrier"
+    ],
+    "skin_types": [
+      "dry",
+      "sensitive"
+    ],
+    "source": "https://www.yesstyle.com/en/tcuc.USD/coc.US/info.html/pid.1112537740",
+    "note": "Yam root amino acids support barrier; mild for dry/sensitive skin"
+  },
+  {
+    "handle": "itsskin-prestige-foam-2x-ginseng-descargot-150ml",
+    "title": "[It'sSkin] Prestige Foam 2X Ginseng D'escargot 150ml",
+    "verdict": "none",
+    "concerns": [],
+    "skin_types": [],
+    "source": "https://www.nahdionline.com/en-sa/its-skin-prestige-foam-2x-ginseng-descargot-150ml/pdp/103396896",
+    "note": "Marketed only as gentle foaming cleanser removing impurities"
+  },
+  {
+    "handle": "neogen-dermalogy-real-fresh-foam-cleanser-blueberry-160g",
+    "title": "[NeoGen] DERMALOGY REAL FRESH FOAM CLEANSER BLUEBERRY 160G",
+    "verdict": "adjust",
+    "concerns": [
+      "excess-oil-and-visible-pores",
+      "redness-and-sensitivity"
+    ],
+    "skin_types": [],
+    "source": "https://www.yesstyle.com/en/neogen-dermalogy-real/info.html/pid.1062926488",
+    "note": "Pore caring and skin calming, soothes sensitive skin"
+  },
+  {
+    "handle": "ohui-age-recovery-soft-amino-foam-180ml",
+    "title": "[Ohui] Age Recovery soft amino foam 180ml",
+    "verdict": "confirm",
+    "concerns": [
+      "dryness",
+      "rough-texture"
+    ],
+    "skin_types": [],
+    "source": "https://lgbeauty.com/products/age-recovery-amino-foam-cleanser",
+    "note": "Amino cleanser reduces post-wash dryness; keratin care for soft texture"
+  },
+  {
+    "handle": "po-dl-2x-fresh-bam-balm-to-foam-130ml",
+    "title": "[PO:DL] 2X Fresh Bam Balm To Foam 130ml",
+    "verdict": "adjust",
+    "concerns": [
+      "excess-oil-and-visible-pores",
+      "rough-texture"
+    ],
+    "skin_types": [],
+    "source": "https://www.hollandandbarrett.com/shop/product/podl-2x-fresh-bam-balm-to-foam-facial-cleanser-130ml-6100023997",
+    "note": "Chestnut shell controls sebum, refines pores; AHA/BHA/LHA exfoliation"
+  },
+  {
+    "handle": "su-m37-losecsumma-foam-cleanser-200ml",
+    "title": "[Su:m37] LosecSumma Foam Cleanser 200ml",
+    "verdict": "confirm",
+    "concerns": [
+      "dryness"
+    ],
+    "skin_types": [],
+    "source": "https://empresskorea.com/product/sum37-losecsumma-foam-cleanser-200ml/",
+    "note": "Gentle mildly acidic cleanser; brand copy says relieves skin dryness"
+  },
+  {
+    "handle": "thehistoryofwhoo-jinyulhyang-essential-cleansing-foam-180ml",
+    "title": "[Thehistoryofwhoo] Jinyulhyang Essential Cleansing Foam 180ml",
+    "verdict": "adjust",
+    "concerns": [
+      "dryness"
+    ],
+    "skin_types": [],
+    "source": "https://themonodist.com/the-history-of-whoo-jin-yul-hyang-essential-cleansing-foam/",
+    "note": "Positioned as concentrated moisturizing foam cleanser; no anti-aging claim found"
+  },
+  {
+    "handle": "celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing-150ml",
+    "title": "[celimax] Derma Nature Relief Madecica pH Balancing Foam Cleansing 150ml",
+    "verdict": "confirm",
+    "concerns": [
+      "redness-and-sensitivity"
+    ],
+    "skin_types": [],
+    "source": "https://www.yami.com/us/en/p/korea-biodance-celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing-150ml-5-07-fl-oz/3022641281",
+    "note": "Madecassoside/cica low-pH cleanser that soothes and calms skin"
+  },
+  {
+    "handle": "mommycare-red-bean-enzayme-cleanser-50g",
+    "title": "[mommycare] Red bean Enzayme Cleanser 50g",
+    "verdict": "adjust",
+    "concerns": [
+      "rough-texture"
+    ],
+    "skin_types": [],
+    "source": "https://dodoskin.com/products/mommy-care-red-bean-enzyme-cleanser-50g",
+    "note": "Papain enzyme powder loosens dead skin; collagen claim only promotional"
+  },
+  {
+    "handle": "apieu-deep-clean-cleansing-oil-160ml",
+    "title": "[Apieu] DEEP CLEAN CLEANSING OIL 160ml",
+    "verdict": "confirm",
+    "concerns": [
+      "excess-oil-and-visible-pores"
+    ],
+    "skin_types": [],
+    "source": "https://www.dodoskin.com/products/apieu-deep-clean-cleansing-oil-160ml",
+    "note": "Dissolves waste and sebum in pores, removes blackheads"
+  },
+  {
+    "handle": "dr-g-green-deep-cleansing-oil-210ml",
+    "title": "[Dr.G] Green Deep Cleansing Oil 210ml",
+    "verdict": "confirm",
+    "concerns": [
+      "excess-oil-and-visible-pores"
+    ],
+    "skin_types": [],
+    "source": "https://www.wcosmetics.com.au/products/dr-g-green-deep-cleansing-oil-210ml",
+    "note": "BHA and probiotics clear blackheads and whiteheads, purify pores"
+  },
+  {
+    "handle": "hanyul-pure-artemisia-cleansing-oil-200ml",
+    "title": "[Hanyul] Pure Artemisia Cleansing Oil 200ml",
+    "verdict": "confirm",
+    "concerns": [
+      "excess-oil-and-visible-pores"
+    ],
+    "skin_types": [],
+    "source": "https://holiholic.com/products/hanyul-pure-artemisia-calming-cleansing-oil-200ml",
+    "note": "Removes blackheads and impurities in pores, excess oil"
+  },
+  {
+    "handle": "ma-nyo-pure-cleansing-oil-200ml",
+    "title": "[Ma:nyo] Pure Cleansing Oil 200ml",
+    "verdict": "confirm",
+    "concerns": [
+      "excess-oil-and-visible-pores"
+    ],
+    "skin_types": [],
+    "source": "https://peachandlily.com/be/products/pure-cleansing-oil",
+    "note": "Fights blackheads and whiteheads without clogging pores"
+  },
+  {
+    "handle": "numbuzin-no-1-easy-peasy-cleansing-oil-200ml",
+    "title": "[Numbuzin] No.1 Easy Peasy Cleansing Oil 200ml",
+    "verdict": "confirm",
+    "concerns": [
+      "excess-oil-and-visible-pores"
+    ],
+    "skin_types": [],
+    "source": "https://watsons.com.sg/no.1-easy-peasy-cleansing-oil-remove-waterproof-makeup-all-black-white-heads-185ml/p/BP_47182",
+    "note": "Melts excess sebum, blackheads and whiteheads"
+  },
+  {
+    "handle": "dear-klairs-midnight-blue-clearing-water-cream-50g",
+    "title": "[Dear Klairs] Midnight Blue Clearing Water Cream 50g",
+    "verdict": "adjust",
+    "concerns": [
+      "redness-and-sensitivity",
+      "dullness-and-uneven-tone"
+    ],
+    "skin_types": [
+      "sensitive"
+    ],
+    "source": "https://wishtrend.com/products/midnight-blue-clearing-water-cream",
+    "note": "Calms sensitivity, brightens with guaiazulene and niacinamide; for sensitive skin"
+  },
+  {
+    "handle": "dr-althea-345-relief-cream-50ml",
+    "title": "[Dr.Althea] 345 Relief Cream 50ml",
+    "verdict": "adjust",
+    "concerns": [
+      "redness-and-sensitivity",
+      "blemish-prone-skin",
+      "weakened-skin-barrier"
+    ],
+    "skin_types": [
+      "sensitive"
+    ],
+    "source": "https://www.cultbeauty.com/p/dr.-althea-345-relief-cream-50ml/17729496/",
+    "note": "Reduces redness, protects barrier; for acne-prone, sensitive skin, post-acne care"
+  },
+  {
+    "handle": "illiyoon-stretch-mark-cream-200ml",
+    "title": "[illiyoon] Stretch Mark Cream 200ml",
+    "verdict": "confirm",
+    "concerns": [
+      "fine-lines-and-loss-of-firmness"
+    ],
+    "skin_types": [],
+    "source": "https://holiholic.com/products/illiyoon-stretch-mark-cream-200ml",
+    "note": "Improves skin elasticity and appearance of stretch marks"
+  },
+  {
+    "handle": "illiyoon-ultra-repair-intensive-care-cream-200ml",
+    "title": "[illiyoon] Ultra Repair Intensive Care Cream 200ml",
+    "verdict": "adjust",
+    "concerns": [
+      "dryness",
+      "weakened-skin-barrier"
+    ],
+    "skin_types": [
+      "dry",
+      "sensitive"
+    ],
+    "source": "https://www.mirai-skin.com/products/illiyoon-ultra-repair-intensive-care-cream-200ml",
+    "note": "Rich cream for dry/sensitive skin; ceramides, panthenol barrier repair; no anti-aging claim"
+  },
+  {
+    "handle": "hanyul-geuk-jin-eye-cream-30ml",
+    "title": "[Hanyul] Geuk Jin Eye Cream 30ml",
+    "verdict": "confirm",
+    "concerns": [
+      "fine-lines-and-loss-of-firmness"
+    ],
+    "skin_types": [],
+    "source": "https://stylejolly.com/Mobile/Product/Detail/view/pid/25506",
+    "note": "Fermented ginseng and adenosine to firm the eye contour"
+  },
+  {
+    "handle": "innisfree-jeju-orchid-eye-cream-30ml",
+    "title": "[Innisfree] Jeju Orchid Eye Cream 30ml",
+    "verdict": "adjust",
+    "concerns": [
+      "fine-lines-and-loss-of-firmness",
+      "dullness-and-uneven-tone"
+    ],
+    "skin_types": [],
+    "source": "https://my.innisfree.com/products/jeju-orchid-eye-cream-30ml",
+    "note": "5-in-1 anti-aging eye cream: firms, smooths, nourishes, brightens"
+  },
+  {
+    "handle": "ohui-the-first-geniture-eye-cream-25ml",
+    "title": "[OHui] THE FIRST GENITURE EYE CREAM 25ml",
+    "verdict": "confirm",
+    "concerns": [
+      "fine-lines-and-loss-of-firmness"
+    ],
+    "skin_types": [],
+    "source": "https://holiholic.com/collections/eye-care/products/o-hui-the-first-geniture-eye-cream-25ml",
+    "note": "Anti-aging eye cream targeting fine lines, wrinkles, firmness"
+  }
+]
