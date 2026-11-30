@@ -551,9 +551,13 @@
     var h = (ql ? qlHtml() : '') + cmpHtml();
     if (h === ovHtml) return;
     var qb = ov.querySelector('.bp-wz__qb'), y = qb ? qb.scrollTop : 0, keep = ql && ov.getAttribute('data-h') === (ql && ql.h) && !ql.reset;
-    ovHtml = h; ov.innerHTML = h; ov.setAttribute('data-h', ql ? ql.h : '');
+    // update only what changed (morph): the open panel and its backdrop stay, so they don't replay their opening animation and pictures don't reload
+    var tmp = ov.cloneNode(false); tmp.innerHTML = h; ovHtml = h;
+    var sig = function (x) { return Array.prototype.map.call(x.children, function (c) { return c.className; }).join(' '); };
+    if (sig(ov) !== sig(tmp)) { ov.innerHTML = ''; while (tmp.firstChild) ov.appendChild(tmp.firstChild); } else morph(ov, tmp);       // a panel that opens or closes animates; one already open is updated in place
+    ov.setAttribute('data-h', ql ? ql.h : '');
     if (ql) ql.reset = false;
-    var nq = ov.querySelector('.bp-wz__qb'); if (nq && keep) nq.scrollTop = y;
+    var nq = ov.querySelector('.bp-wz__qb'); if (nq) nq.scrollTop = keep ? y : 0;
     document.documentElement.classList.toggle('bp-wz-lock', !!(ql || cmpOpen));
     if (ovFocus) { var f = ov.querySelector(ovFocus); if (f) f.focus({ preventScroll: true }); ovFocus = ''; }
   }
