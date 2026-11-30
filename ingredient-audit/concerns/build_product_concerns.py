@@ -183,7 +183,24 @@ def compute(data):
                                      'from': parts[k][:6], 'given': ok}
             chosen.sort(key=lambda x: (-x[0], x[1]))
             res[kind] = [k for _, k in chosen[:cap]]
+    # Labels approved by a person (review/manual_labels.json) for products the rule leaves unlabelled. They are kept
+    # every night: the rule's own labels win when it finds any, otherwise the approved ones are used.
+    manual = load_manual()
+    for p in data['products']:
+        r, m = out[p['id']], manual.get(p['handle'])
+        if m and r['eligible'] and not r['concerns'] and not r['types']:
+            r['concerns'] = [c for c in m.get('concerns', []) if c in CONCERN_WORDS][:MAX_CONCERNS]
+            r['types'] = [t for t in m.get('skin_types', []) if t in TYPE_WORDS][:MAX_TYPES]
+            r['manual'] = True
     return out
+
+
+def load_manual():
+    path = os.path.join(HERE, 'review', 'manual_labels.json')
+    try:
+        return {k: v for k, v in json.load(open(path)).items() if isinstance(v, dict)}
+    except (OSError, ValueError):
+        return {}
 
 
 def report(data, out, sample=0):
@@ -200,6 +217,7 @@ def report(data, out, sample=0):
     print('eligible products by number of concerns:', dict(sorted(nc.items())))
     print('eligible products by number of skin types:', dict(sorted(nt.items())))
     print('eligible products with no concern and no skin type: %d' % sum(1 for i in elig if not out[i]['concerns'] and not out[i]['types']))
+    print('eligible products labelled from the approved list (review/manual_labels.json): %d' % sum(1 for i in elig if out[i].get('manual')))
     miss = [i for i in elig if not json.loads((prods[i]['il'] or {}).get('value') or '[]')]
     print('eligible products without linked ingredients (text only): %d, of which labelled: %d' % (
         len(miss), sum(1 for i in miss if out[i]['concerns'] or out[i]['types'])))
