@@ -305,16 +305,16 @@ html[data-bp-theme="dark"] .bp-wz__rsa{background:var(--wz-g2,#2C2C2E)}
   .bp-wz .bp-wz__pager button::before{content:none}
   .bp-wz .bp-wz__pager button[aria-current="page"]{background:var(--wz-ink);color:var(--wz-bg)}
 }
-/* Quick look and Compare: the Quick look button on the top left of each product picture, a side panel (bottom sheet
+/* Quick look and Compare: the Quick look button at the end of each product title, a side panel (bottom sheet
    on phones), the Compare pill in the filter row and the compare table. The overlay layer sits outside the wizard (.bp-wz-ov) and reuses its tokens. */
 .bp-wz__pw{position:relative;min-width:0;display:flex}
 .bp-wz__pw>.bp-wz__pc{flex:1;width:100%;min-width:0}
-.bp-wz__pov{position:absolute;top:10px;left:10px;right:10px;aspect-ratio:1;pointer-events:none;z-index:2}
-.bp-wz__pov>button{pointer-events:auto;position:absolute;top:8px;border:0;background:var(--wz-bg);color:var(--wz-ink);box-shadow:0 1px 4px rgb(0 0 0 / .16);display:inline-flex;align-items:center;justify-content:center;padding:0}
-.bp-wz__qlb{left:8px;width:32px;height:32px;border-radius:50%}
-.bp-wz__pw .bp-wz__top{top:56px}
-.bp-wz__pw .bp-wz__fit{top:82px}
-.bp-wz__pw .bp-wz__pc:not(.is-top) .bp-wz__fit{top:56px}
+/* the layer matches the picture; the button sits just below it, on the title's first line (brand kept to one line) */
+.bp-wz__pov{position:absolute;top:11.5px;left:11.5px;right:11.5px;aspect-ratio:1;pointer-events:none;z-index:2}
+.bp-wz__pov>button{pointer-events:auto;position:absolute;top:calc(100% + 23px);right:-4px;border:0;background:var(--wz-bg);color:var(--wz-ink);box-shadow:0 1px 3px rgb(0 0 0 / .14);display:inline-flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.bp-wz__qlb{width:28px;height:28px;border-radius:50%}
+.bp-wz__pw .bp-wz__br{line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bp-wz__pw .bp-wz__tt{padding-right:28px}
 .bp-wz__pov>button:hover{background:var(--wz-g1,#F5F5F7)}
 .bp-wz__pov>button:focus-visible{outline:2px solid var(--wz-acc);outline-offset:2px}
 .bp-wz-ov{margin:0!important;font-size:15px;color:var(--wz-ink)}
