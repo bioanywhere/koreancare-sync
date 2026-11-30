@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Minimal Shopify Admin GraphQL client for the ingredient load.
 
-No secret is in this file or in the environment. The app (Dev Dashboard "Admin API Token") gets tokens
-that last 24 hours, so the first call asks Shopify for a fresh one (client credentials grant): the client ID
-below is public, and the session's network proxy adds the client secret (a network secret for the shop host,
-saved as Basic auth: client ID / client secret). If that request fails, the placeholder header stays and the
-proxy may still inject a saved access token, as before. Reads throttleStatus on every response and waits
+No secret is in this file. The app (Dev Dashboard "Admin API Token") gets tokens that last 24 hours, so the
+first call asks Shopify for a fresh one (client credentials grant): the client ID below is public and the
+client secret is read from the environment variable KC_SHOPIFY_CLIENT_SECRET (set by the owner in the cloud
+environment's settings; Shopify only accepts it in the request body, so a network secret cannot carry it).
+If the variable is missing or the request fails, the placeholder header stays and the network proxy may still
+inject a saved access token, as before. Neither the secret nor the token is ever printed. Reads throttleStatus on every response and waits
 when the cost bucket is low or Shopify answers THROTTLED.
 """
-import json, sys, time
+import json, os, sys, time
 import requests
 
 SHOP = 'vhy00t-a5.myshopify.com'
@@ -25,8 +26,12 @@ def _fresh_token(force=False):
         return _tok['ok']
     _tok['tried'] = True
     try:
+        sec = os.environ.get('KC_SHOPIFY_CLIENT_SECRET', '').strip()
+        if not sec:
+            sys.stderr.write('token request skipped: KC_SHOPIFY_CLIENT_SECRET is not set (using the saved token, if any)\n')
+            return False
         r = _session.post('https://%s/admin/oauth/access_token' % SHOP, timeout=60,
-                          data={'grant_type': 'client_credentials', 'client_id': CLIENT_ID})
+                          data={'grant_type': 'client_credentials', 'client_id': CLIENT_ID, 'client_secret': sec})
         t = r.json().get('access_token') if r.status_code == 200 else None
     except (requests.RequestException, ValueError):
         t = None
