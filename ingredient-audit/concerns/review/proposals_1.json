@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "gid://shopify/Product/9182108549191",
+  "handle": "medicube-red-clear-capsule-body-lotion-230ml",
+  "title": "[Medicube] Red Clear Capsule Body Lotion 230ml",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "urea #2, niacinamide #4 in body lotion; no text"
+ },
+ {
+  "id": "gid://shopify/Product/9183529926727",
+  "handle": "pyunkangyul-kids-baby-dish-soap-750ml",
+  "title": "[PyunkangYul] Kids & Baby Dish Soap 750ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "dish soap, not skincare"
+ },
+ {
+  "id": "gid://shopify/Product/9186370027591",
+  "handle": "onething-galactomyces-ferment-filtrate-150ml",
+  "title": "[Onething] Galactomyces Ferment Filtrate 150ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Clear and transparent skin... Moisturizing effect... Bright, radiant skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186351054919",
+  "handle": "tonymoly-intense-care-gold24k-snail-hand-cream-60ml",
+  "title": "[tonymoly] Intense Care Gold24K Snail Hand Cream 60ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Whitening + Wrinkle Improvement + Highly Moisturizing Multi Hand Cream\""
+ },
+ {
+  "id": "gid://shopify/Product/9183856984135",
+  "handle": "bundle-aqua-boost-twin-pack-50-off",
+  "title": "[Bundle] Aqua Boost Twin Pack ― 50% OFF",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "bundle of mixed products"
+ },
+ {
+  "id": "gid://shopify/Product/9183857967175",
+  "handle": "bundle-cellfusionc-sunscreen-ampoule-double-set-2-2-50-off",
+  "title": "[Bundle] CellFusionC Sunscreen & Ampoule Double Set (2+2) ― 50% OFF",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "bundle of mixed products"
+ },
+ {
+  "id": "gid://shopify/Product/9183856820295",
+  "handle": "bundle-cellfusionc-sun-protection-triple-pack-50-off",
+  "title": "[Bundle] CellFusionC Sun Protection Triple Pack ― 50% OFF",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "bundle of sunscreens, UV claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9184323469383",
+  "handle": "purito-mighty-bamboo-panthenol-cleanser-150ml",
+  "title": "[Purito] Mighty Bamboo Panthenol Cleanser 150ml",
+  "concerns": [
+   "weakened-skin-barrier",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Low pH Barrier Protection Cleanser\"; panthenol \"calms and hydrates\""
+ },
+ {
+  "id": "gid://shopify/Product/9183390859335",
+  "handle": "axis-y-sunday-morning-refreshing-cleansing-foam-120ml",
+  "title": "[AXIS-Y] Sunday Morning Refreshing Cleansing Foam 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186181349447",
+  "handle": "apieu-deep-clean-foam-cleanser-130ml",
+  "title": "[Apieu] DEEP CLEAN FOAM CLEANSER 130ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186177974343",
+  "handle": "apieu-deep-clean-foam-cleanser-whipping-130ml",
+  "title": "[Apieu] DEEP CLEAN FOAM CLEANSER [WHIPPING] 130ml",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Removes dead skin cells... smoothen your skin texture\""
+ },
+ {
+  "id": "gid://shopify/Product/9183635243079",
+  "handle": "arencia-fresh-green-rice-mochi-cleanser-120ml",
+  "title": "[Arencia] Fresh Green Rice Mochi Cleanser 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182124245063",
+  "handle": "arencia-rice-mucin-cleanser-120ml",
+  "title": "[Arencia] Rice Mucin Cleanser 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186132787271",
+  "handle": "atrue-origin-pure-balancing-cleansing-foam-150ml",
+  "title": "[Atrue] Origin Pure Balancing Cleansing Foam 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9185450885191",
+  "handle": "banilaco-clean-it-zero-foam-cleanser-150ml",
+  "title": "[BanilaCo] Clean it Zero Foam Cleanser 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186166734919",
+  "handle": "beautyofjoseon-green-plum-refreshing-cleanser-100ml",
+  "title": "[BeautyOfJoseon] Green Plum Refreshing Cleanser 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "gentle low-pH cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183576653895",
+  "handle": "clinfinite-fermented-rice-mild-acidic-creamy-foam-cleanser-150ml",
+  "title": "[Clinfinite] Fermented Rice Mild Acidic Creamy Foam Cleanser 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no text, plain cleanser ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9186182594631",
+  "handle": "cnp-laboratory-propolis-amino-cleanser-200ml",
+  "title": "[Cnp Laboratory] Propolis Amino Cleanser 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182395990087",
+  "handle": "cosrx-low-ph-good-morning-gel-cleanser-150ml",
+  "title": "[Cosrx] Low pH Good Morning Gel Cleanser 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain low-pH cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186108014663",
+  "handle": "cosrx-salicylic-acid-daily-gentle-cleanser-150ml",
+  "title": "[Cosrx] Salicylic Acid Daily Gentle Cleanser 150ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"removes... excess sebum while fighting acnes and blemishes\"; blackheads via exfoliation"
+ },
+ {
+  "id": "gid://shopify/Product/9186622898247",
+  "handle": "dear-klairs-gentle-black-facial-cleanser-140ml",
+  "title": "[Dear Klairs] Gentle Black Facial Cleanser 140ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, \"All Skin Types\""
+ },
+ {
+  "id": "gid://shopify/Product/9186529935431",
+  "handle": "dr-ceuracle-5α-control-melting-cleansing-gel-200ml",
+  "title": "[Dr.Ceuracle] 5α CONTROL MELTING CLEANSING GEL 200ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"melt down unnecessary oil causing surface shine\""
+ },
+ {
+  "id": "gid://shopify/Product/9186369306695",
+  "handle": "dr-ceuracle-5α-control-clearing-cleansing-foam-200ml",
+  "title": "[Dr.Ceuracle] 5α Control Clearing Cleansing Foam 200ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"salicylic acid melts down unnecessary sebum... main cause of acne/trouble\""
+ },
+ {
+  "id": "gid://shopify/Product/9183868354631",
+  "handle": "dr-ceuracle-hyal-reyouth-melting-foaming-balm-100ml",
+  "title": "[Dr.Ceuracle] Hyal Reyouth Melting Foaming Balm 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186368749639",
+  "handle": "dr-ceuracle-pro-balance-creamy-deep-cleansing-foam-150g",
+  "title": "[Dr.Ceuracle] Pro Balance Creamy Deep Cleansing Foam 150g",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Deep cleansing with intensive moisturizing... Hyaluronic Acid\""
+ },
+ {
+  "id": "gid://shopify/Product/9181419438151",
+  "handle": "dr-g-ph-cleansing-gel-foam-200ml",
+  "title": "[Dr.G] pH Cleansing Gel Foam 200ml",
+  "concerns": [
+   "weakened-skin-barrier",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Strengthens skin barrier, offers dead skin cells care\""
+ },
+ {
+  "id": "gid://shopify/Product/9186079408199",
+  "handle": "etudehouse-baking-powder-b-b-deep-cleansing-foam-160ml",
+  "title": "[EtudeHouse] Baking Powder B.B Deep Cleansing Foam 160ml",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Creamy bubble & scrub granules cleanse and exfoliate\""
+ },
+ {
+  "id": "gid://shopify/Product/9183629475911",
+  "handle": "hyggee-all-in-one-care-cleansing-foam-150ml",
+  "title": "[HYGGEE] All-In-One Care Cleansing Foam 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "generic text, plain cleanser"
+ },
+ {
+  "id": "gid://shopify/Product/9183629606983",
+  "handle": "hyggee-soft-reset-green-cleansing-foam-150ml",
+  "title": "[HYGGEE] Soft Reset Green Cleansing Foam 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "generic text, plain cleanser"
+ },
+ {
+  "id": "gid://shopify/Product/9186130460743",
+  "handle": "hera-refreshing-cleansing-foam-160g",
+  "title": "[Hera] Refreshing Cleansing Foam 160g",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"A skin brightening cleansing foam\"; removes dead skin cells; lactic acid #8"
+ },
+ {
+  "id": "gid://shopify/Product/9186133737543",
+  "handle": "hera-refreshing-cleansing-foam-160g-1",
+  "title": "[Hera] Refreshing Cleansing Foam 160g",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"A skin brightening cleansing foam\"; removes dead skin cells; lactic acid #8"
+ },
+ {
+  "id": "gid://shopify/Product/9186410364999",
+  "handle": "iope-men-perfect-clean-all-in-one-cleanser-125ml",
+  "title": "[IOPE]  Men Perfect Clean All In One Cleanser 125ml",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"natural scrub... softly removes corneous skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9186128363591",
+  "handle": "isoi-acni-1st-cleansing-130ml",
+  "title": "[ISOI] Acni 1st Cleansing 130ml",
+  "concerns": [
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Acni\" in title only; no text, no actives"
+ },
+ {
+  "id": "gid://shopify/Product/9183844302919",
+  "handle": "illiyoon-gentle-foaming-deep-facial-cleanser-250ml",
+  "title": "[Illiyoon] Gentle Foaming Deep Facial Cleanser 250ml",
+  "concerns": [
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"deep cleansing of skin trouble-causing bacteria... inhibit pore troubles\""
+ },
+ {
+  "id": "gid://shopify/Product/9183857410119",
+  "handle": "imfrom-fig-foam-cleanser-150ml",
+  "title": "[ImFrom] Fig Foam Cleanser 150ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"removes excess sebum... helps exfoliate and improve general skin texture\""
+ },
+ {
+  "id": "gid://shopify/Product/9186414690375",
+  "handle": "innisfree-forest-for-men-shaving-cleansing-foam-150g",
+  "title": "[Innisfree] Forest For Men Shaving Cleansing Foam 150g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "shaving/cleansing foam, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186352889927",
+  "handle": "isntree-green-tea-fresh-cleanser-120ml",
+  "title": "[Isntree] Green Tea Fresh Cleanser 120ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"wash away excess oil\"; \"for daily use in oil-control routines\""
+ },
+ {
+  "id": "gid://shopify/Product/9186352824391",
+  "handle": "isntree-onion-newpair-cleansing-foam-150ml",
+  "title": "[Isntree] Onion NewPair Cleansing Foam 150ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "dark-spots",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"blemish care\"; \"tranexamic acid + vitamin C... tone and pigmentation\""
+ },
+ {
+  "id": "gid://shopify/Product/9183438700615",
+  "handle": "isntree-yam-root-vegan-milk-cleanser-220ml",
+  "title": "[Isntree] Yam Root Vegan Milk Cleanser 220ml",
+  "concerns": [
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "low",
+  "evidence": "\"soothing and moisture-barrier support\"; \"for dry or sensitive routines\""
+ },
+ {
+  "id": "gid://shopify/Product/9183877824583",
+  "handle": "isntree-yam-root-vegan-ph-balancing-cleanser-120ml",
+  "title": "[Isntree] Yam Root Vegan pH-Balancing Cleanser 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "gentle low-pH cleanser, moisture-balance claim only"
+ },
+ {
+  "id": "gid://shopify/Product/9186219393095",
+  "handle": "isoi-acni-dr-1st-black-deep-claensing-foam-75ml",
+  "title": "[Isoi] Acni Dr. 1st Black Deep Claensing Foam 75ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Charcoal and kaolin absorb excess sebum\"; \"Acni\" in title"
+ },
+ {
+  "id": "gid://shopify/Product/9181486055495",
+  "handle": "itsskin-prestige-foam-2x-ginseng-descargot-150ml",
+  "title": "[It'sSkin] Prestige Foam 2X Ginseng D'escargot 150ml",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"removes skin wastes and dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9183845810247",
+  "handle": "laneige-water-bank-gentle-gel-cleanser-250ml",
+  "title": "[Laneige] Water Bank Gentle Gel Cleanser 250ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain gel cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183858032711",
+  "handle": "ma-nyo-pure-soybean-cleansing-foam-160ml",
+  "title": "[Ma:nyo] Pure Soybean Cleansing Foam 160ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183573016647",
+  "handle": "medicube-kojic-acid-turmeric-toning-cleanser-120g",
+  "title": "[Medicube] Kojic Acid Turmeric Toning Cleanser 120g",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Kojic Acid ... Toning\" in title; niacinamide #6"
+ },
+ {
+  "id": "gid://shopify/Product/9183838076999",
+  "handle": "medicube-pdrn-pink-glutathione-capsule-cleansing-foam-120g",
+  "title": "[Medicube] PDRN Pink Glutathione Capsule Cleansing Foam 120g",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"helping refine texture and enhance visible radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9182422990919",
+  "handle": "neogen-dermalogy-real-fresh-foam-cleanser-blueberry-160g",
+  "title": "[NeoGen] DERMALOGY REAL FRESH FOAM CLEANSER BLUEBERRY 160G",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Pore caring, skin calming, moisturizing\""
+ },
+ {
+  "id": "gid://shopify/Product/9186233614407",
+  "handle": "ohui-age-recovery-soft-amino-foam-180ml",
+  "title": "[Ohui] Age Recovery soft amino foam 180ml",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"reduces dryness after washing... soft skin texture with keratin care\""
+ },
+ {
+  "id": "gid://shopify/Product/9186227716167",
+  "handle": "ohui-the-first-geniture-foam-cleanser-200ml",
+  "title": "[Ohui] The First Geniture Foam Cleanser 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183638552647",
+  "handle": "po-dl-2x-fresh-bam-balm-to-foam-130ml",
+  "title": "[PO:DL] 2X Fresh Bam Balm To Foam 130ml",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"removing makeup, excess oil, and dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9182453071943",
+  "handle": "primera-perfect-oil-to-foam-cleanser-200ml",
+  "title": "[Primera] Perfect Oil To Foam Cleanser 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183530844231",
+  "handle": "pyunkangyul-kids-baby-tear-free-cleansing-foam-300ml",
+  "title": "[PyunkangYul] Kids & Baby Tear Free Cleansing Foam 300ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "kids/baby cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183530680391",
+  "handle": "pyunkangyul-kids-baby-tear-free-top-to-toe-bubble-wash-500ml",
+  "title": "[PyunkangYul] Kids & Baby Tear Free Top To Toe Bubble Wash 500ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "kids/baby wash, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183531728967",
+  "handle": "pyunkangyul-kids-baby-wash-sweet-orange-590ml",
+  "title": "[PyunkangYul] Kids & Baby Wash Sweet Orange 590ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "kids/baby wash, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186083143751",
+  "handle": "roundlab-1025-dokdo-cleanser-150ml",
+  "title": "[ROUNDLAB] 1025 Dokdo Cleanser 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9181433036871",
+  "handle": "su-m37-losecsumma-foam-cleanser-200ml",
+  "title": "[Su:m37] LosecSumma Foam Cleanser 200ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"relieves skin dryness, leaving skin with golden radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9182276190279",
+  "handle": "su-m37-skin-saver-essential-cleansing-foam-250ml",
+  "title": "[Su:m37] Skin Saver Essential Cleansing Foam 250ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183881461831",
+  "handle": "sulwhasoo-concentrated-ginseng-rejuvenating-cleansing-foam-150g",
+  "title": "[Sulwhasoo] Concentrated Ginseng Rejuvenating Cleansing Foam 150g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182438228039",
+  "handle": "tiam-snail-azulene-low-ph-cleanser-200ml",
+  "title": "[TIAM] Snail & Azulene Low pH Cleanser - 200ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Calming... reducing the redness... promotes a healthier skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186079146055",
+  "handle": "thehistoryofwhoo-gongjinhyang-foam-cleanser-180ml",
+  "title": "[TheHistoryOfWhoo] Gongjinhyang Foam Cleanser 180ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9185775583303",
+  "handle": "thefaceshop-dr-belmeur-amino-clear-foaming-cleanser-150ml",
+  "title": "[Thefaceshop] Dr. Belmeur Amino clear Foaming Cleanser  150ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"removes dead skin cells... to give acne-prone skin the care it needs\"; salicylic acid"
+ },
+ {
+  "id": "gid://shopify/Product/9186290204743",
+  "handle": "thehistoryofwhoo-jinyulhyang-essential-cleansing-foam-180ml",
+  "title": "[Thehistoryofwhoo] Jinyulhyang Essential Cleansing Foam 180ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"reduce irritation, dryness and sensitivity, while slowing down signs of ageing\""
+ },
+ {
+  "id": "gid://shopify/Product/9183219187783",
+  "handle": "tocobo-coconut-clay-cleansing-foam-150ml",
+  "title": "[Tocobo] Coconut Clay Cleansing Foam 150ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"clay to eliminate skin waste and sebum from pores\""
+ },
+ {
+  "id": "gid://shopify/Product/9186452340807",
+  "handle": "unove-no-wash-water-ampoule-treatment-200ml",
+  "title": "[UNOVE] No-Wash Water Ampoule Treatment 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "hair treatment, not skincare"
+ },
+ {
+  "id": "gid://shopify/Product/9183533006919",
+  "handle": "unleashia-abc-sorbet-facial-cleanser-120ml",
+  "title": "[Unleashia] ABC Sorbet Facial Cleanser 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain cleanser, no claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183580028999",
+  "handle": "celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing-150ml",
+  "title": "[celimax] Derma Nature Relief Madecica pH Balancing Foam Cleansing 150ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Relief Madecica\" in title; generic text"
+ },
+ {
+  "id": "gid://shopify/Product/9182428954695",
+  "handle": "dalba-white-truffle-return-oil-cream-cleanser-150ml",
+  "title": "[d'Alba] White Truffle Return Oil Cream Cleanser 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186542485575",
+  "handle": "filflo-rolling-milk-facial-cleanser-240ml",
+  "title": "[filflo] Rolling milk facial cleanser 240ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "low-pH milk cleanser, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9181839163463",
+  "handle": "mommycare-red-bean-enzayme-cleanser-50g",
+  "title": "[mommycare] Red bean Enzayme Cleanser 50g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"boost collagen for non-invasive lifting and improved elasticity\"; papain"
+ },
+ {
+  "id": "gid://shopify/Product/9186592489543",
+  "handle": "mommycare-sea-grape-cleansing-foam-120ml",
+  "title": "[mommycare] Sea Grape Cleansing Foam 120ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Certified functional cosmetic for acne-prone skin\"; pore care; salicylic acid #9"
+ },
+ {
+  "id": "gid://shopify/Product/9183479103559",
+  "handle": "3w8l-deep-off-fresh-cleansing-oil-205ml",
+  "title": "[3W8L] Deep Off & Fresh Cleansing Oil 205ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182447272007",
+  "handle": "apieu-deep-clean-cleansing-oil-160ml",
+  "title": "[Apieu] DEEP CLEAN CLEANSING OIL 160ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Removes blackheads and dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9182418698311",
+  "handle": "atrue-origin-pure-balancing-cleansing-oil-150ml",
+  "title": "[Atrue] Origin Pure Balancing Cleansing Oil 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186080292935",
+  "handle": "banilaco-clean-it-zero-cleansing-balm-original-100ml",
+  "title": "[BanilaCo] Clean It Zero Cleansing Balm Original 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing balm, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186167128135",
+  "handle": "beautyofjoseon-ginseng-cleansing-oil-210ml",
+  "title": "[BeautyOfJoseon] Ginseng Cleansing Oil 210ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183882149959",
+  "handle": "belif-super-drops-vita-deep-cleansing-oil-150ml",
+  "title": "[Belif] Super Drops Vita Deep Cleansing Oil 150ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"remove... blackheads (38%), whiteheads (61%)\"; \"skin-dulling impurities\""
+ },
+ {
+  "id": "gid://shopify/Product/9186181742663",
+  "handle": "beplain-mung-bean-cleansing-oil-200ml",
+  "title": "[Beplain] Mung Bean Cleansing Oil 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleansing oil, vague extract claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186540748871",
+  "handle": "by-juccy-vinoberry-blended-cleansing-oil-150ml",
+  "title": "[By juccy] Vinoberry Blended Cleansing Oil 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183852658759",
+  "handle": "dr-althea-pure-grinding-cleansing-balm-50ml",
+  "title": "[Dr.Althea] Pure Grinding Cleansing Balm 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no text; centella/madecassoside low in list"
+ },
+ {
+  "id": "gid://shopify/Product/9181795909703",
+  "handle": "dr-ceuracle-pro-balance-pure-cleansing-oil-155ml",
+  "title": "[Dr.Ceuracle] Pro Balance Pure Cleansing Oil 155ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186179514439",
+  "handle": "dr-g-green-deep-cleansing-oil-210ml",
+  "title": "[Dr.G] Green Deep Cleansing Oil 210ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"BHA/Multi-probios It treats blackheads and whiteheads\""
+ },
+ {
+  "id": "gid://shopify/Product/9183850233927",
+  "handle": "fully-green-tomato-cleansing-oil-250ml",
+  "title": "[FULLY] Green Tomato Cleansing Oil 250ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183628165191",
+  "handle": "hyggee-soft-reset-green-cleansing-balm-100ml",
+  "title": "[HYGGEE] Soft Reset Green Cleansing Balm 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "generic text, cleansing balm"
+ },
+ {
+  "id": "gid://shopify/Product/9185451081799",
+  "handle": "hanyul-pure-artemisia-cleansing-oil-200ml",
+  "title": "[Hanyul] Pure Artemisia Cleansing Oil 200ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Removes blackheads and dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9186190557255",
+  "handle": "hera-deep-cleansing-oil-225ml",
+  "title": "[Hera] Deep Cleansing Oil 225ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183857475655",
+  "handle": "imfrom-fig-cleansing-oil-200ml",
+  "title": "[ImFrom] Fig Cleansing Oil 200ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Protease... help reduce sebum, whiteheads and blackheads, promoting a smoother complexion\""
+ },
+ {
+  "id": "gid://shopify/Product/9183215484999",
+  "handle": "mixsoon-bean-cleansing-oil-100ml",
+  "title": "[MIXSOON] Bean Cleansing Oil 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, \"all skin types\", no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183211257927",
+  "handle": "mixsoon-bean-cleansing-oil-195ml_brand",
+  "title": "[MIXSOON] Bean Cleansing Oil 195ml_Brand",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183479365703",
+  "handle": "morandi-park-rice-lees-cleansing-balm-100ml",
+  "title": "[MORANDI PARK] Rice Lees Cleansing Balm 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleansing balm, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186174926919",
+  "handle": "ma-nyo-pure-cleansing-oil-200ml",
+  "title": "[Ma:nyo] Pure Cleansing Oil 200ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"melts away blackheads and whiteheads without clogging pores\""
+ },
+ {
+  "id": "gid://shopify/Product/9186368684103",
+  "handle": "numbuzin-no-1-easy-peasy-cleansing-oil-200ml",
+  "title": "[Numbuzin] No.1 Easy Peasy Cleansing Oil 200ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"melts away your excess sebum, blackheads, whiteheads\""
+ },
+ {
+  "id": "gid://shopify/Product/9182431936583",
+  "handle": "purito-from-green-cleansing-oil-200ml",
+  "title": "[Purito] From Green Cleansing Oil 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9185449771079",
+  "handle": "pyunkangyul-deep-cleansing-oil-290ml",
+  "title": "[PyunkangYul] Deep Cleansing Oil 290ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no text, plain cleansing oil"
+ },
+ {
+  "id": "gid://shopify/Product/9186079899719",
+  "handle": "roundlab-1025-dokdo-cleansing-oil-200ml",
+  "title": "[ROUNDLAB] 1025 Dokdo Cleansing oil 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186078490695",
+  "handle": "su-m37-skin-saver-essential-clear-cleansing-oil-250ml",
+  "title": "[Su:m37] Skin Saver Essential Clear Cleansing Oil 250ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186014724167",
+  "handle": "sulwhasoo-gentle-cleansing-oil-200ml",
+  "title": "[Sulwhasoo] Gentle Cleansing Oil 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing oil, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9181890150471",
+  "handle": "celimax-ji-woo-gae-one-step-mild-cleansing-pad-60pads",
+  "title": "[celimax] Ji Woo Gae One Step Mild Cleansing Pad 60pads",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleansing pad, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186181644359",
+  "handle": "banilaco-clean-it-zero-pure-cleansing-water-310ml",
+  "title": "[Banilaco] Clean it Zero Pure Cleansing Water 310ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing water, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186363277383",
+  "handle": "banilaco-lip-eye-remover-100ml",
+  "title": "[Banilaco] Lip & Eye Remover 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "lip & eye makeup remover"
+ },
+ {
+  "id": "gid://shopify/Product/9183576850503",
+  "handle": "clinfinite-fermented-rice-mild-acidic-bubble-cleansing-water-300ml",
+  "title": "[Clinfinite] Fermented Rice Mild Acidic Bubble Cleansing Water 300ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "no text, plain cleansing water"
+ },
+ {
+  "id": "gid://shopify/Product/9183710904391",
+  "handle": "dr-petit-mild-cleansing-water-300ml",
+  "title": "[Dr.petit] Mild Cleansing Water 300ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing water, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9181412753479",
+  "handle": "pyunkangyul-low-ph-cleansing-water-290ml",
+  "title": "[PyunkangYul] Low pH Cleansing Water 290ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "no text, plain cleansing water"
+ },
+ {
+  "id": "gid://shopify/Product/9182441439303",
+  "handle": "tonymoly-the-black-tea-london-classic-cleansing-cream-200ml",
+  "title": "[TONYMOLY] The Black Tea London Classic Cleansing Cream 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing cream, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186082455623",
+  "handle": "thesaem-healing-tea-garden-green-tea-cleansing-water-300ml",
+  "title": "[theSAEM] Healing Tea Garden Green Tea Cleansing Water 300ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "cleansing water, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186531475527",
+  "handle": "dr-ceuracle-pro-balance-night-enzyme-wash-50g",
+  "title": "[Dr.Ceuracle] PRO BALANCE NIGHT ENZYME WASH 50g",
+  "concerns": [
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"unnecessary dead skin cells for refined and clean skin\"; clogged pores"
+ },
+ {
+  "id": "gid://shopify/Product/9183479529543",
+  "handle": "morandi-park-grain-enzyme-powder-cleanser-60g",
+  "title": "[MORANDI PARK] Grain Enzyme Powder Cleanser 60g",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"soothing dead skin cells and refining skin texture\""
+ },
+ {
+  "id": "gid://shopify/Product/9183564726343",
+  "handle": "beautyofjoseon-red-bean-water-gel-100ml",
+  "title": "[BeautyOfJoseon] Red Bean Water Gel 100ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic text, no claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186523217991",
+  "handle": "cellfusionc-centecassol-ointment-40ml",
+  "title": "[CellFusionC] Centecassol Ointment 40ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Centella... aids skin regeneration... care for damaged skin... inflammation scars\""
+ },
+ {
+  "id": "gid://shopify/Product/9186475737159",
+  "handle": "cellfusionc-red-ultimate-cream-50ml",
+  "title": "[CellFusionC] Red Ultimate Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Firms and tightens sagging skin\"; \"enhancing radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9183888506951",
+  "handle": "delere-caviar-pdrn-lift-neck-cream-60ml",
+  "title": "[DELERE] CAVIAR PDRN Lift Neck Cream 60ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"A lift cream. For wrinkles already there.\""
+ }
+]
