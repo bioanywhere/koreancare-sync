@@ -3,6 +3,7 @@
 // their own profile. The profile is stored as an app-owned customer metafield ($app:beauty_profile.data, json).
 // Nothing is stored on this server and request bodies are never logged.
 // Env: SHOPIFY_SHOP (xxx.myshopify.com), SHOPIFY_CLIENT_ID, SHOPIFY_CLIENT_SECRET.
+// Also: the customer's default shipping address in Shopify's address book (see address() below).
 const crypto = require('crypto');
 const API = '2025-10';
 const NS = '$app:beauty_profile', KEY = 'data';
@@ -205,6 +206,41 @@ async function market(req, send, shop, secret, id, body) {
   return send(400, { error: 'bad_action' });
 }
 
+/* ---- Shipping address (My Beauty Profile > Shipping address, assets/bp-address.js) ----
+   The customer's DEFAULT address in Shopify's own address book (the one checkout and subscriptions use). Nothing
+   is stored here or in the profile metafield. Only the signed-in customer (logged_in_customer_id, signed by
+   Shopify) can read or change their own address. Fields are Shopify's MailingAddressInput, with country and
+   province as ISO / Shopify codes. */
+const ADDR = 'id firstName lastName company address1 address2 city provinceCode countryCodeV2 zip phone formatted(withName: true, withCompany: true)';
+const pubAddr = (a) => (a ? { firstName: a.firstName || '', lastName: a.lastName || '', company: a.company || '', address1: a.address1 || '', address2: a.address2 || '', city: a.city || '', provinceCode: a.provinceCode || '', countryCode: a.countryCodeV2 || '', zip: a.zip || '', phone: a.phone || '', formatted: a.formatted || [] } : null);
+function cleanAddr(a) {
+  if (!a || typeof a !== 'object') return null;
+  const s = (v, n) => (typeof v === 'string' ? v.replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n) : '');
+  const o = { firstName: s(a.firstName, 100), lastName: s(a.lastName, 100), company: s(a.company, 100), address1: s(a.address1, 255), address2: s(a.address2, 255), city: s(a.city, 100), zip: s(a.zip, 20), phone: s(a.phone, 30) };
+  const cc = s(a.countryCode, 2).toUpperCase(), pc = s(a.provinceCode, 10).toUpperCase();
+  if (!/^[A-Z]{2}$/.test(cc)) return null;
+  o.countryCode = cc;
+  if (pc) { if (!/^[A-Z0-9-]{1,10}$/.test(pc)) return null; o.provinceCode = pc; }
+  if (!o.lastName || !o.address1 || !o.city) return null;
+  if (o.phone && !/^\+?[0-9 ().-]{6,30}$/.test(o.phone)) return null;
+  return o;
+}
+async function address(req, send, shop, owner, body) {
+  const d = await gql(shop, `query($id:ID!){customer(id:$id){defaultAddress{${ADDR}} addressesV2(first:50){nodes{id}}}}`, { id: owner });
+  const c = d.customer || {}, cur = c.defaultAddress, count = ((c.addressesV2 || {}).nodes || []).length;
+  if (req.method === 'GET') return send(200, { signedIn: true, address: pubAddr(cur), count });
+  const a = cleanAddr(body.address);
+  if (!a) return send(400, { error: 'bad_address' });
+  const r = cur
+    ? (await gql(shop, `mutation($c:ID!,$i:ID!,$a:MailingAddressInput!){customerAddressUpdate(customerId:$c,addressId:$i,address:$a,setAsDefault:true){address{${ADDR}} userErrors{field message}}}`, { c: owner, i: cur.id, a })).customerAddressUpdate
+    : (await gql(shop, `mutation($c:ID!,$a:MailingAddressInput!){customerAddressCreate(customerId:$c,address:$a,setAsDefault:true){address{${ADDR}} userErrors{field message}}}`, { c: owner, a })).customerAddressCreate;
+  if (r.userErrors && r.userErrors.length) {
+    // field names only (e.g. "zip", "phone"); Shopify's messages are shown as they are
+    return send(422, { error: 'invalid', fields: r.userErrors.map((e) => ({ field: Array.isArray(e.field) ? String(e.field[e.field.length - 1]) : '', message: String(e.message || '').slice(0, 200) })) });
+  }
+  return send(200, { signedIn: true, saved: true, address: pubAddr(r.address), count: cur ? count : count + 1 });
+}
+
 module.exports = async (req, res) => {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store, private');
@@ -220,6 +256,7 @@ module.exports = async (req, res) => {
     if ((req.method === 'GET' && q.market) || (req.method === 'POST' && mbody && typeof mbody === 'object' && mbody.market)) return await market(req, send, shop, secret, known ? String(id) : '', mbody || {});
     if (!known) return send(200, { signedIn: false });
     const owner = 'gid://shopify/Customer/' + id;
+    if ((req.method === 'GET' && q.addr) || (req.method === 'POST' && mbody && typeof mbody === 'object' && mbody.addr === 'save')) return await address(req, send, shop, owner, mbody || {});
 
     if (req.method === 'GET') {
       const d = await gql(shop, 'query($id:ID!,$ns:String!,$key:String!){customer(id:$id){metafield(namespace:$ns,key:$key){value}}}', { id: owner, ns: NS, key: KEY });
