@@ -1,1 +1,1 @@
-{ "rewrites": [{ "source": "/(.*)", "destination": "/api/profile" }] }
+{ "rewrites": [{ "source": "/(.*)", "has": [{ "type": "query", "key": "addr" }], "destination": "/api/address" }, { "source": "/(.*)", "destination": "/api/profile" }] }
