@@ -13,7 +13,7 @@
   var L = {
     tiles_h: t('What would you like to build?', '¿Qué quieres crear?'),
     steps: t('steps', 'pasos'), start: t('Start', 'Empezar'), cont: t('Continue', 'Continuar'), ready: t('Ready', 'Lista'),
-    all_r: t('Close', 'Cerrar'), step: t('Step', 'Paso'), of: t('of', 'de'),
+    all_r: t('Close', 'Cerrar'), back_r: t('All routines', 'Todas las rutinas'), step: t('Step', 'Paso'), of: t('of', 'de'),
     prev: t('Previous step', 'Paso anterior'), next_s: t('Next step', 'Siguiente paso'), more: t('More steps', 'Más pasos'), back_s: t('Earlier steps', 'Pasos anteriores'),
     choose: t('Choose products', 'Elegir productos'), choosing: t('Choosing…', 'Eligiendo…'),
     product: t('product', 'producto'), products: t('products', 'productos'), all: t('All', 'Todo'),
@@ -265,8 +265,8 @@
     var A = area(a), w = W(a), L2 = steps(a), T = req(a).length, n = done(a), ps = picks(a);
     if (!w.cur || !L2.some(function (s) { return s.k === w.cur; })) { var f = L2.filter(function (s) { return !has(a, s.k); })[0]; w.cur = (f || L2[0]).k; }
     var s = L2.filter(function (x) { return x.k === w.cur; })[0], i = L2.indexOf(s);
-    var h = '<div class="bp-wz__hd" aria-label="' + esc(A.title) + '"><button type="button" class="bp-wz__back" data-wz="home">' + ic('x', 16) + L.all_r + '</button>' +       // the open card above names the routine, so no title here
-      '</div>' + (a === 'skin' ? timesHtml() : '');
+    var h = '<button type="button" class="bp-wz__back" data-wz="home">' + ic('back', 16) + L.back_r + '</button>' +       // the routine opens as its own view; back returns to the routine cards
+      '<div class="bp-wz__hd"><span class="bp-wz__ti">' + ic(a, 20) + '</span><span class="bp-wz__tx"><b>' + esc(A.title) + '</b><small>' + esc(A.sub) + '</small></span></div>' + (a === 'skin' ? timesHtml() : '');
     var m = msg[a] || '';
     h += '<div class="bp-wz__prog"><div class="bp-wz__bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + T + '" aria-valuenow="' + n + '" aria-label="' + esc(n + ' ' + L.of + ' ' + T + ' ' + L.steps + ' · ' + plural(ps.length) + ' · ' + money(total(ps))) + '"><i style="width:' + (n / T * 100) + '%"></i></div></div>';
     if (m === 'added') h += '<p class="bp-wz__msg" role="status">' + L.added + ' · <a href="' + esc(C.cart || base + 'cart') + '">' + L.view_cart + '</a></p>';
@@ -318,7 +318,7 @@
     var key = view ? view + ':' + (view === 'skin' ? S.time : '') : '', oldC = app.querySelector('.bp-wz__cards');
     var ae = document.activeElement, fsel = '';
     if (ae && ae !== app && app.contains(ae)) FA.forEach(function (n) { var v = ae.getAttribute(n); if (v != null) fsel += '[' + n + '="' + v.replace(/"/g, '\\"') + '"]'; });
-    var tmp = document.createElement('div'); tmp.innerHTML = home() + (view ? wizard(view) : '');       // the cards stay; the chosen routine opens below them
+    var tmp = document.createElement('div'); tmp.innerHTML = view ? wizard(view) : home();       // a routine replaces the cards; All routines brings them back
     var nc = tmp.querySelector('.bp-wz__cards');
     var A2 = Array.prototype.slice;
     if (oldC && nc && key && app.getAttribute('data-wz-k') === key && oldC.children.length === nc.children.length) {
@@ -349,7 +349,6 @@
     ovSync();
     if (swapT) { swapT = false; app.classList.add('is-swap'); setTimeout(function () { app.classList.remove('is-swap'); }, 800); }      // steps slide in when morning / evening changes
   }
-  function toWiz() { var w = app.querySelector('.bp-wz__back'), r = w && w.getBoundingClientRect(); if (r && (r.top < 0 || r.top > window.innerHeight * .6)) w.scrollIntoView({ block: 'start', behavior: 'smooth' }); }      // bring the opened routine into view
   function top() { var r = root.getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * .5) root.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   /* Add all to cart, the same way the shop's Add to cart works: product pictures fly to the cart icon, and the theme's
      cart event (CartLinesUpdateEvent from @shopify/events) updates the cart count and drawer straight away. */
@@ -418,8 +417,8 @@
     if (a) msg[a] = msg[a] === 'adding' ? 'adding' : '';
     if (act === 'ql') { qlOpen(a, s, b.getAttribute('data-h')); return; }
     if (act === 'cmpsel') { if (sel(a, s).length < 2) { msgCmp(b); return; } cmpK = a + ':' + s; cmpOpen = true; ovFocus = '.bp-wz__cmp [data-q="cmpclose"]'; ovSync(); return; }
-    if (act === 'open') { var na = b.getAttribute('data-a'); view = view === na ? null : na; render(); if (view) toWiz(); return; }
-    if (act === 'home') { view = null; render(); var ts = app.querySelector('.bp-wz__tiles'); if (ts && ts.getBoundingClientRect().top < 0) ts.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+    if (act === 'open') { view = b.getAttribute('data-a'); render(); top(); var bk = app.querySelector('.bp-wz__back'); if (bk) bk.focus({ preventScroll: true }); return; }
+    if (act === 'home') { var was = view; view = null; render(); top(); var tl = was && app.querySelector('.bp-wz__tile[data-a="' + was + '"]'); if (tl) tl.focus({ preventScroll: true }); return; }
     if (act !== 'tk' && act !== 'nk' && act !== 'clr' && act !== 'pop') pop = null;
     if (act === 'go') { if (s) w.cur = s; }
     else if (act === 'pop') { pop = pop === b.getAttribute('data-k') ? null : b.getAttribute('data-k'); popNew = !!pop; render(); popNew = false; if (pop) { var o = app.querySelector('.bp-wz__pop [role="checkbox"]'); if (o) o.focus({ preventScroll: true }); } else { var pb = app.querySelector('.bp-wz__fp[data-k="' + b.getAttribute('data-k') + '"]'); if (pb) pb.focus({ preventScroll: true }); } return; }
