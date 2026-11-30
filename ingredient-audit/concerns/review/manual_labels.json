@@ -18,6 +18,69 @@
   "evidence": "suitable for all skin types, including sensitive and acne-prone skin",
   "approved": "2026-11-30 owner (skin types, option A)"
  },
+ "anua-3-ceramide-panthenol-moisture-barrier-cream-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type - Normal ... designed to soothe sensitive skin",
+  "source": "https://anua.us/products/3-ceramide-panthenol-moisture-barrier-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "anua-heartleaf-70-intense-calming-cream-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Formulated for all skin types including sensitive and dry skin",
+  "source": "https://anua.us/products/heartleaf-70-intense-calming-cream-50ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "anua-heartleaf-pore-clay-pack-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Oily Skin",
+  "source": "https://www.nahdionline.com/en-sa/anua-heartleaf-pore-clay-pack-100ml/pdp/103226838",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "anua-niacinamide-5-txa-brightening-pad-210ml-60ea": {
+  "concerns": [],
+  "skin_types": [
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type - Normal",
+  "source": "https://anua.com/products/niacinamide-5-txa-brightening-pad",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "anua-pdrn-hyaluronic-acid-100-moisturizing-cream-60ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "For normal skin",
+  "source": "https://www.ulta.com/p/pdrn-hyaluronic-acid-100-moisturizing-cream-pimprod2053248",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "anua-pdrn-hyaluronic-acid-hydrating-capsule-mist-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, and Sensitive",
+  "source": "https://www.sephora.com/ca/en/product/anua-pdrn-hyaluronic-acid-hydrating-capsule-mist-P521544",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "anua-peach-77-niacin-essence-toner-250ml": {
   "concerns": [
    "rough-texture",
@@ -32,10 +95,34 @@
   "concerns": [
    "blemish-prone-skin"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "normal"
+  ],
   "confidence": "medium",
   "evidence": "hydrocolloid spot patch: \"absorb impurities, offer perfect coverage\"",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_source": "https://anua.com/products/ultra-thin-spot-cover-patch",
+  "type_quote": "Skin Type - Normal"
+ },
+ "anua-zero-cast-moisturizing-finish-sunscreen-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Gentle formula for sensitive skin",
+  "source": "https://anua.us/products/black-friday-bogo-zero-cast-moisturizing-finish-sunscreen",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "anuaretinol-0-1-caffeine-revitalizing-eye-cream-30g": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Gentle Formula for Sensitive Skin ─ Designed for sensitive skin",
+  "source": "https://anua.us/products/retinol-0-1-caffeine-revitalizing-eye-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "apieu-deep-clean-cleansing-oil-160ml": {
   "concerns": [
@@ -121,15 +208,126 @@
   "source": "https://global.amoremall.com/products/b-ready-true-tone-lotion-40ml",
   "approved": "2026-11-30 owner (low, verified online)"
  },
+ "beautyofjoseon-dynasty-cream-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "We formulated Dynasty Cream for all skin types, especially normal to dry skin.",
+  "source": "https://beautyofjoseon.com/products/dynasty-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-ginseng-essence-water-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially beneficial for dry, dull, and mature skin types",
+  "source": "https://beautyofjoseon.com/products/ginseng-essence-water",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-glow-serum-propolis-niacinamide-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Best for Dry, Combo, Normal Skin",
+  "source": "https://www.sephora.com/product/glow-serum-30ml-P517687",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-matte-sun-stick-mugwort-camelia-18g": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially recommend this formula for oily and combination skin types",
+  "source": "https://beautyofjoseon.com/collections/mugwort/products/matte-sun-stick-mugwort-camelia",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-pore-firming-serum-red-bean-pdrn-peptide-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "ideal for oily, combination, and pore-concerned skin types",
+  "source": "https://www.sephora.co.uk/p/beauty-of-joseon-red-bean-pdrn-peptide-pore-firming-serum",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-radiance-cleansing-balm-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially those with dull, dry or sensitive skin",
+  "source": "https://myer.com.au/p/beauty-of-joseon-radiance-cleansing-balm",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-red-bean-refreshing-pore-mask-140ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "recommend for anyone with oily, combination skin",
+  "source": "https://beautyofjoseon.com/products/red-bean-refreshing-pore-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-red-bean-water-gel-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "For those with oily skin, we've created 'Red Bean Water Gel'",
+  "source": "https://beautyofjoseon.com/collections/dryness/products/red-bean-water-gel",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "suitable for all skin types, especially oily and combination skin",
+  "source": "https://www.ocado.com/products/beauty-of-joseon-relief-sun-aqua-fresh-rice-b5-spf50/700765011",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "beautyofjoseon-revive-firming-moisturizer-ginseng-retinol-60ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "non-comedogenic and hypoallergenic, formulated for sensitive skin",
+  "source": "https://it.beautyofjoseon.com/products/revive-firming-moisturizer",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "beautyofjoseon-revive-serum-ginseng-snail-mucin-30ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness",
    "dryness"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "dry"
+  ],
   "confidence": "medium",
   "evidence": "\"synergy for skin elasticity\"; ginseng \"supply moisture to the skin\"",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_source": "https://www.kohls.com/product/prd-8448470/beauty-of-joseon-revive-serum.jsp",
+  "type_quote": "best for dry, tired skin that's lost its bounce"
  },
  "belif-classic-essence-increment-50-ml": {
   "concerns": [],
@@ -415,6 +613,16 @@
   "evidence": "Gentle and safe for sensitive eyes",
   "approved": "2026-11-30 owner (skin types, option A)"
  },
+ "centellian24-madeca-vitamin-15-glowing-serum-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "suitable for daily use on sensitive skin",
+  "source": "https://www.ulta.com/p/madeca-vitamin-15-glowing-serum-pimprod2059728",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "cnp-laboratory-2-step-propolis-energy-active-ampule-mask-5-sheets": {
   "concerns": [
    "dryness",
@@ -469,6 +677,37 @@
   "evidence": "\"boosts skin elasticity, hydration, and firmness\"; improve texture",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "cosrx-5-pdrn-collagen-vitalizing-hydrogel-eye-patch-60ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Normal, dry, combination, dull, dehydrated, mature skin types",
+  "source": "https://theskinfit.com/products/cosrx-5-pdrn-collagen-vitalizing-hydrogel-eye-patch",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask-3ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially beneficial for dry, dehydrated, dull, or tired-looking skin",
+  "source": "https://www.theiconic.com.au/5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask-2955522.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-ac-collection-blemish-care-sheet-mask-1ea-26g": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "All skin types, especially sensitive skin",
+  "source": "https://www.watsons.vn/en/cosrx-cosrx-ac-collection-blemish-care-sheet-mask-26ml/p/BP_218388",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "cosrx-advanced-snail-hydrogel-eye-patch-60ea": {
   "concerns": [
    "dryness"
@@ -477,6 +716,80 @@
   "confidence": "medium",
   "evidence": "\"Plump & hydrate delicate eye area\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "cosrx-advanced-snail-peptide-eye-cream-25ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry Skin, Mature Skin, Normal Skin",
+  "source": "https://www.dermstore.com/p/cosrx-advanced-snail-peptide-eye-cream-25ml/12693035/",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-advanced-snail-radiance-dual-essence-80ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin type: Dehydrated",
+  "source": "https://littlewonderland.nl/en/go/product/114065761",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-aha-bha-clarifying-treatment-toner-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Best for oily, combination and acne-prone skin",
+  "source": "https://www.adorebeauty.com.au/p/cosrx/cosrx-aha-bha-clarifying-treatment-toner-100ml.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-aloe-54-2-aqua-tone-up-sunscreen-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "suits dehydrated and rough skin and sensitive skin",
+  "source": "https://www.woolworths.co.za/prod/_/A-510883134",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-aloe-soothing-sun-cream-spf50-pa-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Sensitive Skin",
+  "source": "https://www.nahdionline.com/en-sa/cosrx-aloe-soothing-sun-cream-spf50-50-ml/pdp/102709740",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-centella-blemish-cream-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "suitable for sensitive skin prone to acne and redness",
+  "source": "https://www.basharacare.com/en_kw/cosrx-k-beauty-centella-blemish-cream-30ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-galactomyces-95-tone-balancing-essence-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Suitable for combination and sensitive skin types",
+  "source": "https://www.adorebeauty.com.au/p/cosrx/cosrx-galactomyces-95-tone-balancing-essence-100ml.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "cosrx-pdrn-exosome-skinplaning-glaze-mask-50ml": {
   "concerns": [
@@ -500,14 +813,73 @@
   "evidence": "\"removes... excess sebum while fighting acnes and blemishes\"; blackheads via exfoliation",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "cosrx-the-ceramide-skin-barrier-moisturizer-80ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Specially formulated for dry, sensitive, or irritation-prone skin",
+  "source": "https://www.cosrx.com/products/the-ceramide-skin-barrier-moisturizer",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-the-ceramide-skin-barrier-moisturizing-mist-120ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Designed for dry, sensitive or irritated skin",
+  "source": "https://www.cosrx.com/products/cosrx-the-ceramide-skin-barrier-moisturizing-mist",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-the-hyaluronic-acid-3-serum-20ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "suitable for all skin types and particularly beneficial for dry and dehydrated skin",
+  "source": "https://www.cosrx.com/products/the-hyaluronic-acid-3-serum_new-bundle",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "cosrx-the-niacinamide-15-serum-20ml": {
   "concerns": [
    "dullness-and-uneven-tone"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
   "confidence": "medium",
   "evidence": "no description; niacinamide 15% (#3)",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_source": "https://www.cosrx.com/products/the-niacinamide-15-serum-%EB%B2%88%EB%93%A4",
+  "type_quote": "for those with oily, combination, or acne-prone skin"
+ },
+ "cosrx-the-peptide-collagen-hydrogel-eye-patch-60-patches": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Dry & Dehydrated Skin ... Sensitive Skin: clinically tested for sensitive and delicate skin",
+  "source": "https://www.cosrx.com/products/the-peptide-collagen-hydrogel-eye-patch",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "cosrx-the-peptide-collagen-lifting-glow-hydrogel-mask-34g-3ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, Combination",
+  "source": "https://www.sephora.com/ca/en/product/cosrx-the-peptide-collagen-lifting-glow-hydrogel-mask-3ea-P521367",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "dalba-double-serum-all-in-one-muiti-balm-10g": {
   "concerns": [
@@ -848,6 +1220,17 @@
   "evidence": "\"deep, long-lasting hydration... support skin barrier repair\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "dr-jart-ceramidin-skin-barrier-serum-toner-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "milky serum formula that instantly quenches dry and sensitive skin types",
+  "source": "https://www.lookfantastic.com/p/dr.jart-ceramidin-skin-barrier-serum-toner-150ml/14869946/",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "entropy-51-lip-serum-3g": {
   "concerns": [
    "dryness"
@@ -1171,6 +1554,16 @@
   "confidence": "high",
   "evidence": "\"restoring skin elasticity and firmness\" with red ginseng",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "imfrom-mugwort-essence-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially recommended for acne-prone or sensitive skin that requires a calming effect",
+  "source": "https://www.miintrade.com/i-m-from/1440-mugwort-essence-8809595050610.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "imfrom-rice-glow-peel-off-mask-70g": {
   "concerns": [],
@@ -1774,6 +2167,16 @@
   "evidence": "\"hydrated, its soothing formula also gently exfoliates... dead skin cells\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "mary-may-hyaluronics-serum-80ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "All skin types, suitable for sensitive skin",
+  "source": "https://peachesandcremeshop.com/products/hyaluronics-serum-80ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "mary-may-idebenone-blackberry-complex-serum-30ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness"
@@ -1833,6 +2236,104 @@
   "confidence": "high",
   "evidence": "\"Blemishes, freckles, and dark spots - Dullness... Fine lines and wrinkles\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "medicube-collagen-jelly-cream-110ml": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Dry, Oily",
+  "source": "https://medicube.us/products/collagen-niacinamide-jelly-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-collagen-jelly-cream-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Dry, Oily",
+  "source": "https://medicube.us/products/collagen-niacinamide-jelly-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-collagen-jelly-cream-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Dry, Oily",
+  "source": "https://medicube.us/products/collagen-niacinamide-jelly-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-collagen-milk-toning-wrapping-mask-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Dry",
+  "source": "https://medicube.us/products/collagen-milk-toning-wrapping-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-collagen-night-wrapping-mask-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Oily, Dry; ideal for skin that looks dry",
+  "source": "https://medicube.us/products/collagen-night-wrapping-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-deep-lifting-peptide-eye-cream-for-face-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Who needs it: Dry skin with premature signs of aging",
+  "source": "https://www.dodoskin.com/products/medicube-deep-lifting-peptide-eye-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-deep-vita-c-capsule-serum-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Dry, Oily",
+  "source": "https://medicube.us/products/deep-vitamin-c-capsule-serum",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-deep-vita-c-daily-quick-mask-30pcs": {
+  "concerns": [],
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Combination, Dry, Oily",
+  "source": "https://medicube.us/en-se/products/deep-vita-c-daily-quick-masks",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "medicube-hyaluronic-moisturizing-capsule-cream-55g": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially suitable for dry or dehydrated-looking skin",
+  "source": "https://medicube.us/products/hyaluronic-acid-capsule-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "medicube-hypochlorous-acid-peel-shot-80ml": {
   "concerns": [
@@ -1998,6 +2499,17 @@
   "confidence": "high",
   "evidence": "\"Cooling hydration... fast soothing and deep moisture\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "mediheal-derma-plus-camellia-mask-10ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "for dry, sensitive, tired, or mature skin",
+  "source": "https://silverglass.co/en-sg/products/mediheal-derma-plus-red-camellia-mask-10ea",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "mediheal-derma-plus-green-tangerine-mask-10ea": {
   "concerns": [
@@ -2797,6 +3309,37 @@
   "evidence": "Acne-, blackhead-, and sebum-prone skin",
   "approved": "2026-11-30 owner (skin types, option A)"
  },
+ "roundlab-1025-dokdo-cleanser-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "gentle low-pH cleanser for dehydrated and sensitive skin",
+  "source": "https://roundlab.com/blogs/news/which-round-lab-cleanser-is-right-for-you",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "roundlab-1025-dokdo-cleansing-oil-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Good for Sensitive + All Skin Types",
+  "source": "https://roundlab.com/products/1025-dokdo-cleansing-oil",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "roundlab-1025-dokdo-cream-80ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "designed to deeply hydrate and nourish normal skin types",
+  "source": "https://www.target.com/p/round-lab-1025-dokdo-hydrating-face-cream-80ml/-/A-1010419417",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "roundlab-1025-dokdo-eye-cream-30ml": {
   "concerns": [
    "dryness"
@@ -2812,20 +3355,28 @@
    "rough-texture",
    "excess-oil-and-visible-pores"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "sensitive"
+  ],
   "confidence": "high",
   "evidence": "\"soothing pad... care of old dead skin cells and sebum\"",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_source": "https://littlewonderland.nl/en/go/product/146665382",
+  "type_quote": "offers moisture and relief for sensitive skin"
  },
  "roundlab-1025-dokdo-sleeping-pack-100ml": {
   "concerns": [
    "rough-texture",
    "dryness"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "sensitive"
+  ],
   "confidence": "medium",
   "evidence": "\"Reduce the steps of essence, cream, and dead skin cell care\"; PHA",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_source": "https://roundlab.com/products/1025-dokdo-sleeping-pack",
+  "type_quote": "Good for: Sensitive + All Skin Types"
  },
  "sioris-light-it-up-essener-100ml": {
   "concerns": [
@@ -2837,6 +3388,49 @@
   "evidence": "\"anti-aging essence... improve wrinkles and have whitening effects\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "skin1004-madagascar-centella-ampoule-3-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Suitable for all skin types, especially dry and delicate skin.",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-ampoule-foam-125ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitivity-prone skin",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-ampoule-foam-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitivity-prone skin",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-ampoule-foam-20ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitivity-prone skin",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
  "skin1004-madagascar-centella-azelaic-acid-10-ampoule-30ml": {
   "concerns": [],
   "skin_types": [
@@ -2845,6 +3439,127 @@
   "confidence": "stated in product text",
   "evidence": "Suitable for sensitive and troubled-looking skin",
   "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skin1004-madagascar-centella-cream-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive looking skin",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-cream-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive looking skin",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive looking skin",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-blue-serum-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-blue-serum-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-blue-serum-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-brightening-toner-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-brightening-toner",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-brightening-toner-210ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-brightening-toner",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-brightening-toner-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-brightening-toner",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-cloudy-mist-120ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-cloudy-mist",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "ideal for dry, sensitive, or reactive skin",
+  "source": "https://lyko.com/en/skin1004/skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk-200ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "skin1004-madagascar-centella-hyalu-cica-jelly-fit-ampoule-pad-60pads": {
   "concerns": [],
@@ -2855,6 +3570,300 @@
   "confidence": "stated in product text",
   "evidence": "Skin Type: Sensitive, Dry, Dull Skin",
   "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-moisture-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/madagascar-centella-hyalu-cica-moisture-cream-75ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "For Normal, Dry Skin.",
+  "source": "https://m.stylekorean.com/shop/skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick/1693892785/",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick-20g": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "For Normal, Dry Skin.",
+  "source": "https://m.stylekorean.com/shop/skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick/1693892785/",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick-7g": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "For Normal, Dry Skin.",
+  "source": "https://m.stylekorean.com/shop/skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick/1693892785/",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-sleeping-pack-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry",
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-sleeping-pack",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin type: Dry, Normal",
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-15ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin type: Dry, Normal",
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-3-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin type: Dry, Normal",
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin type: Dry, Normal",
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-twin-pack-50ml-2": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin type: Dry, Normal",
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-teca-firming-cream-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "developed for dry skin experiencing reduced firmness, fine lines",
+  "source": "https://lyko.com/en/skin1004/skin1004-madagascar-centella-hyalu-teca-firming-cream-50-ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-teca-glass-skin-milk-210ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "recommended for those who have dry or dehydrated skin",
+  "source": "https://lyko.com/en/skin1004/skin1004-madagascar-centella-hyalu-teca-glass-skin-milk-210-ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-hyalu-teca-plumping-ampoule-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Sensitive",
+  "source": "https://www.justmylook.com/products/skin1004-madagascar-centella-hyalu-teca-plumping-ampoule-50ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-clear-toner-210ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Suited for: Oily, Normal, Combination",
+  "source": "https://www.skin1004.com/products/poremizing-clear-toner",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Oily, Combination, Sensitive",
+  "source": "https://skin1004.com/products/poremizing-fresh-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-3-size": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Oily, Combination, Sensitive",
+  "source": "https://www.skin1004.com/products/poremizing-fresh-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Oily, Combination, Sensitive",
+  "source": "https://skin1004.com/products/poremizing-fresh-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Oily, Combination, Sensitive",
+  "source": "https://skin1004.com/products/poremizing-fresh-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-light-gel-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "if you have oily skin, we recommend using the Poremizing Light Gel Cream",
+  "source": "https://www.ulta.com/p/madagascar-centella-poremizing-light-gel-cream-pimprod2045886",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-poremizing-quick-clay-stick-mask-27g": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Oily, Normal, Combination",
+  "source": "https://skin1004.com/products/poremizing-quick-clay-stick-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-probio-cica-bakuchiol-eye-cream-20ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Normal",
+  "source": "https://skin1004.com/products/probio-cica-bakuchiol-eye-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-probio-cica-bakuchiol-eye-cream-twin-pack-20ml-2": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Normal",
+  "source": "https://skin1004.com/products/probio-cica-bakuchiol-eye-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-quick-calming-pad-70ea": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Combination, Oily",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-quick-calming-pad",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-quick-calming-pad-70pads-pouchver": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Combination, Oily",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-quick-calming-pad",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-soothing-cream-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-soothing-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-soothing-cream-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-soothing-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-soothing-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-soothing-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "skin1004-madagascar-centella-tea-trica-mild-peeling-gel-125ml": {
   "concerns": [],
@@ -2874,6 +3883,192 @@
   "confidence": "stated in product text",
   "evidence": "Guaranteed safety for all skin types, including sensitive acne-prone skin.",
   "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skin1004-madagascar-centella-tea-trica-relaxing-mask-1ea-24ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Oily, Sensitive",
+  "source": "https://skin1004.com/products/tea-trica-relaxing-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tea-trica-relaxing-mask-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Oily, Sensitive",
+  "source": "https://skin1004.com/products/tea-trica-relaxing-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tea-trica-relaxing-mask-5ea-24ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Oily, Sensitive",
+  "source": "https://skin1004.com/products/tea-trica-relaxing-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tea-trica-spot-cream-20ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Combination, Oily",
+  "source": "https://skin1004.com/products/tea-trica-spot-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-teca-ampoule-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive",
+   "normal"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Ideal for sensitive and normal skin types",
+  "source": "https://www.ozhairandbeauty.com/products/skin1004-madagascar-centella-teca-ampoule-50ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-teca-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "gel cream for soothing, balancing and replenishing sensitive skin",
+  "source": "https://www.justmylook.com/products/skin1004-madagascar-centella-teca-cream-75ml",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, Combination",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-boosting-toner",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, Combination",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-3-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, Combination",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, Combination",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Dry, Combination",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Normal, Combination",
+  "source": "https://skin1004.com/products/madagascar-centella-tone-brightening-capsule-cream-75m",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-cleansing-gel-foam-125ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Combination, Oily",
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-cleansing-gel-foam",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-glow-mask-1ea-25ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Normal, Combination",
+  "source": "https://skin1004.com/products/tone-brightening-glow-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-glow-mask-2-size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Normal, Combination",
+  "source": "https://skin1004.com/products/tone-brightening-glow-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-madagascar-centella-tone-brightening-glow-mask-5ea-25ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Dry, Normal, Combination",
+  "source": "https://skin1004.com/products/tone-brightening-glow-mask",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "skin1004-spot-cover-patch-22ea": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: Normal, Sensitive, Oily",
+  "source": "https://www.skin1004.com/products/tea-trica-spot-cover-patch-copy",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "skin1004-zombie-beauty-by-skin1004-mummy-pack-activator-kit-2g-x-8ea-3-5ml-x-8ea": {
   "concerns": [
@@ -3143,6 +4338,16 @@
   "confidence": "high",
   "evidence": "\"visibly improve wrinkles, promote a more lifted appearance\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "sulwhasoo-essential-comfort-firming-cream-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "Skin Type: All Skin Types, Dry Skin",
+  "source": "https://us.sulwhasoo.com/products/essential-comfort-firming-cream",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "sulwhasoo-first-care-activating-mask-23g-5ea": {
   "concerns": [
@@ -3577,6 +4782,48 @@
   "confidence": "medium",
   "evidence": "\"enhances skin elasticity with anti-aging effect... hydrates\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "torriden-balanceful-cica-toner-pad-60pcs": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "all skin types, especially sensitive, irritated or blemish-prone skin",
+  "source": "https://www.adorebeauty.com.au/p/torriden/torriden-balanceful-cica-toner-pad.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "torriden-dive-in-low-molecular-hyaluronic-acid-cleansing-foam-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "perfect for dry or sensitive skin types",
+  "source": "https://www.sephora.com/product/dive-in-cleansing-foam-P517660",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "torriden-dive-in-low-molecular-hyaluronic-acid-mask-sheet-10ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "all skin types but especially dry, dehydrated, or dull skin",
+  "source": "https://www.adorebeauty.com.au/p/torriden/torriden-dive-in-low-molecular-hyaluronic-acid-mask-10pc.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
+ },
+ "torriden-dive-in-low-molecular-hyaluronic-acid-soothing-cream-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "skin type stated by brand/retailer online",
+  "evidence": "especially dehydrated, sensitive, or combination skin",
+  "source": "https://www.adorebeauty.com.au/p/torriden/torriden-dive-in-low-molecular-hyaluronic-acid-soothing-cream.html",
+  "approved": "2026-11-30 owner (skin types researched online)"
  },
  "unleashia-unleashia-niacinamide-banana-sun-serum-40ml": {
   "concerns": [

@@ -1,0 +1,922 @@
+{
+ "dr-jart-ceramidin-skin-barrier-serum-toner-150ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.lookfantastic.com/p/dr.jart-ceramidin-skin-barrier-serum-toner-150ml/14869946/",
+  "quote": "milky serum formula that instantly quenches dry and sensitive skin types"
+ },
+ "sulwhasoo-essential-comfort-firming-cream-75ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://us.sulwhasoo.com/products/essential-comfort-firming-cream",
+  "quote": "Skin Type: All Skin Types, Dry Skin"
+ },
+ "centellian24-madeca-vitamin-15-glowing-serum-30ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.ulta.com/p/madeca-vitamin-15-glowing-serum-pimprod2059728",
+  "quote": "suitable for daily use on sensitive skin"
+ },
+ "imfrom-mugwort-essence-150ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.miintrade.com/i-m-from/1440-mugwort-essence-8809595050610.html",
+  "quote": "especially recommended for acne-prone or sensitive skin that requires a calming effect"
+ },
+ "mediheal-derma-plus-camellia-mask-10ea": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://silverglass.co/en-sg/products/mediheal-derma-plus-red-camellia-mask-10ea",
+  "quote": "for dry, sensitive, tired, or mature skin"
+ },
+ "mary-may-hyaluronics-serum-80ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://peachesandcremeshop.com/products/hyaluronics-serum-80ml",
+  "quote": "All skin types, suitable for sensitive skin"
+ },
+ "cosrx-the-peptide-collagen-lifting-glow-hydrogel-mask-34g-3ea": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://www.sephora.com/ca/en/product/cosrx-the-peptide-collagen-lifting-glow-hydrogel-mask-3ea-P521367",
+  "quote": "Skin Type: Normal, Dry, Combination"
+ },
+ "cosrx-5-pdrn-collagen-vitalizing-hydrogel-eye-patch-60ea": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://theskinfit.com/products/cosrx-5-pdrn-collagen-vitalizing-hydrogel-eye-patch",
+  "quote": "Normal, dry, combination, dull, dehydrated, mature skin types"
+ },
+ "cosrx-5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask-3ea": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://www.theiconic.com.au/5-pdrn-hyaluronic-acid-vital-hydrating-hydrogel-mask-2955522.html",
+  "quote": "especially beneficial for dry, dehydrated, dull, or tired-looking skin"
+ },
+ "cosrx-ac-collection-blemish-care-sheet-mask-1ea-26g": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.watsons.vn/en/cosrx-cosrx-ac-collection-blemish-care-sheet-mask-26ml/p/BP_218388",
+  "quote": "All skin types, especially sensitive skin"
+ },
+ "cosrx-aha-bha-clarifying-treatment-toner-150ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://www.adorebeauty.com.au/p/cosrx/cosrx-aha-bha-clarifying-treatment-toner-100ml.html",
+  "quote": "Best for oily, combination and acne-prone skin"
+ },
+ "cosrx-advanced-snail-peptide-eye-cream-25ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.dermstore.com/p/cosrx-advanced-snail-peptide-eye-cream-25ml/12693035/",
+  "quote": "Skin Type: Dry Skin, Mature Skin, Normal Skin"
+ },
+ "cosrx-advanced-snail-radiance-dual-essence-80ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://littlewonderland.nl/en/go/product/114065761",
+  "quote": "Skin type: Dehydrated"
+ },
+ "cosrx-aloe-54-2-aqua-tone-up-sunscreen-50ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.woolworths.co.za/prod/_/A-510883134",
+  "quote": "suits dehydrated and rough skin and sensitive skin"
+ },
+ "cosrx-aloe-soothing-sun-cream-spf50-pa-50ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.nahdionline.com/en-sa/cosrx-aloe-soothing-sun-cream-spf50-50-ml/pdp/102709740",
+  "quote": "Skin Type: Sensitive Skin"
+ },
+ "cosrx-centella-blemish-cream-30ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.basharacare.com/en_kw/cosrx-k-beauty-centella-blemish-cream-30ml",
+  "quote": "suitable for sensitive skin prone to acne and redness"
+ },
+ "cosrx-galactomyces-95-tone-balancing-essence-100ml": {
+  "skin_types": [
+   "combination",
+   "sensitive"
+  ],
+  "source": "https://www.adorebeauty.com.au/p/cosrx/cosrx-galactomyces-95-tone-balancing-essence-100ml.html",
+  "quote": "Suitable for combination and sensitive skin types"
+ },
+ "cosrx-the-ceramide-skin-barrier-moisturizer-80ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.cosrx.com/products/the-ceramide-skin-barrier-moisturizer",
+  "quote": "Specially formulated for dry, sensitive, or irritation-prone skin"
+ },
+ "cosrx-the-ceramide-skin-barrier-moisturizing-mist-120ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.cosrx.com/products/cosrx-the-ceramide-skin-barrier-moisturizing-mist",
+  "quote": "Designed for dry, sensitive or irritated skin"
+ },
+ "cosrx-the-hyaluronic-acid-3-serum-20ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://www.cosrx.com/products/the-hyaluronic-acid-3-serum_new-bundle",
+  "quote": "suitable for all skin types and particularly beneficial for dry and dehydrated skin"
+ },
+ "cosrx-the-niacinamide-15-serum-20ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://www.cosrx.com/products/the-niacinamide-15-serum-%EB%B2%88%EB%93%A4",
+  "quote": "for those with oily, combination, or acne-prone skin"
+ },
+ "cosrx-the-peptide-collagen-hydrogel-eye-patch-60-patches": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.cosrx.com/products/the-peptide-collagen-hydrogel-eye-patch",
+  "quote": "Dry & Dehydrated Skin ... Sensitive Skin: clinically tested for sensitive and delicate skin"
+ },
+ "anua-zero-cast-moisturizing-finish-sunscreen-50ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://anua.us/products/black-friday-bogo-zero-cast-moisturizing-finish-sunscreen",
+  "quote": "Gentle formula for sensitive skin"
+ },
+ "anuaretinol-0-1-caffeine-revitalizing-eye-cream-30g": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://anua.us/products/retinol-0-1-caffeine-revitalizing-eye-cream",
+  "quote": "Gentle Formula for Sensitive Skin ─ Designed for sensitive skin"
+ },
+ "anua-3-ceramide-panthenol-moisture-barrier-cream-100ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://anua.us/products/3-ceramide-panthenol-moisture-barrier-cream",
+  "quote": "Skin Type - Normal ... designed to soothe sensitive skin"
+ },
+ "anua-heartleaf-70-intense-calming-cream-50ml": {
+  "skin_types": [
+   "sensitive",
+   "dry"
+  ],
+  "source": "https://anua.us/products/heartleaf-70-intense-calming-cream-50ml",
+  "quote": "Formulated for all skin types including sensitive and dry skin"
+ },
+ "anua-heartleaf-pore-clay-pack-100ml": {
+  "skin_types": [
+   "oily"
+  ],
+  "source": "https://www.nahdionline.com/en-sa/anua-heartleaf-pore-clay-pack-100ml/pdp/103226838",
+  "quote": "Skin Type: Oily Skin"
+ },
+ "anua-niacinamide-5-txa-brightening-pad-210ml-60ea": {
+  "skin_types": [
+   "normal"
+  ],
+  "source": "https://anua.com/products/niacinamide-5-txa-brightening-pad",
+  "quote": "Skin Type - Normal"
+ },
+ "anua-pdrn-hyaluronic-acid-100-moisturizing-cream-60ml": {
+  "skin_types": [
+   "normal"
+  ],
+  "source": "https://www.ulta.com/p/pdrn-hyaluronic-acid-100-moisturizing-cream-pimprod2053248",
+  "quote": "For normal skin"
+ },
+ "anua-pdrn-hyaluronic-acid-hydrating-capsule-mist-100ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.sephora.com/ca/en/product/anua-pdrn-hyaluronic-acid-hydrating-capsule-mist-P521544",
+  "quote": "Skin Type: Normal, Dry, and Sensitive"
+ },
+ "anua-ultra-thin-spot-cover-patch-75ea": {
+  "skin_types": [
+   "normal"
+  ],
+  "source": "https://anua.com/products/ultra-thin-spot-cover-patch",
+  "quote": "Skin Type - Normal"
+ },
+ "beautyofjoseon-dynasty-cream-50ml": {
+  "skin_types": [
+   "normal",
+   "dry"
+  ],
+  "source": "https://beautyofjoseon.com/products/dynasty-cream",
+  "quote": "We formulated Dynasty Cream for all skin types, especially normal to dry skin."
+ },
+ "beautyofjoseon-ginseng-essence-water-150ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://beautyofjoseon.com/products/ginseng-essence-water",
+  "quote": "especially beneficial for dry, dull, and mature skin types"
+ },
+ "beautyofjoseon-glow-serum-propolis-niacinamide-30ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://www.sephora.com/product/glow-serum-30ml-P517687",
+  "quote": "Best for Dry, Combo, Normal Skin"
+ },
+ "beautyofjoseon-matte-sun-stick-mugwort-camelia-18g": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://beautyofjoseon.com/collections/mugwort/products/matte-sun-stick-mugwort-camelia",
+  "quote": "especially recommend this formula for oily and combination skin types"
+ },
+ "beautyofjoseon-pore-firming-serum-red-bean-pdrn-peptide-30ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://www.sephora.co.uk/p/beauty-of-joseon-red-bean-pdrn-peptide-pore-firming-serum",
+  "quote": "ideal for oily, combination, and pore-concerned skin types"
+ },
+ "beautyofjoseon-radiance-cleansing-balm-100ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://myer.com.au/p/beauty-of-joseon-radiance-cleansing-balm",
+  "quote": "especially those with dull, dry or sensitive skin"
+ },
+ "beautyofjoseon-red-bean-refreshing-pore-mask-140ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://beautyofjoseon.com/products/red-bean-refreshing-pore-mask",
+  "quote": "recommend for anyone with oily, combination skin"
+ },
+ "beautyofjoseon-red-bean-water-gel-100ml": {
+  "skin_types": [
+   "oily"
+  ],
+  "source": "https://beautyofjoseon.com/collections/dryness/products/red-bean-water-gel",
+  "quote": "For those with oily skin, we've created 'Red Bean Water Gel'"
+ },
+ "beautyofjoseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://www.ocado.com/products/beauty-of-joseon-relief-sun-aqua-fresh-rice-b5-spf50/700765011",
+  "quote": "suitable for all skin types, especially oily and combination skin"
+ },
+ "beautyofjoseon-revive-firming-moisturizer-ginseng-retinol-60ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://it.beautyofjoseon.com/products/revive-firming-moisturizer",
+  "quote": "non-comedogenic and hypoallergenic, formulated for sensitive skin"
+ },
+ "beautyofjoseon-revive-serum-ginseng-snail-mucin-30ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://www.kohls.com/product/prd-8448470/beauty-of-joseon-revive-serum.jsp",
+  "quote": "best for dry, tired skin that's lost its bounce"
+ },
+ "roundlab-1025-dokdo-cleanser-150ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://roundlab.com/blogs/news/which-round-lab-cleanser-is-right-for-you",
+  "quote": "gentle low-pH cleanser for dehydrated and sensitive skin"
+ },
+ "roundlab-1025-dokdo-cleansing-oil-200ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://roundlab.com/products/1025-dokdo-cleansing-oil",
+  "quote": "Good for Sensitive + All Skin Types"
+ },
+ "roundlab-1025-dokdo-cream-80ml": {
+  "skin_types": [
+   "normal"
+  ],
+  "source": "https://www.target.com/p/round-lab-1025-dokdo-hydrating-face-cream-80ml/-/A-1010419417",
+  "quote": "designed to deeply hydrate and nourish normal skin types"
+ },
+ "roundlab-1025-dokdo-pad-70ea": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://littlewonderland.nl/en/go/product/146665382",
+  "quote": "offers moisture and relief for sensitive skin"
+ },
+ "roundlab-1025-dokdo-sleeping-pack-100ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://roundlab.com/products/1025-dokdo-sleeping-pack",
+  "quote": "Good for: Sensitive + All Skin Types"
+ },
+ "torriden-balanceful-cica-toner-pad-60pcs": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.adorebeauty.com.au/p/torriden/torriden-balanceful-cica-toner-pad.html",
+  "quote": "all skin types, especially sensitive, irritated or blemish-prone skin"
+ },
+ "torriden-dive-in-low-molecular-hyaluronic-acid-cleansing-foam-150ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.sephora.com/product/dive-in-cleansing-foam-P517660",
+  "quote": "perfect for dry or sensitive skin types"
+ },
+ "torriden-dive-in-low-molecular-hyaluronic-acid-mask-sheet-10ea": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://www.adorebeauty.com.au/p/torriden/torriden-dive-in-low-molecular-hyaluronic-acid-mask-10pc.html",
+  "quote": "all skin types but especially dry, dehydrated, or dull skin"
+ },
+ "torriden-dive-in-low-molecular-hyaluronic-acid-soothing-cream-100ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.adorebeauty.com.au/p/torriden/torriden-dive-in-low-molecular-hyaluronic-acid-soothing-cream.html",
+  "quote": "especially dehydrated, sensitive, or combination skin"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk-200ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://lyko.com/en/skin1004/skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk-200ml",
+  "quote": "ideal for dry, sensitive, or reactive skin"
+ },
+ "skin1004-madagascar-centella-hyalu-teca-firming-cream-50ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://lyko.com/en/skin1004/skin1004-madagascar-centella-hyalu-teca-firming-cream-50-ml",
+  "quote": "developed for dry skin experiencing reduced firmness, fine lines"
+ },
+ "skin1004-madagascar-centella-hyalu-teca-glass-skin-milk-210ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://lyko.com/en/skin1004/skin1004-madagascar-centella-hyalu-teca-glass-skin-milk-210-ml",
+  "quote": "recommended for those who have dry or dehydrated skin"
+ },
+ "skin1004-madagascar-centella-hyalu-teca-plumping-ampoule-50ml": {
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "source": "https://www.justmylook.com/products/skin1004-madagascar-centella-hyalu-teca-plumping-ampoule-50ml",
+  "quote": "Skin Type: Dry, Sensitive"
+ },
+ "skin1004-madagascar-centella-teca-ampoule-50ml": {
+  "skin_types": [
+   "sensitive",
+   "normal"
+  ],
+  "source": "https://www.ozhairandbeauty.com/products/skin1004-madagascar-centella-teca-ampoule-50ml",
+  "quote": "Ideal for sensitive and normal skin types"
+ },
+ "skin1004-madagascar-centella-teca-cream-75ml": {
+  "skin_types": [
+   "sensitive"
+  ],
+  "source": "https://www.justmylook.com/products/skin1004-madagascar-centella-teca-cream-75ml",
+  "quote": "gel cream for soothing, balancing and replenishing sensitive skin"
+ },
+ "skin1004-madagascar-centella-ampoule-3-size": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule",
+  "quote": "Suitable for all skin types, especially dry and delicate skin."
+ },
+ "skin1004-madagascar-centella-ampoule-foam-2-size": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam",
+  "quote": "Skin Type: Normal, Sensitivity-prone skin"
+ },
+ "skin1004-madagascar-centella-ampoule-foam-125ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam",
+  "quote": "Skin Type: Normal, Sensitivity-prone skin"
+ },
+ "skin1004-madagascar-centella-ampoule-foam-20ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-ampoule-foam",
+  "quote": "Skin Type: Normal, Sensitivity-prone skin"
+ },
+ "skin1004-madagascar-centella-cream-2-size": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-cream",
+  "quote": "Skin Type: Normal, Sensitive looking skin"
+ },
+ "skin1004-madagascar-centella-cream-30ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-cream",
+  "quote": "Skin Type: Normal, Sensitive looking skin"
+ },
+ "skin1004-madagascar-centella-cream-75ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-cream",
+  "quote": "Skin Type: Normal, Sensitive looking skin"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-blue-serum-2-size": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-blue-serum-30ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-blue-serum-50ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-blue-serum",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-brightening-toner-2-size": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-brightening-toner",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-brightening-toner-210ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-brightening-toner",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-brightening-toner-30ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-brightening-toner",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-cloudy-mist-120ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-cloudy-mist",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-moisture-cream-75ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/madagascar-centella-hyalu-cica-moisture-cream-75ml",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick-2-size": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://m.stylekorean.com/shop/skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick/1693892785/",
+  "quote": "For Normal, Dry Skin."
+ },
+ "skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick-20g": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://m.stylekorean.com/shop/skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick/1693892785/",
+  "quote": "For Normal, Dry Skin."
+ },
+ "skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick-7g": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://m.stylekorean.com/shop/skin1004-madagascar-centella-hyalu-cica-silky-fit-sun-stick/1693892785/",
+  "quote": "For Normal, Dry Skin."
+ },
+ "skin1004-madagascar-centella-hyalu-cica-sleeping-pack-100ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/skin1004-madagascar-centella-hyalu-cica-sleeping-pack",
+  "quote": "Skin Type: Normal, Dry"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-3-size": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "quote": "Skin type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-100ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "quote": "Skin type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-15ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "quote": "Skin type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "quote": "Skin type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-water-fit-sun-serum-twin-pack-50ml-2": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://www.skin1004.com/products/hyalu-cica-water-fit-sun-serum-uv",
+  "quote": "Skin type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-poremizing-clear-toner-210ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://www.skin1004.com/products/poremizing-clear-toner",
+  "quote": "Suited for: Oily, Normal, Combination"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-3-size": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://www.skin1004.com/products/poremizing-fresh-ampoule",
+  "quote": "Skin Type: Oily, Combination, Sensitive"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-100ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/poremizing-fresh-ampoule",
+  "quote": "Skin Type: Oily, Combination, Sensitive"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-30ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/poremizing-fresh-ampoule",
+  "quote": "Skin Type: Oily, Combination, Sensitive"
+ },
+ "skin1004-madagascar-centella-poremizing-fresh-ampoule-50ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/poremizing-fresh-ampoule",
+  "quote": "Skin Type: Oily, Combination, Sensitive"
+ },
+ "skin1004-madagascar-centella-poremizing-light-gel-cream-75ml": {
+  "skin_types": [
+   "oily"
+  ],
+  "source": "https://www.ulta.com/p/madagascar-centella-poremizing-light-gel-cream-pimprod2045886",
+  "quote": "if you have oily skin, we recommend using the Poremizing Light Gel Cream"
+ },
+ "skin1004-madagascar-centella-poremizing-quick-clay-stick-mask-27g": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/poremizing-quick-clay-stick-mask",
+  "quote": "Skin Type: Oily, Normal, Combination"
+ },
+ "skin1004-madagascar-centella-probio-cica-bakuchiol-eye-cream-20ml": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://skin1004.com/products/probio-cica-bakuchiol-eye-cream",
+  "quote": "Skin Type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-probio-cica-bakuchiol-eye-cream-twin-pack-20ml-2": {
+  "skin_types": [
+   "dry",
+   "normal"
+  ],
+  "source": "https://skin1004.com/products/probio-cica-bakuchiol-eye-cream",
+  "quote": "Skin Type: Dry, Normal"
+ },
+ "skin1004-madagascar-centella-quick-calming-pad-70ea": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-quick-calming-pad",
+  "quote": "Skin Type: Normal, Combination, Oily"
+ },
+ "skin1004-madagascar-centella-quick-calming-pad-70pads-pouchver": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-quick-calming-pad",
+  "quote": "Skin Type: Normal, Combination, Oily"
+ },
+ "skin1004-madagascar-centella-soothing-cream-2-size": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-soothing-cream",
+  "quote": "Skin Type: Normal, Sensitive"
+ },
+ "skin1004-madagascar-centella-soothing-cream-30ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-soothing-cream",
+  "quote": "Skin Type: Normal, Sensitive"
+ },
+ "skin1004-madagascar-centella-soothing-cream-75ml": {
+  "skin_types": [
+   "normal",
+   "sensitive"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-soothing-cream",
+  "quote": "Skin Type: Normal, Sensitive"
+ },
+ "skin1004-madagascar-centella-tea-trica-relaxing-mask-2-size": {
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "source": "https://skin1004.com/products/tea-trica-relaxing-mask",
+  "quote": "Skin Type: Normal, Oily, Sensitive"
+ },
+ "skin1004-madagascar-centella-tea-trica-relaxing-mask-1ea-24ml": {
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "source": "https://skin1004.com/products/tea-trica-relaxing-mask",
+  "quote": "Skin Type: Normal, Oily, Sensitive"
+ },
+ "skin1004-madagascar-centella-tea-trica-relaxing-mask-5ea-24ml": {
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "source": "https://skin1004.com/products/tea-trica-relaxing-mask",
+  "quote": "Skin Type: Normal, Oily, Sensitive"
+ },
+ "skin1004-madagascar-centella-tea-trica-spot-cream-20ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/tea-trica-spot-cream",
+  "quote": "Skin Type: Normal, Combination, Oily"
+ },
+ "skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-boosting-toner",
+  "quote": "Skin Type: Normal, Dry, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-3-size": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "quote": "Skin Type: Normal, Dry, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "quote": "Skin Type: Normal, Dry, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-30ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "quote": "Skin Type: Normal, Dry, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-capsule-ampoule",
+  "quote": "Skin Type: Normal, Dry, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-capsule-cream-75ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/madagascar-centella-tone-brightening-capsule-cream-75m",
+  "quote": "Skin Type: Dry, Normal, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-cleansing-gel-foam-125ml": {
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/skin1004-madagascar-centella-tone-brightening-cleansing-gel-foam",
+  "quote": "Skin Type: Normal, Combination, Oily"
+ },
+ "skin1004-madagascar-centella-tone-brightening-glow-mask-2-size": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/tone-brightening-glow-mask",
+  "quote": "Skin Type: Dry, Normal, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-glow-mask-1ea-25ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/tone-brightening-glow-mask",
+  "quote": "Skin Type: Dry, Normal, Combination"
+ },
+ "skin1004-madagascar-centella-tone-brightening-glow-mask-5ea-25ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://skin1004.com/products/tone-brightening-glow-mask",
+  "quote": "Skin Type: Dry, Normal, Combination"
+ },
+ "skin1004-spot-cover-patch-22ea": {
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "source": "https://www.skin1004.com/products/tea-trica-spot-cover-patch-copy",
+  "quote": "Skin Type: Normal, Sensitive, Oily"
+ },
+ "medicube-collagen-jelly-cream-2-size": {
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "source": "https://medicube.us/products/collagen-niacinamide-jelly-cream",
+  "quote": "Skin Type: Combination, Dry, Oily"
+ },
+ "medicube-collagen-jelly-cream-110ml": {
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "source": "https://medicube.us/products/collagen-niacinamide-jelly-cream",
+  "quote": "Skin Type: Combination, Dry, Oily"
+ },
+ "medicube-collagen-jelly-cream-50ml": {
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "source": "https://medicube.us/products/collagen-niacinamide-jelly-cream",
+  "quote": "Skin Type: Combination, Dry, Oily"
+ },
+ "medicube-collagen-milk-toning-wrapping-mask-75ml": {
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "source": "https://medicube.us/products/collagen-milk-toning-wrapping-mask",
+  "quote": "Skin Type: Combination, Dry"
+ },
+ "medicube-collagen-night-wrapping-mask-75ml": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://medicube.us/products/collagen-night-wrapping-mask",
+  "quote": "Skin Type: Combination, Oily, Dry; ideal for skin that looks dry"
+ },
+ "medicube-deep-lifting-peptide-eye-cream-for-face-30ml": {
+  "skin_types": [
+   "dry"
+  ],
+  "source": "https://www.dodoskin.com/products/medicube-deep-lifting-peptide-eye-cream",
+  "quote": "Who needs it: Dry skin with premature signs of aging"
+ },
+ "medicube-deep-vita-c-capsule-serum-30ml": {
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "source": "https://medicube.us/products/deep-vitamin-c-capsule-serum",
+  "quote": "Skin Type: Combination, Dry, Oily"
+ },
+ "medicube-deep-vita-c-daily-quick-mask-30pcs": {
+  "skin_types": [
+   "combination",
+   "dry"
+  ],
+  "source": "https://medicube.us/en-se/products/deep-vita-c-daily-quick-masks",
+  "quote": "Skin Type: Combination, Dry, Oily"
+ },
+ "medicube-hyaluronic-moisturizing-capsule-cream-55g": {
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "source": "https://medicube.us/products/hyaluronic-acid-capsule-cream",
+  "quote": "especially suitable for dry or dehydrated-looking skin"
+ }
+}
