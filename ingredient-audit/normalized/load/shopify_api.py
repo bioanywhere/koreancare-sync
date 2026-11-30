@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Minimal Shopify Admin GraphQL client for the ingredient load.
 
-The access token is NOT in this file or in the environment: the session's network proxy replaces the
-placeholder header value below with the real token. Reads throttleStatus on every response and waits
+No secret is in this file or in the environment. The app (Dev Dashboard "Admin API Token") gets tokens
+that last 24 hours, so the first call asks Shopify for a fresh one (client credentials grant): the client ID
+below is public, and the session's network proxy adds the client secret (a network secret for the shop host,
+saved as Basic auth: client ID / client secret). If that request fails, the placeholder header stays and the
+proxy may still inject a saved access token, as before. Reads throttleStatus on every response and waits
 when the cost bucket is low or Shopify answers THROTTLED.
 """
 import json, sys, time
@@ -11,13 +14,36 @@ import requests
 SHOP = 'vhy00t-a5.myshopify.com'
 URL = 'https://%s/admin/api/2025-10/graphql.json' % SHOP
 HEADERS = {'Content-Type': 'application/json', 'X-Shopify-Access-Token': 'proxy-injected'}
+CLIENT_ID = '8e01cd866c89fd608902c7400fdcb168'       # Dev Dashboard app "Admin API Token" (public; the secret is never here)
 _session = requests.Session()
+_tok = {'ok': False, 'tried': False}
+
+
+def _fresh_token(force=False):
+    """Ask Shopify for a 24-hour access token once per process (again after a 401). Never prints the token."""
+    if _tok['tried'] and not force:
+        return _tok['ok']
+    _tok['tried'] = True
+    try:
+        r = _session.post('https://%s/admin/oauth/access_token' % SHOP, timeout=60,
+                          data={'grant_type': 'client_credentials', 'client_id': CLIENT_ID})
+        t = r.json().get('access_token') if r.status_code == 200 else None
+    except (requests.RequestException, ValueError):
+        t = None
+    if t:
+        HEADERS['X-Shopify-Access-Token'] = t
+        _tok['ok'] = True
+    else:
+        sys.stderr.write('token request: HTTP %s (using the saved token, if any)\n' % (r.status_code if 'r' in dir() else '-'))
+    return bool(t)
 
 
 def gql(query, variables=None, tries=8):
     """Run one GraphQL call. Returns the `data` dict. Raises on transport or top-level errors."""
     body = json.dumps({'query': query, 'variables': variables or {}})
     wait = 2.0
+    _fresh_token()
+    renewed = False
     for attempt in range(tries):
         try:
             r = _session.post(URL, data=body.encode('utf-8'), headers=HEADERS, timeout=120)
@@ -29,6 +55,10 @@ def gql(query, variables=None, tries=8):
             sys.stderr.write('HTTP %d, retry in %.0fs\n' % (r.status_code, wait))
             time.sleep(float(r.headers.get('Retry-After', wait))); wait = min(wait * 2, 60)
             continue
+        if r.status_code == 401 and not renewed:
+            renewed = True
+            if _fresh_token(force=True):
+                continue
         if r.status_code != 200:
             raise RuntimeError('HTTP %d: %s' % (r.status_code, r.text[:500]))
         j = r.json()
