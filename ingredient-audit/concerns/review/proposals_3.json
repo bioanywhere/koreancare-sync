@@ -1,0 +1,1278 @@
+[
+ {
+  "id": "gid://shopify/Product/9182210818119",
+  "handle": "medicube-pdrn-pink-lift-up-mask-set-34g-4ea",
+  "title": "[Medicube] PDRN Pink Lift Up Mask Set 34g*4ea",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"help skin look more elastic... firmer\"; 5% niacinamide for uneven tone"
+ },
+ {
+  "id": "gid://shopify/Product/9183615025223",
+  "handle": "medicube-pdrn-pink-vita-coating-mask-2-size",
+  "title": "[Medicube] PDRN Pink Vita Coating Mask - 2 Size",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description; niacinamide #4"
+ },
+ {
+  "id": "gid://shopify/Product/9183586975815",
+  "handle": "medicube-pdrn-pink-vita-coating-mask-1ea",
+  "title": "[Medicube] PDRN Pink Vita Coating Mask 1EA",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic description; niacinamide #4"
+ },
+ {
+  "id": "gid://shopify/Product/9183586320455",
+  "handle": "medicube-pdrn-pink-vita-coating-mask-10ea",
+  "title": "[Medicube] PDRN Pink Vita coating Mask 10EA",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic description; niacinamide #4"
+ },
+ {
+  "id": "gid://shopify/Product/9183522521159",
+  "handle": "mediheal-derma-plus-aloe-mask-10ea",
+  "title": "[Mediheal] Derma Plus Aloe Mask 10ea",
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Cooling hydration... fast soothing and deep moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9183522455623",
+  "handle": "mediheal-derma-plus-green-tangerine-mask-10ea",
+  "title": "[Mediheal] Derma Plus Green Tangerine Mask 10ea",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Brighten and re-energize dull, uneven skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183522324551",
+  "handle": "mediheal-derma-plus-propolis-mask-10ea",
+  "title": "[Mediheal] Derma Plus Propolis Mask 10ea",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"designed to deliver hydration, nourishment, and firming effects\""
+ },
+ {
+  "id": "gid://shopify/Product/9183854035015",
+  "handle": "menokin-30-seconds-quick-bubble-mask_clear-95ml",
+  "title": "[Menokin] 30 Seconds Quick Bubble Mask_Clear 95ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"soothed skin and reduced redness... irritation relief\""
+ },
+ {
+  "id": "gid://shopify/Product/9183853969479",
+  "handle": "menokin-30-seconds-quick-bubble-mask_lift-95ml",
+  "title": "[Menokin] 30 Seconds Quick Bubble Mask_Lift 95ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"visible wrinkle improvement\"; pore volume -29.9%; radiance +42.6%"
+ },
+ {
+  "id": "gid://shopify/Product/9182175985735",
+  "handle": "menokin-30-seconds-quick-bubble-mask_repair-95ml",
+  "title": "[Menokin] 30 Seconds Quick Bubble Mask_Repair 95ml",
+  "concerns": [
+   "weakened-skin-barrier",
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"improved skin barrier and wrinkle appearance\"; moisture loss reduced"
+ },
+ {
+  "id": "gid://shopify/Product/9183637110855",
+  "handle": "po-dl-red-bean-panthenol-coolfit-gelfting-mask-4ea",
+  "title": "[PO:DL] Red Bean Panthenol Coolfit Gelfting Mask (4ea)",
+  "concerns": [
+   "redness-and-sensitivity",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"soothes the skin and improves elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9184304562247",
+  "handle": "snp-birds-nest-aqua-ampoule-mask-25ml-x-10-sheets",
+  "title": "[SNP] Bird's Nest Aqua Ampoule Mask 25ml x 10 Sheets",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"intensely hydrates the skin\"; \"improve skin texture\""
+ },
+ {
+  "id": "gid://shopify/Product/9185774960711",
+  "handle": "somebymi-red-diamond-ampoule-mask-x-10ea",
+  "title": "[SomeByMi] RED DIAMOND AMPOULE MASK X 10EA",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; only humectants and low-placed actives"
+ },
+ {
+  "id": "gid://shopify/Product/9186080161863",
+  "handle": "su-m37-water-full-timeless-water-gel-mask-3-step-10pcs",
+  "title": "[Su:m37] Water-full Timeless Water Gel Mask 3 Step 10pcs",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"providing... comprehensive moisturizing care\" (moisture set)"
+ },
+ {
+  "id": "gid://shopify/Product/9186015019079",
+  "handle": "sulwhasoo-clarifying-mask-120ml",
+  "title": "[Sulwhasoo] Clarifying Mask 120ml",
+  "concerns": [
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"improve rough skin caused by... dead skin\"; reduces appearance of pores"
+ },
+ {
+  "id": "gid://shopify/Product/9186143338567",
+  "handle": "sulwhasoo-first-care-activating-mask-23g-5ea",
+  "title": "[Sulwhasoo] First Care Activating Mask 23g*5ea",
+  "concerns": [
+   "rough-texture",
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"helps sooth and clear skin texture\"; \"Deeply hydrates and soothes\""
+ },
+ {
+  "id": "gid://shopify/Product/9183663390791",
+  "handle": "the-lab-by-blanc-doux-green-flavonoid™-2-0-mask-10p",
+  "title": "[THE LAB by BLANC DOUX] Green Flavonoid™ 2.0 Mask 10p",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"STRONG SKIN CALMING ABILITY (2X CICA)\""
+ },
+ {
+  "id": "gid://shopify/Product/9186018689095",
+  "handle": "thefaceshop-real-nature-mask-sheet-lemon-x-10pc",
+  "title": "[Thefaceshop] REAL NATURE MASK SHEET LEMON x 10pc",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; no clear concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182207606855",
+  "handle": "vt-cosmetics-az-care-lock-mask-100mlvt-cosmetics-az-care-lock-mask-100ml",
+  "title": "[VT Cosmetics] AZ Care Lock Mask 100ml[VT Cosmetics] AZ Care Lock Mask 100ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "excess-oil-and-visible-pores",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"targeted care for blemishes and enlarged pores... calms irritated skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183819071559",
+  "handle": "vt-cosmetics-cryo-ice-mask-320g-30ea",
+  "title": "[VT Cosmetics] Cryo Ice Mask 320g*30ea",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"quickly soothes, calms\"; \"skin-brightening... niacinamide and glutathione\""
+ },
+ {
+  "id": "gid://shopify/Product/9181301440583",
+  "handle": "vt-cosmetics-pdrn-hydrogel-mask-2type",
+  "title": "[VT Cosmetics] PDRN Hydrogel Mask - 2type",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"deep hydration and revitalization... radiant\"; \"stimulate collagen production\""
+ },
+ {
+  "id": "gid://shopify/Product/9183327191111",
+  "handle": "vt-cosmetics-pdrn-hydrogel-mask-1ea",
+  "title": "[VT Cosmetics] PDRN Hydrogel Mask 1EA",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"deep hydration and revitalization... radiant\"; \"stimulate collagen production\""
+ },
+ {
+  "id": "gid://shopify/Product/9183327223879",
+  "handle": "vt-cosmetics-pdrn-hydrogel-mask-4ea",
+  "title": "[VT Cosmetics] PDRN Hydrogel Mask 4EA",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"deep hydration and revitalization... radiant\"; \"stimulate collagen production\""
+ },
+ {
+  "id": "gid://shopify/Product/9183584452679",
+  "handle": "celimax-the-real-noni-energy-ampoule-mask-2-size",
+  "title": "[celimax] The Real Noni Energy Ampoule Mask - 2 Size",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"boosts deep hydration and glow\""
+ },
+ {
+  "id": "gid://shopify/Product/9181860134983",
+  "handle": "celimax-the-real-noni-energy-ampoule-mask-10ea",
+  "title": "[celimax] The Real Noni Energy Ampoule Mask 10ea",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"boosts deep hydration and glow\""
+ },
+ {
+  "id": "gid://shopify/Product/9183584321607",
+  "handle": "celimax-the-real-noni-energy-ampoule-mask-1ea",
+  "title": "[celimax] The Real Noni Energy Ampoule Mask 1ea",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description; humectants and panthenol #8 only"
+ },
+ {
+  "id": "gid://shopify/Product/9184480198727",
+  "handle": "hanyul-moonlight-citron-sleeping-mask-60ml",
+  "title": "[Hanyul] Moonlight Citron Sleeping Mask 60ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Citron vita C Complex\" antioxidant; niacinamide #8"
+ },
+ {
+  "id": "gid://shopify/Product/9186083078215",
+  "handle": "roundlab-1025-dokdo-sleeping-pack-100ml",
+  "title": "[ROUNDLAB] 1025 Dokdo Sleeping pack 100ml",
+  "concerns": [
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Reduce the steps of essence, cream, and dead skin cell care\"; PHA"
+ },
+ {
+  "id": "gid://shopify/Product/9186298953799",
+  "handle": "dr-ceuracle-gangwha-rice-granule-pack-115g",
+  "title": "[Dr.Ceuracle] Gangwha Rice Granule Pack 115g",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"strong brightening and anti-aging effects\""
+ },
+ {
+  "id": "gid://shopify/Product/9186308227143",
+  "handle": "dr-ceuracle-jeju-matcha-clay-pack-115g",
+  "title": "[Dr.Ceuracle] Jeju Matcha Clay Pack 115g",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"tighten enlarged pores\"; \"purifying and detoxifying dull skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183830704199",
+  "handle": "etudehouse-play-multi-eyes-6-8g-milky-berry",
+  "title": "[Etudehouse] Play Multi Eyes  6.8g - Milky berry",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "eyeshadow palette, not skincare"
+ },
+ {
+  "id": "gid://shopify/Product/9183849185351",
+  "handle": "fully-green-tomato-clay-mask-cleanser-120ml",
+  "title": "[FULLY] Green Tomato Clay Mask Cleanser 120ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"removes sebum and residue, helping to smooth rough skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183849545799",
+  "handle": "fully-rice-dough-modeling-mask-4ea",
+  "title": "[FULLY] Rice-Dough Modeling Mask 4ea",
+  "concerns": [
+   "dryness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"rich hydration and strengthen the skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9183568625735",
+  "handle": "medicube-kojic-acid-turmeric-night-wrapping-mask-75ml",
+  "title": "[Medicube] Kojic Acid Turmeric Night Wrapping Mask 75ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; kojic acid in title, niacinamide #5"
+ },
+ {
+  "id": "gid://shopify/Product/9183566790727",
+  "handle": "medicube-pdrn-pink-caffeine-overnight-wrapping-mask-75ml",
+  "title": "[Medicube] PDRN Pink Caffeine Overnight Wrapping Mask 75ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic description; niacinamide #5"
+ },
+ {
+  "id": "gid://shopify/Product/9183638093895",
+  "handle": "po-dl-rice-glutathione-hydromask-4ea",
+  "title": "[PO:DL] Rice Glutathione HydroMask (4ea)",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"helps improve the look of dull skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183340167239",
+  "handle": "skin1004-zombie-beauty-by-skin1004-witch-pack-4g-16ea",
+  "title": "[Skin1004] ZOMBIE BEAUTY by SKIN1004 Witch Pack 4g*16ea",
+  "concerns": [
+   "dryness",
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"replenishes hydration and improves skin texture\"; reduce large pores"
+ },
+ {
+  "id": "gid://shopify/Product/9183199068231",
+  "handle": "celimax-the-real-noni-refresh-clay-mask-120g",
+  "title": "[celimax] The Real Noni Refresh Clay Mask 120g",
+  "concerns": [
+   "rough-texture",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"smooth rough skin\"; \"bright and clear skin tone\""
+ },
+ {
+  "id": "gid://shopify/Product/9186565750855",
+  "handle": "mommycare-potato-wash-off-pack-100g",
+  "title": "[mommycare] Potato Wash Off Pack 100g",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"tighten and refine enlarged pores\"; \"Soothes and calms\""
+ },
+ {
+  "id": "gid://shopify/Product/9186131640391",
+  "handle": "thesaem-gem-miracle-black-pearl-02-bubble-mask-105g",
+  "title": "[theSAEM] Gem Miracle Black Pearl 02 Bubble Mask 105g",
+  "concerns": [
+   "rough-texture",
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"exfoliation... pore tightening + radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9182156128327",
+  "handle": "zipiel-blue-spirulina-melt-modeling-cream-clay-mask-100ml",
+  "title": "[zipiel] Blue Spirulina Melt Modeling Cream Clay Mask 100ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"absorb impurities and excess sebum\""
+ },
+ {
+  "id": "gid://shopify/Product/9183868846151",
+  "handle": "dr-ceuracle-vegan-kombucha-tea-mist-80ml",
+  "title": "[Dr.Ceuracle] Vegan Kombucha Tea Mist 80ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"illuminating cream mist... leaving skin supple and glowing\""
+ },
+ {
+  "id": "gid://shopify/Product/9186451980359",
+  "handle": "unove-water-essence-mist-200ml",
+  "title": "[UNOVE] Water Essence Mist 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "hair mist, not facial skincare"
+ },
+ {
+  "id": "gid://shopify/Product/9182537318471",
+  "handle": "imfrom-rice-toner-pad-140ml-60ea",
+  "title": "[ImFrom] Rice Toner Pad 140ml 60ea",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "high",
+  "evidence": "\"Especially for Dry/Rough/Dull Skin\"; \"Tone, Texture, Radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9183208636487",
+  "handle": "mixsoon-bean-toner-pad-70ea_brand",
+  "title": "[MIXSOON] Bean Toner Pad 70ea_Brand",
+  "concerns": [
+   "dryness",
+   "rough-texture",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Moisturizing & nourishing\"; gentle exfoliation; adenosine \"combat wrinkles\""
+ },
+ {
+  "id": "gid://shopify/Product/9183207981127",
+  "handle": "mixsoon-galactomyces-toner-pad-60ea_brand",
+  "title": "[MIXSOON] Galactomyces Toner Pad 60ea_Brand",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Hydrating & brightening toner pads... bright and smooth\""
+ },
+ {
+  "id": "gid://shopify/Product/9183568953415",
+  "handle": "medicube-kojic-acid-tumeric-toner-pad-70pcs",
+  "title": "[Medicube] Kojic Acid Tumeric Toner Pad 70pcs",
+  "concerns": [
+   "rough-texture",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; glycolic acid #2, niacinamide #4"
+ },
+ {
+  "id": "gid://shopify/Product/9186157985863",
+  "handle": "neogen-dermalogy-carrot-deep-clear-oil-pad-150ml-60-pads",
+  "title": "[NeoGen] DERMALOGY CARROT DEEP CLEAR OIL PAD 150ML (60 PADS)",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "makeup-remover oil pad, cleansing claim only"
+ },
+ {
+  "id": "gid://shopify/Product/9186079834183",
+  "handle": "roundlab-1025-dokdo-pad-70ea",
+  "title": "[ROUNDLAB] 1025 Dokdo Pad 70EA",
+  "concerns": [
+   "redness-and-sensitivity",
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"soothing pad... care of old dead skin cells and sebum\""
+ },
+ {
+  "id": "gid://shopify/Product/9183851675719",
+  "handle": "abib-bright-force-serum-13-0-pump-30ml",
+  "title": "[Abib] Bright Force Serum 13.0 Pump 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description or ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9186131902535",
+  "handle": "aromatica-vitalizing-rosemary-concentrated-essence-100ml",
+  "title": "[Aromatica] Vitalizing Rosemary Concentrated Essence 100ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"provides vitality and moisture\"; \"complete moisturizing care\""
+ },
+ {
+  "id": "gid://shopify/Product/9183728599111",
+  "handle": "banilaco-dew-boost-makeup-serum-30ml",
+  "title": "[Banilaco] Dew Boost Makeup Serum 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "makeup serum, no description"
+ },
+ {
+  "id": "gid://shopify/Product/9186170404935",
+  "handle": "beautyofjoseon-revive-serum-ginseng-snail-mucin-30ml",
+  "title": "[BeautyOfJoseon] Revive Serum : Ginseng + Snail Mucin 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"synergy for skin elasticity\"; ginseng \"supply moisture to the skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186064498759",
+  "handle": "belif-ritual-time-honored-tincture-of-chamomile-essence-50ml",
+  "title": "[Belif] Ritual time-honored tincture of chamomile essence 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"helps to improve wrinkles\" (wrinkle improvement function)"
+ },
+ {
+  "id": "gid://shopify/Product/9186129313863",
+  "handle": "blithe-inbetween-makeup-prep-essence-30ml",
+  "title": "[Blithe] Inbetween Makeup Prep Essence 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "makeup-prep essence, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186128920647",
+  "handle": "blithe-vital-treatment-9-essential-seeds-150ml",
+  "title": "[Blithe] Vital Treatment 9 Essential Seeds 150ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"restrain the generation of melanin... brighten the skin tone\""
+ },
+ {
+  "id": "gid://shopify/Product/9182527684679",
+  "handle": "cellfusionc-glass-skin-serum-30ml",
+  "title": "[CellfusionC] Glass Skin Serum 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "rough-texture",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"firms the skin and smooths out the skin texture\"; glass-like radiance"
+ },
+ {
+  "id": "gid://shopify/Product/9186485076039",
+  "handle": "centellian24-360º-shot-pdrn-active-serum-50ml",
+  "title": "[Centellian24] 360º Shot PDRN Active Serum 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"improves skin elasticity\"; \"improves the damaged skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9183886540871",
+  "handle": "cosdebaha-gn-galactomyces-94-serum-30ml",
+  "title": "[CosDeBaha] GN Galactomyces 94% Serum 30ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "dark-spots",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"reducing... enlarged pores and blackheads\"; \"hyperpigmentation and dark spots\""
+ },
+ {
+  "id": "gid://shopify/Product/9182226546759",
+  "handle": "cosdebaha-n-niacinamide-10-serum-30ml",
+  "title": "[CosDeBaha] N Niacinamide 10% Serum 30ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone",
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"reduce pore size and even out skin tone\"; dark spots"
+ },
+ {
+  "id": "gid://shopify/Product/9183885688903",
+  "handle": "cosdebaha-nd-serum-30ml",
+  "title": "[CosDeBaha] ND Serum 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"improves skin texture... elasticity and fine lines\""
+ },
+ {
+  "id": "gid://shopify/Product/9183875465287",
+  "handle": "cosdebaha-nn-serum-30ml",
+  "title": "[CosDeBaha] NN Serum 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"boosts skin elasticity, hydration, and firmness\"; improve texture"
+ },
+ {
+  "id": "gid://shopify/Product/9181469540423",
+  "handle": "cosrx-the-niacinamide-15-serum-20ml",
+  "title": "[Cosrx] The Niacinamide 15 Serum 20ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; niacinamide 15% (#3)"
+ },
+ {
+  "id": "gid://shopify/Product/9186128822343",
+  "handle": "dear-klairs-midnight-blue-youth-activating-drop-20ml",
+  "title": "[Dear Klairs] Midnight Blue Youth Activating Drop 20ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"improve the appearance of fine lines and wrinkles\"; peptides, adenosine"
+ },
+ {
+  "id": "gid://shopify/Product/9183860850759",
+  "handle": "dear-klairs-maple-energy-infusing-serum-30ml",
+  "title": "[Dear,Klairs] Maple Energy Infusing Serum 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; no clear active"
+ },
+ {
+  "id": "gid://shopify/Product/9183868747847",
+  "handle": "dr-ceuracle-glutathione-nmn-ampoule-30ml",
+  "title": "[Dr.Ceuracle] Glutathione & NMN Ampoule 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"2% Glutathione and NMN... antioxidant energy\"; niacinamide #7"
+ },
+ {
+  "id": "gid://shopify/Product/9186528755783",
+  "handle": "dr-ceuracle-plc-vita-liposome-oil-ampoule-50ml",
+  "title": "[Dr.Ceuracle] PLC VITA LIPOSOME OIL AMPOULE 50ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"brightening ampoule... to even out skin tone\""
+ },
+ {
+  "id": "gid://shopify/Product/9186531868743",
+  "handle": "dr-ceuracle-vegan-niacin-rice-ampoule-30ml",
+  "title": "[Dr.Ceuracle] VEGAN NIACIN&RICE AMPOULE 30ml",
+  "concerns": [
+   "dark-spots",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"caring dark spot, discoloration and dullness\""
+ },
+ {
+  "id": "gid://shopify/Product/9186307342407",
+  "handle": "dr-ceuracle-vegan-kombucha-tea-essence-150ml",
+  "title": "[Dr.Ceuracle] Vegan Kombucha Tea Essence 150ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"fills up nutrition and hydration\""
+ },
+ {
+  "id": "gid://shopify/Product/9183850922055",
+  "handle": "fully-green-tomato-serum-30ml",
+  "title": "[FULLY] Green Tomato Serum 30ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"pore-texture serum... improve pore elasticity and refines skin texture\""
+ },
+ {
+  "id": "gid://shopify/Product/9183628656711",
+  "handle": "hyggee-natural-repair-serum-120ml",
+  "title": "[HYGGEE] Natural Repair Serum 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic description, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9185450950727",
+  "handle": "hanyul-geuk-jin-essence-60ml",
+  "title": "[Hanyul] Geuk Jin Essence 60ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Delivers rich elasticity\"; \"smooth and firm skin\"; adenosine"
+ },
+ {
+  "id": "gid://shopify/Product/9186174173255",
+  "handle": "iope-bio-essence-conditioning-168ml",
+  "title": "[IOPE] BIO ESSENCE CONDITIONING 168ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dark-spots",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"even tone... dark spots and glow\"; \"lasting hydration\""
+ },
+ {
+  "id": "gid://shopify/Product/9186509914183",
+  "handle": "iope-supervital-essential-oil-blending-serum-40ml",
+  "title": "[IOPE] SuperVital Essential Oil Blending Serum 40ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "high",
+  "evidence": "\"designed delicately for dry aging skin\"; anti-aging"
+ },
+ {
+  "id": "gid://shopify/Product/9186091434055",
+  "handle": "iope-xmd-stemⅲ-clinical-recover-serm-50ml",
+  "title": "[IOPE] XMD STEMⅢ CLINICAL RECOVER SERM 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Take care of fine damages on aging skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9181445390407",
+  "handle": "isoi-acni-dr-1st-speedy-spot-14ml",
+  "title": "[ISOI] Acni Dr. 1st Speedy Spot 14ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"helps clear out blemishes... trouble-prone skin\"; tea tree"
+ },
+ {
+  "id": "gid://shopify/Product/9186085142599",
+  "handle": "imfrom-rice-serum-30ml",
+  "title": "[ImFrom] Rice Serum 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"whitening, brightening and moisturizing serum\""
+ },
+ {
+  "id": "gid://shopify/Product/9185775190087",
+  "handle": "innisfree-perfect-9-intensive-serum-50ml",
+  "title": "[Innisfree] Perfect 9 Intensive Serum 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"targets dryness, dullness and loss of elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9186078687303",
+  "handle": "itsskin-power-10-formula-co-effector-30ml",
+  "title": "[It'sSKIN] Power 10 Formula CO Effector 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"quenches skin thirst and reverses the effects of premature aging\""
+ },
+ {
+  "id": "gid://shopify/Product/9186080358471",
+  "handle": "itsskin-power-10-formula-po-effector-30ml",
+  "title": "[It'sSKIN] Power 10 Formula PO Effector 30ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "blemish-prone-skin",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"pore-cleansing serum\"; heartleaf for acne; AHA/BHA remove dead skin"
+ },
+ {
+  "id": "gid://shopify/Product/9182417485895",
+  "handle": "itsskin-power-10-formula-ye-effector-30ml",
+  "title": "[It'sSKIN] Power 10 Formula YE Effector 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"skin vitality\" only, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182452219975",
+  "handle": "laneige-perfect-renew-3x-signature-serum-40ml",
+  "title": "[Laneige] Perfect Renew 3X Signature Serum 40ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"visibly address wrinkles, firmness and radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9183210995783",
+  "handle": "mixsoon-bean-essence-30ml_brand",
+  "title": "[MIXSOON] Bean Essence 30ml_Brand",
+  "concerns": [
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"best for exfoliating and hydrating textured skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183210537031",
+  "handle": "mixsoon-bean-essence-50ml_brand",
+  "title": "[MIXSOON] Bean Essence 50ml_Brand",
+  "concerns": [
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"best for exfoliating and hydrating textured skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183208538183",
+  "handle": "mixsoon-bifida-ferment-essence-100ml_brand",
+  "title": "[MIXSOON] Bifida Ferment Essence 100ml_Brand",
+  "concerns": [
+   "weakened-skin-barrier",
+   "redness-and-sensitivity",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "high",
+  "evidence": "\"fortifies damaged skin barriers\"; \"Ideal for sensitive... irritated skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186645835847",
+  "handle": "mixsoon-derma-booster-shot-pro_brand",
+  "title": "[MIXSOON] Derma Booster Shot PRO_Brand",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "beauty device; \"boost skin radiance, tension, and density\""
+ },
+ {
+  "id": "gid://shopify/Product/9181939335239",
+  "handle": "mixsoon-galactomyces-ferment-essence-100ml_brand",
+  "title": "[MIXSOON] Galactomyces Ferment Essence 100ml_Brand",
+  "concerns": [
+   "dark-spots",
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"combat skin discoloration, pigmentation, and acne scarring\"; deep moisturization"
+ },
+ {
+  "id": "gid://shopify/Product/9183337119815",
+  "handle": "mixsoon-galactomyces-ferment-essence-30ml",
+  "title": "[MIXSOON] Galactomyces Ferment Essence 30ml",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"deep hydration and enhance skin radiance\"; \"reducing fine lines\""
+ },
+ {
+  "id": "gid://shopify/Product/9186133213255",
+  "handle": "ma-nyo-galactomy-niacin-essence-50ml",
+  "title": "[Ma:nyo] Galactomy Niacin Essence 50ml",
+  "concerns": [
+   "rough-texture",
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Removes dead skin cells, manages pores\"; \"98% saw brighter skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186133803079",
+  "handle": "ma-nyo-galactomy-niacin-essence-50ml-1",
+  "title": "[Ma:nyo] Galactomy Niacin Essence 50ml",
+  "concerns": [
+   "rough-texture",
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Removes dead skin cells, manages pores\"; \"98% saw brighter skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186159624263",
+  "handle": "mary-may-idebenone-blackberry-complex-serum-30ml",
+  "title": "[Mary&May] Idebenone + Blackberry Complex Serum 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"high potency antioxidant... prevent advanced signs of aging\""
+ },
+ {
+  "id": "gid://shopify/Product/9186482880583",
+  "handle": "mary-may-idebenone-blackberry-complex-serum_80ml",
+  "title": "[Mary&May] Idebenone+Blackberry Complex Serum_80ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"high potency antioxidant... prevent advanced signs of aging\""
+ },
+ {
+  "id": "gid://shopify/Product/9186470756423",
+  "handle": "mary-may-niacinamide-chaenomeles-sinensis-serum-10ml-miniature",
+  "title": "[Mary&May] Niacinamide+Chaenomeles Sinensis Serum 10ml [Miniature]",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"2% Niacinamide... to improve pigmentation\"; brighten dull skin"
+ },
+ {
+  "id": "gid://shopify/Product/9182507663431",
+  "handle": "mary-may-niacinamide-chaenomeles-sinensis-serum-30ml",
+  "title": "[Mary&May] Niacinamide+Chaenomeles Sinensis Serum 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"2% Niacinamide... to improve pigmentation\"; brighten dull skin"
+ },
+ {
+  "id": "gid://shopify/Product/9183617974343",
+  "handle": "medicube-age-r-booster-pro-mini-white-1ea",
+  "title": "[Medicube] AGE-R Booster Pro Mini White 1EA",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "beauty device, no description or ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9183838961735",
+  "handle": "medicube-hypochlorous-acid-peel-shot-80ml",
+  "title": "[Medicube] Hypochlorous Acid Peel Shot 80ml",
+  "concerns": [
+   "rough-texture",
+   "redness-and-sensitivity",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"gently removes dead skin cells... soothing\"; \"balancing excess sebum\""
+ },
+ {
+  "id": "gid://shopify/Product/9183568265287",
+  "handle": "medicube-kojic-acid-turmeric-niacinamide-serum-30ml",
+  "title": "[Medicube] Kojic Acid Turmeric Niacinamide Serum 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; niacinamide #2, kojic acid #9"
+ },
+ {
+  "id": "gid://shopify/Product/9183585534023",
+  "handle": "medicube-kojic-acid-turmeric-vita-eye-gel-serum-30ml",
+  "title": "[Medicube] Kojic Acid Turmeric Vita Eye Gel Serum 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic description; niacinamide #4, kojic acid in title"
+ },
+ {
+  "id": "gid://shopify/Product/9186512175175",
+  "handle": "medicube-red-succinic-acid-serum-30ml",
+  "title": "[Medicube] Red Succinic Acid Serum 30ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "high",
+  "evidence": "\"acne-clearing peeling serum\"; \"suitable for sensitive and acne-prone skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9182499274823",
+  "handle": "numbuzin-no-3-skin-softening-serum-50ml",
+  "title": "[Numbuzin] No. 3 Skin Softening Serum 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"moisturize and enhance the skin elasticity\"; \"brighten dull skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186526167111",
+  "handle": "ohui-the-first-geniture-sym-micro-essence-50ml",
+  "title": "[OHUI] THE FIRST GENITURE SYM-MICRO ESSENCE 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"enhance skin elasticity\"; \"soothes and revitalizes the stressed skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186077769799",
+  "handle": "ohui-age-recovery-essence-50ml",
+  "title": "[OHui] AGE RECOVERY ESSENCE 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"premium anti-aging essence... youthful and resilient skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186234040391",
+  "handle": "ohui-prime-advancer-de-aging-ampoule-serum-50ml",
+  "title": "[Ohui] Prime Advancer De-aging Ampoule Serum 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"De-aging Ampoule\"; elastic layer care"
+ },
+ {
+  "id": "gid://shopify/Product/9182452809799",
+  "handle": "ohui-the-first-geniture-ampoule-advanced-40ml",
+  "title": "[Ohui] The First Geniture Ampoule Advanced 40ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"nutrient ampoule\" only, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186284273735",
+  "handle": "ohui-the-first-geniture-cell-essential-source-120ml",
+  "title": "[Ohui] The First Geniture Cell Essential Source 120ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"full of skin nutrition\", total care, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183674925127",
+  "handle": "omitted-pink-vita-pdrn-bubble-tox-ampoule-90ml",
+  "title": "[Omitted] Pink Vita PDRN Bubble-Tox Ampoule 90ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Recharges skin elasticity for a firmer, plumper skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186307113031",
+  "handle": "purito-galacto-niacin-97-power-essence-60ml",
+  "title": "[Purito] Galacto Niacin 97 Power Essence 60ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"makes a rough skin soft\"; \"Niacinamide(5%) brightens\"; hydrated"
+ },
+ {
+  "id": "gid://shopify/Product/9183621382215",
+  "handle": "pyunkangyul-red-ginseng-propolis-deep-essence-serum-30ml",
+  "title": "[PyunkangYul] Red Ginseng Propolis Deep Essence Serum 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description; no clear active near top"
+ },
+ {
+  "id": "gid://shopify/Product/9182534238279",
+  "handle": "ruminae-regene-eyelash-serum-10ml",
+  "title": "[Ruminae]  Regene Eyelash Serum 10ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "eyelash serum, not a skin concern"
+ },
+ {
+  "id": "gid://shopify/Product/9186369863751",
+  "handle": "sioris-light-it-up-essener-100ml",
+  "title": "[Sioris] Light it up essener 100ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-aging essence... improve wrinkles and have whitening effects\""
+ }
+]

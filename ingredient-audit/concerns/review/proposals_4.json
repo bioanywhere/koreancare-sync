@@ -1,0 +1,1246 @@
+[
+ {
+  "id": "gid://shopify/Product/9186286436423",
+  "handle": "su-m37-losecsumma-elixir-treatment-150ml",
+  "title": "[Su:M37] LosecSumma Elixir Treatment 150ml",
+  "concerns": [
+   "dryness",
+   "rough-texture",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"moisturizes the skin... enhance skin turnover... promote smooth skin... skin tone\""
+ },
+ {
+  "id": "gid://shopify/Product/9182275240007",
+  "handle": "su-m37-secret-essence-100ml",
+  "title": "[Su:m37] Secret Essence 100ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"anti-aging... moisture, elasticity... Strengthens skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186080194631",
+  "handle": "su-m37-water-full-intense-enriched-ampoule-15mlx4pcs",
+  "title": "[Su:m37] Water-full Intense Enriched Ampoule 15mlX4pcs",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "high",
+  "evidence": "\"intense hydration treatment... for women who suffer from skin dryness\""
+ },
+ {
+  "id": "gid://shopify/Product/9182453956679",
+  "handle": "sulwhasoo-concentrated-ginseng-rejuvenationg-ampoule-20g",
+  "title": "[Sulwhasoo] Concentrated Ginseng Rejuvenationg Ampoule 20g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "weakened-skin-barrier",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"visibly reduce signs of aging... strengthens moisture barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186228994119",
+  "handle": "sulwhasoo-concentrated-ginseng-renewing-serum-ex-50ml",
+  "title": "[Sulwhasoo] Concentrated Ginseng Renewing Serum EX 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"visibly improve wrinkles, promote a more lifted appearance\""
+ },
+ {
+  "id": "gid://shopify/Product/9186160181319",
+  "handle": "sulwhasoo-recharging-serum-for-men-140ml",
+  "title": "[Sulwhasoo] Recharging Serum for Men 140ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"target the underlying signs of aging... deep hydration\""
+ },
+ {
+  "id": "gid://shopify/Product/9183666864199",
+  "handle": "the-lab-by-blanc-doux-green-flavonoid™-5-0-serum-30ml",
+  "title": "[THE LAB By BLANC DOUX] Green Flavonoid™ 5.0 Serum 30ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "blemish-prone-skin",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "high",
+  "evidence": "\"Empty the sebum-full pores... Suitable for acne-prone skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9185775091783",
+  "handle": "tonymoly-the-black-tea-london-classic-serum-50ml",
+  "title": "[TONYMOLY] The Black Tea London Classic Serum 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"enhances skin elasticity with anti-aging effect... hydrates\""
+ },
+ {
+  "id": "gid://shopify/Product/9183673122887",
+  "handle": "thehistoryofwhoo-cheongidan-hwahyun-gold-ampoule-40ml",
+  "title": "[TheHistoryOfWhoo] Cheongidan HwaHyun Gold Ampoule 40ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic description, no specific claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186080424007",
+  "handle": "thehistoryofwhoo-gongjinhyang-qi-and-jin-essence-45ml",
+  "title": "[TheHistoryOfWhoo] Gongjinhyang Qi And Jin Essence 45ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"helps lift and tighten loose skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183219908679",
+  "handle": "tocobo-bifida-biome-essence-50ml",
+  "title": "[Tocobo] Bifida Biome Essence 50ml",
+  "concerns": [
+   "weakened-skin-barrier",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Strengthening the skin barrier and improving temporary skin soothing\""
+ },
+ {
+  "id": "gid://shopify/Product/9183816220743",
+  "handle": "vt-cosmetics-glutathione-tone-on-serum-30ml",
+  "title": "[VT Cosmetics] Glutathione Tone on Serum 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"brightening serum... targets hyperpigmentation and dark spots\""
+ },
+ {
+  "id": "gid://shopify/Product/9183218237511",
+  "handle": "celimax-the-real-noni-energy-ampoule-2-size",
+  "title": "[celimax] The Real Noni Energy Ampoule - 2 Size",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"soothes and moisturize the skin along with healthy radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9183198871623",
+  "handle": "celimax-the-real-noni-energy-ampoule-30ml",
+  "title": "[celimax] The Real Noni Energy Ampoule 30ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"soothes and moisturize the skin along with healthy radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9182123720775",
+  "handle": "celimax-the-real-noni-energy-ampoule-30ml_mx",
+  "title": "[celimax] The Real Noni Energy Ampoule 30ml_MX",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"goes beyond soothing and moisturizing to glowing skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183199395911",
+  "handle": "celimax-the-real-noni-energy-ampoule-50ml",
+  "title": "[celimax] The Real Noni Energy Ampoule 50ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"soothes and moisturize the skin along with healthy radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9183623381063",
+  "handle": "celimax-the-real-noni-energy-ampoule-50ml_mx",
+  "title": "[celimax] The Real Noni Energy Ampoule 50ml_MX",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description; no clear actives in ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9186296856647",
+  "handle": "holikaholika-prime-youth-24k-gold-repair-ampuole-100ml",
+  "title": "[holikaholika] Prime Youth 24K Gold Repair Ampuole 100ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Prime Youth... Repair Ampoule\" (title only)"
+ },
+ {
+  "id": "gid://shopify/Product/9186082226247",
+  "handle": "thesaem-power-ampoule-vita-white-35ml",
+  "title": "[theSAEM] Power Ampoule Vita White 35ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"concentrated brightening care to vitalize skin tone and moisturizing effect\""
+ },
+ {
+  "id": "gid://shopify/Product/9186170863687",
+  "handle": "beautyofjoseon-hanbang-serum-discovery-kit-10ml-4ea",
+  "title": "[BeautyOfJoseon] Hanbang Serum Discovery Kit (10ml*4ea)",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "discovery kit of 4 different serums"
+ },
+ {
+  "id": "gid://shopify/Product/9182560354375",
+  "handle": "sungboon-editor-green-tomato-travel-kit-150g",
+  "title": "[SUNGBOON EDITOR] Green Tomato Travel Kit 150g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "travel kit of mixed products"
+ },
+ {
+  "id": "gid://shopify/Product/9181984784455",
+  "handle": "skin1004-zombie-beauty-by-skin1004-mummy-pack-activator-kit-2g-x-8ea-3-5ml-x-8ea",
+  "title": "[Skin1004] ZOMBIE BEAUTY by SKIN1004 Mummy Pack & Activator Kit 2g x 8ea 3.5ml x 8ea",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"replenishes hydration and improves skin texture... reduce appearance of large pores\""
+ },
+ {
+  "id": "gid://shopify/Product/9186472689735",
+  "handle": "tonymoly-intense-care-gold-24k-snail-skincare-set-of-3",
+  "title": "[TONYMOLY] Intense Care Gold 24K Snail Skincare Set of 3",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "set of 3 mixed products"
+ },
+ {
+  "id": "gid://shopify/Product/9182288478279",
+  "handle": "anua-peach-77-niacin-essence-toner-250ml",
+  "title": "[Anua] PEACH 77 NIACIN ESSENCE TONER 250ml",
+  "concerns": [
+   "rough-texture",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"takes care of dead skin cells and radiance\"; niacinamide #5"
+ },
+ {
+  "id": "gid://shopify/Product/9184536133703",
+  "handle": "belif-witch-hazel-herbal-extract-toner-200-ml",
+  "title": "[Belif] Witch hazel herbal extract toner 200 ml",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "high",
+  "evidence": "\"hydrate dry, dull skin, leaving it hydrated, soothed\""
+ },
+ {
+  "id": "gid://shopify/Product/9182339924039",
+  "handle": "belif-youth-creator-age-knockdown-water-essence-120-ml",
+  "title": "[Belif] Youth creator - age knockdown water essence 120 ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"moisture, elasticity... long-lasting moisture barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186468921415",
+  "handle": "donginbi-red-ginseng-activating-concentrated-softener-70ml",
+  "title": "[Donginbi] Red Ginseng Activating Concentrated Softener 70ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"daily anti-aging softener... dense, firm, and elastic skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183850528839",
+  "handle": "fully-green-tomato-toner-250ml",
+  "title": "[FULLY] Green Tomato Toner 250ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"helps with pore tightening and smooths skin texture\""
+ },
+ {
+  "id": "gid://shopify/Product/9183630721095",
+  "handle": "hyggee-relief-chamomile-gel-toner-200ml",
+  "title": "[HYGGEE] Relief Chamomile Gel Toner 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic toner text, no specific concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9185451049031",
+  "handle": "hanyul-geuk-jin-toner-125ml",
+  "title": "[Hanyul] Geuk Jin Toner 125ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Rich moisture... more firm... health care for skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186131509319",
+  "handle": "hera-signia-skin-refining-water-180ml",
+  "title": "[Hera] Signia Skin Refining Water 180ml",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"deep hydration for luminous skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183887654983",
+  "handle": "iope-xmd-stem-iii-clinical-recovery-softner-130ml",
+  "title": "[IOPE] XMD Stem III Clinical Recovery Softner 130ml",
+  "concerns": [
+   "weakened-skin-barrier",
+   "dryness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"hydrate, soothe, and strengthen the skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186086780999",
+  "handle": "isoi-acni-dr-1st-control-tonic-130ml",
+  "title": "[ISOI] Acni Dr. 1st Control Tonic 130ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"targets acne-causing mechanisms... balance moisture and oil levels\""
+ },
+ {
+  "id": "gid://shopify/Product/9186118008903",
+  "handle": "imfrom-rice-toner-150ml",
+  "title": "[ImFrom] Rice Toner 150ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Whitening + Anti-wrinkle... moisturizes skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186216869959",
+  "handle": "innisfree-black-tea-youth-enhancing-skin-170ml",
+  "title": "[Innisfree] Black Tea Youth Enhancing SKin 170ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Anti-Aging Care effect of elasticity, brightening, moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9182506745927",
+  "handle": "innisfree-forest-for-men-fresh-skin-180ml",
+  "title": "[Innisfree] Forest For Men Fresh Skin 180ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Fresh hydration... lightly moisturise the skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186013020231",
+  "handle": "innisfree-perfect-9-intensive-skin-200ml",
+  "title": "[Innisfree] Perfect 9 Intensive Skin 200ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Jeju Anti-Aging Elixir Complex\""
+ },
+ {
+  "id": "gid://shopify/Product/9186218704967",
+  "handle": "iope-super-vital-softener-150ml",
+  "title": "[Iope] Super Vital Softener 150ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Ultra moisturizing antiaging softener... achieve firm skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183437029447",
+  "handle": "isntree-onion-newpair-essence-toner-200ml",
+  "title": "[Isntree] Onion Newpair Essence Toner 200ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "weakened-skin-barrier",
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"soothes and helps protect skin barrier... blemish care\""
+ },
+ {
+  "id": "gid://shopify/Product/9186104868935",
+  "handle": "laneige-homme-active-water-skin-toner-180ml",
+  "title": "[Laneige] Homme Active Water Skin Toner 180ml",
+  "concerns": [
+   "dryness",
+   "rough-texture",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"smoothens skin texture, soothes skin, and provides refreshing moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9183224463431",
+  "handle": "mixsoon-bifida-toner-150ml",
+  "title": "[MIXSOON] Bifida Toner 150ml",
+  "concerns": [
+   "weakened-skin-barrier",
+   "redness-and-sensitivity",
+   "rough-texture"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "high",
+  "evidence": "\"restore damaged skin barriers... Recommended for sensitive, dull and rough skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9181953130567",
+  "handle": "mixsoon-galactomyces-toner-300ml",
+  "title": "[MIXSOON] Galactomyces Toner 300ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Improves dull skin complexion... exfoliating effect and reduces excessive sebum\""
+ },
+ {
+  "id": "gid://shopify/Product/9185450393671",
+  "handle": "mamonde-age-control-skin-lift-softener-200ml",
+  "title": "[Mamonde] AGE CONTROL SKIN LIFT SOFTENER 200ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"antiaging... Functional product for wrinkle improvement\"; adenosine"
+ },
+ {
+  "id": "gid://shopify/Product/9185447477319",
+  "handle": "mamonde-rose-water-toner-250ml",
+  "title": "[Mamonde] ROSE WATER TONER 250ml",
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"hydrated, its soothing formula also gently exfoliates... dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9183587467335",
+  "handle": "medicube-pdrn-pink-niacinamaide-milky-toner-150ml",
+  "title": "[Medicube] PDRN Pink Niacinamaide Milky Toner 150ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "niacinamide #3, \"Niacinamide\" in title; no description"
+ },
+ {
+  "id": "gid://shopify/Product/9186175811655",
+  "handle": "missha-time-revolution-the-first-essence-5x-180ml",
+  "title": "[Missha] Time Revolution The First Essence 5X 180ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Hydrating and Firming... promoting a firmer complexion\""
+ },
+ {
+  "id": "gid://shopify/Product/9186077835335",
+  "handle": "ohui-age-recovery-skin-softner-150ml",
+  "title": "[OHui] AGE RECOVERY SKIN SOFTNER 150ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"super anti-aging line... reducing wrinkles... elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9185775910983",
+  "handle": "ohui-the-first-geniture-skin-softner-150ml",
+  "title": "[OHui] THE FIRST GENITURE SKIN SOFTNER 150ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"nutritional softener... hydrates skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186233778247",
+  "handle": "ohui-miracle-aqua-skin-softener-150ml",
+  "title": "[Ohui] Miracle Aqua Skin Softener 150ml",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"instantly provides moisture... removes bumpy dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9183620890695",
+  "handle": "pyunkangyul-red-ginseng-propolis-booster-toner-110ml",
+  "title": "[PyunkangYul] Red Ginseng Propolis Booster Toner 110ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description; no clear actives in ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9182393335879",
+  "handle": "roundlab-1025-dokdo-toner-200ml",
+  "title": "[ROUNDLAB] 1025 Dokdo Toner 200ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "vague description, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182358601799",
+  "handle": "somebymi-snail-truecica-miracle-repair-toner-150ml",
+  "title": "[SomeByMi] SNAIL TRUECICA MIRACLE REPAIR TONER 150ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "high",
+  "evidence": "\"skin seems to react sensitive... calming care\"; niacinamide #1, arbutin"
+ },
+ {
+  "id": "gid://shopify/Product/9186286665799",
+  "handle": "su-m37-time-energy-resetting-toner-170ml",
+  "title": "[Su:M37] Time energy Resetting Toner 170ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"keep skin nourished and moisturized for a long time\""
+ },
+ {
+  "id": "gid://shopify/Product/9182380523591",
+  "handle": "su-m37-water-full-skin-refreshing-toner-170ml",
+  "title": "[Su:m37] Water-full Skin Refreshing Toner 170ml",
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"deep moisturizing effect, which soothes dehydrated and stressed skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186287943751",
+  "handle": "sulwhasoo-concentrated-ginseng-rejuvenating-water-ex-150ml",
+  "title": "[Sulwhasoo] Concentrated Ginseng Rejuvenating Water EX 150ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"gel-in-water texture absorbs instantly to hydrate and soften\""
+ },
+ {
+  "id": "gid://shopify/Product/9186079277127",
+  "handle": "thehistoryofwhoo-cheonyuldan-ultimate-rejuvenating-balancer-150ml",
+  "title": "[TheHistoryOfWhoo] Cheonyuldan Ultimate Rejuvenating Balancer 150ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"total anti-aging balancer adds a layer of moisture... improves radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9186358624327",
+  "handle": "tonymoly-intense-care-gold24k-snail-toner-140ml",
+  "title": "[tonymoly] Intense Care Gold24K Snail Toner 140ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"high-concentration formula that holds moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9186410496071",
+  "handle": "b-ready-blue-hydro-sunscreen-50ml",
+  "title": "[B.ready] Blue Hydro Sunscreen 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "sunscreen with UV/texture claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9183564070983",
+  "handle": "beautyofjoseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml",
+  "title": "[BeautyOfJoseon] Relief Sun Aqua-fresh Rice+B5 (SPF50+ PA++++) 50mL",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "sunscreen, no description"
+ },
+ {
+  "id": "gid://shopify/Product/9185446723655",
+  "handle": "belif-manology-ultra-rescue-everyday-sunscreen-60-ml",
+  "title": "[Belif] Manology ultra rescue everyday sunscreen 60 ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plain sunscreen, UV claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9182342545479",
+  "handle": "belif-uv-protector-stand-by-you-basic-bb-50-ml",
+  "title": "[Belif] UV Protector stand-by-you basic BB 50 ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"With the oil control function\""
+ },
+ {
+  "id": "gid://shopify/Product/9184537411655",
+  "handle": "belif-uv-protector-multi-sunscreen-50-ml",
+  "title": "[Belif] UV protector multi sunscreen+ 50 ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "tinted sunscreen, UV/finish claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186182103111",
+  "handle": "blithe-airy-sunscreen-50ml",
+  "title": "[Blithe] Airy Sunscreen 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "mineral sunscreen, UV claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186178531399",
+  "handle": "blithe-honest-sunscreen-50ml",
+  "title": "[Blithe] Honest Sunscreen 50ml",
+  "concerns": [
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"skin barrier strengthening and pH5.5 balancing formula\""
+ },
+ {
+  "id": "gid://shopify/Product/9186515812423",
+  "handle": "cellfusionc-aquatica-uv-defense-sunscreen-otc-50ml",
+  "title": "[CellFusionC] Aquatica UV Defense Sunscreen OTC 50ml",
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"providing both hydration and soothing effects... reduce the aspects of pores\""
+ },
+ {
+  "id": "gid://shopify/Product/9182512578631",
+  "handle": "dr-ceuracle-5α-control-no-sebum-sun-lotion-spf50-pa-50ml",
+  "title": "[Dr.Ceuracle] 5α Control No-sebum Sun Lotion SPF50+ PA++++ 50ml",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"physical sunscreen controlling sebum and oil\""
+ },
+ {
+  "id": "gid://shopify/Product/9183790334023",
+  "handle": "dr-jart-every-sun-day™-invisible-priming-korean-sunscreen-stick-spf40-pa-19g",
+  "title": "[Dr.Jart+] Every Sun Day™ Invisible Priming Korean Sunscreen Stick SPF40 PA+++ 19g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "sunscreen stick, no description"
+ },
+ {
+  "id": "gid://shopify/Product/9184205471815",
+  "handle": "dr-g-skin-boost-pdrn-sun-serum-spf50-pa-50ml",
+  "title": "[Dr.g] Skin Boost PDRN Sun Serum SPF50+ PA++++ 50ml",
+  "concerns": [
+   "dryness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"deep, long-lasting hydration... support skin barrier repair\""
+ },
+ {
+  "id": "gid://shopify/Product/9183628394567",
+  "handle": "hyggee-vegan-sun-cream-50ml",
+  "title": "[HYGGEE] Vegan Sun Cream 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic template text, plain sunscreen"
+ },
+ {
+  "id": "gid://shopify/Product/9181482680391",
+  "handle": "hera-sun-mate-leports-pro-waterproof-70ml",
+  "title": "[Hera] Sun Mate Leports Pro Waterproof 70ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "waterproof sunscreen, UV claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186156019783",
+  "handle": "hera-uv-protector-multi-defense-spf50-pa-50ml",
+  "title": "[Hera] UV PROTECTOR MULTI-DEFENSE SPF50+ / PA++++ 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Anti-aging sun cream... make the skin firm again\""
+ },
+ {
+  "id": "gid://shopify/Product/9186469412935",
+  "handle": "iope-uv-shield-sun-protector-xp-spf-50-pa-50ml",
+  "title": "[IOPE] UV SHIELD SUN PROTECTOR XP SPF 50+ PA++++ 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "sunscreen, no description"
+ },
+ {
+  "id": "gid://shopify/Product/9182452121671",
+  "handle": "illiyoon-mild-easy-wash-sun-cream-150ml",
+  "title": "[Illiyoon] Mild Easy Wash Sun Cream 150ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Skin soothing effect\""
+ },
+ {
+  "id": "gid://shopify/Product/9186642788423",
+  "handle": "imfrom-rice-sunscreen-50ml",
+  "title": "[ImFrom] Rice Sunscreen 50ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dullness-and-uneven-tone",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"softer and smoother skin texture and brighter complexion... soothing and calming\""
+ },
+ {
+  "id": "gid://shopify/Product/9186503622727",
+  "handle": "kahi-aqua-shield-sun-lotion-spf-50-pa-50ml",
+  "title": "[KAHI] Aqua Shield Sun Lotion SPF 50+ PA++++ 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sunscreen, UV/wear claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186503688263",
+  "handle": "kahi-zinc-derma-mild-sun-cream-spf-50-pa-50ml",
+  "title": "[KAHI] Zinc Derma Mild Sun Cream SPF 50+ PA++++ 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sunscreen, UV/wear claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9183845679175",
+  "handle": "laneige-perfect-renew-5d-sun-protector-essence-50ml",
+  "title": "[Laneige] Perfect Renew 5D Sun Protector Essence 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"protecting against daily photo-aging and moisture barrier damage\""
+ },
+ {
+  "id": "gid://shopify/Product/9186174468167",
+  "handle": "laneige-radian-c-suncream-50mlspf50",
+  "title": "[Laneige] RADIAN-C SUNCREAM 50ml(SPF50+)",
+  "concerns": [
+   "dark-spots",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"brightening ingredient MELASOLV... reduces pigmentation\""
+ },
+ {
+  "id": "gid://shopify/Product/9183225053255",
+  "handle": "mixsoon-bean-sun-serum-50ml",
+  "title": "[MIXSOON] Bean Sun Serum 50ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"blocking UV rays, whitening, and improve wrinkle concerns\""
+ },
+ {
+  "id": "gid://shopify/Product/9186131247175",
+  "handle": "missha-all-around-safe-block-soft-finish-sun-milk-spf50-pa-70ml",
+  "title": "[Missha] All Around Safe Block Soft Finish Sun Milk (SPF50+ PA+++) 70ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "sun milk, UV/finish claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9182452908103",
+  "handle": "ohui-day-shield-perfect-sun-black-spf50-pa-50ml",
+  "title": "[Ohui] DAY SHIELD perfect sun black SPF50+ / PA++++ 50ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"calms down your skin that's been irritated by UV rays\""
+ },
+ {
+  "id": "gid://shopify/Product/9186284863559",
+  "handle": "ohui-day-shield-perfect-sun-red-spf50-pa-50ml",
+  "title": "[Ohui] DAY SHIELD perfect sun red SPF50+ / PA++++ 50ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"skin that is prone to redness... wrinkle improvement\""
+ },
+ {
+  "id": "gid://shopify/Product/9183639142471",
+  "handle": "po-dl-rice-pdrn-4x-watery-sun-serum-50ml",
+  "title": "[PO:DL] Rice PDRN 4X Watery Sun Serum 50ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"rice PDRN to calm and hydrate\""
+ },
+ {
+  "id": "gid://shopify/Product/9186397683783",
+  "handle": "paparecipe-eggplant-clearing-sun-cream-50ml",
+  "title": "[PapaRecipe] Eggplant Clearing Sun Cream 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "sunscreen, UV/primer claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186494480455",
+  "handle": "purito-daily-soft-touch-sunscreen-spf50-pa-60ml",
+  "title": "[Purito] Daily Soft Touch Sunscreen SPF50+ PA++++ 60ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sunscreen, UV/outdoor claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9181332242503",
+  "handle": "pyunkangyul-kids-baby-sun-cream-75ml",
+  "title": "[PyunkangYul] Kids & Baby Sun Cream 75ml",
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "medium",
+  "evidence": "\"delicate young skin that easily becomes dry or sensitive\""
+ },
+ {
+  "id": "gid://shopify/Product/9186078294087",
+  "handle": "su-m37-losecsumma-lumiere-sun-protector-spf50-pa-50ml",
+  "title": "[Su:m37] LosecSumma Lumière Sun Protector SPF50+/PA++++ 50ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"suppress the formation of melanin... Smoothes pores and fine lines\""
+ },
+ {
+  "id": "gid://shopify/Product/9186229944391",
+  "handle": "sulwhasoo-uv-defense-protector-50ml",
+  "title": "[Sulwhasoo] UV Defense Protector 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Anti-aging sunscreen... soothing tired skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186455945287",
+  "handle": "tiam-b3-niacin-sunscreen-50ml",
+  "title": "[Tiam] B3 Niacin Sunscreen 50ml",
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dark-spots",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Concern: Dull skin, Dark Spots, Aging skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9183345573959",
+  "handle": "tocobo-bio-watery-sun-screen-40ml",
+  "title": "[Tocobo] Bio Watery Sun Screen 40ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"moisturizing... lock in moisture for up to 100 hours\""
+ },
+ {
+  "id": "gid://shopify/Product/9182120673351",
+  "handle": "tocobo-vita-soft-daily-sun-lotion-150ml",
+  "title": "[Tocobo] Vita Soft Daily Sun Lotion 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "sunscreen, no description"
+ },
+ {
+  "id": "gid://shopify/Product/9183533301831",
+  "handle": "unleashia-unleashia-niacinamide-banana-sun-serum-40ml",
+  "title": "[Unleashia] Unleashia Niacinamide Banana Sun Serum 40ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Niacinamide\" in title, niacinamide #7; generic text"
+ },
+ {
+  "id": "gid://shopify/Product/9187956162631",
+  "handle": "vt-cosmetics-pdrn-air-cloud-sunscreen-50ml",
+  "title": "[VT Cosmetics] PDRN Air Cloud Sunscreen 50ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "sunscreen, no description"
+ },
+ {
+  "id": "gid://shopify/Product/9182150262855",
+  "handle": "athe-vegan-relief-sun-essence-50ml-otc",
+  "title": "[athe] Vegan Relief Sun Essence 50ml (OTC)",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"hydrating antioxidant care while protecting the skin from UV\""
+ },
+ {
+  "id": "gid://shopify/Product/9186168406087",
+  "handle": "dalba-waterful-essence-sunscreen-50ml",
+  "title": "[d'Alba] Waterful Essence Sunscreen 50ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"tight and younger skin... high-quality moisturizing experience\""
+ },
+ {
+  "id": "gid://shopify/Product/9186350563399",
+  "handle": "dalba-waterfull-mild-sun-cream-spf50-pa-50ml",
+  "title": "[d'Alba] Waterfull Mild Sun Cream SPF50+, PA++++ 50ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Moisturizes the skin\"; sun cream"
+ },
+ {
+  "id": "gid://shopify/Product/9182492426311",
+  "handle": "dalba-white-truffle-repair-sun-serum-spf50-pa-35ml",
+  "title": "[d'Alba] White Truffle Repair Sun Serum SPF50+, PA++++ 35ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"moisture soothing sun serum\"; centella #1"
+ },
+ {
+  "id": "gid://shopify/Product/9186590228551",
+  "handle": "mommycare-perilla-sun-serum-50g",
+  "title": "[mommycare] Perilla Sun Serum 50g",
+  "concerns": [
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"melasma and pigmentation improvement after 7 days\""
+ },
+ {
+  "id": "gid://shopify/Product/9186534522951",
+  "handle": "slowpure-aqua-fluid-sun-serum-spf50-pa-50ml",
+  "title": "[slowpure] aqua fluid sun serum SPF50+ PA++++ 50ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"ectoin and hyaluronic acid that helps keep skin moisturized\""
+ },
+ {
+  "id": "gid://shopify/Product/9186359083079",
+  "handle": "abib-airy-sunstick-smoothing-bar-spf50-pa-23g",
+  "title": "[Abib] Airy Sunstick Smoothing Bar SPF50+ PA++++ 23g",
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"oil control powder, it helps control sebum\""
+ },
+ {
+  "id": "gid://shopify/Product/9186350727239",
+  "handle": "abib-quick-sunstick-protection-bar-spf50-pa-22g",
+  "title": "[Abib] Quick Sunstick Protection Bar SPF50+ PA++++ 22g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sun stick, UV claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186530721863",
+  "handle": "dr-ceuracle-pro-balance-comfort-sun-stick-18g",
+  "title": "[Dr.Ceuracle] PRO BALANCE COMFORT SUN STICK 18g",
+  "concerns": [
+   "weakened-skin-barrier",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"hydrating skin... strengthens the natural skin barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9183630360647",
+  "handle": "hyggee-clean-vegan-sunstick-20g",
+  "title": "[HYGGEE] Clean Vegan Sunstick 20g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "generic template text, plain sun stick"
+ },
+ {
+  "id": "gid://shopify/Product/9186484650055",
+  "handle": "kahi-airy-fit-sun-stick-spf-50-pa-14g",
+  "title": "[KAHI] Airy Fit Sun Stick SPF 50+ PA++++ 14g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sun stick, UV claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186644951111",
+  "handle": "mixsoon-bean-sunstick-15g",
+  "title": "[MIXSOON] Bean Sunstick 15g",
+  "concerns": [
+   "rough-texture",
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"exfoliating benefits... elasticity care and skin tone evening\""
+ },
+ {
+  "id": "gid://shopify/Product/9186537865287",
+  "handle": "ohui-day-shield-aqua-sun-stick-to-go-spf-50-pa-14g",
+  "title": "[Ohui] Day Shield Aqua Sun Stick To Go SPF 50+,PA++++ 14g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sun stick, UV claims only; no ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9183530385479",
+  "handle": "pyunkangyul-kids-baby-waterproof-protection-sun-stick-15g",
+  "title": "[PyunkangYul] Kids & Baby Waterproof Protection Sun Stick 15g",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"gentle, hydrating sunscreen\""
+ },
+ {
+  "id": "gid://shopify/Product/9186286993479",
+  "handle": "su-m37-sun-away-velvet-sun-stick-18g",
+  "title": "[Su:M37] Sun-away Velvet Sun Stick 18g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"minimizing fine lines and wrinkles... smoothen texture... absorbs excess sebum\""
+ },
+ {
+  "id": "gid://shopify/Product/9181312417863",
+  "handle": "tocobo-cotton-airy-sun-stick-19g",
+  "title": "[Tocobo] Cotton Airy Sun Stick 19g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sun stick, finish claims only"
+ },
+ {
+  "id": "gid://shopify/Product/9186354856007",
+  "handle": "dalba-air-fit-fresh-sun-stick-spf50-pa-19g",
+  "title": "[d'Alba] Air Fit Fresh Sun Stick SPF50+ PA++++ 19g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "sun stick, UV claims only"
+ }
+]
