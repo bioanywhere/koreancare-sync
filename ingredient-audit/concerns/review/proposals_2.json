@@ -1,0 +1,1238 @@
+[
+ {
+  "id": "gid://shopify/Product/9183860392007",
+  "handle": "dear-klairs-midnight-blue-clearing-water-cream-50g",
+  "title": "[Dear Klairs] Midnight Blue Clearing Water Cream 50g",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "niacinamide #5; no description"
+ },
+ {
+  "id": "gid://shopify/Product/9183860981831",
+  "handle": "dear-klairs-maple-energy-infusing-cream-60g",
+  "title": "[Dear,Klairs] Maple Energy Infusing Cream 60g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "no description; no clear actives in top ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9183851741255",
+  "handle": "dr-althea-345-relief-cream-50ml",
+  "title": "[Dr.Althea] 345 Relief Cream 50ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Relief\" in title; niacinamide #7, panthenol #8; no description"
+ },
+ {
+  "id": "gid://shopify/Product/9181797810247",
+  "handle": "dr-ceuracle-vegan-kombucha-tea-gel-cream-75g",
+  "title": "[Dr.Ceuracle] Vegan Kombucha Tea Gel Cream 75g",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"fills up nutrition and hydration for the balanced, healthy looking complexion\""
+ },
+ {
+  "id": "gid://shopify/Product/9185470054471",
+  "handle": "dr-g-royal-black-snail-cream-50ml",
+  "title": "[Dr.G] Royal Black Snail Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dark-spots",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"increase elasticity and brighten skin... improves pigmentation\"; tranexamic acid, niacinamide"
+ },
+ {
+  "id": "gid://shopify/Product/9183850332231",
+  "handle": "fully-green-tomato-cream-90ml",
+  "title": "[FULLY] Green Tomato Cream 90ml",
+  "concerns": [
+   "dryness",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"moisturizing cream... helps improve pore elasticity and provides hydration\""
+ },
+ {
+  "id": "gid://shopify/Product/9186414002247",
+  "handle": "hera-age-away-aesthetic-bx-cream-50ml",
+  "title": "[Hera] Age Away Aesthetic BX Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"real collagen... to enhance skin elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9182272716871",
+  "handle": "iope-super-vital-cream-rich-50ml",
+  "title": "[IOPE] SUPER VITAL CREAM RICH 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Total anti-aging cream (high moisturizing)... firmness and radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9186091106375",
+  "handle": "isoi-acni-dr-1st-speedy-gel-cream-50ml",
+  "title": "[ISOI] Acni Dr. 1st Speedy Gel Cream 50ml",
+  "concerns": [
+   "blemish-prone-skin",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"soothes blemishes and improves trouble-prone skin\" with tea tree"
+ },
+ {
+  "id": "gid://shopify/Product/9186091139143",
+  "handle": "isoi-bulgarian-rose-waterfull-cream-light-50ml",
+  "title": "[ISOI] Bulgarian Rose Waterfull Cream Light 50ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"ultra-moisturizing cream... long-lasting deep hydration\""
+ },
+ {
+  "id": "gid://shopify/Product/9186168635463",
+  "handle": "innisfree-jeju-orchid-enriched-cream-50ml",
+  "title": "[Innisfree] Jeju Orchid Enriched Cream 50ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"intense moisture cream... strengthen, firm, smooth, nourish and brighten\""
+ },
+ {
+  "id": "gid://shopify/Product/9186222407751",
+  "handle": "laneige-perfect-renew-3x-cream-50ml",
+  "title": "[Laneige] Perfect Renew 3X Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Anti-aging and firming cream\""
+ },
+ {
+  "id": "gid://shopify/Product/9186351448135",
+  "handle": "missha-time-revolution-primestem100-cream-50ml",
+  "title": "[MISSHA] Time Revolution Primestem100 Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Triple Elasticity Lifting... Power Lifting Cream\""
+ },
+ {
+  "id": "gid://shopify/Product/9183210373191",
+  "handle": "mixsoon-bean-cream-50ml_brand",
+  "title": "[MIXSOON] Bean Cream 50ml_Brand",
+  "concerns": [
+   "dryness",
+   "dark-spots",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"intensively hydrating cream\"; \"reduce the appearance of dark spots and hyper-pigmentation\""
+ },
+ {
+  "id": "gid://shopify/Product/9183216500807",
+  "handle": "mixsoon-bean-cream-65ml",
+  "title": "[MIXSOON] Bean Cream 65ml",
+  "concerns": [
+   "dryness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "high",
+  "evidence": "\"intense hydration while strengthening the skin barrier\"; \"Perfect for: Dry, dehydrated\""
+ },
+ {
+  "id": "gid://shopify/Product/9183215157319",
+  "handle": "mixsoon-bifida-cream-60ml",
+  "title": "[MIXSOON] Bifida Cream 60ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"moisturizer... film of moisture that helps keep skin optimally hydrated\""
+ },
+ {
+  "id": "gid://shopify/Product/9183672238151",
+  "handle": "mary-may-spicule-azelaic-pdrn-spot-cream-15g",
+  "title": "[Mary&May] Spicule Azelaic PDRN Spot Cream 15g",
+  "concerns": [
+   "blemish-prone-skin",
+   "rough-texture",
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"open clogged pores... azelaic acid gently exfoliates... breakouts to post-blemish marks\""
+ },
+ {
+  "id": "gid://shopify/Product/9186233024583",
+  "handle": "medi-peel-melanon-x-cream-30ml",
+  "title": "[Medi-Peel] Melanon X Cream 30ml",
+  "concerns": [
+   "dark-spots",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Blemishes, freckles, and dark spots - Dullness... Fine lines and wrinkles\""
+ },
+ {
+  "id": "gid://shopify/Product/9186077671495",
+  "handle": "ohui-age-recovery-cream-50ml",
+  "title": "[OHui] AGE RECOVERY CREAM 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-aging cream... refined skin that looks rejuvenated, firm, and lifted\""
+ },
+ {
+  "id": "gid://shopify/Product/9181430841415",
+  "handle": "ohui-extreme-white-cream-50ml",
+  "title": "[OHui] EXTREME WHITE CREAM 50ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"WHITE\" in title; \"stunning clearing skin\"; niacinamide #6"
+ },
+ {
+  "id": "gid://shopify/Product/9186077048903",
+  "handle": "ohui-the-first-geniture-cream-intensive-55ml",
+  "title": "[OHui] THE FIRST GENITURE CREAM INTENSIVE 55ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"premium anti-aging cream effectively slows down the aging of the skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186284535879",
+  "handle": "ohui-prime-advancer-de-aging-protein-cream-ex-50ml",
+  "title": "[Ohui] Prime Advancer De-aging Protein Cream EX 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"combination of Peptides... Restores skin elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9181401022535",
+  "handle": "tage-vitamin-k-caffeine-cool-down-gel-cream-50ml",
+  "title": "[Tage] Vitamin K Caffeine Cool-Down Gel Cream 50ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"help calm the look of redness and heat\"; niacinamide, panthenol"
+ },
+ {
+  "id": "gid://shopify/Product/9182382129223",
+  "handle": "thehistoryofwhoo-bichup-ja-yoon-cream-60ml",
+  "title": "[TheHistoryOfWhoo] Bichup Ja Yoon Cream 60ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"anti-aging benefits... youthful radiance and elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9186078883911",
+  "handle": "thehistoryofwhoo-jinyulhyang-intensive-revitalizing-cream-50ml",
+  "title": "[TheHistoryOfWhoo] Jinyulhyang Intensive Revitalizing Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"deeply moisturize and target visible signs of aging\""
+ },
+ {
+  "id": "gid://shopify/Product/9186230304839",
+  "handle": "thehistoryofwhoo-jinyulhyang-intensive-revitalizing-multi-stick-7g",
+  "title": "[Thehistoryofwhoo] Jinyulhyang Intensive Revitalizing Multi Stick 7g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-wrinkle, moisturizing, and whitening effects\""
+ },
+ {
+  "id": "gid://shopify/Product/9186354298951",
+  "handle": "dalba-double-serum-all-in-one-muiti-balm-10g",
+  "title": "[d'Alba] Double Serum All-In-One Muiti Balm 10g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Wrinkle + Whitening + Elasticity + Moisturizing\""
+ },
+ {
+  "id": "gid://shopify/Product/9182359879751",
+  "handle": "illiyoon-stretch-mark-cream-200ml",
+  "title": "[illiyoon] Stretch Mark Cream 200ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"improve the appearance of stretch marks\"; panthenol for \"hydration and elasticity\""
+ },
+ {
+  "id": "gid://shopify/Product/9186159132743",
+  "handle": "illiyoon-ultra-repair-intensive-care-cream-200ml",
+  "title": "[illiyoon] Ultra Repair Intensive Care Cream 200ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"intense anti-aging effect, makes the skin toned, supple and smooth\" (description may be generic)"
+ },
+ {
+  "id": "gid://shopify/Product/9186591473735",
+  "handle": "mommycare-black-plum-fill-up-cream-50ml",
+  "title": "[mommycare] Black Plum Fill up Cream 50ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"lifting solution helps boost collagen production for firmer... skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186567225415",
+  "handle": "mommycare-sea-grape-cream-50ml",
+  "title": "[mommycare] Sea Grape Cream 50ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"refine pores and boost skin firmness\"; Anti-Sebum P, retinol"
+ },
+ {
+  "id": "gid://shopify/Product/9186590195783",
+  "handle": "mommycare-yulmu-cream-50ml",
+  "title": "[mommycare] Yulmu Cream 50ml",
+  "concerns": [
+   "rough-texture",
+   "dark-spots",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"uneven skin texture and dead skin... eye wrinkles, pigmentation\""
+ },
+ {
+  "id": "gid://shopify/Product/9186082619463",
+  "handle": "thesaem-iceland-aqua-gel-cream-60ml",
+  "title": "[theSAEM] Iceland Aqua Gel Cream 60ml",
+  "concerns": [
+   "dryness",
+   "weakened-skin-barrier",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"restore moisture and strengthen skin barrier... helps soothe skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186617786439",
+  "handle": "benton-snail-bee-ultimate-premium-eye-cream-30g",
+  "title": "[Benton] Snail Bee Ultimate Premium Eye Cream 30g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"enhances skin firmness\"; \"radiant boost to the delicate skin around the eyes\""
+ },
+ {
+  "id": "gid://shopify/Product/9185455407175",
+  "handle": "hanyul-baek-hwa-goh-intensive-care-eye-cream-25ml",
+  "title": "[Hanyul] Baek Hwa Goh Intensive Care Eye Cream 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-aging eye cream... reducing the number of wrinkles, tightening skin\"; adenosine"
+ },
+ {
+  "id": "gid://shopify/Product/9182349590599",
+  "handle": "hanyul-geuk-jin-eye-cream-30ml",
+  "title": "[Hanyul] Geuk Jin Eye Cream 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "main ingredients niacinamide, adenosine; acetyl heptapeptide-4 #7; no explicit claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186135736391",
+  "handle": "iope-super-vital-eye-cream-25ml",
+  "title": "[IOPE] SUPER VITAL EYE CREAM 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"focused treatment on dryness, fine lines, and dullness around the eyes\""
+ },
+ {
+  "id": "gid://shopify/Product/9186012102727",
+  "handle": "innisfree-jeju-orchid-eye-cream-30ml",
+  "title": "[Innisfree] Jeju Orchid Eye Cream 30ml",
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "arbutin #7; no description"
+ },
+ {
+  "id": "gid://shopify/Product/9186134032455",
+  "handle": "innisfree-perfect-9-intensive-eye-cream-ex-30ml",
+  "title": "[Innisfree] Perfect 9 Intensive Eye Cream EX 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-aging repair eye cream... firms and brightens\"; \"dryness, wrinkles\""
+ },
+ {
+  "id": "gid://shopify/Product/9186349580359",
+  "handle": "missha-time-revolution-primestem100-eye-cream-25ml",
+  "title": "[MISSHA] Time Revolution Primestem100 Eye Cream 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Triple Elasticity Lifting... Power Lifting Eye Cream\""
+ },
+ {
+  "id": "gid://shopify/Product/9182376689735",
+  "handle": "ohui-age-recovery-eye-cream-25ml",
+  "title": "[OHui] AGE RECOVERY EYE CREAM 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-wrinkle eye cream... fine lines, wrinkles, dark circles, puffiness, and age spots\""
+ },
+ {
+  "id": "gid://shopify/Product/9182375542855",
+  "handle": "ohui-the-first-geniture-eye-cream-25ml",
+  "title": "[OHui] THE FIRST GENITURE EYE CREAM 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"concentrated total-care eye cream... leaving a firm finish\""
+ },
+ {
+  "id": "gid://shopify/Product/9186284765255",
+  "handle": "ohui-prime-advancer-de-aging-eye-cream-25ml",
+  "title": "[Ohui] Prime Advancer De-aging Eye Cream 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"makes skin radiant and firm... provides wrinkle-improving\""
+ },
+ {
+  "id": "gid://shopify/Product/9182394581063",
+  "handle": "roundlab-1025-dokdo-eye-cream-30ml",
+  "title": "[ROUNDLAB] 1025 Dokdo Eye Cream 30ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"create your skin to be well moisturized\"; niacinamide #2, panthenol #3"
+ },
+ {
+  "id": "gid://shopify/Product/9183846105159",
+  "handle": "ruminae-smooth-eye-cream-30ml",
+  "title": "[Ruminae] Smooth Eye Cream 30ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description and no ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9186079998023",
+  "handle": "su-m37-losecsumma-repair-eye-cream-25ml",
+  "title": "[Su:m37] LosecSumma Repair Eye Cream 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"regenerating eye cream smoothes fine lines and firms around the eyes\""
+ },
+ {
+  "id": "gid://shopify/Product/9186134851655",
+  "handle": "sulwhasoo-concentrated-ginseng-rejuvenating-eye-cream-15ml",
+  "title": "[Sulwhasoo] Concentrated Ginseng Rejuvenating Eye Cream 15ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"firming the look of skin\"; \"improving 5 kinds of wrinkles around the eyes\""
+ },
+ {
+  "id": "gid://shopify/Product/9186081243207",
+  "handle": "thehistoryofwhoo-gongjinhyang-qi-and-jin-eye-cream-20ml",
+  "title": "[TheHistoryOfWhoo] Gongjinhyang Qi And Jin Eye Cream 20ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"firming and moisturizing benefits to sagging... skin... fine lines\""
+ },
+ {
+  "id": "gid://shopify/Product/9186079309895",
+  "handle": "thehistoryofwhoo-jinyulhyang-intensive-revitalizing-eye-cream-20ml",
+  "title": "[TheHistoryOfWhoo] Jinyulhyang Intensive Revitalizing Eye Cream 20ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"deeply moisturize and target visible signs of aging\""
+ },
+ {
+  "id": "gid://shopify/Product/9186063679559",
+  "handle": "thefaceshop-yehwadam-heaven-grade-ginseng-rejuvenating-eye-cream-25ml",
+  "title": "[Thefaceshop] YEHWADAM HEAVEN GRADE GINSENG REJUVENATING EYE CREAM 25ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Anti-aging eye cream... smoothens even fine lines... hydrated, firm-looking skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186079768647",
+  "handle": "thesaem-cell-renew-bio-eye-cream-30ml",
+  "title": "[theSAEM] Cell Renew Bio Eye Cream 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"smooths fine lines... restore skin elasticity\"; \"flood of intensive moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9186134130759",
+  "handle": "aromatica-organic-rosehip-oil-30ml",
+  "title": "[Aromatica] Organic Rosehip Oil 30ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"100% rosehip oil... moisturizes skin leaving it nourished and supple\""
+ },
+ {
+  "id": "gid://shopify/Product/9185775026247",
+  "handle": "tonymoly-the-black-tea-london-classic-oil-35ml",
+  "title": "[TONYMOLY] The Black Tea London Classic Oil 35ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "multi-purpose face/body/hair oil; generic nourish/radiance claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186289680455",
+  "handle": "thehistoryofwhoo-cheongidan-wild-ginseng-facial-oil-30ml",
+  "title": "[Thehistoryofwhoo] Cheongidan Wild Ginseng Facial Oil 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"moisturises the skin... regain elasticity and radiance\""
+ },
+ {
+  "id": "gid://shopify/Product/9183674040391",
+  "handle": "anua-pdrn-lip-serum-10ml",
+  "title": "[Anua] PDRN Lip Serum 10ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "lip serum with generic description, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182528438343",
+  "handle": "entropy-51-lip-serum-3g",
+  "title": "[ENTROPY] 51% Lip Serum 3g",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "lip serum: \"Delivers deep hydration with a nourishing formula\""
+ },
+ {
+  "id": "gid://shopify/Product/9183832342599",
+  "handle": "etudehouse-ginger-sugar-overnight-lip-mask-23g",
+  "title": "[Etudehouse] Ginger Sugar Overnight Lip Mask 23g",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "lip mask: \"cares for dead skin cells and forms a moisturizing film\""
+ },
+ {
+  "id": "gid://shopify/Product/9185775288391",
+  "handle": "laneige-lip-sleeping-mask-berry-20g",
+  "title": "[Laneige] Lip Sleeping Mask - Berry 20g",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "lip mask: \"intense hydration... Reduces flakiness and dryness overnight\""
+ },
+ {
+  "id": "gid://shopify/Product/9183841484871",
+  "handle": "laneige-lip-sleeping-mask-strawberry-20g",
+  "title": "[Laneige] Lip Sleeping Mask Strawberry 20g",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "lip mask: \"gently exfoliates and deeply hydrates\""
+ },
+ {
+  "id": "gid://shopify/Product/9186645606471",
+  "handle": "mixsoon-natural-bean-lip-mask-balm-11g",
+  "title": "[MIXSOON] Natural Bean Lip Mask Balm 11g",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "lip balm: \"deeply hydrates and restores moisture to dry, flaky lips\""
+ },
+ {
+  "id": "gid://shopify/Product/9183217877063",
+  "handle": "mixsoon-vegan-melting-lip-balm-01-clear-4-1g",
+  "title": "[MIXSOON] Vegan Melting Lip Balm 01.Clear 4.1g",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "lip balm: \"long-lasting hydration while gently soothing dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9183217975367",
+  "handle": "mixsoon-vegan-melting-lip-balm-02-dry-rose-4-1g",
+  "title": "[MIXSOON] Vegan Melting Lip Balm 02.Dry Rose 4.1g",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "lip balm: \"dry and chapped lips... softens dead skin cells\""
+ },
+ {
+  "id": "gid://shopify/Product/9183595135047",
+  "handle": "medicube-pdrn-lip-sleeping-mask-10g",
+  "title": "[Medicube] PDRN Lip Sleeping Mask 10g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "lip mask with no description; no clear actives"
+ },
+ {
+  "id": "gid://shopify/Product/9183223513159",
+  "handle": "tocobo-glass-tinted-lip-balm-3-types",
+  "title": "[Tocobo] Glass Tinted Lip Balm - 3 types",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "tinted lip balm; cosmetic \"moist & glossy\" claim only"
+ },
+ {
+  "id": "gid://shopify/Product/9183221022791",
+  "handle": "tocobo-glass-tinted-lip-balm-011-flush-cherry-3-5g",
+  "title": "[Tocobo] Glass Tinted Lip Balm 011 FLUSH CHERRY 3.5g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "tinted lip balm; cosmetic \"moist & glossy\" claim only"
+ },
+ {
+  "id": "gid://shopify/Product/9183222792263",
+  "handle": "tocobo-juicy-berry-plumping-lip-oil-14-colors",
+  "title": "[Tocobo] Juicy Berry Plumping Lip Oil - 14 colors",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plumping lip oil; cosmetic volume/gloss claim only"
+ },
+ {
+  "id": "gid://shopify/Product/9183221579847",
+  "handle": "tocobo-juicy-berry-plumping-lip-oil-00-glam-max-frozen-berry-4g",
+  "title": "[Tocobo] Juicy Berry Plumping Lip Oil 00 GLAM MAX Frozen Berry 4g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "plumping lip oil; cosmetic volume/gloss claim only"
+ },
+ {
+  "id": "gid://shopify/Product/9183222202439",
+  "handle": "tocobo-lip-mask-4type",
+  "title": "[Tocobo] Lip Mask - 4type",
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "lip mask: \"Takes care of dead skin and makes dry lips moister and smoother\""
+ },
+ {
+  "id": "gid://shopify/Product/9183552438343",
+  "handle": "unleashia-a-by-unleashia-berry-cool-plumping-lip-balm-1-2g-2-colors",
+  "title": "[Unleashia] A by Unleashia Berry Cool Plumping Lip Balm 1.2g - 2 Colors",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "tinted lip balm with no description and no ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9183537627207",
+  "handle": "unleashia-glacier-vegan-lip-balm-3-3g-3-colors",
+  "title": "[Unleashia] Glacier Vegan Lip Balm 3.3g - 3 Colors",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "tinted lip balm with no description; no actives"
+ },
+ {
+  "id": "gid://shopify/Product/9183695175751",
+  "handle": "athe-authentic-lip-balm-3-4g-4-colors",
+  "title": "[athe] Authentic Lip Balm 3.4g - 4 Colors",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "tinted lip balm: \"deep hydration and lasting moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9186177581127",
+  "handle": "aromatica-vitalizing-rosemary-all-in-one-lotion-300ml",
+  "title": "[Aromatica] Vitalizing Rosemary All-In-One Lotion 300ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"forms a moisture barrier... maintain the optimal oil-moisture balance\""
+ },
+ {
+  "id": "gid://shopify/Product/9182502289479",
+  "handle": "b-ready-true-tone-lotion-spf50-33ml",
+  "title": "[B.ready] True Tone Lotion SPF50+ 33ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "tinted SPF lotion; \"Soothing, Hydration, and UV Protection\""
+ },
+ {
+  "id": "gid://shopify/Product/9182336385095",
+  "handle": "belif-manology-original-aqua-bouncing-water-lotion-200ml",
+  "title": "[Belif] Manology original aqua bouncing water lotion 200ml",
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"provides essential moisture and elasticity to men's skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186471706695",
+  "handle": "colorgram-all-in-one-aegyo-sal-maker-7-colors-0-35g",
+  "title": "[Colorgram] All In One Aegyo-sal Maker 7 Colors 0.35g",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "makeup (aegyo-sal liner), no skin-care claim"
+ },
+ {
+  "id": "gid://shopify/Product/9182303944775",
+  "handle": "colorgram-milk-bling-heartlighter-02-pink-heart",
+  "title": "[Colorgram] Milk Bling Heartlighter 02 Pink Heart",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "makeup highlighter, no skin-care claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186509258823",
+  "handle": "colorgram-milk-bling-heartlighter-06-bubbles-blue",
+  "title": "[Colorgram] Milk Bling Heartlighter 06 Bubbles Blue",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "makeup highlighter, no skin-care claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183860785223",
+  "handle": "dear-klairs-supple-preparation-all-over-lotion-250ml",
+  "title": "[Dear,Klairs] Supple Preparation All-Over Lotion 250ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description and no ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9186231386183",
+  "handle": "hera-signia-essential-baancing-emulsion-150ml",
+  "title": "[Hera] Signia Essential Baancing Emulsion 150ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"provides moisture and nourishment to the skin for a healthy, dewy, glowing look\""
+ },
+ {
+  "id": "gid://shopify/Product/9183876972615",
+  "handle": "iope-xmd-stem-iii-clinical-recovery-emulsion-130ml",
+  "title": "[IOPE] XMD Stem III Clinical Recovery Emulsion 130ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"PDRN H.A.... for Hydrated, Smooth, and Healthy-Looking Skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186190622791",
+  "handle": "innisfree-black-tea-youth-enhancing-lotion-170ml",
+  "title": "[Innisfree] Black Tea Youth Enhancing Lotion 170ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Firming and radiant lotion... elasticity, brightening, moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9186414329927",
+  "handle": "innisfree-forest-for-men-fresh-lotion-140ml",
+  "title": "[Innisfree] Forest For Men Fresh Lotion 140ml",
+  "concerns": [
+   "dryness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"refresh and hydrate... strengthen the skin's barrier\""
+ },
+ {
+  "id": "gid://shopify/Product/9186217427015",
+  "handle": "iope-super-vital-essential-emulsion-150ml",
+  "title": "[Iope] Super Vital Essential Emulsion 150ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "weakened-skin-barrier",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Ultra nourishing antiaging emulsion that strengthens the skin barrier while boosting firmness\""
+ },
+ {
+  "id": "gid://shopify/Product/9186081833031",
+  "handle": "laneige-homme-blue-energy-essence-in-lotion-125ml",
+  "title": "[Laneige] Homme Blue Energy Essence In Lotion 125ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Skin lacking firmness, Irritated skin requiring soothing\"; \"lack of moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9185775976519",
+  "handle": "ohui-age-recovery-emulsion-140ml",
+  "title": "[OHui] AGE RECOVERY EMULSION 140ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"anti-aging line... responsible for reducing wrinkles\""
+ },
+ {
+  "id": "gid://shopify/Product/9186076622919",
+  "handle": "ohui-miracle-aqua-emulsion130ml",
+  "title": "[OHui] Miracle Aqua Emulsion130ml",
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Protects and soothes your skin... offers deep hydration\"; sodium hyaluronate #8"
+ },
+ {
+  "id": "gid://shopify/Product/9186076885063",
+  "handle": "ohui-the-first-geniture-emulsion-150ml",
+  "title": "[OHui] THE FIRST GENITURE EMULSION 150ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "texture-only description, no concern claim"
+ },
+ {
+  "id": "gid://shopify/Product/9186078425159",
+  "handle": "su-m37-water-full-rebalancing-gel-emulsion-120ml",
+  "title": "[Su:m37] Water-full Rebalancing Gel Emulsion 120ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"moisturizing layer to hydrate and nourish the skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9182558388295",
+  "handle": "sulwhasoo-concentrated-ginseng-rejuvenating-emulsion-ex-125ml",
+  "title": "[Sulwhasoo] Concentrated Ginseng Rejuvenating Emulsion EX 125ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"seal in 24-hour hydration, and visibly improve fine lines and wrinkles\""
+ },
+ {
+  "id": "gid://shopify/Product/9186078720071",
+  "handle": "thehistoryofwhoo-cheongidan-rediant-rejuvenating-emulsion-110ml",
+  "title": "[TheHistoryOfWhoo] Cheongidan Rediant Rejuvenating Emulsion 110ml",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"rich nutrition and fast-absorbing moisture\"; sodium hyaluronate #5"
+ },
+ {
+  "id": "gid://shopify/Product/9186064138311",
+  "handle": "thefaceshop-yehwadam-heaven-grade-ginseng-rejuvenating-emulsion-140ml",
+  "title": "[Thefaceshop] YEHWADAM HEAVEN GRADE GINSENG REJUVENATING EMULSION 140ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Anti-aging emulsion... excellent lifting effect for firm, smooth skin\""
+ },
+ {
+  "id": "gid://shopify/Product/9186020196423",
+  "handle": "thefaceshop-yehwadam-hwansaenggo-emulsion-140ml",
+  "title": "[Thefaceshop] YEHWADAM HWANSAENGGO EMULSION 140ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dark-spots",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"improves elasticity of the skin and evens out pigmentation\"; niacinamide #5"
+ },
+ {
+  "id": "gid://shopify/Product/9186358886471",
+  "handle": "tonymoly-intense-care-gold24k-snail-emulsion-140ml",
+  "title": "[tonymoly] Intense Care Gold24K Snail Emulsion 140ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"emulsion formulation that holds elasticity... rich moisture\""
+ },
+ {
+  "id": "gid://shopify/Product/9186644688967",
+  "handle": "anua-ultra-thin-spot-cover-patch-75ea",
+  "title": "[Anua] Ultra Thin Spot Cover Patch 75ea",
+  "concerns": [
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "hydrocolloid spot patch: \"absorb impurities, offer perfect coverage\""
+ },
+ {
+  "id": "gid://shopify/Product/9186179055687",
+  "handle": "cosrx-advanced-snail-hydrogel-eye-patch-60ea",
+  "title": "[Cosrx] Advanced Snail Hydrogel Eye Patch 60ea",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Plump & hydrate delicate eye area\""
+ },
+ {
+  "id": "gid://shopify/Product/9186385854535",
+  "handle": "tiam-surprise-b-patch-24-count-pack-of-1",
+  "title": "[TIAM] Surprise B Patch (24 Count, Pack of 1)",
+  "concerns": [
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "hydrocolloid patch \"absorbs oil and extracts impurities\""
+ },
+ {
+  "id": "gid://shopify/Product/9186380578887",
+  "handle": "tiam-surprise-h-patch-18-count-pack-of-1",
+  "title": "[TIAM] Surprise H Patch (18 Count, Pack of 1)",
+  "concerns": [
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "hydrocolloid patch \"absorbs oil and extracts impurities\""
+ },
+ {
+  "id": "gid://shopify/Product/9182404935751",
+  "handle": "blithe-bubbling-splash-mask-indian-glacial-mud-120ml",
+  "title": "[Blithe] Bubbling Splash Mask Indian Glacial Mud 120ml",
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Skin soothing - Moisturizing\""
+ },
+ {
+  "id": "gid://shopify/Product/9184529580103",
+  "handle": "cnp-laboratory-2-step-propolis-energy-active-ampule-mask-5-sheets",
+  "title": "[CNP Laboratory] 2-Step Propolis Energy Active Ampule Mask (5 Sheets)",
+  "concerns": [
+   "dryness",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"ULTRA-MOISTURIZING... BRIGHTENING EFFECT... ANTI-AGING FUNCTION\""
+ },
+ {
+  "id": "gid://shopify/Product/9182181195847",
+  "handle": "cosrx-pdrn-exosome-skinplaning-glaze-mask-50ml",
+  "title": "[Cosrx] PDRN EXOSOME Skinplaning Glaze Mask 50ml",
+  "concerns": [
+   "rough-texture",
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Refines rough, uneven texture\"; \"reduces dullness\"; \"Firms and plumps\""
+ },
+ {
+  "id": "gid://shopify/Product/9183337775175",
+  "handle": "dear-klairs-freshly-juiced-vitamin-mask-cleanser-150ml",
+  "title": "[Dear,Klairs] Freshly Juiced Vitamin Mask Cleanser 150ml",
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "clay cleanser: \"removes pore impurities... excess sebum\"; \"Brightening\""
+ },
+ {
+  "id": "gid://shopify/Product/9186307833927",
+  "handle": "dr-ceuracle-hyal-reyouth-hydrogel-eye-mask-90g-60ea",
+  "title": "[Dr.Ceuracle] Hyal Reyouth Hydrogel Eye Mask 90g/60ea",
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "hyaluronic complex eye mask \"for a long lasting hydration\""
+ },
+ {
+  "id": "gid://shopify/Product/9186179579975",
+  "handle": "dr-g-royal-black-snail-ampoule-mask-1ea-30ml",
+  "title": "[Dr.G] Royal Black Snail Ampoule Mask 1ea 30ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"Black snail elastic mask\"; \"300Da low molecular collagen\""
+ },
+ {
+  "id": "gid://shopify/Product/9181371957319",
+  "handle": "dr-jart-cryo-sorbet™-icy-cooling-facial-mask-4ea",
+  "title": "[Dr.Jart+] Cryo Sorbet™ Icy Cooling Facial Mask 4ea",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "no description and no ingredients"
+ },
+ {
+  "id": "gid://shopify/Product/9183850758215",
+  "handle": "fully-red-tomato-jam-mask-cleanser-120ml",
+  "title": "[FULLY] Red Tomato Jam Mask Cleanser 120ml",
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "\"smooth and moisturizing daily peeling cleanser\""
+ },
+ {
+  "id": "gid://shopify/Product/9183850627143",
+  "handle": "fully-rice-dough-mask-cleanser-130ml",
+  "title": "[FULLY] Rice-Dough Mask Cleanser 130ml",
+  "concerns": [],
+  "skin_types": [],
+  "confidence": "medium",
+  "evidence": "cleanser; only \"moisturized without tightness\" claim"
+ },
+ {
+  "id": "gid://shopify/Product/9183629869127",
+  "handle": "hyggee-relief-chamomile-mask-95ml",
+  "title": "[HYGGEE] Relief Chamomile Mask 95ml",
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low",
+  "evidence": "\"Relief Chamomile\" in title; generic description"
+ },
+ {
+  "id": "gid://shopify/Product/9186123186247",
+  "handle": "imfrom-ginseng-mask-120g",
+  "title": "[ImFrom] Ginseng Mask 120g",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"restoring skin elasticity and firmness\" with red ginseng"
+ },
+ {
+  "id": "gid://shopify/Product/9183859507271",
+  "handle": "imfrom-ginseng-mask-70ml",
+  "title": "[ImFrom] Ginseng Mask 70ml",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"restoring skin elasticity and firmness\" with red ginseng"
+ },
+ {
+  "id": "gid://shopify/Product/9183211782215",
+  "handle": "mixsoon-daily-mask-pack_thursday_tightening-20ml-10ea_brand",
+  "title": "[MIXSOON] Daily Mask Pack_Thursday_Tightening 20ml*10ea_Brand",
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "high",
+  "evidence": "\"Skin firming masks infused with Retinol and 5 types of Peptides\""
+ }
+]
