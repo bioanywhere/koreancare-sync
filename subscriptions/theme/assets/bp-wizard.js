@@ -25,7 +25,7 @@
     complete: t('Your {a} routine is complete', 'Tu rutina de {a} está completa'), every: t('every step covered', 'todos los pasos cubiertos'),
     add_all: t('Add all to cart', 'Añadir todo al carrito'), edit: t('Start over', 'Empezar de nuevo'),
     showing: t('Showing products for {n} in every step; the Top pick follows your choice.', 'Mostramos productos para {n} en cada paso; el Recomendado sigue tu elección.'),
-    f_type: t('Product type', 'Tipo de producto'), f_need: t('Skin need', 'Necesidad de la piel'), f_bar: t('Filter products', 'Filtrar productos'), clear: t('Clear', 'Borrar'), clear_all: t('Clear all', 'Borrar todo'), remove: t('Remove filter', 'Quitar filtro'), none_f: t('No products match these filters.', 'Ningún producto coincide con estos filtros.'), lay: t('Layout', 'Vista'), lay_row: t('One row', 'Una fila'), lay_grid: t('Grid', 'Cuadrícula'), see_all: t('See all {n}', 'Ver los {n}'), r_prev: t('Previous products', 'Productos anteriores'), r_next: t('More products', 'Más productos'),
+    f_type: t('Product type', 'Tipo de producto'), f_need: t('Skin need', 'Necesidad de la piel'), f_bar: t('Filter products', 'Filtrar productos'), clear: t('Clear', 'Borrar'), clear_all: t('Clear all', 'Borrar todo'), remove: t('Remove filter', 'Quitar filtro'), none_f: t('No products match these filters.', 'Ningún producto coincide con estos filtros.'), lay: t('Layout', 'Vista'), lay_post: t('Poster', 'Póster'), lay_row: t('One row', 'Una fila'), lay_grid: t('Grid', 'Cuadrícula'), see_all: t('See all {n}', 'Ver los {n}'), r_prev: t('Previous products', 'Productos anteriores'), r_next: t('More products', 'Más productos'),
     ql: t('Quick look', 'Vista rápida'), cmp: t('Compare', 'Comparar'), prev_p: t('Previous product', 'Producto anterior'), next_p: t('Next product', 'Producto siguiente'), ql_of: t('{i} of {n}', '{i} de {n}'),
     t_ov: t('Overview', 'Resumen'), t_ing: t('Ingredients', 'Ingredientes'), t_how: t('How to use', 'Modo de uso'), key_i: t('Key ingredients', 'Ingredientes clave'), full_l: t('Full list · {n} ingredients', 'Lista completa · {n} ingredientes'), per100: t('per 100 ml', 'por 100 ml'), n_ing: t('{n} ingredients', '{n} ingredientes'),
     add_to: t('Add to {s}', 'Añadir a {s}'), added_to: t('Added to {s}', 'Añadido a {s}'), page: t('Full product page', 'Ver página del producto'), pic: t('Picture {n}', 'Imagen {n}'), no_how: t('See the product page for directions.', 'Consulta la página del producto para el modo de uso.'),
@@ -204,13 +204,35 @@
   /* Product filters (design 2, Sephora style): a "Fits my profile" switch, then "Product type" and "Skin need" pills
      that open a checklist with counts (a bottom sheet on phones). Several choices per group (any of them matches);
      the groups combine. Active filters repeat as removable chips with Clear all. */
-  /* Product layout: one scrolling row (default, at most ROWN products and a See all card) or the full grid with pages. */
-  var ROWN = 12, LIC = { row: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="5.5" height="12" rx="1.5"/><rect x="9.25" y="6" width="5.5" height="12" rx="1.5"/><path d="M16 6h4a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 18h-4"/></svg>', grid: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>' };
+  /* Product layout (S.wl): Poster (default; one large picture that slides through the step's first ROWN products, like the
+     Discover posters, with the shown product's details and Add / Quick look beside it), one scrolling row, or the full grid. */
+  var ROWN = 12, PI = {}, LIC = { post: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M9 20h1M14 20h1" stroke-linecap="round"/></svg>', row: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="5.5" height="12" rx="1.5"/><rect x="9.25" y="6" width="5.5" height="12" rx="1.5"/><path d="M16 6h4a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 18h-4"/></svg>', grid: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>' };
   function rowUp() {
     var r = app.querySelector('.bp-wz__row'); if (!r) return;
     var up = function () { var l = app.querySelector('.bp-wz__rsa--l'), g = app.querySelector('.bp-wz__rsa--r'), over = r.scrollWidth > r.clientWidth + 2; if (l) l.hidden = !over || r.scrollLeft < 4; if (g) g.hidden = !over || r.scrollLeft > r.scrollWidth - r.clientWidth - 4; };
     if (!r._wz) { r._wz = 1; r.addEventListener('scroll', up, { passive: true }); }
     up();
+  }
+  function postHtml(a, s, list, top, total) {       // Poster layout: the picture slides; tapping it picks the shown product
+    var k = a + ':' + s.k, i = Math.min(PI[k] || 0, list.length - 1), p = list[i], cur = sel(a, s.k), on = function (h) { return cur.some(function (x) { return x.h === h; }); }, n = list.length, nm = s.n;
+    var pic = '<div class="bp-wz__pw2"><div class="bp-wz__pss" data-wzp="' + k + '">' + list.map(function (x) { return '<button type="button" class="bp-wz__psl" data-wz="pick" data-s="' + s.k + '" data-h="' + esc(x.h) + '" aria-pressed="' + on(x.h) + '" aria-label="' + esc(x.b + ' ' + x.t) + '"><img src="' + esc(img(x.img, 600)) + '" alt="" width="300" height="300" loading="lazy"><span class="bp-wz__pck">' + ic('check', 16) + '</span></button>'; }).join('') + '</div>' +
+      (n > 1 ? '<button type="button" class="bp-wz__rsa bp-wz__rsa--l" data-wzpa="-1" aria-label="' + L.r_prev + '"' + (i ? '' : ' hidden') + '>' + ic('l', 18) + '</button><button type="button" class="bp-wz__rsa bp-wz__rsa--r" data-wzpa="1" aria-label="' + L.r_next + '"' + (i < n - 1 ? '' : ' hidden') + '>' + ic('r', 18) + '</button>' : '') + '</div>';
+    var tx = '<div class="bp-wz__ptx">' + (n > 1 ? '<div class="bp-wz__pdh"><span class="bp-wz__pdots" aria-hidden="true">' + list.map(function (x, j) { return '<i class="' + (j === i ? 'is-on' : '') + (on(x.h) ? ' is-pk' : '') + '"></i>'; }).join('') + '</span><small>' + fmt(L.ql_of, { i: i + 1, n: n }) + '</small></div>' : '') +
+      ((p.h === top || strong(p)) ? '<span class="bp-wz__pbg">' + (p.h === top ? '<span class="bp-wz__pbt">' + ic('star', 10) + L.top + '</span>' : '') + (strong(p) ? '<span class="bp-wz__pbf">' + ic('user', 11) + L.fits_you + '</span>' : '') + '</span>' : '') +
+      '<span class="bp-wz__br">' + esc(p.b) + '</span><b class="bp-wz__ptt">' + esc(p.t) + '</b><span class="bp-wz__ppr">' + money(p.pr) + '</span>' +
+      '<div class="bp-wz__pact"><button type="button" class="bp-wz__btn bp-wz__qadd' + (on(p.h) ? ' is-on' : '') + '" data-wz="pick" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-pressed="' + on(p.h) + '">' + (on(p.h) ? ic('check', 15) + esc(fmt(L.added_to, { s: nm })) : ic('plus', 15) + esc(fmt(L.add_to, { s: nm }))) + '</button>' +
+      '<button type="button" class="bp-wz__fp bp-wz__pql" data-wz="ql" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-label="' + esc(L.ql + ': ' + p.t) + '">' + ic('eye', 15) + L.ql + '</button></div>' +
+      (total > ROWN ? '<button type="button" class="bp-wz__link bp-wz__pall" data-wz="lay" data-k="grid">' + L.see_all.replace('{n}', total) + ' ' + ic('arr', 14) + '</button>' : '') + '</div>';
+    return '<div class="bp-wz__post">' + pic + tx + '</div>';
+  }
+  function postUp() {       // keep the poster on the stored product, and follow swipes: a new product re-renders the details
+    var r = app.querySelector('[data-wzp]'); if (!r) return;
+    var k = r.getAttribute('data-wzp'), w = r.clientWidth || 1, want = PI[k] || 0;
+    if (Math.round(r.scrollLeft / w) !== want && !r._busy) r.scrollLeft = want * w;
+    if (r._wz) return; r._wz = 1;
+    r.addEventListener('scroll', function () {
+      if (r._t) return; r._t = requestAnimationFrame(function () { r._t = 0; var i = Math.round(r.scrollLeft / (r.clientWidth || 1)); if (i !== (PI[k] || 0)) { PI[k] = i; r._busy = 1; render(); r._busy = 0; } });
+    }, { passive: true });
   }
   /* Page numbers: all of them up to 7 pages; otherwise first, last and the pages around the current one, with … between. */
   function pgList(n, c) {
@@ -231,7 +253,7 @@
     var base0 = data.list.filter(function (p) { return fitOK(a, p); });
     var vis = base0.filter(function (p) { return needOK(a, p, nd); });
     if (PFready) vis = vis.map(function (p, i) { return [p, i, strong(p) ? 0 : fits(a, p) ? 1 : 2]; }).sort(function (x, y) { return x[2] - y[2] || x[1] - y[1]; }).map(function (x) { return x[0]; });
-    var shown = vis.filter(function (p) { return typeOK(p, ty); }), top = shown.length ? shown[0].h : '', total0 = shown.length, rowL = shown.slice(0, ROWN), lay = S.lay === 'grid' ? 'grid' : 'row';
+    var shown = vis.filter(function (p) { return typeOK(p, ty); }), top = shown.length ? shown[0].h : '', total0 = shown.length, rowL = shown.slice(0, ROWN), lay = S.wl === 'grid' || S.wl === 'row' ? S.wl : 'post';
     qlLists[a + ':' + s.k] = shown.slice();
     var kc = ty.join('|') + '#' + nd.join('|'), cap = window.innerWidth < 750 ? 8 : 12, pages = Math.max(1, Math.ceil(shown.length / cap));
     w.pg = w.pg || {}; var pg = Math.min(pages - 1, w.pg[s.k + kc] || 0); shown = shown.slice(pg * cap, pg * cap + cap);
@@ -243,12 +265,13 @@
     if (a === 'skin') bar += ddHtml('need', L.f_need, nd.length, NEEDS.slice(1).map(function (k) { var c = base0.filter(function (p) { return typeOK(p, ty) && p.f.indexOf(k) > -1; }).length; return row('nk', k, needName(k), nd.indexOf(k) > -1, c); }).join(''));
     var nSel = sel(a, s.k).length;
     bar += '<button type="button" class="bp-wz__fp bp-wz__cmpbtn" data-wz="cmpsel" data-s="' + s.k + '"' + (nSel < 2 ? ' aria-disabled="true" title="' + L.cmp_hint + '"' : '') + '>' + ic('cmp', 15) + fmt(L.cmp_sel, { n: nSel }) + '</button>';
-    bar += '<span class="bp-wz__lay" role="group" aria-label="' + L.lay + '">' + [['row', L.lay_row, LIC.row], ['grid', L.lay_grid, LIC.grid]].map(function (x) { return '<button type="button" data-wz="lay" data-k="' + x[0] + '" aria-pressed="' + (lay === x[0]) + '" aria-label="' + x[1] + '" title="' + x[1] + '">' + x[2] + '</button>'; }).join('') + '</span></div>';
+    bar += '<span class="bp-wz__lay" role="group" aria-label="' + L.lay + '">' + [['post', L.lay_post, LIC.post], ['row', L.lay_row, LIC.row], ['grid', L.lay_grid, LIC.grid]].map(function (x) { return '<button type="button" data-wz="lay" data-k="' + x[0] + '" aria-pressed="' + (lay === x[0]) + '" aria-label="' + x[1] + '" title="' + x[1] + '">' + x[2] + '</button>'; }).join('') + '</span></div>';
     var x = function (act, v, lab) { return '<button type="button" class="bp-wz__ax" data-wz="' + act + '" data-n="' + esc(v) + '" aria-label="' + esc(L.remove + ': ' + lab) + '">' + esc(lab) + ic('x', 12) + '</button>'; };
     var nAct = (S.fit ? 1 : 0) + ty.length + nd.length;
     var act = nAct ? '<div class="bp-wz__act">' + (S.fit ? x('fit', '', L.fit) : '') + ty.map(function (k) { return x('tk', k, k); }).join('') + nd.map(function (k) { return x('nk', k, needName(k)); }).join('') + '<button type="button" class="bp-wz__link" data-wz="clrall">' + L.clear_all + '</button></div>' : '';
     var fitBox = S.fit && !pfFilled() ? '<p class="bp-wz__note bp-wz__note--box">' + L.fit_need + ' <a href="' + esc(C.profile || base + 'pages/my-beauty-profile') + '">' + L.fit_go + '</a></p>' : '';
     var body = data.loading ? '<div class="bp-wz__grid">' + [0, 1, 2, 3, 4].map(function () { return '<span class="bp-wz__sk"></span>'; }).join('') + '</div><p class="visually-hidden" role="status">' + L.loading + '</p>'
+      : shown.length && lay === 'post' ? postHtml(a, s, rowL, top, total0)
       : shown.length && lay === 'row' ? '<div class="bp-wz__shelf"><button type="button" class="bp-wz__rsa bp-wz__rsa--l" data-rs="-1" aria-label="' + L.r_prev + '" hidden>' + ic('l', 18) + '</button><div class="bp-wz__row">' + rowL.map(function (p) { return pcard(a, s, p, p.h === top); }).join('') + (total0 > ROWN ? '<button type="button" class="bp-wz__all" data-wz="lay" data-k="grid">' + L.see_all.replace('{n}', total0) + ' ' + ic('arr', 16) + '</button>' : '') + '</div><button type="button" class="bp-wz__rsa bp-wz__rsa--r" data-rs="1" aria-label="' + L.r_next + '" hidden>' + ic('r', 18) + '</button></div>'
       : shown.length ? '<div class="bp-wz__grid">' + shown.map(function (p) { return pcard(a, s, p, p.h === top); }).join('') + '</div>' + pager
       : '<p class="bp-wz__empty">' + (nAct ? L.none_f + ' <button type="button" class="bp-wz__link" data-wz="clrall">' + L.clear_all + '</button>' : L.none) + '</p>';
@@ -345,7 +368,7 @@
     if (fsel) { var f = app.querySelector(fsel); if (f) f.focus({ preventScroll: true }); }
     heroRender();
     slider();
-    rowUp();
+    rowUp(); postUp();
     ovSync();
     if (swapT) { swapT = false; app.classList.add('is-swap'); setTimeout(function () { app.classList.remove('is-swap'); }, 800); }      // steps slide in when morning / evening changes
   }
@@ -408,6 +431,8 @@
     w.sel[s] = cur;
   }
   app.addEventListener('click', function (e) {
+    var pa = e.target.closest('[data-wzpa]');
+    if (pa) { var pr = app.querySelector('[data-wzp]'); if (pr) pr.scrollBy({ left: +pa.getAttribute('data-wzpa') * pr.clientWidth, behavior: reduce ? 'auto' : 'smooth' }); return; }
     var rb = e.target.closest('[data-rs]');
     if (rb) { var rw = app.querySelector('.bp-wz__row'); if (rw) rw.scrollBy({ left: +rb.getAttribute('data-rs') * rw.clientWidth * .8, behavior: reduce ? 'auto' : 'smooth' }); return; }
     var sb = e.target.closest('[data-sl]');
@@ -424,7 +449,7 @@
     else if (act === 'pop') { pop = pop === b.getAttribute('data-k') ? null : b.getAttribute('data-k'); popNew = !!pop; render(); popNew = false; if (pop) { var o = app.querySelector('.bp-wz__pop [role="checkbox"]'); if (o) o.focus({ preventScroll: true }); } else { var pb = app.querySelector('.bp-wz__fp[data-k="' + b.getAttribute('data-k') + '"]'); if (pb) pb.focus({ preventScroll: true }); } return; }
     else if (act === 'tk' || act === 'nk') { var v = b.getAttribute('data-n'), cs = act === 'tk' ? (w.ks[w.cur] || []) : S.needs, j = cs.indexOf(v); cs = j > -1 ? cs.filter(function (x) { return x !== v; }) : cs.concat(v); if (act === 'tk') w.ks[w.cur] = cs; else S.needs = cs; }
     else if (act === 'clr') { if (b.getAttribute('data-k') === 'type') w.ks[w.cur] = []; else S.needs = []; }
-    else if (act === 'lay') { var was = S.lay; S.lay = b.getAttribute('data-k'); save(); render(); if (b.classList.contains('bp-wz__all') || was !== S.lay) { var gp = app.querySelector('.bp-wz__lay [aria-pressed="true"]'); if (gp) gp.focus({ preventScroll: true }); } return; }
+    else if (act === 'lay') { var was = S.wl; S.wl = b.getAttribute('data-k'); save(); render(); if (b.classList.contains('bp-wz__all') || was !== S.wl) { var gp = app.querySelector('.bp-wz__lay [aria-pressed="true"]'); if (gp) gp.focus({ preventScroll: true }); } return; }
     else if (act === 'clrall') { S.fit = false; S.needs = []; w.ks[w.cur] = []; pop = null; }
     else if (act === 'pg') { w.pg = w.pg || {}; w.pg[s + b.getAttribute('data-k')] = +b.getAttribute('data-p'); save(); render(); var pn = app.querySelector('.bp-wz__panel'); if (pn && pn.getBoundingClientRect().top < 0) pn.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); return; }
     else if (act === 'fit') { S.fit = !S.fit; if (S.fit) profileLoad(); }

@@ -403,3 +403,42 @@ html.bp-wz-lock,html.bp-wz-lock body{overflow:hidden}
 .bp-wz__cmpbtn:not([aria-disabled="true"]):hover{background:var(--wz-ink);opacity:.88}
 .bp-wz__cmphint{font-size:12.5px;color:var(--wz-ink2);flex:none;animation:bp-wz-fade .2s}
 @media (max-width:749px){.bp-wz__cmpbtn{margin-left:0}.bp-wz__cmphint{white-space:nowrap}}
+/* Poster layout (the default): like the Discover posters, one large picture slides through the step's products; tapping
+   it picks the shown product. Its details, Add and Quick look sit beside it (below it on phones). */
+.bp-wz__post{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px;align-items:center}
+.bp-wz__pw2{position:relative;min-width:0}
+.bp-wz__pss{display:flex;aspect-ratio:1;border-radius:22px;background:var(--wz-g1,#F5F5F7);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.bp-wz__pss::-webkit-scrollbar{display:none}
+.bp-wz__psl{position:relative;flex:0 0 100%;display:grid;place-items:center;border:0;padding:0;background:none;cursor:pointer;scroll-snap-align:start;scroll-snap-stop:always}
+.bp-wz__psl img{width:78%;height:78%;object-fit:contain;mix-blend-mode:multiply}
+html[data-bp-theme="dark"] .bp-wz__pss{background:#fff}
+html[data-bp-theme="dark"] .bp-wz__psl img{mix-blend-mode:normal}
+.bp-wz__pck{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--wz-btn);color:var(--wz-btn-ink);opacity:0;transform:scale(.6);transition:opacity .2s,transform .2s}
+.bp-wz__psl[aria-pressed="true"] .bp-wz__pck{opacity:1;transform:none}
+.bp-wz__psl:focus-visible{outline:2px solid var(--wz-acc);outline-offset:-4px;border-radius:22px}
+.bp-wz__pw2 .bp-wz__rsa{top:calc(50% - 20px)}
+.bp-wz__pw2 .bp-wz__rsa--l{left:12px}.bp-wz__pw2 .bp-wz__rsa--r{right:12px}
+.bp-wz__ptx{display:grid;gap:6px;justify-items:start;align-content:center;min-width:0}
+.bp-wz__pdh{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.bp-wz__pdh small{font-size:12.5px;color:var(--wz-ink2)}
+.bp-wz__pdots{display:flex;gap:4px;flex-wrap:wrap}
+.bp-wz__pdots i{width:6px;height:6px;border-radius:3px;background:var(--wz-ink);opacity:.2;transition:width .2s,opacity .2s}
+.bp-wz__pdots i.is-pk{background:var(--wz-acc);opacity:.7}
+.bp-wz__pdots i.is-on{width:16px;opacity:.85}
+.bp-wz__pbg{display:flex;flex-wrap:wrap;gap:6px}
+.bp-wz__pbt,.bp-wz__pbf{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600;border-radius:99px;padding:3px 9px}
+.bp-wz__pbt{color:var(--wz-top);background:var(--wz-topbg)}
+.bp-wz__pbf{color:#1E6B3A;background:#E3F2E7}
+html[data-bp-theme="dark"] .bp-wz__pbf{color:#8FD6A6;background:#16301F}
+.bp-wz__ptt{font-size:clamp(18px,2vw,24px);line-height:1.25;letter-spacing:-.01em}
+.bp-wz__ppr{font-size:17px;font-weight:700}
+.bp-wz__pact{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.bp-wz__pql{display:inline-flex;align-items:center;gap:6px}
+.bp-wz__pall{margin-top:4px;display:inline-flex;align-items:center;gap:4px}
+@media (max-width:749px){
+  .bp-wz__post{grid-template-columns:1fr;gap:14px}
+  .bp-wz__pss{aspect-ratio:4/3;border-radius:18px}
+  .bp-wz__ptx{gap:4px}
+  .bp-wz__pact{width:100%}.bp-wz__pact .bp-wz__qadd{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){.bp-wz__pdots i,.bp-wz__pck{transition:none}}
