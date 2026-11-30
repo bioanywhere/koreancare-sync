@@ -1,7 +1,13 @@
 """Brand list = smart collections whose rules are 'title starts with [Brand]'. Writes brands.json."""
 import json,urllib.request
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "ingredient-audit", "normalized", "load"))
+import shopify_api as _sa   # fresh 24-hour token from the app's client credentials (KC_SHOPIFY_CLIENT_SECRET)
+def _hdr():
+    _sa._fresh_token()
+    return {"Content-Type": "application/json", "X-Shopify-Access-Token": _sa.HEADERS["X-Shopify-Access-Token"]}
 def gql(q,v=None):
-    r=urllib.request.Request("https://vhy00t-a5.myshopify.com/admin/api/2025-10/graphql.json",data=json.dumps({"query":q,"variables":v or {}}).encode(),headers={"Content-Type":"application/json","X-Shopify-Access-Token":"proxy-injected"})
+    r=urllib.request.Request("https://vhy00t-a5.myshopify.com/admin/api/2025-10/graphql.json",data=json.dumps({"query":q,"variables":v or {}}).encode(),headers=_hdr())
     return json.load(urllib.request.urlopen(r))
 if __name__=="__main__":
     out=[]; after=None
