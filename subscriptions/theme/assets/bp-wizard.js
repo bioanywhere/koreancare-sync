@@ -204,8 +204,8 @@
   /* Product filters (design 2, Sephora style): a "Fits my profile" switch, then "Product type" and "Skin need" pills
      that open a checklist with counts (a bottom sheet on phones). Several choices per group (any of them matches);
      the groups combine. Active filters repeat as removable chips with Clear all. */
-  /* Product layout (S.wl): Poster (default; one large picture that slides through the step's first ROWN products, like the
-     Discover posters, with the shown product's details and Add / Quick look beside it), one scrolling row, or the full grid. */
+  /* Product layout (S.wv): One row (default, at most ROWN products and a See all card), Poster (one large picture that slides through the step's first ROWN products, like the
+     Discover posters, with the shown product's details and Add / Quick look beside it), or the full grid. */
   var ROWN = 12, PI = {}, LIC = { post: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M9 20h1M14 20h1" stroke-linecap="round"/></svg>', row: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="5.5" height="12" rx="1.5"/><rect x="9.25" y="6" width="5.5" height="12" rx="1.5"/><path d="M16 6h4a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 18h-4"/></svg>', grid: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>' };
   function rowUp() {
     var r = app.querySelector('.bp-wz__row'); if (!r) return;
@@ -253,7 +253,7 @@
     var base0 = data.list.filter(function (p) { return fitOK(a, p); });
     var vis = base0.filter(function (p) { return needOK(a, p, nd); });
     if (PFready) vis = vis.map(function (p, i) { return [p, i, strong(p) ? 0 : fits(a, p) ? 1 : 2]; }).sort(function (x, y) { return x[2] - y[2] || x[1] - y[1]; }).map(function (x) { return x[0]; });
-    var shown = vis.filter(function (p) { return typeOK(p, ty); }), top = shown.length ? shown[0].h : '', total0 = shown.length, rowL = shown.slice(0, ROWN), lay = S.wl === 'grid' || S.wl === 'row' ? S.wl : 'post';
+    var shown = vis.filter(function (p) { return typeOK(p, ty); }), top = shown.length ? shown[0].h : '', total0 = shown.length, rowL = shown.slice(0, ROWN), lay = S.wv === 'grid' || S.wv === 'post' ? S.wv : 'row';
     qlLists[a + ':' + s.k] = shown.slice();
     var kc = ty.join('|') + '#' + nd.join('|'), cap = window.innerWidth < 750 ? 8 : 12, pages = Math.max(1, Math.ceil(shown.length / cap));
     w.pg = w.pg || {}; var pg = Math.min(pages - 1, w.pg[s.k + kc] || 0); shown = shown.slice(pg * cap, pg * cap + cap);
@@ -265,7 +265,7 @@
     if (a === 'skin') bar += ddHtml('need', L.f_need, nd.length, NEEDS.slice(1).map(function (k) { var c = base0.filter(function (p) { return typeOK(p, ty) && p.f.indexOf(k) > -1; }).length; return row('nk', k, needName(k), nd.indexOf(k) > -1, c); }).join(''));
     var nSel = sel(a, s.k).length;
     bar += '<button type="button" class="bp-wz__fp bp-wz__cmpbtn" data-wz="cmpsel" data-s="' + s.k + '"' + (nSel < 2 ? ' aria-disabled="true" title="' + L.cmp_hint + '"' : '') + '>' + ic('cmp', 15) + fmt(L.cmp_sel, { n: nSel }) + '</button>';
-    bar += '<span class="bp-wz__lay" role="group" aria-label="' + L.lay + '">' + [['post', L.lay_post, LIC.post], ['row', L.lay_row, LIC.row], ['grid', L.lay_grid, LIC.grid]].map(function (x) { return '<button type="button" data-wz="lay" data-k="' + x[0] + '" aria-pressed="' + (lay === x[0]) + '" aria-label="' + x[1] + '" title="' + x[1] + '">' + x[2] + '</button>'; }).join('') + '</span></div>';
+    bar += '<span class="bp-wz__lay" role="group" aria-label="' + L.lay + '">' + [['row', L.lay_row, LIC.row], ['post', L.lay_post, LIC.post], ['grid', L.lay_grid, LIC.grid]].map(function (x) { return '<button type="button" data-wz="lay" data-k="' + x[0] + '" aria-pressed="' + (lay === x[0]) + '" aria-label="' + x[1] + '" title="' + x[1] + '">' + x[2] + '</button>'; }).join('') + '</span></div>';
     var x = function (act, v, lab) { return '<button type="button" class="bp-wz__ax" data-wz="' + act + '" data-n="' + esc(v) + '" aria-label="' + esc(L.remove + ': ' + lab) + '">' + esc(lab) + ic('x', 12) + '</button>'; };
     var nAct = (S.fit ? 1 : 0) + ty.length + nd.length;
     var act = nAct ? '<div class="bp-wz__act">' + (S.fit ? x('fit', '', L.fit) : '') + ty.map(function (k) { return x('tk', k, k); }).join('') + nd.map(function (k) { return x('nk', k, needName(k)); }).join('') + '<button type="button" class="bp-wz__link" data-wz="clrall">' + L.clear_all + '</button></div>' : '';
@@ -449,7 +449,7 @@
     else if (act === 'pop') { pop = pop === b.getAttribute('data-k') ? null : b.getAttribute('data-k'); popNew = !!pop; render(); popNew = false; if (pop) { var o = app.querySelector('.bp-wz__pop [role="checkbox"]'); if (o) o.focus({ preventScroll: true }); } else { var pb = app.querySelector('.bp-wz__fp[data-k="' + b.getAttribute('data-k') + '"]'); if (pb) pb.focus({ preventScroll: true }); } return; }
     else if (act === 'tk' || act === 'nk') { var v = b.getAttribute('data-n'), cs = act === 'tk' ? (w.ks[w.cur] || []) : S.needs, j = cs.indexOf(v); cs = j > -1 ? cs.filter(function (x) { return x !== v; }) : cs.concat(v); if (act === 'tk') w.ks[w.cur] = cs; else S.needs = cs; }
     else if (act === 'clr') { if (b.getAttribute('data-k') === 'type') w.ks[w.cur] = []; else S.needs = []; }
-    else if (act === 'lay') { var was = S.wl; S.wl = b.getAttribute('data-k'); save(); render(); if (b.classList.contains('bp-wz__all') || was !== S.wl) { var gp = app.querySelector('.bp-wz__lay [aria-pressed="true"]'); if (gp) gp.focus({ preventScroll: true }); } return; }
+    else if (act === 'lay') { var was = S.wv; S.wv = b.getAttribute('data-k'); save(); render(); if (b.classList.contains('bp-wz__all') || was !== S.wv) { var gp = app.querySelector('.bp-wz__lay [aria-pressed="true"]'); if (gp) gp.focus({ preventScroll: true }); } return; }
     else if (act === 'clrall') { S.fit = false; S.needs = []; w.ks[w.cur] = []; pop = null; }
     else if (act === 'pg') { w.pg = w.pg || {}; w.pg[s + b.getAttribute('data-k')] = +b.getAttribute('data-p'); save(); render(); var pn = app.querySelector('.bp-wz__panel'); if (pn && pn.getBoundingClientRect().top < 0) pn.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); return; }
     else if (act === 'fit') { S.fit = !S.fit; if (S.fit) profileLoad(); }
