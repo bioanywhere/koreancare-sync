@@ -1,4 +1,14 @@
 {
+ "abib-airy-sunstick-smoothing-bar-spf50-pa-23g": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Oil-control powder helps manage sebum.",
+  "source": "https://www.watsons.vn/en/abib-airy-sunstick-smoothing-bar-spf50-pa-23g/p/BP_216808",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "anua-peach-77-niacin-essence-toner-250ml": {
   "concerns": [
    "rough-texture",
@@ -17,6 +27,26 @@
   "confidence": "medium",
   "evidence": "hydrocolloid spot patch: \"absorb impurities, offer perfect coverage\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "apieu-deep-clean-cleansing-oil-160ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Dissolves waste and sebum in pores, removes blackheads",
+  "source": "https://www.dodoskin.com/products/apieu-deep-clean-cleansing-oil-160ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "apieu-deep-clean-foam-cleanser-whipping-130ml": {
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Removes dead skin cells, smooths skin texture",
+  "source": "https://www.stylekorean.com/shop/a-pieu-deep-clean-foam-cleanser-whipping-130ml/1709166685/",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "aromatica-organic-rosehip-oil-30ml": {
   "concerns": [
@@ -44,6 +74,40 @@
   "confidence": "medium",
   "evidence": "\"provides vitality and moisture\"; \"complete moisturizing care\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "athe-authentic-lip-balm-3-4g-4-colors": {
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Tinted balm for lips prone to dryness; deep hydration, lasting moisture.",
+  "source": "https://pureseoul.co.uk/collections/newest-products/products/authentic-lip-balm",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "athe-vegan-relief-sun-essence-50ml-otc": {
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "low, verified online",
+  "evidence": "Sun essence designed for sensitive skin; soothing and hydrating.",
+  "source": "https://www.superdrug.com/skin/sun-care/face-sun-cream/athe-vegan-relief-sun-essence-spf50-pa-40ml/p/mp-00509267",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "b-ready-true-tone-lotion-spf50-33ml": {
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Brand: five hyaluronic acids 'quickly soothes and deeply hydrates the skin'.",
+  "source": "https://global.amoremall.com/products/b-ready-true-tone-lotion-40ml",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "beautyofjoseon-revive-serum-ginseng-snail-mucin-30ml": {
   "concerns": [
@@ -83,6 +147,16 @@
   "confidence": "medium",
   "evidence": "\"remove... blackheads (38%), whiteheads (61%)\"; \"skin-dulling impurities\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "belif-uv-protector-stand-by-you-basic-bb-50-ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "SPF BB with oil control function.",
+  "source": "https://www.yesstyle.com/en/belif-protector-solar-uv-protector-stand-by-you-basic-bb-50ml/info.html/pid.1073602586",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "belif-witch-hazel-herbal-extract-toner-200-ml": {
   "concerns": [
@@ -127,6 +201,16 @@
   "evidence": "\"Skin soothing - Moisturizing\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "blithe-honest-sunscreen-50ml": {
+  "concerns": [
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "pH 5.5 sunscreen marketed for skin barrier strengthening.",
+  "source": "https://silverglass.co/en-us/products/blithe-honest-sunscreen-50ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "blithe-vital-treatment-9-essential-seeds-150ml": {
   "concerns": [
    "dullness-and-uneven-tone"
@@ -135,6 +219,16 @@
   "confidence": "high",
   "evidence": "\"restrain the generation of melanin... brighten the skin tone\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing-150ml": {
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Madecassoside/cica low-pH cleanser that soothes and calms skin",
+  "source": "https://www.yami.com/us/en/p/korea-biodance-celimax-derma-nature-relief-madecica-ph-balancing-foam-cleansing-150ml-5-07-fl-oz/3022641281",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "celimax-the-real-noni-energy-ampoule-2-size": {
   "concerns": [
@@ -209,6 +303,17 @@
   "confidence": "high",
   "evidence": "\"smooth rough skin\"; \"bright and clear skin tone\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "cellfusionc-aquatica-uv-defense-sunscreen-otc-50ml": {
+  "concerns": [
+   "dryness",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Lasting hydration; soothes easily irritated skin; no pore claim.",
+  "source": "https://sokoglam.com/products/aquatica-uv-defense-face-sunscreen-spf-50",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "cellfusionc-centecassol-ointment-40ml": {
   "concerns": [
@@ -356,6 +461,29 @@
   "evidence": "\"Wrinkle + Whitening + Elasticity + Moisturizing\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "dalba-waterful-essence-sunscreen-50ml": {
+  "concerns": [
+   "dryness",
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Hydrating; Trufferol tightens skin; truffle/niacinamide brighten dull tone.",
+  "source": "https://stylekorean.com/product/d-alba-waterfull-essence-sun-cream-50ml-vegan/1733364632",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "dalba-waterfull-mild-sun-cream-spf50-pa-50ml": {
+  "concerns": [
+   "redness-and-sensitivity",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Mild mineral sunscreen; centella calms sensitive skin; hyaluronic acid hydration.",
+  "source": "https://www.stylekorean.com/product/waterfull-mild-sun-cream-50ml/1623201572",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "dalba-white-truffle-repair-sun-serum-spf50-pa-35ml": {
   "concerns": [
    "redness-and-sensitivity",
@@ -375,6 +503,19 @@
   "confidence": "medium",
   "evidence": "clay cleanser: \"removes pore impurities... excess sebum\"; \"Brightening\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "dear-klairs-midnight-blue-clearing-water-cream-50g": {
+  "concerns": [
+   "redness-and-sensitivity",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "low, verified online",
+  "evidence": "Calms sensitivity, brightens with guaiazulene and niacinamide; for sensitive skin",
+  "source": "https://wishtrend.com/products/midnight-blue-clearing-water-cream",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "dear-klairs-midnight-blue-youth-activating-drop-20ml": {
   "concerns": [
@@ -402,6 +543,20 @@
   "confidence": "high",
   "evidence": "\"daily anti-aging softener... dense, firm, and elastic skin\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "dr-althea-345-relief-cream-50ml": {
+  "concerns": [
+   "redness-and-sensitivity",
+   "blemish-prone-skin",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "low, verified online",
+  "evidence": "Reduces redness, protects barrier; for acne-prone, sensitive skin, post-acne care",
+  "source": "https://www.cultbeauty.com/p/dr.-althea-345-relief-cream-50ml/17729496/",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "dr-ceuracle-5α-control-clearing-cleansing-foam-200ml": {
   "concerns": [
@@ -441,6 +596,17 @@
   "evidence": "\"strong brightening and anti-aging effects\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "dr-ceuracle-glutathione-nmn-ampoule-30ml": {
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "dark-spots"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Targets uneven tone caused by dullness and pigmentation.",
+  "source": "https://www.stylekorean.com/product/dr-ceuracle-glutathione-nmn-ampoule-30ml/1769153013",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "dr-ceuracle-hyal-reyouth-hydrogel-eye-mask-90g-60ea": {
   "concerns": [
    "dryness"
@@ -478,6 +644,16 @@
   "confidence": "medium",
   "evidence": "\"hydrating skin... strengthens the natural skin barrier\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "dr-ceuracle-pro-balance-creamy-deep-cleansing-foam-150g": {
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Deep cleansing with intensive moisturizing, hyaluronic acid, no tightness",
+  "source": "https://www.dodoskin.com/products/dr-ceuracle-pro-balance-creamy-deep-cleansing-foam-150ml",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "dr-ceuracle-pro-balance-night-enzyme-wash-50g": {
   "concerns": [
@@ -525,6 +701,27 @@
   "confidence": "high",
   "evidence": "\"caring dark spot, discoloration and dullness\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "dr-g-green-deep-cleansing-oil-210ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "BHA and probiotics clear blackheads and whiteheads, purify pores",
+  "source": "https://www.wcosmetics.com.au/products/dr-g-green-deep-cleansing-oil-210ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "dr-g-ph-cleansing-gel-foam-200ml": {
+  "concerns": [
+   "weakened-skin-barrier",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Low-pH probiotic cleanser; barrier strengthening and dead skin care",
+  "source": "https://www.dodoskin.com/products/dr-g-ph-cleansing-gel-foam-200ml",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "dr-g-royal-black-snail-ampoule-mask-1ea-30ml": {
   "concerns": [
@@ -661,6 +858,16 @@
   "evidence": "\"Delivers rich elasticity\"; \"smooth and firm skin\"; adenosine",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "hanyul-geuk-jin-eye-cream-30ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Fermented ginseng and adenosine to firm the eye contour",
+  "source": "https://stylejolly.com/Mobile/Product/Detail/view/pid/25506",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "hanyul-geuk-jin-toner-125ml": {
   "concerns": [
    "dryness",
@@ -671,6 +878,26 @@
   "confidence": "medium",
   "evidence": "\"Rich moisture... more firm... health care for skin barrier\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "hanyul-moonlight-citron-sleeping-mask-60ml": {
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Citron Vita C complex overnight mask to brighten tired skin.",
+  "source": "https://www.keautyworld.com/products/hanyul-moonlight-citron-sleeping-mask-60ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "hanyul-pure-artemisia-cleansing-oil-200ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Removes blackheads and impurities in pores, excess oil",
+  "source": "https://holiholic.com/products/hanyul-pure-artemisia-calming-cleansing-oil-200ml",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "hera-age-away-aesthetic-bx-cream-50ml": {
   "concerns": [
@@ -729,6 +956,27 @@
   "evidence": "\"Anti-aging sun cream... make the skin firm again\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "holikaholika-prime-youth-24k-gold-repair-ampuole-100ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Anti-aging ampoule: brightens lacklustre complexion, smooths fine lines and wrinkles.",
+  "source": "https://www.lookfantastic.com/holika-holika-prime-youth-24k-gold-repair-ampoule-100ml/12569602.html",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "hyggee-relief-chamomile-mask-95ml": {
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "75% chamomile calming mask for sensitive, irritated skin.",
+  "source": "https://goldapple.ae/19000001690-relief-chamomile-mask",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "illiyoon-gentle-foaming-deep-facial-cleanser-250ml": {
   "concerns": [
    "blemish-prone-skin"
@@ -737,6 +985,40 @@
   "confidence": "medium",
   "evidence": "\"deep cleansing of skin trouble-causing bacteria... inhibit pore troubles\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "illiyoon-mild-easy-wash-sun-cream-150ml": {
+  "concerns": [
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Soothing botanicals calm and strengthen sensitive skin.",
+  "source": "https://www.stylekorean.com/product/mild-easy-wash-sun-cream-150ml-spf-50-pa/1631596215",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "illiyoon-stretch-mark-cream-200ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Improves skin elasticity and appearance of stretch marks",
+  "source": "https://holiholic.com/products/illiyoon-stretch-mark-cream-200ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "illiyoon-ultra-repair-intensive-care-cream-200ml": {
+  "concerns": [
+   "dryness",
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "low, verified online",
+  "evidence": "Rich cream for dry/sensitive skin; ceramides, panthenol barrier repair; no anti-aging claim",
+  "source": "https://www.mirai-skin.com/products/illiyoon-ultra-repair-intensive-care-cream-200ml",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "imfrom-fig-cleansing-oil-200ml": {
   "concerns": [
@@ -852,6 +1134,16 @@
   "evidence": "\"refresh and hydrate... strengthen the skin's barrier\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "innisfree-forest-for-men-fresh-skin-180ml": {
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Lightweight hydrating men's toner; fresh hydration.",
+  "source": "https://silverglass.co/en-us/products/innisfree-forest-for-men-fresh-skin-180ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "innisfree-jeju-orchid-enriched-cream-50ml": {
   "concerns": [
    "dryness",
@@ -862,6 +1154,17 @@
   "confidence": "high",
   "evidence": "\"intense moisture cream... strengthen, firm, smooth, nourish and brighten\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "innisfree-jeju-orchid-eye-cream-30ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "5-in-1 anti-aging eye cream: firms, smooths, nourishes, brightens",
+  "source": "https://my.innisfree.com/products/jeju-orchid-eye-cream-30ml",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "innisfree-perfect-9-intensive-eye-cream-ex-30ml": {
   "concerns": [
@@ -885,6 +1188,20 @@
   "evidence": "\"targets dryness, dullness and loss of elasticity\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "innisfree-perfect-9-intensive-skin-200ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone",
+   "dryness"
+  ],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "low, verified online",
+  "evidence": "Brand: anti-aging toner; brightening, hydrating, firming; for dry/mature skin.",
+  "source": "https://au.innisfree.com/products/perfect-9-intensive-skin-200ml-new",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "iope-bio-essence-conditioning-168ml": {
   "concerns": [
    "dullness-and-uneven-tone",
@@ -895,6 +1212,16 @@
   "confidence": "medium",
   "evidence": "\"even tone... dark spots and glow\"; \"lasting hydration\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "iope-men-perfect-clean-all-in-one-cleanser-125ml": {
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Natural scrub capsules remove corneous skin cells",
+  "source": "https://skin-seoul.com/product/iope-man-perfect-clean-all-in-one-cleanser-125g-1pc",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "iope-super-vital-cream-rich-50ml": {
   "concerns": [
@@ -988,6 +1315,18 @@
   "evidence": "\"wash away excess oil\"; \"for daily use in oil-control routines\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "isntree-onion-newpair-cleansing-foam-150ml": {
+  "concerns": [
+   "blemish-prone-skin",
+   "redness-and-sensitivity",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Blemish spot care, soothes sensitive skin, brightens tone; no pigmentation claim",
+  "source": "https://www.stylekorean.com/shop/isntree-onion-newpair-cleansing-foam-150ml/1635131529/",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "isntree-onion-newpair-essence-toner-200ml": {
   "concerns": [
    "redness-and-sensitivity",
@@ -998,6 +1337,29 @@
   "confidence": "high",
   "evidence": "\"soothes and helps protect skin barrier... blemish care\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "isntree-yam-root-vegan-milk-cleanser-220ml": {
+  "concerns": [
+   "weakened-skin-barrier"
+  ],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "low, verified online",
+  "evidence": "Yam root amino acids support barrier; mild for dry/sensitive skin",
+  "source": "https://www.yesstyle.com/en/tcuc.USD/coc.US/info.html/pid.1112537740",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "isoi-acni-1st-cleansing-130ml": {
+  "concerns": [
+   "blemish-prone-skin"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Gentle cleanser designed for sensitive, blemish-prone skin",
+  "source": "https://www.stylekorean.com/shop/isoi-acni-dr.-1st-cleansing-130ml/1758770463/",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "isoi-acni-dr-1st-black-deep-claensing-foam-75ml": {
   "concerns": [
@@ -1171,6 +1533,16 @@
   "evidence": "\"Removes dead skin cells, manages pores\"; \"98% saw brighter skin\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "ma-nyo-pure-cleansing-oil-200ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Fights blackheads and whiteheads without clogging pores",
+  "source": "https://peachandlily.com/be/products/pure-cleansing-oil",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "mamonde-age-control-skin-lift-softener-200ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness",
@@ -1300,6 +1672,29 @@
   "evidence": "\"Kojic Acid ... Toning\" in title; niacinamide #6",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "medicube-kojic-acid-turmeric-vita-eye-gel-serum-30ml": {
+  "concerns": [
+   "dullness-and-uneven-tone",
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Kojic acid and turmeric for brightening and firming under-eye; dark circles, dullness.",
+  "source": "https://www.yesstyle.com/en/medicube-kojic-acid/info.html/pid.1137048754",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "medicube-pdrn-pink-caffeine-overnight-wrapping-mask-75ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dryness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Brand: firmness/elasticity, overnight hydration, radiance; concerns listed loss of firmness, dryness, dullness.",
+  "source": "https://medicube.us/products/pdrn-wrapping-mask",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "medicube-pdrn-pink-glutathione-capsule-cleansing-foam-120g": {
   "concerns": [
    "dullness-and-uneven-tone",
@@ -1328,6 +1723,48 @@
   "confidence": "medium",
   "evidence": "niacinamide #3, \"Niacinamide\" in title; no description",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "medicube-pdrn-pink-vita-coating-mask-10ea": {
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Retailers: brighten, hydrate and plump; dullness listed concern.",
+  "source": "https://www.cultbeauty.com/p/medicube-pdrn-pink-vita-coating-mask-pack-of-1/17753007/",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "medicube-pdrn-pink-vita-coating-mask-1ea": {
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Retailers: brighten, hydrate and plump; dullness listed concern.",
+  "source": "https://www.cultbeauty.com/p/medicube-pdrn-pink-vita-coating-mask-pack-of-1/17753007/",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "medicube-pdrn-pink-vita-coating-mask-2-size": {
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Retailers: brighten, hydrate and plump; dullness listed concern.",
+  "source": "https://www.cultbeauty.com/p/medicube-pdrn-pink-vita-coating-mask-pack-of-1/17753007/",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "medicube-red-clear-capsule-body-lotion-230ml": {
+  "concerns": [
+   "blemish-prone-skin",
+   "rough-texture",
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Body blemishes/back acne, chicken skin; dead skin and hydration claims",
+  "source": "https://medicube.us/products/red-clear-capsule-body-lotion",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "medicube-red-succinic-acid-serum-30ml": {
   "concerns": [
@@ -1539,6 +1976,17 @@
   "evidence": "\"Skin firming masks infused with Retinol and 5 types of Peptides\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "mixsoon-derma-booster-shot-pro_brand": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness",
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Device marketed for daily skin radiance and firmness.",
+  "source": "https://mixsoon.us/products/mixsoon-derma-booster-pro-the-ultimate-3-in-1-solution-for-daily-skin-radiance-and-firmness",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "mixsoon-galactomyces-ferment-essence-100ml_brand": {
   "concerns": [
    "dark-spots",
@@ -1640,6 +2088,16 @@
   "evidence": "\"tighten and refine enlarged pores\"; \"Soothes and calms\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "mommycare-red-bean-enzayme-cleanser-50g": {
+  "concerns": [
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Papain enzyme powder loosens dead skin; collagen claim only promotional",
+  "source": "https://dodoskin.com/products/mommy-care-red-bean-enzyme-cleanser-50g",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "mommycare-sea-grape-cleansing-foam-120ml": {
   "concerns": [
    "blemish-prone-skin",
@@ -1680,6 +2138,27 @@
   "confidence": "medium",
   "evidence": "\"soothing dead skin cells and refining skin texture\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "neogen-dermalogy-real-fresh-foam-cleanser-blueberry-160g": {
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "redness-and-sensitivity"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Pore caring and skin calming, soothes sensitive skin",
+  "source": "https://www.yesstyle.com/en/neogen-dermalogy-real/info.html/pid.1062926488",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "numbuzin-no-1-easy-peasy-cleansing-oil-200ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Melts excess sebum, blackheads and whiteheads",
+  "source": "https://watsons.com.sg/no.1-easy-peasy-cleansing-oil-remove-waterproof-makeup-all-black-white-heads-185ml/p/BP_47182",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "numbuzin-no-3-skin-softening-serum-50ml": {
   "concerns": [
@@ -1737,6 +2216,17 @@
   "confidence": "high",
   "evidence": "\"super anti-aging line... reducing wrinkles... elasticity\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "ohui-age-recovery-soft-amino-foam-180ml": {
+  "concerns": [
+   "dryness",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Amino cleanser reduces post-wash dryness; keratin care for soft texture",
+  "source": "https://lgbeauty.com/products/age-recovery-amino-foam-cleanser",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "ohui-day-shield-perfect-sun-red-spf50-pa-50ml": {
   "concerns": [
@@ -1814,6 +2304,26 @@
   "evidence": "\"premium anti-aging cream effectively slows down the aging of the skin\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "ohui-the-first-geniture-eye-cream-25ml": {
+  "concerns": [
+   "fine-lines-and-loss-of-firmness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Anti-aging eye cream targeting fine lines, wrinkles, firmness",
+  "source": "https://holiholic.com/collections/eye-care/products/o-hui-the-first-geniture-eye-cream-25ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "ohui-the-first-geniture-skin-softner-150ml": {
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Softener that deeply hydrates and preps skin.",
+  "source": "https://www.dodoskin.com/products/ohui-the-first-geniture-skin-softener-150ml",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "ohui-the-first-geniture-sym-micro-essence-50ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness",
@@ -1842,6 +2352,17 @@
   "confidence": "medium",
   "evidence": "\"Clear and transparent skin... Moisturizing effect... Bright, radiant skin\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "po-dl-2x-fresh-bam-balm-to-foam-130ml": {
+  "concerns": [
+   "excess-oil-and-visible-pores",
+   "rough-texture"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Chestnut shell controls sebum, refines pores; AHA/BHA/LHA exfoliation",
+  "source": "https://www.hollandandbarrett.com/shop/product/podl-2x-fresh-bam-balm-to-foam-facial-cleanser-130ml-6100023997",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "po-dl-red-bean-panthenol-coolfit-gelfting-mask-4ea": {
   "concerns": [
@@ -1905,6 +2426,16 @@
   "confidence": "medium",
   "evidence": "\"delicate young skin that easily becomes dry or sensitive\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "pyunkangyul-kids-baby-waterproof-protection-sun-stick-15g": {
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Hydrating stick with Resurrection Plant for easily dehydrated young skin.",
+  "source": "https://silverglass.co/en-se/products/pyunkang-yul-kids-baby-waterproof-protection-sun-stick-15g",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "roundlab-1025-dokdo-eye-cream-30ml": {
   "concerns": [
@@ -2319,6 +2850,16 @@
   "evidence": "\"firming and moisturizing benefits to sagging... skin... fine lines\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "thehistoryofwhoo-jinyulhyang-essential-cleansing-foam-180ml": {
+  "concerns": [
+   "dryness"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Positioned as concentrated moisturizing foam cleanser; no anti-aging claim found",
+  "source": "https://themonodist.com/the-history-of-whoo-jin-yul-hyang-essential-cleansing-foam/",
+  "approved": "2026-11-30 owner (low, verified online)"
+ },
  "thehistoryofwhoo-jinyulhyang-intensive-revitalizing-cream-50ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness",
@@ -2508,6 +3049,16 @@
   "confidence": "medium",
   "evidence": "\"enhances skin elasticity with anti-aging effect... hydrates\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "unleashia-unleashia-niacinamide-banana-sun-serum-40ml": {
+  "concerns": [
+   "dullness-and-uneven-tone"
+  ],
+  "skin_types": [],
+  "confidence": "low, verified online",
+  "evidence": "Niacinamide sun serum for dull, uneven skin tone.",
+  "source": "https://koreanskincare.com/products/unleashia-niacinamide-banana-sun-serum-50-pa",
+  "approved": "2026-11-30 owner (low, verified online)"
  },
  "vt-cosmetics-az-care-lock-mask-100mlvt-cosmetics-az-care-lock-mask-100ml": {
   "concerns": [
