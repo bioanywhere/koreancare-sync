@@ -25,7 +25,13 @@
     complete: t('Your {a} routine is complete', 'Tu rutina de {a} está completa'), every: t('every step covered', 'todos los pasos cubiertos'),
     add_all: t('Add all to cart', 'Añadir todo al carrito'), edit: t('Start over', 'Empezar de nuevo'),
     showing: t('Showing products for {n} in every step; the Top pick follows your choice.', 'Mostramos productos para {n} en cada paso; el Recomendado sigue tu elección.'),
-    f_type: t('Product type', 'Tipo de producto'), f_need: t('Skin need', 'Necesidad de la piel'), f_bar: t('Filter products', 'Filtrar productos'), clear: t('Clear', 'Borrar'), clear_all: t('Clear all', 'Borrar todo'), remove: t('Remove filter', 'Quitar filtro'), none_f: t('No products match these filters.', 'Ningún producto coincide con estos filtros.'), lay: t('Layout', 'Vista'), lay_row: t('One row', 'Una fila'), lay_grid: t('Grid', 'Cuadrícula'), see_all: t('See all {n}', 'Ver los {n}'), r_prev: t('Previous products', 'Productos anteriores'), r_next: t('More products', 'Más productos')
+    f_type: t('Product type', 'Tipo de producto'), f_need: t('Skin need', 'Necesidad de la piel'), f_bar: t('Filter products', 'Filtrar productos'), clear: t('Clear', 'Borrar'), clear_all: t('Clear all', 'Borrar todo'), remove: t('Remove filter', 'Quitar filtro'), none_f: t('No products match these filters.', 'Ningún producto coincide con estos filtros.'), lay: t('Layout', 'Vista'), lay_row: t('One row', 'Una fila'), lay_grid: t('Grid', 'Cuadrícula'), see_all: t('See all {n}', 'Ver los {n}'), r_prev: t('Previous products', 'Productos anteriores'), r_next: t('More products', 'Más productos'),
+    ql: t('Quick look', 'Vista rápida'), cmp: t('Compare', 'Comparar'), prev_p: t('Previous product', 'Producto anterior'), next_p: t('Next product', 'Producto siguiente'), ql_of: t('{i} of {n}', '{i} de {n}'),
+    t_ov: t('Overview', 'Resumen'), t_ing: t('Ingredients', 'Ingredientes'), t_how: t('How to use', 'Modo de uso'), key_i: t('Key ingredients', 'Ingredientes clave'), full_l: t('Full list · {n} ingredients', 'Lista completa · {n} ingredientes'), per100: t('per 100 ml', 'por 100 ml'), n_ing: t('{n} ingredients', '{n} ingredientes'),
+    add_to: t('Add to {s}', 'Añadir a {s}'), added_to: t('Added to {s}', 'Añadido a {s}'), page: t('Full product page', 'Ver página del producto'), pic: t('Picture {n}', 'Imagen {n}'), no_how: t('See the product page for directions.', 'Consulta la página del producto para el modo de uso.'),
+    fit_ok: t('Good match for your profile', 'Buena opción para tu perfil'), fit_w: t('Check before adding', 'Revisa antes de añadir'), fit_w_x: t('Contains {i}, which your profile says you avoid.', 'Contiene {i}, que tu perfil indica que evitas.'), fit_n: t('Neutral for your profile', 'Neutral para tu perfil'),
+    fit_none: t('Does it suit you?', '¿Es para ti?'), fit_none_x: t('Complete your beauty profile to see matches and ingredient alerts.', 'Completa tu perfil de belleza para ver coincidencias y alertas de ingredientes.'), fit_unk: t('No ingredient list to check against your profile.', 'Sin lista de ingredientes para comparar con tu perfil.'), no_avoid: t('No ingredients you avoid.', 'Sin ingredientes que evitas.'),
+    cmp_n: t('{n} of 3 to compare', '{n} de 3 para comparar'), cmp_t: t('Compare {n} products', 'Comparar {n} productos'), cmp_clr: t('Clear comparison', 'Quitar comparación'), best: t('best value', 'mejor precio'), price: t('Price', 'Precio'), for_you: t('For you', 'Para ti'), good: t('Good match', 'Buena opción'), neutral: t('Neutral', 'Neutral'), contains: t('Contains {i}', 'Contiene {i}'), max3: t('You can compare up to 3 products.', 'Puedes comparar hasta 3 productos.')
   };
   var ICON = {
     skin: '<path d="M12 3c3 4 6 7.2 6 11a6 6 0 01-12 0c0-3.8 3-7 6-11z"/>',
@@ -33,7 +39,7 @@
     body: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7"/>', well: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
     hair: '<path d="M6 21c0-6 3-8 3-12S8 4 8 3M12 21c0-6 3-8 3-12s-1-5-1-6M18 21c0-5 2-7 2-10"/>',
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', arr: '<path d="M5 12h14M13 6l6 6-6 6"/>', back: '<path d="M19 12H5M11 6l-6 6 6 6"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>',
-    dn: '<path d="M6 9l6 6 6-6"/>', user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
+    dn: '<path d="M6 9l6 6 6-6"/>', eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', plus: '<path d="M12 5v14M5 12h14"/>', ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/>', user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>', l: '<path d="M15 6l-6 6 6 6"/>', r: '<path d="M9 6l6 6-6 6"/>', star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="currentColor" stroke="none"/>'
   };
   var TIC = {        // time of day: small icons on step cards, and the art on the Morning / Evening cards
     am: '<svg viewBox="0 0 24 24" fill="none" stroke="#E8931A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="#FFC44D"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>',
@@ -139,7 +145,7 @@
     if (m) { brand = m[1]; title = m[2]; }
     var tg = tags(p), f = [];
     for (var k in FIL) if (FIL[k].some(function (x) { return tg.indexOf(x) > -1; })) f.push(k);
-    return { h: p.handle, id: v.id, t: title, b: brand, img: p.images[0].src, pr: Number(v.price), kinds: [kn], f: f };
+    return { h: p.handle, id: v.id, t: title, b: brand, img: p.images[0].src, pr: Number(v.price), kinds: [kn], f: f, imgs: p.images.slice(0, 5).map(function (x) { return x.src; }), body: p.body_html || '' };
   }
   function stepProducts(a, s) {
     var key = a + ':' + s.k + ':' + (a === 'skin' ? S.time : '');
@@ -186,10 +192,16 @@
       (ok ? '<span class="bp-wz__pick"><span class="bp-wz__stack">' + ps.slice(0, 3).map(function (p) { return '<span class="bp-wz__th"><img src="' + esc(img(p.img, 96)) + '" alt="" width="40" height="40" loading="lazy"></span>'; }).join('') + '</span><span>' + lab + '</span></span>'
         : '<small>' + esc(s.d) + '</small><span class="bp-wz__cta">' + (on ? L.choosing : L.choose) + '</span>') + '</button>';
   }
-  function pcard(a, s, p, top) {
+  function pcard0(a, s, p, top) {
     var on = sel(a, s.k).some(function (x) { return x.h === p.h; });
     return '<button type="button" class="bp-wz__pc' + (on ? ' is-on' : '') + (top ? ' is-top' : '') + '" data-wz="pick" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-pressed="' + on + '">' + (top ? '<span class="bp-wz__top">' + ic('star', 10) + L.top + '</span>' : '') + '<span class="bp-wz__ck">' + ic('check', 14) + '</span>' + (strong(p) ? '<span class="bp-wz__fit">' + ic('user', 11) + L.fits_you + '</span>' : '') + '<span class="bp-wz__im"><img src="' + esc(img(p.img, 300)) + '" alt="" width="150" height="150" loading="lazy"></span><span class="bp-wz__br">' + esc(p.b) + '</span><span class="bp-wz__tt">' + esc(p.t) + '</span><span class="bp-wz__pr">' + money(p.pr) + '</span></button>';
   }
+  function pcard(a, s, p, top) {       // the card picks on tap; Quick look and Compare sit on its picture
+    var ck = cmpHas(a, s.k, p.h);
+    return '<div class="bp-wz__pw">' + pcard0(a, s, p, top) + '<span class="bp-wz__pov"><button type="button" class="bp-wz__cmpb" data-wz="cmp" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-pressed="' + ck + '" aria-label="' + esc(L.cmp + ': ' + p.t) + '"><i>' + ic('check', 11) + '</i><span>' + L.cmp + '</span></button>' +
+      '<button type="button" class="bp-wz__qlb" data-wz="ql" data-s="' + s.k + '" data-h="' + esc(p.h) + '" aria-label="' + esc(L.ql + ': ' + p.t) + '" title="' + L.ql + '">' + ic('eye', 15) + '</button></span></div>';
+  }
+
   /* Product filters (design 2, Sephora style): a "Fits my profile" switch, then "Product type" and "Skin need" pills
      that open a checklist with counts (a bottom sheet on phones). Several choices per group (any of them matches);
      the groups combine. Active filters repeat as removable chips with Clear all. */
@@ -221,6 +233,7 @@
     var vis = base0.filter(function (p) { return needOK(a, p, nd); });
     if (PFready) vis = vis.map(function (p, i) { return [p, i, strong(p) ? 0 : fits(a, p) ? 1 : 2]; }).sort(function (x, y) { return x[2] - y[2] || x[1] - y[1]; }).map(function (x) { return x[0]; });
     var shown = vis.filter(function (p) { return typeOK(p, ty); }), top = shown.length ? shown[0].h : '', total0 = shown.length, rowL = shown.slice(0, ROWN), lay = S.lay === 'grid' ? 'grid' : 'row';
+    qlLists[a + ':' + s.k] = shown.slice();
     var kc = ty.join('|') + '#' + nd.join('|'), cap = window.innerWidth < 750 ? 8 : 12, pages = Math.max(1, Math.ceil(shown.length / cap));
     w.pg = w.pg || {}; var pg = Math.min(pages - 1, w.pg[s.k + kc] || 0); shown = shown.slice(pg * cap, pg * cap + cap);
     var pager = pages > 1 ? '<nav class="bp-wz__pager" aria-label="' + L.pages + '"><button type="button" data-wz="pg" data-s="' + s.k + '" data-k="' + esc(kc) + '" data-p="' + (pg - 1) + '"' + (pg ? '' : ' disabled') + ' aria-label="' + L.pg_prev + '">' + ic('l', 16) + '</button>' +
@@ -332,6 +345,7 @@
     heroRender();
     slider();
     rowUp();
+    ovSync();
     if (swapT) { swapT = false; app.classList.add('is-swap'); setTimeout(function () { app.classList.remove('is-swap'); }, 800); }      // steps slide in when morning / evening changes
   }
   function toWiz() { var w = app.querySelector('.bp-wz__back'), r = w && w.getBoundingClientRect(); if (r && (r.top < 0 || r.top > window.innerHeight * .6)) w.scrollIntoView({ block: 'start', behavior: 'smooth' }); }      // bring the opened routine into view
@@ -386,6 +400,13 @@
         .catch(function (e) { if (d) d.reject(e || new Error('add failed')); msg[a] = 'err'; render(); });
     });
   }
+  function togglePick(a, s, h) {
+    var w = W(a), data = stepProducts(a, steps(a).filter(function (x) { return x.k === s; })[0]);
+    var p = data.list.filter(function (x) { return x.h === h; })[0], cur = sel(a, s).slice(), k = -1;
+    cur.forEach(function (x, j) { if (x.h === h) k = j; });
+    if (k > -1) cur.splice(k, 1); else if (p) cur.push({ h: p.h, id: p.id, t: p.t, b: p.b, img: p.img, pr: p.pr });
+    w.sel[s] = cur;
+  }
   app.addEventListener('click', function (e) {
     var rb = e.target.closest('[data-rs]');
     if (rb) { var rw = app.querySelector('.bp-wz__row'); if (rw) rw.scrollBy({ left: +rb.getAttribute('data-rs') * rw.clientWidth * .8, behavior: reduce ? 'auto' : 'smooth' }); return; }
@@ -394,6 +415,8 @@
     var b = e.target.closest('[data-wz]'); if (!b || b.disabled) return;
     var act = b.getAttribute('data-wz'), a = view, s = b.getAttribute('data-s'), w = a ? W(a) : null;
     if (a) msg[a] = msg[a] === 'adding' ? 'adding' : '';
+    if (act === 'ql') { qlOpen(a, s, b.getAttribute('data-h')); return; }
+    if (act === 'cmp') { cmpToggle(a, s, b.getAttribute('data-h')); render(); return; }
     if (act === 'open') { var na = b.getAttribute('data-a'); view = view === na ? null : na; render(); if (view) toWiz(); return; }
     if (act === 'home') { view = null; render(); var ts = app.querySelector('.bp-wz__tiles'); if (ts && ts.getBoundingClientRect().top < 0) ts.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
     if (act !== 'tk' && act !== 'nk' && act !== 'clr' && act !== 'pop') pop = null;
@@ -406,13 +429,7 @@
     else if (act === 'pg') { w.pg = w.pg || {}; w.pg[s + b.getAttribute('data-k')] = +b.getAttribute('data-p'); save(); render(); var pn = app.querySelector('.bp-wz__panel'); if (pn && pn.getBoundingClientRect().top < 0) pn.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); return; }
     else if (act === 'fit') { S.fit = !S.fit; if (S.fit) profileLoad(); }
     else if (act === 'time') { if (S.time !== b.getAttribute('data-t')) swapT = true; S.time = b.getAttribute('data-t'); }
-    else if (act === 'pick') {
-      var data = stepProducts(a, steps(a).filter(function (x) { return x.k === s; })[0]), h = b.getAttribute('data-h');
-      var p = data.list.filter(function (x) { return x.h === h; })[0], cur = sel(a, s).slice(), k = -1;
-      cur.forEach(function (x, j) { if (x.h === h) k = j; });
-      if (k > -1) cur.splice(k, 1); else if (p) cur.push({ h: p.h, id: p.id, t: p.t, b: p.b, img: p.img, pr: p.pr });
-      w.sel[s] = cur;
-    }
+    else if (act === 'pick') { togglePick(a, s, b.getAttribute('data-h')); }
     else if (act === 'next') {
       var L2 = steps(a), i = L2.map(function (x) { return x.k; }).indexOf(s);
       var nx = L2.slice(i + 1).filter(function (x) { return !has(a, x.k); })[0] || L2.slice(0, i).filter(function (x) { return !x.opt && !has(a, x.k); })[0];
@@ -433,6 +450,141 @@
     var b = e.target.closest('[data-wz="open"]'); if (!b) return;
     e.preventDefault(); view = b.getAttribute('data-a'); render();
     (document.getElementById('bp-routine') || root).scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+  });
+  /* ---------- Quick look and Compare ----------
+     Quick look: the eye on a product picture opens a side panel (a bottom sheet on phones) with pictures, fit for the
+     beauty profile, price per 100 ml, and tabs for overview, ingredients and how to use, read from the product
+     description. Arrows walk through the step's products; "Add to {step}" picks without closing.
+     Compare: tick up to 3 products in a step; a tray opens a side-by-side table. Both live in one overlay layer
+     outside the wizard (so re-rendering the wizard never closes them) and share the wizard's pick logic. */
+  var qlLists = {}, ql = null, cmp = { k: '', hs: [] }, cmpOpen = false, ovHtml = '', ovFocus = '';
+  var ov = document.createElement('div'); ov.className = 'bp-wz bp-wz-ov'; document.body.appendChild(ov);
+  var ACT = [['Heartleaf', 'Heartleaf', /houttuynia/], ['Centella', 'Centella', /centella/], ['Madecassoside', 'Madecassoside', /madecass/], ['Hyaluronic acid', 'Ácido hialurónico', /hyaluron/], ['Niacinamide', 'Niacinamida', /niacinamide/], ['Ceramides', 'Ceramidas', /ceramide/], ['Panthenol', 'Pantenol', /panthenol/], ['Glutathione', 'Glutatión', /glutathione/], ['Azelaic acid', 'Ácido azelaico', /azelaic/], ['Vitamin C', 'Vitamina C', /ascorb/], ['Retinol', 'Retinol', /retin/], ['Peptides', 'Péptidos', /peptide/], ['Snail mucin', 'Baba de caracol', /snail/], ['Propolis', 'Propóleo', /propolis/], ['Rice', 'Arroz', /oryza sativa/], ['Green tea', 'Té verde', /camellia sinensis/], ['Mugwort', 'Artemisa', /artemisia/], ['Tea tree', 'Árbol de té', /melaleuca/], ['Salicylic acid', 'Ácido salicílico', /salicylic/], ['Glycolic acid', 'Ácido glicólico', /glycolic/], ['Allantoin', 'Alantoína', /allantoin/], ['Beta-glucan', 'Betaglucano', /glucan/], ['Tranexamic acid', 'Ácido tranexámico', /tranexamic/], ['Zinc oxide', 'Óxido de zinc', /zinc oxide/], ['Squalane', 'Escualano', /squalane/]];
+  function fmt(s, o) { for (var k in o) s = s.split('{' + k + '}').join(o[k]); return s; }
+  function info(p) {        // description, how to use and full ingredients, read from the product description's sections
+    if (p._x) return p._x;
+    var raw = String(p.body || '').replace(/<(br|\/p|\/div|\/li|\/h[1-6]|\/tr|\/td|\/ul|\/ol|\/section)[^>]*>/gi, '\n').replace(/<[^>]+>/g, ' ');
+    var ta = document.createElement('textarea'); ta.innerHTML = raw; raw = ta.value;
+    var lines = raw.split('\n').map(function (x) { return x.replace(/[\s\u200b]+/g, ' ').trim(); }).filter(Boolean), sec = { _: [] }, cur = '_';
+    lines.forEach(function (l) {
+      var k = /^(description|details|key points|descripci[oó]n|detalles)$/i.test(l) ? 'desc' : /^(how to use|directions|modo de uso|c[oó]mo usar)$/i.test(l) ? 'how' : /^(full ingredients|ingredientes completos)$/i.test(l) ? 'ingf' : /^(ingredients|ingredientes)$/i.test(l) ? 'ing' : /^(cautions?|precautions?|precauci[oó]n(es)?|warning)$/i.test(l) ? 'cau' : '';
+      if (k) { cur = k; sec[k] = sec[k] || []; return; }
+      (sec[cur] = sec[cur] || []).push(l);
+    });
+    var desc = (sec.desc && sec.desc.length ? sec.desc : sec._).join(' ').replace(/^["“]|["”]$/g, '').replace(/^\d+\.\s*/, '');
+    var sn = desc.match(/[^.!]+[.!]*\s*/g) || [], d2 = '';
+    for (var i = 0; i < sn.length && (d2 + sn[i]).length < 340; i++) d2 += sn[i];
+    d2 = d2.trim();
+    var okI = function (x) { return x.length > 20 && x.split(',').length > 3; }, i1 = (sec.ingf || []).join(', '), i2 = (sec.ing || []).join(', ');
+    var ing = (okI(i1) ? i1 : okI(i2) ? i2 : '').replace(/^["“]|["”]$/g, '');       // the full list when it has one, else the plain ingredients section
+    var low = ing.toLowerCase(), m = /(\d+(?:\.\d+)?)\s*(ml|g)\b/i.exec(p.t);
+    p._x = { desc: d2 || desc.slice(0, 320), how: (sec.how || []).join(' ').slice(0, 420), ing: ing, n: ing ? ing.split(/,\s*/).length : 0,
+      acts: ACT.filter(function (x) { return x[2].test(low); }).slice(0, 6), size: m ? m[1] + ' ' + m[2].toLowerCase() : '', ml: m && /ml/i.test(m[2]) ? Number(m[1]) : 0 };
+    return p._x;
+  }
+  function fitInfo(p) {
+    if (!pfFilled()) return { k: 'none' };
+    if (!PFready) { profileLoad(); return { k: 'wait' }; }
+    var e; try { e = BPProfile.evaluate(p.h); } catch (x) {}
+    if (!e) return { k: 'neutral', why: [] };
+    if (e.alerts && e.alerts.length) { var ii = []; e.alerts.forEach(function (x) { (x.ing || []).forEach(function (n) { if (ii.indexOf(n) < 0) ii.push(n); }); }); return { k: 'warn', ing: ii }; }
+    if (e.level === 'great' || e.level === 'good') return { k: 'ok', why: e.reasons || [] };
+    if (e.level === 'unverified') return { k: 'unk' };
+    return { k: 'neutral', why: e.reasons || [] };
+  }
+  function fitBox(p) {
+    var f = fitInfo(p);
+    if (f.k === 'warn') return '<div class="bp-wz__fb is-w"><b>' + L.fit_w + '</b><span>' + esc(fmt(L.fit_w_x, { i: f.ing.slice(0, 4).join(', ') })) + '</span></div>';
+    if (f.k === 'ok') return '<div class="bp-wz__fb"><b>' + L.fit_ok + '</b><span>' + esc((f.why.length ? f.why.slice(0, 3).join(' · ') + '. ' : '') + L.no_avoid) + '</span></div>';
+    if (f.k === 'none') return '<div class="bp-wz__fb is-n"><b>' + L.fit_none + '</b><span>' + L.fit_none_x + ' <a href="' + esc(C.profile || base + 'pages/my-beauty-profile') + '">' + L.fit_go + '</a></span></div>';
+    if (f.k === 'unk') return '<div class="bp-wz__fb is-n"><span>' + L.fit_unk + '</span></div>';
+    if (f.k === 'wait') return '';
+    return '<div class="bp-wz__fb is-n"><b>' + L.fit_n + '</b><span>' + esc((f.why.length ? f.why.slice(0, 2).join(' · ') + '. ' : '') + L.no_avoid) + '</span></div>';
+  }
+  function fitShort(p) { var f = fitInfo(p); return f.k === 'warn' ? '<span class="bp-wz__w">' + esc(fmt(L.contains, { i: f.ing.slice(0, 2).join(', ') })) + '</span>' : f.k === 'ok' ? '<span class="bp-wz__g">' + L.good + '</span>' : f.k === 'none' || f.k === 'wait' ? '—' : L.neutral; }
+  function per100(p) { var x = info(p); return x.ml ? money(p.pr / x.ml * 100) : ''; }
+  function stepOf(a, sk) { return area(a).steps.filter(function (x) { return x.k === sk; })[0]; }
+  function whenTxt(a, sk) { var st = stepOf(a, sk); return a === 'skin' && st ? L['w_' + (st.when || 'both')] : ''; }
+  function chips(p, warn) { var x = info(p); return x.acts.map(function (k) { var w = warn && warn.some(function (n) { return k[2].test(String(n).toLowerCase()); }); return '<span class="bp-wz__kc' + (w ? ' is-w' : '') + '">' + esc(es ? k[1] : k[0]) + '</span>'; }).join(''); }
+  function ingList(p, warn) {
+    return info(p).ing.split(/,\s*/).map(function (n) { var l = n.toLowerCase(), w = (warn || []).some(function (x) { return l.indexOf(String(x).toLowerCase()) > -1; }), k = !w && ACT.some(function (a2) { return a2[2].test(l); }); return w ? '<mark class="is-w">' + esc(n) + '</mark>' : k ? '<mark>' + esc(n) + '</mark>' : esc(n); }).join(', ');
+  }
+  function addBtn(a, sk, h) { var on = sel(a, sk).some(function (x) { return x.h === h; }), nm = (stepOf(a, sk) || {}).n || ''; return '<button type="button" class="bp-wz__btn bp-wz__qadd' + (on ? ' is-on' : '') + '" data-q="pick" data-h="' + esc(h) + '" aria-pressed="' + on + '">' + (on ? ic('check', 15) + esc(fmt(L.added_to, { s: nm })) : ic('plus', 15) + esc(fmt(L.add_to, { s: nm }))) + '</button>'; }
+  function qlProduct() { if (!ql) return null; var L2 = qlLists[ql.a + ':' + ql.sk] || []; ql.list = L2.length ? L2 : ql.list || []; var i = -1; ql.list.forEach(function (x, j) { if (x.h === ql.h) i = j; }); if (i < 0) { var st = stepOf(ql.a, ql.sk), d = st ? stepProducts(ql.a, st).list : []; d.forEach(function (x) { if (x.h === ql.h) { ql.list = [x].concat(ql.list); i = 0; } }); } ql.i = i; return i > -1 ? ql.list[i] : null; }
+  function qlHtml() {
+    var p = qlProduct(); if (!p) return '';
+    var x = info(p), f = fitInfo(p), warn = f.k === 'warn' ? f.ing : [], n = ql.list.length, wt = whenTxt(ql.a, ql.sk), tab = ql.tab;
+    var facts = '<div class="bp-wz__facts"><div><b>' + money(p.pr) + '</b>' + esc(x.size) + '</div>' + (x.ml ? '<div><b>' + per100(p) + '</b>' + L.per100 + '</div>' : '') + (wt ? '<div><b>' + wt + '</b>' + (x.n ? fmt(L.n_ing, { n: x.n }) : '') + '</div>' : x.n ? '<div><b>' + x.n + '</b>' + L.t_ing.toLowerCase() + '</div>' : '') + '</div>';
+    var body = tab === 'ing' ? (x.acts.length ? '<div class="bp-wz__qs"><h4>' + L.key_i + '</h4><div class="bp-wz__kcs">' + chips(p, warn) + '</div></div>' : '') + (x.ing ? '<div class="bp-wz__qs"><h4>' + fmt(L.full_l, { n: x.n }) + '</h4><p class="bp-wz__ingl">' + ingList(p, warn) + '</p></div>' : '<p class="bp-wz__qp">' + L.fit_unk + '</p>')
+      : tab === 'how' ? '<div class="bp-wz__qs"><p class="bp-wz__qp">' + esc(x.how || L.no_how) + '</p>' + (wt ? '<div class="bp-wz__kcs"><span class="bp-wz__kc is-n">' + wt + '</span></div>' : '') + '</div>'
+      : '<div class="bp-wz__qs"><p class="bp-wz__qp">' + esc(x.desc) + '</p></div>' + (x.acts.length ? '<div class="bp-wz__qs"><h4>' + L.key_i + '</h4><div class="bp-wz__kcs">' + chips(p, warn) + '</div></div>' : '');
+    var gi = Math.min(ql.img || 0, p.imgs.length - 1);
+    return '<div class="bp-wz__scr" data-q="close"></div><div class="bp-wz__ql" role="dialog" aria-modal="true" aria-labelledby="bp-wz-qlt"><div class="bp-wz__qh"><span class="bp-wz__br">' + esc(p.b) + '</span><span class="bp-wz__qn">' + (n > 1 ? '<small>' + fmt(L.ql_of, { i: ql.i + 1, n: n }) + '</small><button type="button" class="bp-wz__icb" data-q="step" data-v="-1"' + (ql.i ? '' : ' disabled') + ' aria-label="' + L.prev_p + '">' + ic('l', 16) + '</button><button type="button" class="bp-wz__icb" data-q="step" data-v="1"' + (ql.i < n - 1 ? '' : ' disabled') + ' aria-label="' + L.next_p + '">' + ic('r', 16) + '</button>' : '') + '<button type="button" class="bp-wz__icb" data-q="close" aria-label="' + L.all_r + '">' + ic('x', 16) + '</button></span></div>' +
+      '<div class="bp-wz__qb"><h3 id="bp-wz-qlt">' + esc(p.t) + '</h3><div class="bp-wz__gal"><div class="bp-wz__gm"><img src="' + esc(img(p.imgs[gi] || p.img, 700)) + '" alt="' + esc(p.b + ' ' + p.t) + '"></div>' + (p.imgs.length > 1 ? '<div class="bp-wz__gt">' + p.imgs.map(function (u, k) { return '<button type="button" data-q="img" data-v="' + k + '" aria-pressed="' + (k === gi) + '" aria-label="' + fmt(L.pic, { n: k + 1 }) + '"><img src="' + esc(img(u, 120)) + '" alt="" loading="lazy"></button>'; }).join('') + '</div>' : '') + '</div>' +
+      fitBox(p) + facts + '<div class="bp-wz__qtabs" role="group">' + [['ov', L.t_ov], ['ing', L.t_ing], ['how', L.t_how]].map(function (t2) { return '<button type="button" data-q="tab" data-v="' + t2[0] + '" aria-pressed="' + (tab === t2[0]) + '">' + t2[1] + '</button>'; }).join('') + '</div>' + body + '</div>' +
+      '<div class="bp-wz__qf">' + addBtn(ql.a, ql.sk, p.h) + '<a class="bp-wz__qlink" href="' + esc(base + 'products/' + p.h) + '">' + L.page + ' ' + ic('ext', 13) + '</a></div></div>';
+  }
+  function cmpKey(a, sk) { return a + ':' + sk; }
+  function cmpHas(a, sk, h) { return cmp.k === cmpKey(a, sk) && cmp.hs.indexOf(h) > -1; }
+  function cmpToggle(a, sk, h) {
+    if (cmp.k !== cmpKey(a, sk)) cmp = { k: cmpKey(a, sk), hs: [] };
+    var i = cmp.hs.indexOf(h);
+    if (i > -1) cmp.hs.splice(i, 1); else if (cmp.hs.length < 3) cmp.hs.push(h); else { cmp.full = Date.now(); setTimeout(ovSync, 2600); }
+  }
+  function cmpProducts() { var pr = cmp.k.split(':'), st = stepOf(pr[0], pr[1]), d = st ? stepProducts(pr[0], st).list : []; return cmp.hs.map(function (h) { return d.filter(function (x) { return x.h === h; })[0]; }).filter(Boolean); }
+  function trayHtml() {
+    if (!view || cmp.k !== cmpKey(view, W(view).cur) || !cmp.hs.length || cmpOpen || ql) return '';
+    var ps = cmpProducts(), n = ps.length, full = cmp.full && Date.now() - cmp.full < 2500;
+    return '<div class="bp-wz__tray" role="region" aria-label="' + L.cmp + '"><span class="bp-wz__trt">' + ps.map(function (p) { return '<span><img src="' + esc(img(p.img, 80)) + '" alt=""></span>'; }).join('') + '</span><small role="status">' + (full ? L.max3 : fmt(L.cmp_n, { n: n })) + '</small><button type="button" class="bp-wz__btn" data-q="cmpopen"' + (n < 2 ? ' disabled' : '') + '>' + L.cmp + '</button><button type="button" class="bp-wz__icb" data-q="cmpclr" aria-label="' + L.cmp_clr + '">' + ic('x', 14) + '</button></div>';
+  }
+  function cmpHtml() {
+    if (!cmpOpen) return '';
+    var ps = cmpProducts(), pr = cmp.k.split(':'), pv = ps.map(function (p) { var x = info(p); return x.ml ? p.pr / x.ml : Infinity; }), best = Math.min.apply(null, pv);
+    var rows = [['', function (p) { return '<span class="bp-wz__ci"><img src="' + esc(img(p.img, 200)) + '" alt=""></span><span class="bp-wz__br">' + esc(p.b) + '</span><b class="bp-wz__cn">' + esc(p.t) + '</b>'; }],
+      [L.price, function (p) { return '<b>' + money(p.pr) + '</b> · ' + esc(info(p).size); }],
+      [L.per100, function (p, k) { return per100(p) ? '<span class="' + (pv[k] === best && ps.length > 1 ? 'bp-wz__g' : '') + '">' + per100(p) + (pv[k] === best && isFinite(best) ? ' · ' + L.best : '') + '</span>' : '—'; }],
+      pfFilled() ? [L.for_you, function (p) { return fitShort(p); }] : null,
+      [L.key_i, function (p) { var f = fitInfo(p); return '<div class="bp-wz__kcs">' + (chips(p, f.k === 'warn' ? f.ing : []) || '—') + '</div>'; }],
+      [L.t_how, function (p) { var hw = info(p).how; return esc(hw ? hw.slice(0, 150) + (hw.length > 150 ? '…' : '') : '—'); }],
+      ['', function (p) { return addBtn(pr[0], pr[1], p.h) + '<button type="button" class="bp-wz__link bp-wz__cql" data-q="cmpql" data-h="' + esc(p.h) + '">' + L.ql + '</button>'; }]];
+    return '<div class="bp-wz__scr" data-q="cmpclose"></div><div class="bp-wz__cmp" role="dialog" aria-modal="true" aria-labelledby="bp-wz-cmpt"><div class="bp-wz__qh"><b id="bp-wz-cmpt">' + fmt(L.cmp_t, { n: ps.length }) + '</b><button type="button" class="bp-wz__icb" data-q="cmpclose" aria-label="' + L.all_r + '">' + ic('x', 16) + '</button></div><div class="bp-wz__qb"><div class="bp-wz__cscr"><table class="bp-wz__ctab" style="--n:' + ps.length + '">' +
+      rows.filter(Boolean).map(function (r) { return '<tr><th scope="row">' + r[0] + '</th>' + ps.map(function (p, k) { return '<td>' + r[1](p, k) + '</td>'; }).join('') + '</tr>'; }).join('') + '</table></div></div></div>';
+  }
+  function ovSync() {
+    var h = trayHtml() + (ql ? qlHtml() : '') + cmpHtml();
+    if (h === ovHtml) return;
+    var qb = ov.querySelector('.bp-wz__qb'), y = qb ? qb.scrollTop : 0, keep = ql && ov.getAttribute('data-h') === (ql && ql.h) && !ql.reset;
+    ovHtml = h; ov.innerHTML = h; ov.setAttribute('data-h', ql ? ql.h : '');
+    if (ql) ql.reset = false;
+    var nq = ov.querySelector('.bp-wz__qb'); if (nq && keep) nq.scrollTop = y;
+    document.documentElement.classList.toggle('bp-wz-lock', !!(ql || cmpOpen));
+    if (ovFocus) { var f = ov.querySelector(ovFocus); if (f) f.focus({ preventScroll: true }); ovFocus = ''; }
+  }
+  function backTo(h, wz) { var t = app.querySelector('[data-wz="' + wz + '"][data-h="' + (window.CSS && CSS.escape ? CSS.escape(h) : h) + '"]'); if (t) t.focus({ preventScroll: true }); }
+  function qlOpen(a, sk, h) { ql = { a: a, sk: sk, h: h, tab: 'ov', img: 0, reset: true, from: h }; ovFocus = '[data-q="close"].bp-wz__icb'; ovSync(); }
+  function qlClose() { var h = ql && ql.from; ql = null; ovSync(); if (h) backTo(h, cmpOpen ? 'cmp' : 'ql'); }
+  ov.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-q]'); if (!b || b.disabled) return;
+    var q = b.getAttribute('data-q'), v = b.getAttribute('data-v');
+    if (q === 'close') return qlClose();
+    if (q === 'step' && ql) { var nx = ql.list[ql.i + Number(v)]; if (nx) { ql.h = nx.h; ql.img = 0; ql.reset = true; ovFocus = '[data-q="step"][data-v="' + v + '"]'; } }
+    else if (q === 'tab' && ql) { ql.tab = v; ovFocus = '[data-q="tab"][data-v="' + v + '"]'; }
+    else if (q === 'img' && ql) { ql.img = Number(v); ovFocus = '[data-q="img"][data-v="' + v + '"]'; }
+    else if (q === 'pick') { var pr = ql ? [ql.a, ql.sk] : cmp.k.split(':'); togglePick(pr[0], pr[1], b.getAttribute('data-h')); save(); ovFocus = '[data-q="pick"][data-h="' + b.getAttribute('data-h') + '"]'; render(); }
+    else if (q === 'cmpopen') { cmpOpen = true; ovFocus = '.bp-wz__cmp [data-q="cmpclose"]'; }
+    else if (q === 'cmpclose') { cmpOpen = false; ovSync(); var t = app.querySelector('.bp-wz__cmpb[aria-pressed="true"]'); if (t) t.focus({ preventScroll: true }); return; }
+    else if (q === 'cmpclr') { cmp = { k: '', hs: [] }; render(); return; }
+    else if (q === 'cmpql') { var c2 = cmp.k.split(':'); cmpOpen = false; qlOpen(c2[0], c2[1], b.getAttribute('data-h')); return; }
+    ovSync();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && (ql || cmpOpen)) { if (ql) qlClose(); else { cmpOpen = false; ovSync(); } }
+    else if (ql && (e.key === 'ArrowRight' || e.key === 'ArrowLeft') && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || '')) { var nx = ql.list[ql.i + (e.key === 'ArrowRight' ? 1 : -1)]; if (nx) { ql.h = nx.h; ql.img = 0; ql.reset = true; ovSync(); } }
+    else if (e.key === 'Tab' && (ql || cmpOpen)) {        // keep keyboard focus inside the open panel
+      var dlg = ov.querySelector('.bp-wz__ql, .bp-wz__cmp'); if (!dlg) return;
+      var fs = [].filter.call(dlg.querySelectorAll('button:not([disabled]), a[href]'), function (x) { return x.offsetParent !== null; }); if (!fs.length) return;
+      if (e.shiftKey && document.activeElement === fs[0]) { e.preventDefault(); fs[fs.length - 1].focus(); } else if (!e.shiftKey && document.activeElement === fs[fs.length - 1]) { e.preventDefault(); fs[0].focus(); }
+    }
   });
   profileLoad();
   render();
