@@ -9,6 +9,15 @@
   "source": "https://www.watsons.vn/en/abib-airy-sunstick-smoothing-bar-spf50-pa-23g/p/BP_216808",
   "approved": "2026-11-30 owner (low, verified online)"
  },
+ "abib-glutathiosome-dark-spot-pad-vita-touch-250ml-70-pads": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "anua-peach-77-niacin-essence-toner-250ml": {
   "concerns": [
    "rough-texture",
@@ -52,10 +61,13 @@
   "concerns": [
    "dryness"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "dry"
+  ],
   "confidence": "medium",
   "evidence": "\"100% rosehip oil... moisturizes skin leaving it nourished and supple\"",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_quote": "It is suitable for all skin types including dry."
  },
  "aromatica-vitalizing-rosemary-all-in-one-lotion-300ml": {
   "concerns": [
@@ -119,6 +131,16 @@
   "evidence": "\"synergy for skin elasticity\"; ginseng \"supply moisture to the skin\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "belif-classic-essence-increment-50-ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "combination"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Which skin type is it good for?✔ Normal✔ Dry✔ Combination",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "belif-manology-original-aqua-bouncing-water-lotion-200ml": {
   "concerns": [
    "dryness",
@@ -129,6 +151,16 @@
   "evidence": "\"provides essential moisture and elasticity to men's skin\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "belif-milky-moisturizer-hydra-balancing-125ml": {
+  "concerns": [],
+  "skin_types": [
+   "normal",
+   "combination"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Which skin type is it good for?✔ Normal✔ Combination",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "belif-ritual-time-honored-tincture-of-chamomile-essence-50ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness"
@@ -137,6 +169,15 @@
   "confidence": "high",
   "evidence": "\"helps to improve wrinkles\" (wrinkle improvement function)",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "belif-super-drops-hyalucid-water-treatment-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Perfectly suitable for dry and crumbly skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "belif-super-drops-vita-deep-cleansing-oil-150ml": {
   "concerns": [
@@ -190,6 +231,15 @@
   "confidence": "medium",
   "evidence": "\"enhances skin firmness\"; \"radiant boost to the delicate skin around the eyes\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "beplain-cicaterol-toner-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Safe to use on sensitive and acne-prone skin.",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "blithe-bubbling-splash-mask-indian-glacial-mud-120ml": {
   "concerns": [
@@ -356,6 +406,15 @@
   "evidence": "\"improves skin elasticity\"; \"improves the damaged skin barrier\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "centellian24-360º-shot-pdrn-lifting-eye-cream-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Gentle and safe for sensitive eyes",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "cnp-laboratory-2-step-propolis-energy-active-ampule-mask-5-sheets": {
   "concerns": [
    "dryness",
@@ -494,6 +553,15 @@
   "evidence": "\"moisture soothing sun serum\"; centella #1",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "dear-klairs-egf-blue-calming-toner-pad-150-ml-60-pads": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Suitable for sensitive & acne-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "dear-klairs-freshly-juiced-vitamin-mask-cleanser-150ml": {
   "concerns": [
    "excess-oil-and-visible-pores",
@@ -525,6 +593,15 @@
   "confidence": "high",
   "evidence": "\"improve the appearance of fine lines and wrinkles\"; peptides, adenosine",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "dear-klairs-supple-preparation-facial-toner-180ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "hydrating toner for all skin types even for the most sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "delere-caviar-pdrn-lift-neck-cream-60ml": {
   "concerns": [
@@ -702,6 +779,15 @@
   "evidence": "\"caring dark spot, discoloration and dullness\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "dr-g-a-clear-balancing-toner-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "- Acne-prone - Sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "dr-g-green-deep-cleansing-oil-210ml": {
   "concerns": [
    "excess-oil-and-visible-pores"
@@ -722,6 +808,15 @@
   "evidence": "Low-pH probiotic cleanser; barrier strengthening and dead skin care",
   "source": "https://www.dodoskin.com/products/dr-g-ph-cleansing-gel-foam-200ml",
   "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "dr-g-red-blemish-for-men-multi-soothing-toner-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Soothing toner for sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "dr-g-royal-black-snail-ampoule-mask-1ea-30ml": {
   "concerns": [
@@ -899,6 +994,25 @@
   "source": "https://holiholic.com/products/hanyul-pure-artemisia-calming-cleansing-oil-200ml",
   "approved": "2026-11-30 owner (low, verified online)"
  },
+ "haruharuwonder-black-rice-hyaluronic-toner-3size": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "When your skin feels dry and has increased tension • When your skin gets sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "heimish-all-clean-hydrating-balm-120ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "For those who are pregnant and/or have sensitive, acne-prone skin.",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "hera-age-away-aesthetic-bx-cream-50ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness"
@@ -1058,6 +1172,15 @@
   "evidence": "\"restoring skin elasticity and firmness\" with red ginseng",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "imfrom-rice-glow-peel-off-mask-70g": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "All Skin Types (Especially for Dry/Rough/Dull Skin)",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "imfrom-rice-serum-30ml": {
   "concerns": [
    "dullness-and-uneven-tone",
@@ -1183,10 +1306,13 @@
    "dryness",
    "dullness-and-uneven-tone"
   ],
-  "skin_types": [],
+  "skin_types": [
+   "dry"
+  ],
   "confidence": "high",
   "evidence": "\"targets dryness, dullness and loss of elasticity\"",
-  "approved": "2026-11-30 owner (high+medium)"
+  "approved": "2026-11-30 owner (high+medium)",
+  "type_quote": "Formulated for dry and mature skin"
  },
  "innisfree-perfect-9-intensive-skin-200ml": {
   "concerns": [
@@ -1315,6 +1441,35 @@
   "evidence": "\"wash away excess oil\"; \"for daily use in oil-control routines\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "isntree-green-tea-fresh-toner-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Lightweight toner feel designed for oily/combination routines.",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "isntree-mugwort-calming-clay-mask-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "combination"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Ideal for oily/combination users",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "isntree-mugwort-calming-deep-cleansing-oil-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Great first cleanse for oily, congested, or acne-prone routines.",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "isntree-onion-newpair-cleansing-foam-150ml": {
   "concerns": [
    "blemish-prone-skin",
@@ -1337,6 +1492,15 @@
   "confidence": "high",
   "evidence": "\"soothes and helps protect skin barrier... blemish care\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "isntree-tw-real-eye-cream-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Nourishing texture for dry-feeling eye contours.",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "isntree-yam-root-vegan-milk-cleanser-220ml": {
   "concerns": [
@@ -1401,6 +1565,15 @@
   "evidence": "\"helps clear out blemishes... trouble-prone skin\"; tea tree",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "isoi-bulgarian-rose-refresh-mask-80g": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Meets the needs of dry, dull, and irritated skin.",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "isoi-bulgarian-rose-waterfull-cream-light-50ml": {
   "concerns": [
    "dryness"
@@ -1430,6 +1603,15 @@
   "confidence": "high",
   "evidence": "\"pore-cleansing serum\"; heartleaf for acne; AHA/BHA remove dead skin",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "jayjun-collagen-skin-fit-mask-10pc": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "SOLUTIONS FOR Loss of firmness and elasticity Dry, dull skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "laneige-homme-active-water-skin-toner-180ml": {
   "concerns": [
@@ -1481,6 +1663,15 @@
   "evidence": "\"Anti-aging and firming cream\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "laneige-perfect-renew-3x-emulsion-130ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Oil-moisture balancing for dry and aging skin.",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "laneige-perfect-renew-3x-signature-serum-40ml": {
   "concerns": [
    "fine-lines-and-loss-of-firmness",
@@ -1510,6 +1701,25 @@
   "confidence": "medium",
   "evidence": "\"brightening ingredient MELASOLV... reduces pigmentation\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "laundryou-moisture-sun-cream-watery-spf50-pa-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "For those whose skin is dry and in need of soothing",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "ma-nyo-galactomy-moisture-lotion-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Recommended: When your skin feels dry from the inside. When your skin feels sensitive.",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "ma-nyo-galactomy-niacin-essence-50ml": {
   "concerns": [
@@ -1967,6 +2177,15 @@
   "evidence": "\"restore damaged skin barriers... Recommended for sensitive, dull and rough skin\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "mixsoon-centella-cleansing-water-300ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Perfect for: • Sensitive, irritated, or redness-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "mixsoon-daily-mask-pack_thursday_tightening-20ml-10ea_brand": {
   "concerns": [
    "fine-lines-and-loss-of-firmness"
@@ -2393,6 +2612,15 @@
   "evidence": "\"rice PDRN to calm and hydrate\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "primera-organience-barrier-repair-hydration-cream-emulsion-160ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "If your skin is dry but the cream is heavy, use a cream emulsion!",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "purito-galacto-niacin-97-power-essence-60ml": {
   "concerns": [
    "dullness-and-uneven-tone",
@@ -2413,6 +2641,110 @@
   "confidence": "medium",
   "evidence": "\"Low pH Barrier Protection Cleanser\"; panthenol \"calms and hydrates\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "pyunkangyul-ato-cream-blue-label-120ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Great for all skin, especially dry",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-ato-intensive-soothing-mist-145ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "designed for delicate skin that easily becomes dry, flushed, or irritated",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-ato-moisturizing-baby-soap-80g-2": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "crafted for delicate skin that easily becomes dry or sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-calming-clear-spot-patch-intensive-care-165ea": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Sensitive, redness-prone, and acne-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-calming-clear-spot-patch-intensive-care-slim-care-124ea": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Sensitive or acne-prone skin with recurring redness and blemishes",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-calming-clear-spot-patch-slim-care-145ea": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Sensitive, redness-prone, or acne-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-hand-cream-dancheong-75ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Hands that feel rough or dry from frequent washing",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-kids-baby-face-lotion-sweet-orange-200ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "made for children whose facial skin becomes dry, tight, and easily sensitized",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-kids-baby-hand-wash-300ml-2": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "created for children whose hands become easily dry and delicate",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-kids-baby-lotion-sweet-orange-590ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "designed for children whose skin tends to become dry and easily irritated",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-kids-baby-moisture-sun-cream-150ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "delicate young skin that easily becomes dry and sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "pyunkangyul-kids-baby-sun-cream-75ml": {
   "concerns": [
@@ -2436,6 +2768,34 @@
   "evidence": "Hydrating stick with Resurrection Plant for easily dehydrated young skin.",
   "source": "https://silverglass.co/en-se/products/pyunkang-yul-kids-baby-waterproof-protection-sun-stick-15g",
   "approved": "2026-11-30 owner (low, verified online)"
+ },
+ "pyunkangyul-low-ph-pore-deep-cleansing-foam-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive",
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Skin that feels tight or dry after washing",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-peeling-gel-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Sensitive or breakout-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "pyunkangyul-pimple-extractor": {
+  "concerns": [],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Acne-, blackhead-, and sebum-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "roundlab-1025-dokdo-eye-cream-30ml": {
   "concerns": [
@@ -2477,6 +2837,44 @@
   "evidence": "\"anti-aging essence... improve wrinkles and have whitening effects\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "skin1004-madagascar-centella-azelaic-acid-10-ampoule-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Suitable for sensitive and troubled-looking skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skin1004-madagascar-centella-hyalu-cica-jelly-fit-ampoule-pad-60pads": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive",
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Skin Type: Sensitive, Dry, Dull Skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skin1004-madagascar-centella-tea-trica-mild-peeling-gel-125ml": {
+  "concerns": [],
+  "skin_types": [
+   "oily",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Skin Type: Acne, Oily, Sensitive",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skin1004-madagascar-centella-tea-trica-purifying-toner-210ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Guaranteed safety for all skin types, including sensitive acne-prone skin.",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "skin1004-zombie-beauty-by-skin1004-mummy-pack-activator-kit-2g-x-8ea-3-5ml-x-8ea": {
   "concerns": [
    "excess-oil-and-visible-pores",
@@ -2488,6 +2886,15 @@
   "evidence": "\"replenishes hydration and improves skin texture... reduce appearance of large pores\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "skin1004-zombie-beauty-by-skin1004-pumpkin-pack-4g-16ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "designed for dehydrated, sagged skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "skin1004-zombie-beauty-by-skin1004-witch-pack-4g-16ea": {
   "concerns": [
    "dryness",
@@ -2498,6 +2905,26 @@
   "confidence": "high",
   "evidence": "\"replenishes hydration and improves skin texture\"; reduce large pores",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "skinnlab-barrierderm-intensive-cream-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "• Dry • Sensitive • All Skin Types",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "skinnlab-barrierderm-milky-serum-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Skin Type: • Dry • Sensitive • All Skin Types",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "slowpure-aqua-fluid-sun-serum-spf50-pa-50ml": {
   "concerns": [
@@ -2517,6 +2944,24 @@
   "confidence": "high",
   "evidence": "\"intensely hydrates the skin\"; \"improve skin texture\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "snp-collagen-bounce-up-hyperactive-gel-mask-28g-x-4ea": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Perfect for dry, aging, or textured skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "snp-skin-return-hydrating-essence-sheet-mask-25ml-x-10-sheets": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "designed for dry and tired skin in need of deep moisture replenishment",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "somebymi-snail-truecica-miracle-repair-toner-150ml": {
   "concerns": [
@@ -2632,6 +3077,15 @@
   "evidence": "\"providing... comprehensive moisturizing care\" (moisture set)",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "suiskin-green-sprout-pore-control-pad-70ea": {
+  "concerns": [],
+  "skin_types": [
+   "oily"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "For Oily & Acne-Prone Skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "sulwhasoo-clarifying-mask-120ml": {
   "concerns": [
    "rough-texture",
@@ -2720,6 +3174,80 @@
   "confidence": "medium",
   "evidence": "\"Anti-aging sunscreen... soothing tired skin\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "sungboon-editor-green-tomato-deep-pore-clean-enzyme-powder-wash-1-5gx10ea": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive",
+   "oily"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "sensitive and acne-prone skin, this product targets a lack of glow skin, excess sebum skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-green-tomato-deep-pore-clean-enzyme-powder-wash-50g": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive",
+   "oily"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "sensitive and acne-prone skin, this product targets a lack of glow skin, excess sebum skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-green-tomato-pore-boosting-deep-shot-ampoule-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "safe for sensitive types",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-green-tomato-pore-lifting-ampoule-toner-350ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "it’s perfect for sensitive or acne-prone skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-pdrn-pink-vitamin-glow-boosting-capsule-cream-55g": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "A concentrated capsule cream designed for dry-looking, dull-looking skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-silk-peptide-egf-intensive-cream-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "[Care for Fine Lines & Dry, Tired-Looking Skin]",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-silk-peptide-egf-intensive-eye-cream-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "[Care for Dry, Dull & Tired-Looking Under-Eyes]",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "sungboon-editor-silk-peptide-egf-intensive-smoothing-toner-300ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Formulated for dull, dry, or texture-concerned skin",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "tage-vitamin-k-caffeine-cool-down-gel-cream-50ml": {
   "concerns": [
@@ -3060,6 +3588,24 @@
   "source": "https://koreanskincare.com/products/unleashia-niacinamide-banana-sun-serum-50-pa",
   "approved": "2026-11-30 owner (low, verified online)"
  },
+ "vt-cosmetics-100-reedle-shot-10ea": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "vt-cosmetics-300-reedle-shot-10ea": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "vt-cosmetics-az-care-lock-mask-100mlvt-cosmetics-az-care-lock-mask-100ml": {
   "concerns": [
    "blemish-prone-skin",
@@ -3071,6 +3617,15 @@
   "evidence": "\"targeted care for blemishes and enlarged pores... calms irritated skin\"",
   "approved": "2026-11-30 owner (high+medium)"
  },
+ "vt-cosmetics-black-truffle-reedle-shot-100-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
  "vt-cosmetics-cryo-ice-mask-320g-30ea": {
   "concerns": [
    "redness-and-sensitivity",
@@ -3080,6 +3635,16 @@
   "confidence": "high",
   "evidence": "\"quickly soothes, calms\"; \"skin-brightening... niacinamide and glutathione\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "vt-cosmetics-glow-lock-mask-100ml": {
+  "concerns": [],
+  "skin_types": [
+   "dry",
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Perfect for dry, sensitive, or exhausted complexions",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "vt-cosmetics-glutathione-tone-on-serum-30ml": {
   "concerns": [
@@ -3123,6 +3688,60 @@
   "confidence": "medium",
   "evidence": "\"deep hydration and revitalization... radiant\"; \"stimulate collagen production\"",
   "approved": "2026-11-30 owner (high+medium)"
+ },
+ "vt-cosmetics-red-booster-reedle-shot-100-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "vt-cosmetics-red-booster-reedle-shot-300-50ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "vt-cosmetics-red-booster-reedle-shot-700-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "vt-cosmetics-reedle-shot-100-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "vt-cosmetics-reedle-shot-1000-15ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "Suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
+ },
+ "vt-cosmetics-reedle-shot-300-30ml": {
+  "concerns": [],
+  "skin_types": [
+   "sensitive"
+  ],
+  "confidence": "stated in product text",
+  "evidence": "suitable for all skin types, including sensitive and acne-prone",
+  "approved": "2026-11-30 owner (skin types, option A)"
  },
  "zipiel-blue-spirulina-melt-modeling-cream-clay-mask-100ml": {
   "concerns": [

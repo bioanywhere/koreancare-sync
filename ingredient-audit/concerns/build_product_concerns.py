@@ -183,15 +183,19 @@ def compute(data):
                                      'from': parts[k][:6], 'given': ok}
             chosen.sort(key=lambda x: (-x[0], x[1]))
             res[kind] = [k for _, k in chosen[:cap]]
-    # Labels approved by a person (review/manual_labels.json) for products the rule leaves unlabelled. They are kept
-    # every night: the rule's own labels win when it finds any, otherwise the approved ones are used.
+    # Labels approved by a person (review/manual_labels.json). They are kept every night: for concerns and for skin
+    # types separately, the rule's own labels win when it finds any, otherwise the approved ones are used.
     manual = load_manual()
     for p in data['products']:
         r, m = out[p['id']], manual.get(p['handle'])
-        if m and r['eligible'] and not r['concerns'] and not r['types']:
-            r['concerns'] = [c for c in m.get('concerns', []) if c in CONCERN_WORDS][:MAX_CONCERNS]
-            r['types'] = [t for t in m.get('skin_types', []) if t in TYPE_WORDS][:MAX_TYPES]
-            r['manual'] = True
+        if not m or not r['eligible']:
+            continue
+        mc = [c for c in m.get('concerns', []) if c in CONCERN_WORDS][:MAX_CONCERNS]
+        mt = [t for t in m.get('skin_types', []) if t in TYPE_WORDS][:MAX_TYPES]
+        if mc and not r['concerns']:
+            r['concerns'] = mc; r['manual'] = True       # approved concerns fill an empty list only
+        if mt and not r['types']:
+            r['types'] = mt; r['manual'] = True          # approved skin types fill an empty list only
     return out
 
 
