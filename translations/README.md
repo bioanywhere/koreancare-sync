@@ -27,3 +27,19 @@ Spanish name for each (English -> Spanish). To change a Spanish name, edit it th
 - `python3 translations/data_values.py snippet`: rebuilds `snippets/bp-value-es.liquid` in a clone of koreancare-theme
   (KC_THEME_DIR, default ../koreancare-theme); commit it there. The profile page, fit reasons and filters use it.
   `shopify_es` in the JSON lists Shopify's automatic Spanish names, so the theme can show ours until the nightly run fixes them.
+
+## Ingredient names in Spanish (`ingredient_names.py`, `ingredient_names_es.json`)
+
+The INCI name is the official name of a cosmetic ingredient in the EU and Latin America and is never translated, so
+it stays everywhere; product ingredient lists keep it, as on the label. `ingredient_names_es.json` adds the Spanish
+common name (Glycerin -> Glicerina, Camellia Sinensis Leaf Extract -> Extracto de hoja de té verde). An empty value means
+there is no established Spanish name (copolymers, most colour codes, names identical in Spanish): only the INCI name shows.
+
+- `python3 translations/ingredient_names.py shopify [--dry-run]`: writes the ingredient field `name_es` (only differences).
+- `python3 translations/ingredient_names.py asset`: rebuilds koreancare-theme `assets/bp-ingredients-index-es.json`
+  (handle -> Spanish name) for the A–Z page; commit it there.
+- `python3 translations/ingredient_names.py missing`: active ingredients that have no entry yet (new ones from the sync).
+
+On /es the A–Z page shows, sorts and groups by the Spanish name with the INCI name under it, and search finds either;
+the ingredient page heading is the Spanish name, with the INCI name in the facts below it.
+2,758 of 3,122 names were written on 1 Dec 2026.
