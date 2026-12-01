@@ -1,0 +1,2564 @@
+[
+{
+"id": "gid://shopify/Collection/353671446599",
+"key": "title",
+"en": "Home page",
+"es_new": "Página de inicio"
+},
+{
+"id": "gid://shopify/Collection/353950105671",
+"key": "title",
+"en": "Skincare",
+"es_new": "Cuidado de la piel"
+},
+{
+"id": "gid://shopify/Collection/353950138439",
+"key": "title",
+"en": "Makeup",
+"es_new": "Maquillaje"
+},
+{
+"id": "gid://shopify/Collection/353950171207",
+"key": "title",
+"en": "Sun Care",
+"es_new": "Protección solar"
+},
+{
+"id": "gid://shopify/Collection/353950203975",
+"key": "title",
+"en": "Cleansing",
+"es_new": "Limpieza"
+},
+{
+"id": "gid://shopify/Collection/353950269511",
+"key": "title",
+"en": "Body Care",
+"es_new": "Cuidado corporal"
+},
+{
+"id": "gid://shopify/Collection/353950302279",
+"key": "title",
+"en": "Hair Care",
+"es_new": "Cuidado del cabello"
+},
+{
+"id": "gid://shopify/Collection/353950367815",
+"key": "title",
+"en": "Nails",
+"es_new": "Uñas"
+},
+{
+"id": "gid://shopify/Collection/353950400583",
+"key": "title",
+"en": "Beauty Tools",
+"es_new": "Accesorios de belleza"
+},
+{
+"id": "gid://shopify/Collection/353950433351",
+"key": "title",
+"en": "Inner Beauty",
+"es_new": "Belleza desde adentro"
+},
+{
+"id": "gid://shopify/Collection/353950466119",
+"key": "title",
+"en": "K-Pop Goods",
+"es_new": "Artículos de K-pop"
+},
+{
+"id": "gid://shopify/Collection/353950498887",
+"key": "title",
+"en": "Oral Care",
+"es_new": "Cuidado bucal"
+},
+{
+"id": "gid://shopify/Collection/353950924871",
+"key": "title",
+"en": "Ampoules",
+"es_new": "Ampollas"
+},
+{
+"id": "gid://shopify/Collection/353950957639",
+"key": "title",
+"en": "Base Makeup",
+"es_new": "Maquillaje de base"
+},
+{
+"id": "gid://shopify/Collection/353950990407",
+"key": "title",
+"en": "Body Lotion",
+"es_new": "Loción corporal"
+},
+{
+"id": "gid://shopify/Collection/353951023175",
+"key": "title",
+"en": "Body Wash",
+"es_new": "Gel de baño"
+},
+{
+"id": "gid://shopify/Collection/353951055943",
+"key": "title",
+"en": "Brows",
+"es_new": "Cejas"
+},
+{
+"id": "gid://shopify/Collection/353951154247",
+"key": "title",
+"en": "Cleansers",
+"es_new": "Limpiadores"
+},
+{
+"id": "gid://shopify/Collection/353951187015",
+"key": "title",
+"en": "Cleansing Foam",
+"es_new": "Espuma limpiadora"
+},
+{
+"id": "gid://shopify/Collection/353951219783",
+"key": "title",
+"en": "Cleansing Gel",
+"es_new": "Gel limpiador"
+},
+{
+"id": "gid://shopify/Collection/353951252551",
+"key": "title",
+"en": "Cleansing Oil",
+"es_new": "Aceite limpiador"
+},
+{
+"id": "gid://shopify/Collection/353951350855",
+"key": "title",
+"en": "Creams",
+"es_new": "Cremas"
+},
+{
+"id": "gid://shopify/Collection/353951416391",
+"key": "title",
+"en": "Exfoliators",
+"es_new": "Exfoliantes"
+},
+{
+"id": "gid://shopify/Collection/353951449159",
+"key": "title",
+"en": "Eye Makeup",
+"es_new": "Maquillaje de ojos"
+},
+{
+"id": "gid://shopify/Collection/353951514695",
+"key": "title",
+"en": "Face Oils",
+"es_new": "Aceites faciales"
+},
+{
+"id": "gid://shopify/Collection/353951547463",
+"key": "title",
+"en": "Hair Essence",
+"es_new": "Esencia para el cabello"
+},
+{
+"id": "gid://shopify/Collection/353951580231",
+"key": "title",
+"en": "Hair Treatment",
+"es_new": "Tratamiento para el cabello"
+},
+{
+"id": "gid://shopify/Collection/353951612999",
+"key": "title",
+"en": "Lip Makeup",
+"es_new": "Maquillaje de labios"
+},
+{
+"id": "gid://shopify/Collection/353951645767",
+"key": "title",
+"en": "Lip Care",
+"es_new": "Cuidado de labios"
+},
+{
+"id": "gid://shopify/Collection/353951711303",
+"key": "title",
+"en": "Lotions",
+"es_new": "Lociones"
+},
+{
+"id": "gid://shopify/Collection/353951744071",
+"key": "title",
+"en": "Masks",
+"es_new": "Mascarillas"
+},
+{
+"id": "gid://shopify/Collection/353951776839",
+"key": "title",
+"en": "Mists",
+"es_new": "Brumas"
+},
+{
+"id": "gid://shopify/Collection/353951842375",
+"key": "title",
+"en": "New Arrivals",
+"es_new": "Recién llegados"
+},
+{
+"id": "gid://shopify/Collection/353951907911",
+"key": "title",
+"en": "Patches",
+"es_new": "Parches"
+},
+{
+"id": "gid://shopify/Collection/353951940679",
+"key": "title",
+"en": "Perfume",
+"es_new": "Perfumes"
+},
+{
+"id": "gid://shopify/Collection/353952006215",
+"key": "title",
+"en": "Promotions",
+"es_new": "Promociones"
+},
+{
+"id": "gid://shopify/Collection/353952038983",
+"key": "title",
+"en": "Serums",
+"es_new": "Sérums"
+},
+{
+"id": "gid://shopify/Collection/353952104519",
+"key": "title",
+"en": "Shampoo",
+"es_new": "Champú"
+},
+{
+"id": "gid://shopify/Collection/353952268359",
+"key": "title",
+"en": "Sun Cream",
+"es_new": "Protector solar"
+},
+{
+"id": "gid://shopify/Collection/353952563271",
+"key": "title",
+"en": "Abib",
+"es_new": "Abib"
+},
+{
+"id": "gid://shopify/Collection/353954496583",
+"key": "title",
+"en": "Haruharu Wonder",
+"es_new": "Haruharu Wonder"
+},
+{
+"id": "gid://shopify/Collection/353955348551",
+"key": "title",
+"en": "Mamonde",
+"es_new": "Mamonde"
+},
+{
+"id": "gid://shopify/Collection/353967374407",
+"key": "title",
+"en": "PDRN",
+"es_new": "PDRN"
+},
+{
+"id": "gid://shopify/Collection/353967407175",
+"key": "title",
+"en": "Cica & Centella",
+"es_new": "Cica y centella"
+},
+{
+"id": "gid://shopify/Collection/353967439943",
+"key": "title",
+"en": "Retinol",
+"es_new": "Retinol"
+},
+{
+"id": "gid://shopify/Collection/353967472711",
+"key": "title",
+"en": "Vitamin C",
+"es_new": "Vitamina C"
+},
+{
+"id": "gid://shopify/Collection/353967505479",
+"key": "title",
+"en": "Niacinamide",
+"es_new": "Niacinamida"
+},
+{
+"id": "gid://shopify/Collection/353967538247",
+"key": "title",
+"en": "Hyaluronic Acid",
+"es_new": "Ácido hialurónico"
+},
+{
+"id": "gid://shopify/Collection/353967571015",
+"key": "title",
+"en": "Collagen",
+"es_new": "Colágeno"
+},
+{
+"id": "gid://shopify/Collection/353967603783",
+"key": "title",
+"en": "Peptides",
+"es_new": "Péptidos"
+},
+{
+"id": "gid://shopify/Collection/353967669319",
+"key": "title",
+"en": "Snail Mucin",
+"es_new": "Mucina de caracol"
+},
+{
+"id": "gid://shopify/Collection/353977827399",
+"key": "title",
+"en": "Homepage banner picks",
+"es_new": "Selección del banner de inicio"
+},
+{
+"id": "gid://shopify/Collection/353979334727",
+"key": "title",
+"en": "Rice",
+"es_new": "Arroz"
+},
+{
+"id": "gid://shopify/Collection/353979400263",
+"key": "title",
+"en": "Ceramide",
+"es_new": "Ceramidas"
+},
+{
+"id": "gid://shopify/Collection/353979465799",
+"key": "title",
+"en": "Tea Tree",
+"es_new": "Árbol de té"
+},
+{
+"id": "gid://shopify/Collection/353979498567",
+"key": "title",
+"en": "Green Tea & Matcha",
+"es_new": "Té verde y matcha"
+},
+{
+"id": "gid://shopify/Collection/353979531335",
+"key": "title",
+"en": "Ginseng",
+"es_new": "Ginseng"
+},
+{
+"id": "gid://shopify/Collection/353979564103",
+"key": "title",
+"en": "Propolis & Honey",
+"es_new": "Propóleo y miel"
+},
+{
+"id": "gid://shopify/Collection/353979596871",
+"key": "title",
+"en": "Bakuchiol",
+"es_new": "Bakuchiol"
+},
+{
+"id": "gid://shopify/Collection/353979662407",
+"key": "title",
+"en": "Probiotics & Ferments",
+"es_new": "Probióticos y fermentos"
+},
+{
+"id": "gid://shopify/Collection/353979695175",
+"key": "title",
+"en": "Glutathione",
+"es_new": "Glutatión"
+},
+{
+"id": "gid://shopify/Collection/353979727943",
+"key": "title",
+"en": "Panthenol",
+"es_new": "Pantenol"
+},
+{
+"id": "gid://shopify/Collection/353979760711",
+"key": "title",
+"en": "Kojic Acid",
+"es_new": "Ácido kójico"
+},
+{
+"id": "gid://shopify/Collection/353979793479",
+"key": "title",
+"en": "Noni",
+"es_new": "Noni"
+},
+{
+"id": "gid://shopify/Collection/353979859015",
+"key": "title",
+"en": "Mugwort",
+"es_new": "Artemisa"
+},
+{
+"id": "gid://shopify/Collection/353979891783",
+"key": "title",
+"en": "Black Tea & Kombucha",
+"es_new": "Té negro y kombucha"
+},
+{
+"id": "gid://shopify/Collection/353979924551",
+"key": "title",
+"en": "Tranexamic Acid (TXA)",
+"es_new": "Ácido tranexámico (TXA)"
+},
+{
+"id": "gid://shopify/Collection/353979957319",
+"key": "title",
+"en": "Exosome",
+"es_new": "Exosomas"
+},
+{
+"id": "gid://shopify/Collection/353980055623",
+"key": "title",
+"en": "AHA, BHA & PHA",
+"es_new": "AHA, BHA y PHA"
+},
+{
+"id": "gid://shopify/Collection/354032123975",
+"key": "title",
+"en": "Dryness",
+"es_new": "Sequedad"
+},
+{
+"id": "gid://shopify/Collection/354032123975",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for dryness, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para la sequedad, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032156743",
+"key": "title",
+"en": "Dullness and uneven tone",
+"es_new": "Tono apagado y desigual"
+},
+{
+"id": "gid://shopify/Collection/354032156743",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for dullness and uneven tone, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para el tono apagado y desigual, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032189511",
+"key": "title",
+"en": "Dark spots",
+"es_new": "Manchas oscuras"
+},
+{
+"id": "gid://shopify/Collection/354032189511",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for dark spots, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para las manchas oscuras, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032222279",
+"key": "title",
+"en": "Fine lines and loss of firmness",
+"es_new": "Líneas finas y pérdida de firmeza"
+},
+{
+"id": "gid://shopify/Collection/354032222279",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for fine lines and loss of firmness, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para las líneas finas y la pérdida de firmeza, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032255047",
+"key": "title",
+"en": "Blemish-prone skin",
+"es_new": "Piel con tendencia a imperfecciones"
+},
+{
+"id": "gid://shopify/Collection/354032255047",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for blemish-prone skin, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para la piel con tendencia a imperfecciones, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032287815",
+"key": "title",
+"en": "Excess oil and visible pores",
+"es_new": "Exceso de grasa y poros visibles"
+},
+{
+"id": "gid://shopify/Collection/354032287815",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for excess oil and visible pores, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para el exceso de grasa y los poros visibles, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032320583",
+"key": "title",
+"en": "Redness and sensitivity",
+"es_new": "Rojez y sensibilidad"
+},
+{
+"id": "gid://shopify/Collection/354032320583",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for redness and sensitivity, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para la rojez y la sensibilidad, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032353351",
+"key": "title",
+"en": "Rough texture",
+"es_new": "Textura áspera"
+},
+{
+"id": "gid://shopify/Collection/354032353351",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for rough texture, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para la textura áspera, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032386119",
+"key": "title",
+"en": "Weakened skin barrier",
+"es_new": "Barrera cutánea debilitada"
+},
+{
+"id": "gid://shopify/Collection/354032386119",
+"key": "body_html",
+"en": "<p>Products whose ingredients are often used in formulas for a weakened skin barrier, or whose own description mentions it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos con ingredientes que suelen usarse en fórmulas para la barrera cutánea debilitada, o cuya descripción lo menciona. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032418887",
+"key": "title",
+"en": "Dry skin",
+"es_new": "Piel seca"
+},
+{
+"id": "gid://shopify/Collection/354032418887",
+"key": "body_html",
+"en": "<p>Products whose own description mentions dry skin, or whose ingredients are often used in formulas for it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos cuya descripción menciona la piel seca, o con ingredientes que suelen usarse en fórmulas para ella. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032451655",
+"key": "title",
+"en": "Oily skin",
+"es_new": "Piel grasa"
+},
+{
+"id": "gid://shopify/Collection/354032451655",
+"key": "body_html",
+"en": "<p>Products whose own description mentions oily skin, or whose ingredients are often used in formulas for it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos cuya descripción menciona la piel grasa, o con ingredientes que suelen usarse en fórmulas para ella. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032484423",
+"key": "title",
+"en": "Combination skin",
+"es_new": "Piel mixta"
+},
+{
+"id": "gid://shopify/Collection/354032484423",
+"key": "body_html",
+"en": "<p>Products whose own description mentions combination skin, or whose ingredients are often used in formulas for it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos cuya descripción menciona la piel mixta, o con ingredientes que suelen usarse en fórmulas para ella. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032517191",
+"key": "title",
+"en": "Sensitive skin",
+"es_new": "Piel sensible"
+},
+{
+"id": "gid://shopify/Collection/354032517191",
+"key": "body_html",
+"en": "<p>Products whose own description mentions sensitive skin, or whose ingredients are often used in formulas for it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos cuya descripción menciona la piel sensible, o con ingredientes que suelen usarse en fórmulas para ella. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354032549959",
+"key": "title",
+"en": "Normal skin",
+"es_new": "Piel normal"
+},
+{
+"id": "gid://shopify/Collection/354032549959",
+"key": "body_html",
+"en": "<p>Products whose own description mentions normal skin, or whose ingredients are often used in formulas for it. This grouping is based on ingredient lists and product descriptions and is not medical advice.</p>",
+"es_new": "<p>Productos cuya descripción menciona la piel normal, o con ingredientes que suelen usarse en fórmulas para ella. Esta selección se basa en las listas de ingredientes y las descripciones de los productos, y no es un consejo médico.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075738183",
+"key": "title",
+"en": "Cleanse",
+"es_new": "Limpiar"
+},
+{
+"id": "gid://shopify/Collection/354075738183",
+"key": "body_html",
+"en": "<p>Step 1 of your routine: cleansing oils, balms and waters for the first cleanse, then foams and gels for the second.</p>",
+"es_new": "<p>Paso 1 de tu rutina: aceites, bálsamos y aguas limpiadoras para la primera limpieza, y luego espumas y geles para la segunda.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075770951",
+"key": "title",
+"en": "First cleanse",
+"es_new": "Primera limpieza"
+},
+{
+"id": "gid://shopify/Collection/354075770951",
+"key": "body_html",
+"en": "<p>Step 1a, in the evening: cleansing oils, balms, waters and milks that lift sunscreen and makeup.</p>",
+"es_new": "<p>Paso 1a, en la noche: aceites, bálsamos, aguas y leches limpiadoras que retiran el protector solar y el maquillaje.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075803719",
+"key": "title",
+"en": "Second cleanse",
+"es_new": "Segunda limpieza"
+},
+{
+"id": "gid://shopify/Collection/354075803719",
+"key": "body_html",
+"en": "<p>Step 1b: foam and gel cleansers that wash away what is left. The only cleanse most people need in the morning.</p>",
+"es_new": "<p>Paso 1b: espumas y geles limpiadores que eliminan lo que queda. En la mañana, es la única limpieza que la mayoría necesita.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075836487",
+"key": "body_html",
+"en": "<p>Step 2 of your routine: toners, toner pads, mists and essences that prep and balance the skin.</p>",
+"es_new": "<p>Paso 2 de tu rutina: tónicos, pads tónicos, brumas y esencias que preparan y equilibran la piel.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075869255",
+"key": "body_html",
+"en": "<p>Liquid toners for step 2 of your routine.</p>",
+"es_new": "<p>Tónicos líquidos para el paso 2 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075902023",
+"key": "body_html",
+"en": "<p>Pre-soaked toner pads for step 2 of your routine.</p>",
+"es_new": "<p>Pads tónicos prehumedecidos para el paso 2 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075934791",
+"key": "title",
+"en": "Essences",
+"es_new": "Esencias"
+},
+{
+"id": "gid://shopify/Collection/354075934791",
+"key": "body_html",
+"en": "<p>Step 2b, optional: light, watery essences that prep the skin for the next step.</p>",
+"es_new": "<p>Paso 2b, opcional: esencias ligeras y acuosas que preparan la piel para el siguiente paso.</p>"
+},
+{
+"id": "gid://shopify/Collection/354075967559",
+"key": "body_html",
+"en": "<p>Step 3 of your routine: serums and ampoules, eye care and spot care for what your skin needs most.</p>",
+"es_new": "<p>Paso 3 de tu rutina: sérums y ampollas, contorno de ojos y tratamiento localizado para lo que más necesita tu piel.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076000327",
+"key": "title",
+"en": "Serums & ampoules",
+"es_new": "Sérums y ampollas"
+},
+{
+"id": "gid://shopify/Collection/354076000327",
+"key": "body_html",
+"en": "<p>Serums and ampoules for step 3 of your routine.</p>",
+"es_new": "<p>Sérums y ampollas para el paso 3 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076033095",
+"key": "body_html",
+"en": "<p>Eye creams and eye serums for step 3 of your routine.</p>",
+"es_new": "<p>Cremas y sérums para el contorno de ojos, para el paso 3 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076065863",
+"key": "body_html",
+"en": "<p>Spot creams, gels and spot patches for step 3 of your routine.</p>",
+"es_new": "<p>Cremas, geles y parches para imperfecciones, para el paso 3 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076098631",
+"key": "title",
+"en": "Moisturise",
+"es_new": "Hidratar"
+},
+{
+"id": "gid://shopify/Collection/354076098631",
+"key": "body_html",
+"en": "<p>Step 4 of your routine: creams, lotions and emulsions, face oils and lip care, plus sleeping masks for the evening.</p>",
+"es_new": "<p>Paso 4 de tu rutina: cremas, lociones y emulsiones, aceites faciales y cuidado de labios, además de mascarillas de noche.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076131399",
+"key": "title",
+"en": "Creams",
+"es_new": "Cremas"
+},
+{
+"id": "gid://shopify/Collection/354076131399",
+"key": "body_html",
+"en": "<p>Creams, gel creams and balms for step 4 of your routine.</p>",
+"es_new": "<p>Cremas, cremas en gel y bálsamos para el paso 4 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076164167",
+"key": "title",
+"en": "Lotions & emulsions",
+"es_new": "Lociones y emulsiones"
+},
+{
+"id": "gid://shopify/Collection/354076164167",
+"key": "body_html",
+"en": "<p>Lighter lotions and emulsions for step 4 of your routine.</p>",
+"es_new": "<p>Lociones y emulsiones más ligeras para el paso 4 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076196935",
+"key": "title",
+"en": "Face oils",
+"es_new": "Aceites faciales"
+},
+{
+"id": "gid://shopify/Collection/354076196935",
+"key": "body_html",
+"en": "<p>Face oils for step 4 of your routine.</p>",
+"es_new": "<p>Aceites faciales para el paso 4 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076229703",
+"key": "title",
+"en": "Lip care",
+"es_new": "Cuidado de labios"
+},
+{
+"id": "gid://shopify/Collection/354076229703",
+"key": "body_html",
+"en": "<p>Lip balms, lip masks and lip oils for step 4 of your routine.</p>",
+"es_new": "<p>Bálsamos, mascarillas y aceites para labios, para el paso 4 de tu rutina.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076262471",
+"key": "body_html",
+"en": "<p>Step 4b, evening and optional: a final overnight layer, a few nights a week.</p>",
+"es_new": "<p>Paso 4b, en la noche y opcional: una última capa que actúa mientras duermes, algunas noches por semana.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076295239",
+"key": "title",
+"en": "Protect",
+"es_new": "Proteger"
+},
+{
+"id": "gid://shopify/Collection/354076295239",
+"key": "body_html",
+"en": "<p>Step 5 of your routine, every morning: sun creams, sun sticks and sun cushions.</p>",
+"es_new": "<p>Paso 5 de tu rutina, todas las mañanas: protectores solares en crema, en barra y en cushion.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076328007",
+"key": "title",
+"en": "Sun cream",
+"es_new": "Protector solar"
+},
+{
+"id": "gid://shopify/Collection/354076328007",
+"key": "body_html",
+"en": "<p>Sun creams, sun serums and fluids for step 5 of your morning routine.</p>",
+"es_new": "<p>Protectores solares en crema, sérum y fluido para el paso 5 de tu rutina de la mañana.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076360775",
+"key": "body_html",
+"en": "<p>Sun sticks for step 5 and for top-ups during the day.</p>",
+"es_new": "<p>Protectores solares en barra para el paso 5 y para retocar durante el día.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076393543",
+"key": "body_html",
+"en": "<p>Cushions, foundations and bases that also have SPF. Handy for touch-ups; keep your sunscreen as step 5.</p>",
+"es_new": "<p>Cushions, bases y prebases que también tienen SPF. Prácticos para retocar; mantén tu protector solar como paso 5.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076426311",
+"key": "title",
+"en": "Weekly care",
+"es_new": "Cuidado semanal"
+},
+{
+"id": "gid://shopify/Collection/354076426311",
+"key": "body_html",
+"en": "<p>Extra care one to three times a week: sheet masks, wash-off masks, peels and scrubs, and patches.</p>",
+"es_new": "<p>Cuidado extra de una a tres veces por semana: mascarillas de tela, mascarillas de enjuague, peelings, exfoliantes y parches.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076459079",
+"key": "body_html",
+"en": "<p>Sheet and gel masks for your weekly care.</p>",
+"es_new": "<p>Mascarillas de tela y de gel para tu cuidado semanal.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076491847",
+"key": "body_html",
+"en": "<p>Clay, mud and wash-off masks for your weekly care.</p>",
+"es_new": "<p>Mascarillas de arcilla, de lodo y de enjuague para tu cuidado semanal.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076524615",
+"key": "body_html",
+"en": "<p>Peeling gels, scrubs and exfoliating pads for your weekly care.</p>",
+"es_new": "<p>Geles de peeling, exfoliantes y pads exfoliantes para tu cuidado semanal.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076557383",
+"key": "title",
+"en": "Patches",
+"es_new": "Parches"
+},
+{
+"id": "gid://shopify/Collection/354076557383",
+"key": "body_html",
+"en": "<p>Eye patches and other patches for your weekly care.</p>",
+"es_new": "<p>Parches para ojos y otros parches para tu cuidado semanal.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076590151",
+"key": "body_html",
+"en": "<p>Kits with several steps of a routine in one box: an easy way to start.</p>",
+"es_new": "<p>Kits con varios pasos de una rutina en una sola caja: una forma fácil de empezar.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076622919",
+"key": "title",
+"en": "All makeup",
+"es_new": "Todo el maquillaje"
+},
+{
+"id": "gid://shopify/Collection/354076622919",
+"key": "body_html",
+"en": "<p>All makeup, after your skincare: prep, base, conceal and set, cheeks, eyes and brows, lips.</p>",
+"es_new": "<p>Todo el maquillaje, después de tu cuidado de la piel: preparación, base, corrector y fijación, mejillas, ojos y cejas, labios.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076655687",
+"key": "title",
+"en": "Makeup prep",
+"es_new": "Preparación del maquillaje"
+},
+{
+"id": "gid://shopify/Collection/354076655687",
+"key": "body_html",
+"en": "<p>Primers and tone-up bases that smooth the skin and help makeup last.</p>",
+"es_new": "<p>Prebases y bases tone-up que alisan la piel y ayudan a que el maquillaje dure más.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076688455",
+"key": "body_html",
+"en": "<p>Cushions, foundations and skin tints.</p>",
+"es_new": "<p>Cushions, bases y tintes para la piel.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076721223",
+"key": "body_html",
+"en": "<p>Concealers, powders and setting sprays.</p>",
+"es_new": "<p>Correctores, polvos y sprays fijadores.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076753991",
+"key": "title",
+"en": "Cheeks",
+"es_new": "Mejillas"
+},
+{
+"id": "gid://shopify/Collection/354076753991",
+"key": "body_html",
+"en": "<p>Blush, highlighter and contour.</p>",
+"es_new": "<p>Rubor, iluminador y contorno.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076786759",
+"key": "title",
+"en": "Eyes & brows",
+"es_new": "Ojos y cejas"
+},
+{
+"id": "gid://shopify/Collection/354076786759",
+"key": "body_html",
+"en": "<p>Eyeshadows, liners, mascaras and brow products.</p>",
+"es_new": "<p>Sombras, delineadores, máscaras de pestañas y productos para cejas.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076819527",
+"key": "title",
+"en": "Lips",
+"es_new": "Labios"
+},
+{
+"id": "gid://shopify/Collection/354076819527",
+"key": "body_html",
+"en": "<p>Lip tints, lipsticks and glosses.</p>",
+"es_new": "<p>Tintes de labios, labiales y brillos labiales.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076852295",
+"key": "title",
+"en": "Hair & body",
+"es_new": "Cabello y cuerpo"
+},
+{
+"id": "gid://shopify/Collection/354076852295",
+"key": "body_html",
+"en": "<p>Hair care, body and hand care, fragrance and nails.</p>",
+"es_new": "<p>Cuidado del cabello, cuidado corporal y de manos, fragancias y uñas.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076885063",
+"key": "title",
+"en": "Hair care & styling",
+"es_new": "Cuidado y peinado del cabello"
+},
+{
+"id": "gid://shopify/Collection/354076885063",
+"key": "body_html",
+"en": "<p>Shampoos, scalp care, hair treatments and styling.</p>",
+"es_new": "<p>Champús, cuidado del cuero cabelludo, tratamientos para el cabello y peinado.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076917831",
+"key": "title",
+"en": "Body & hands",
+"es_new": "Cuerpo y manos"
+},
+{
+"id": "gid://shopify/Collection/354076917831",
+"key": "body_html",
+"en": "<p>Body washes, body lotions and hand creams.</p>",
+"es_new": "<p>Geles de baño, lociones corporales y cremas de manos.</p>"
+},
+{
+"id": "gid://shopify/Collection/354076950599",
+"key": "title",
+"en": "Tools & accessories",
+"es_new": "Herramientas y accesorios"
+},
+{
+"id": "gid://shopify/Collection/354076950599",
+"key": "body_html",
+"en": "<p>Beauty tools, devices and accessories.</p>",
+"es_new": "<p>Herramientas, dispositivos y accesorios de belleza.</p>"
+},
+{
+"id": "gid://shopify/Collection/354266218567",
+"key": "title",
+"en": "Subscribe & save",
+"es_new": "Suscríbete y ahorra"
+},
+{
+"id": "gid://shopify/Collection/354266218567",
+"key": "body_html",
+"en": "<p>Products you can receive automatically on your own schedule, at a subscriber price. Pause, skip or cancel any time from your account.</p>",
+"es_new": "<p>Productos que puedes recibir automáticamente con la frecuencia que elijas, a precio de suscriptor. Pausa, omite o cancela cuando quieras desde tu cuenta.</p>"
+},
+{
+"id": "gid://shopify/Collection/354662907975",
+"key": "title",
+"en": "Wellness",
+"es_new": "Bienestar"
+},
+{
+"id": "gid://shopify/Collection/354662907975",
+"key": "body_html",
+"en": "<p>Fragrance, oral care and inner beauty: Korean care that goes beyond skin and makeup.</p>",
+"es_new": "<p>Fragancias, cuidado bucal y belleza desde adentro: cuidado coreano que va más allá de la piel y el maquillaje.</p>"
+},
+{
+"id": "gid://shopify/Menu/258003304519",
+"key": "title",
+"en": "Main menu",
+"es_new": "Menú principal"
+},
+{
+"id": "gid://shopify/Menu/258003337287",
+"key": "title",
+"en": "Footer menu",
+"es_new": "Menú del pie de página"
+},
+{
+"id": "gid://shopify/Menu/258003370055",
+"key": "title",
+"en": "Customer account main menu",
+"es_new": "Menú principal de la cuenta"
+},
+{
+"id": "gid://shopify/Menu/258193195079",
+"key": "title",
+"en": "Skincare",
+"es_new": "Cuidado de la piel"
+},
+{
+"id": "gid://shopify/Menu/258193227847",
+"key": "title",
+"en": "Makeup",
+"es_new": "Maquillaje"
+},
+{
+"id": "gid://shopify/Menu/258193260615",
+"key": "title",
+"en": "Sun Care",
+"es_new": "Protección solar"
+},
+{
+"id": "gid://shopify/Menu/258193293383",
+"key": "title",
+"en": "Cleansing",
+"es_new": "Limpieza"
+},
+{
+"id": "gid://shopify/Menu/258193326151",
+"key": "title",
+"en": "Masks",
+"es_new": "Mascarillas"
+},
+{
+"id": "gid://shopify/Menu/258193358919",
+"key": "title",
+"en": "Hair & Body",
+"es_new": "Cabello y cuerpo"
+},
+{
+"id": "gid://shopify/Menu/258193391687",
+"key": "title",
+"en": "Hair Care",
+"es_new": "Cuidado del cabello"
+},
+{
+"id": "gid://shopify/Menu/258193424455",
+"key": "title",
+"en": "Body Care",
+"es_new": "Cuidado corporal"
+},
+{
+"id": "gid://shopify/Menu/258193489991",
+"key": "title",
+"en": "Nails",
+"es_new": "Uñas"
+},
+{
+"id": "gid://shopify/Menu/258193522759",
+"key": "title",
+"en": "Brands",
+"es_new": "Marcas"
+},
+{
+"id": "gid://shopify/Menu/258193555527",
+"key": "title",
+"en": "More",
+"es_new": "Más"
+},
+{
+"id": "gid://shopify/Menu/258200502343",
+"key": "title",
+"en": "Beauty Planner main",
+"es_new": "Beauty Planner principal"
+},
+{
+"id": "gid://shopify/Menu/258200535111",
+"key": "title",
+"en": "Shop",
+"es_new": "Tienda"
+},
+{
+"id": "gid://shopify/Menu/258200797255",
+"key": "title",
+"en": "Ingredients",
+"es_new": "Ingredientes"
+},
+{
+"id": "gid://shopify/Menu/258200830023",
+"key": "title",
+"en": "Brands",
+"es_new": "Marcas"
+},
+{
+"id": "gid://shopify/Menu/258200862791",
+"key": "title",
+"en": "Sets & Deals",
+"es_new": "Sets y ofertas"
+},
+{
+"id": "gid://shopify/Menu/258214428743",
+"key": "title",
+"en": "Hydrate & Repair",
+"es_new": "Hidratar y reparar"
+},
+{
+"id": "gid://shopify/Menu/258214461511",
+"key": "title",
+"en": "Soothe",
+"es_new": "Calmar"
+},
+{
+"id": "gid://shopify/Menu/258214494279",
+"key": "title",
+"en": "Brighten & Exfoliate",
+"es_new": "Iluminar y exfoliar"
+},
+{
+"id": "gid://shopify/Menu/258214527047",
+"key": "title",
+"en": "Firm & Renew",
+"es_new": "Reafirmar y renovar"
+},
+{
+"id": "gid://shopify/Menu/258263547975",
+"key": "title",
+"en": "Skin",
+"es_new": "Piel"
+},
+{
+"id": "gid://shopify/Menu/258263613511",
+"key": "title",
+"en": "By skin type",
+"es_new": "Por tipo de piel"
+},
+{
+"id": "gid://shopify/Menu/258325545031",
+"key": "title",
+"en": "Start here",
+"es_new": "Empieza aquí"
+},
+{
+"id": "gid://shopify/Menu/258325577799",
+"key": "title",
+"en": "1. Cleanse",
+"es_new": "1. Limpiar"
+},
+{
+"id": "gid://shopify/Menu/258325676103",
+"key": "title",
+"en": "4. Moisturise",
+"es_new": "4. Hidratar"
+},
+{
+"id": "gid://shopify/Menu/258325708871",
+"key": "title",
+"en": "5. Protect",
+"es_new": "5. Proteger"
+},
+{
+"id": "gid://shopify/Menu/258325741639",
+"key": "title",
+"en": "+ Weekly care",
+"es_new": "+ Cuidado semanal"
+},
+{
+"id": "gid://shopify/Menu/258325774407",
+"key": "title",
+"en": "Makeup: face",
+"es_new": "Maquillaje: rostro"
+},
+{
+"id": "gid://shopify/Menu/258325807175",
+"key": "title",
+"en": "Makeup: colour",
+"es_new": "Maquillaje: color"
+},
+{
+"id": "gid://shopify/Menu/258325872711",
+"key": "title",
+"en": "Wellness",
+"es_new": "Bienestar"
+},
+{
+"id": "gid://shopify/Menu/258988605511",
+"key": "title",
+"en": "Hair",
+"es_new": "Cabello"
+},
+{
+"id": "gid://shopify/Menu/258988638279",
+"key": "title",
+"en": "Body",
+"es_new": "Cuerpo"
+},
+{
+"id": "gid://shopify/Link/652757827655",
+"key": "title",
+"en": "Home",
+"es_new": "Inicio"
+},
+{
+"id": "gid://shopify/Link/652757958727",
+"key": "title",
+"en": "Orders",
+"es_new": "Pedidos"
+},
+{
+"id": "gid://shopify/Link/652757991495",
+"key": "title",
+"en": "Profile",
+"es_new": "Perfil"
+},
+{
+"id": "gid://shopify/Link/653260783687",
+"key": "title",
+"en": "New",
+"es_new": "Novedades"
+},
+{
+"id": "gid://shopify/Link/653260816455",
+"key": "title",
+"en": "Skincare",
+"es_new": "Cuidado de la piel"
+},
+{
+"id": "gid://shopify/Link/653260849223",
+"key": "title",
+"en": "All Skincare",
+"es_new": "Todo el cuidado de la piel"
+},
+{
+"id": "gid://shopify/Link/653260914759",
+"key": "title",
+"en": "Serums",
+"es_new": "Sérums"
+},
+{
+"id": "gid://shopify/Link/653260947527",
+"key": "title",
+"en": "Ampoules",
+"es_new": "Ampollas"
+},
+{
+"id": "gid://shopify/Link/653260980295",
+"key": "title",
+"en": "Creams",
+"es_new": "Cremas"
+},
+{
+"id": "gid://shopify/Link/653261013063",
+"key": "title",
+"en": "Lotions",
+"es_new": "Lociones"
+},
+{
+"id": "gid://shopify/Link/653261045831",
+"key": "title",
+"en": "Mists",
+"es_new": "Brumas"
+},
+{
+"id": "gid://shopify/Link/653261144135",
+"key": "title",
+"en": "Lip Care",
+"es_new": "Cuidado de labios"
+},
+{
+"id": "gid://shopify/Link/653261176903",
+"key": "title",
+"en": "Face Oils",
+"es_new": "Aceites faciales"
+},
+{
+"id": "gid://shopify/Link/653261275207",
+"key": "title",
+"en": "Makeup",
+"es_new": "Maquillaje"
+},
+{
+"id": "gid://shopify/Link/653261307975",
+"key": "title",
+"en": "All Makeup",
+"es_new": "Todo el maquillaje"
+},
+{
+"id": "gid://shopify/Link/653261340743",
+"key": "title",
+"en": "Base Makeup",
+"es_new": "Maquillaje de base"
+},
+{
+"id": "gid://shopify/Link/653261373511",
+"key": "title",
+"en": "Lip Makeup",
+"es_new": "Maquillaje de labios"
+},
+{
+"id": "gid://shopify/Link/653261406279",
+"key": "title",
+"en": "Eye Makeup",
+"es_new": "Maquillaje de ojos"
+},
+{
+"id": "gid://shopify/Link/653261439047",
+"key": "title",
+"en": "Brows",
+"es_new": "Cejas"
+},
+{
+"id": "gid://shopify/Link/653261537351",
+"key": "title",
+"en": "Sun Care",
+"es_new": "Protección solar"
+},
+{
+"id": "gid://shopify/Link/653261570119",
+"key": "title",
+"en": "All Sun Care",
+"es_new": "Toda la protección solar"
+},
+{
+"id": "gid://shopify/Link/653261602887",
+"key": "title",
+"en": "Sun Cream",
+"es_new": "Protector solar"
+},
+{
+"id": "gid://shopify/Link/653261701191",
+"key": "title",
+"en": "Cleansing",
+"es_new": "Limpieza"
+},
+{
+"id": "gid://shopify/Link/653261733959",
+"key": "title",
+"en": "All Cleansing",
+"es_new": "Toda la limpieza"
+},
+{
+"id": "gid://shopify/Link/653261766727",
+"key": "title",
+"en": "Cleansing Foam",
+"es_new": "Espuma limpiadora"
+},
+{
+"id": "gid://shopify/Link/653261799495",
+"key": "title",
+"en": "Cleansing Oil",
+"es_new": "Aceite limpiador"
+},
+{
+"id": "gid://shopify/Link/653261865031",
+"key": "title",
+"en": "Cleansing Gel",
+"es_new": "Gel limpiador"
+},
+{
+"id": "gid://shopify/Link/653261930567",
+"key": "title",
+"en": "Cleansers",
+"es_new": "Limpiadores"
+},
+{
+"id": "gid://shopify/Link/653261963335",
+"key": "title",
+"en": "Exfoliators",
+"es_new": "Exfoliantes"
+},
+{
+"id": "gid://shopify/Link/653261996103",
+"key": "title",
+"en": "Masks",
+"es_new": "Mascarillas"
+},
+{
+"id": "gid://shopify/Link/653262159943",
+"key": "title",
+"en": "Patches",
+"es_new": "Parches"
+},
+{
+"id": "gid://shopify/Link/653262225479",
+"key": "title",
+"en": "Hair & Body",
+"es_new": "Cabello y cuerpo"
+},
+{
+"id": "gid://shopify/Link/653262258247",
+"key": "title",
+"en": "Hair Care",
+"es_new": "Cuidado del cabello"
+},
+{
+"id": "gid://shopify/Link/653262291015",
+"key": "title",
+"en": "Shampoo",
+"es_new": "Champú"
+},
+{
+"id": "gid://shopify/Link/653262323783",
+"key": "title",
+"en": "Hair Treatment",
+"es_new": "Tratamiento para el cabello"
+},
+{
+"id": "gid://shopify/Link/653262356551",
+"key": "title",
+"en": "Hair Essence",
+"es_new": "Esencia para el cabello"
+},
+{
+"id": "gid://shopify/Link/653262389319",
+"key": "title",
+"en": "Body Care",
+"es_new": "Cuidado corporal"
+},
+{
+"id": "gid://shopify/Link/653262422087",
+"key": "title",
+"en": "Body Lotion",
+"es_new": "Loción corporal"
+},
+{
+"id": "gid://shopify/Link/653262454855",
+"key": "title",
+"en": "Body Wash",
+"es_new": "Gel de baño"
+},
+{
+"id": "gid://shopify/Link/653262520391",
+"key": "title",
+"en": "Oral Care",
+"es_new": "Cuidado bucal"
+},
+{
+"id": "gid://shopify/Link/653262585927",
+"key": "title",
+"en": "Perfume",
+"es_new": "Perfumes"
+},
+{
+"id": "gid://shopify/Link/653262618695",
+"key": "title",
+"en": "Nails",
+"es_new": "Uñas"
+},
+{
+"id": "gid://shopify/Link/653262684231",
+"key": "title",
+"en": "Brands",
+"es_new": "Marcas"
+},
+{
+"id": "gid://shopify/Link/653262716999",
+"key": "title",
+"en": "Abib",
+"es_new": "Abib"
+},
+{
+"id": "gid://shopify/Link/653262749767",
+"key": "title",
+"en": "Anua",
+"es_new": "Anua"
+},
+{
+"id": "gid://shopify/Link/653262782535",
+"key": "title",
+"en": "Beauty of Joseon",
+"es_new": "Beauty of Joseon"
+},
+{
+"id": "gid://shopify/Link/653262815303",
+"key": "title",
+"en": "COSRX",
+"es_new": "COSRX"
+},
+{
+"id": "gid://shopify/Link/653262848071",
+"key": "title",
+"en": "Dr.Jart+",
+"es_new": "Dr.Jart+"
+},
+{
+"id": "gid://shopify/Link/653262880839",
+"key": "title",
+"en": "Etude House",
+"es_new": "Etude House"
+},
+{
+"id": "gid://shopify/Link/653262913607",
+"key": "title",
+"en": "Innisfree",
+"es_new": "Innisfree"
+},
+{
+"id": "gid://shopify/Link/653262946375",
+"key": "title",
+"en": "Laneige",
+"es_new": "Laneige"
+},
+{
+"id": "gid://shopify/Link/653262979143",
+"key": "title",
+"en": "Medicube",
+"es_new": "Medicube"
+},
+{
+"id": "gid://shopify/Link/653263011911",
+"key": "title",
+"en": "Mixsoon",
+"es_new": "Mixsoon"
+},
+{
+"id": "gid://shopify/Link/653263044679",
+"key": "title",
+"en": "Numbuzin",
+"es_new": "Numbuzin"
+},
+{
+"id": "gid://shopify/Link/653263077447",
+"key": "title",
+"en": "Pyunkang Yul",
+"es_new": "Pyunkang Yul"
+},
+{
+"id": "gid://shopify/Link/653263110215",
+"key": "title",
+"en": "Round Lab",
+"es_new": "Round Lab"
+},
+{
+"id": "gid://shopify/Link/653263142983",
+"key": "title",
+"en": "SKIN1004",
+"es_new": "SKIN1004"
+},
+{
+"id": "gid://shopify/Link/653263175751",
+"key": "title",
+"en": "Some By Mi",
+"es_new": "Some By Mi"
+},
+{
+"id": "gid://shopify/Link/653263208519",
+"key": "title",
+"en": "Sulwhasoo",
+"es_new": "Sulwhasoo"
+},
+{
+"id": "gid://shopify/Link/653263241287",
+"key": "title",
+"en": "Torriden",
+"es_new": "Torriden"
+},
+{
+"id": "gid://shopify/Link/653263274055",
+"key": "title",
+"en": "All brands",
+"es_new": "Todas las marcas"
+},
+{
+"id": "gid://shopify/Link/653263306823",
+"key": "title",
+"en": "More",
+"es_new": "Más"
+},
+{
+"id": "gid://shopify/Link/653263339591",
+"key": "title",
+"en": "Beauty Tools",
+"es_new": "Accesorios de belleza"
+},
+{
+"id": "gid://shopify/Link/653263372359",
+"key": "title",
+"en": "K-Pop Goods",
+"es_new": "Artículos de K-pop"
+},
+{
+"id": "gid://shopify/Link/653263470663",
+"key": "title",
+"en": "Promotions",
+"es_new": "Promociones"
+},
+{
+"id": "gid://shopify/Link/653263536199",
+"key": "title",
+"en": "Shop all",
+"es_new": "Ver todo"
+},
+{
+"id": "gid://shopify/Link/653263568967",
+"key": "title",
+"en": "Contact",
+"es_new": "Contacto"
+},
+{
+"id": "gid://shopify/Link/653280739399",
+"key": "title",
+"en": "Shop",
+"es_new": "Tienda"
+},
+{
+"id": "gid://shopify/Link/653281886279",
+"key": "title",
+"en": "Ingredients",
+"es_new": "Ingredientes"
+},
+{
+"id": "gid://shopify/Link/653282246727",
+"key": "title",
+"en": "Brands",
+"es_new": "Marcas"
+},
+{
+"id": "gid://shopify/Link/653282279495",
+"key": "title",
+"en": "COSRX",
+"es_new": "COSRX"
+},
+{
+"id": "gid://shopify/Link/653282312263",
+"key": "title",
+"en": "Beauty of Joseon",
+"es_new": "Beauty of Joseon"
+},
+{
+"id": "gid://shopify/Link/653282345031",
+"key": "title",
+"en": "Anua",
+"es_new": "Anua"
+},
+{
+"id": "gid://shopify/Link/653282377799",
+"key": "title",
+"en": "Laneige",
+"es_new": "Laneige"
+},
+{
+"id": "gid://shopify/Link/653282410567",
+"key": "title",
+"en": "Sulwhasoo",
+"es_new": "Sulwhasoo"
+},
+{
+"id": "gid://shopify/Link/653282443335",
+"key": "title",
+"en": "Medicube",
+"es_new": "Medicube"
+},
+{
+"id": "gid://shopify/Link/653282476103",
+"key": "title",
+"en": "Innisfree",
+"es_new": "Innisfree"
+},
+{
+"id": "gid://shopify/Link/653282508871",
+"key": "title",
+"en": "Round Lab",
+"es_new": "Round Lab"
+},
+{
+"id": "gid://shopify/Link/653282541639",
+"key": "title",
+"en": "Torriden",
+"es_new": "Torriden"
+},
+{
+"id": "gid://shopify/Link/653282574407",
+"key": "title",
+"en": "SKIN1004",
+"es_new": "SKIN1004"
+},
+{
+"id": "gid://shopify/Link/653282607175",
+"key": "title",
+"en": "Etude House",
+"es_new": "Etude House"
+},
+{
+"id": "gid://shopify/Link/653282639943",
+"key": "title",
+"en": "Some By Mi",
+"es_new": "Some By Mi"
+},
+{
+"id": "gid://shopify/Link/653282672711",
+"key": "title",
+"en": "All brands",
+"es_new": "Todas las marcas"
+},
+{
+"id": "gid://shopify/Link/653282705479",
+"key": "title",
+"en": "New",
+"es_new": "Novedades"
+},
+{
+"id": "gid://shopify/Link/653282738247",
+"key": "title",
+"en": "Sets & Deals",
+"es_new": "Sets y ofertas"
+},
+{
+"id": "gid://shopify/Link/653282869319",
+"key": "title",
+"en": "Promotions",
+"es_new": "Promociones"
+},
+{
+"id": "gid://shopify/Link/653324910663",
+"key": "title",
+"en": "Hydrate & Repair",
+"es_new": "Hidratar y reparar"
+},
+{
+"id": "gid://shopify/Link/653324943431",
+"key": "title",
+"en": "Hyaluronic Acid",
+"es_new": "Ácido hialurónico"
+},
+{
+"id": "gid://shopify/Link/653324976199",
+"key": "title",
+"en": "Ceramide",
+"es_new": "Ceramidas"
+},
+{
+"id": "gid://shopify/Link/653325008967",
+"key": "title",
+"en": "Panthenol",
+"es_new": "Pantenol"
+},
+{
+"id": "gid://shopify/Link/653325041735",
+"key": "title",
+"en": "Snail Mucin",
+"es_new": "Mucina de caracol"
+},
+{
+"id": "gid://shopify/Link/653325074503",
+"key": "title",
+"en": "Probiotics & Ferments",
+"es_new": "Probióticos y fermentos"
+},
+{
+"id": "gid://shopify/Link/653325172807",
+"key": "title",
+"en": "Soothe",
+"es_new": "Calmar"
+},
+{
+"id": "gid://shopify/Link/653325205575",
+"key": "title",
+"en": "Cica & Centella",
+"es_new": "Cica y centella"
+},
+{
+"id": "gid://shopify/Link/653325271111",
+"key": "title",
+"en": "Tea Tree",
+"es_new": "Árbol de té"
+},
+{
+"id": "gid://shopify/Link/653325303879",
+"key": "title",
+"en": "Mugwort",
+"es_new": "Artemisa"
+},
+{
+"id": "gid://shopify/Link/653325336647",
+"key": "title",
+"en": "Green Tea & Matcha",
+"es_new": "Té verde y matcha"
+},
+{
+"id": "gid://shopify/Link/653325369415",
+"key": "title",
+"en": "Propolis & Honey",
+"es_new": "Propóleo y miel"
+},
+{
+"id": "gid://shopify/Link/653325402183",
+"key": "title",
+"en": "Brighten & Exfoliate",
+"es_new": "Iluminar y exfoliar"
+},
+{
+"id": "gid://shopify/Link/653325434951",
+"key": "title",
+"en": "Vitamin C",
+"es_new": "Vitamina C"
+},
+{
+"id": "gid://shopify/Link/653325467719",
+"key": "title",
+"en": "Niacinamide",
+"es_new": "Niacinamida"
+},
+{
+"id": "gid://shopify/Link/653325500487",
+"key": "title",
+"en": "Rice",
+"es_new": "Arroz"
+},
+{
+"id": "gid://shopify/Link/653325533255",
+"key": "title",
+"en": "Glutathione",
+"es_new": "Glutatión"
+},
+{
+"id": "gid://shopify/Link/653325566023",
+"key": "title",
+"en": "Kojic Acid",
+"es_new": "Ácido kójico"
+},
+{
+"id": "gid://shopify/Link/653325598791",
+"key": "title",
+"en": "Tranexamic Acid (TXA)",
+"es_new": "Ácido tranexámico (TXA)"
+},
+{
+"id": "gid://shopify/Link/653325631559",
+"key": "title",
+"en": "AHA, BHA & PHA",
+"es_new": "AHA, BHA y PHA"
+},
+{
+"id": "gid://shopify/Link/653325664327",
+"key": "title",
+"en": "Firm & Renew",
+"es_new": "Reafirmar y renovar"
+},
+{
+"id": "gid://shopify/Link/653325697095",
+"key": "title",
+"en": "PDRN",
+"es_new": "PDRN"
+},
+{
+"id": "gid://shopify/Link/653325729863",
+"key": "title",
+"en": "Collagen",
+"es_new": "Colágeno"
+},
+{
+"id": "gid://shopify/Link/653325762631",
+"key": "title",
+"en": "Peptides",
+"es_new": "Péptidos"
+},
+{
+"id": "gid://shopify/Link/653325795399",
+"key": "title",
+"en": "Retinol",
+"es_new": "Retinol"
+},
+{
+"id": "gid://shopify/Link/653325828167",
+"key": "title",
+"en": "Bakuchiol",
+"es_new": "Bakuchiol"
+},
+{
+"id": "gid://shopify/Link/653325860935",
+"key": "title",
+"en": "Ginseng",
+"es_new": "Ginseng"
+},
+{
+"id": "gid://shopify/Link/653325926471",
+"key": "title",
+"en": "Exosome",
+"es_new": "Exosomas"
+},
+{
+"id": "gid://shopify/Link/653325959239",
+"key": "title",
+"en": "Noni",
+"es_new": "Noni"
+},
+{
+"id": "gid://shopify/Link/653325992007",
+"key": "title",
+"en": "Black Tea & Kombucha",
+"es_new": "Té negro y kombucha"
+},
+{
+"id": "gid://shopify/Link/653434126407",
+"key": "title",
+"en": "All ingredients A–Z",
+"es_new": "Todos los ingredientes de la A a la Z"
+},
+{
+"id": "gid://shopify/Link/653470629959",
+"key": "title",
+"en": "Skin",
+"es_new": "Piel"
+},
+{
+"id": "gid://shopify/Link/653470695495",
+"key": "title",
+"en": "Dryness",
+"es_new": "Sequedad"
+},
+{
+"id": "gid://shopify/Link/653470728263",
+"key": "title",
+"en": "Dullness and uneven tone",
+"es_new": "Tono apagado y desigual"
+},
+{
+"id": "gid://shopify/Link/653470761031",
+"key": "title",
+"en": "Dark spots",
+"es_new": "Manchas oscuras"
+},
+{
+"id": "gid://shopify/Link/653470793799",
+"key": "title",
+"en": "Fine lines and loss of firmness",
+"es_new": "Líneas finas y pérdida de firmeza"
+},
+{
+"id": "gid://shopify/Link/653470826567",
+"key": "title",
+"en": "Blemish-prone skin",
+"es_new": "Piel con tendencia a imperfecciones"
+},
+{
+"id": "gid://shopify/Link/653470859335",
+"key": "title",
+"en": "Excess oil and visible pores",
+"es_new": "Exceso de grasa y poros visibles"
+},
+{
+"id": "gid://shopify/Link/653470892103",
+"key": "title",
+"en": "Redness and sensitivity",
+"es_new": "Rojez y sensibilidad"
+},
+{
+"id": "gid://shopify/Link/653470924871",
+"key": "title",
+"en": "Rough texture",
+"es_new": "Textura áspera"
+},
+{
+"id": "gid://shopify/Link/653470957639",
+"key": "title",
+"en": "Weakened skin barrier",
+"es_new": "Barrera cutánea debilitada"
+},
+{
+"id": "gid://shopify/Link/653470990407",
+"key": "title",
+"en": "By skin type",
+"es_new": "Por tipo de piel"
+},
+{
+"id": "gid://shopify/Link/653471023175",
+"key": "title",
+"en": "Dry skin",
+"es_new": "Piel seca"
+},
+{
+"id": "gid://shopify/Link/653471055943",
+"key": "title",
+"en": "Oily skin",
+"es_new": "Piel grasa"
+},
+{
+"id": "gid://shopify/Link/653471088711",
+"key": "title",
+"en": "Combination skin",
+"es_new": "Piel mixta"
+},
+{
+"id": "gid://shopify/Link/653471121479",
+"key": "title",
+"en": "Sensitive skin",
+"es_new": "Piel sensible"
+},
+{
+"id": "gid://shopify/Link/653471154247",
+"key": "title",
+"en": "Normal skin",
+"es_new": "Piel normal"
+},
+{
+"id": "gid://shopify/Link/653642399815",
+"key": "title",
+"en": "Start here",
+"es_new": "Empieza aquí"
+},
+{
+"id": "gid://shopify/Link/653642432583",
+"key": "title",
+"en": "Morning routine",
+"es_new": "Rutina de la mañana"
+},
+{
+"id": "gid://shopify/Link/653642465351",
+"key": "title",
+"en": "Evening routine",
+"es_new": "Rutina de la noche"
+},
+{
+"id": "gid://shopify/Link/653642498119",
+"key": "title",
+"en": "Double cleanse",
+"es_new": "Doble limpieza"
+},
+{
+"id": "gid://shopify/Link/653642530887",
+"key": "title",
+"en": "Sensitive skin routine",
+"es_new": "Rutina para piel sensible"
+},
+{
+"id": "gid://shopify/Link/653642596423",
+"key": "title",
+"en": "1. Cleanse",
+"es_new": "1. Limpiar"
+},
+{
+"id": "gid://shopify/Link/653642629191",
+"key": "title",
+"en": "First cleanse",
+"es_new": "Primera limpieza"
+},
+{
+"id": "gid://shopify/Link/653642661959",
+"key": "title",
+"en": "Second cleanse",
+"es_new": "Segunda limpieza"
+},
+{
+"id": "gid://shopify/Link/653642825799",
+"key": "title",
+"en": "Mists",
+"es_new": "Brumas"
+},
+{
+"id": "gid://shopify/Link/653642858567",
+"key": "title",
+"en": "Essences",
+"es_new": "Esencias"
+},
+{
+"id": "gid://shopify/Link/653642956871",
+"key": "title",
+"en": "Serums & ampoules",
+"es_new": "Sérums y ampollas"
+},
+{
+"id": "gid://shopify/Link/653643087943",
+"key": "title",
+"en": "4. Moisturise",
+"es_new": "4. Hidratar"
+},
+{
+"id": "gid://shopify/Link/653643120711",
+"key": "title",
+"en": "Creams",
+"es_new": "Cremas"
+},
+{
+"id": "gid://shopify/Link/653643153479",
+"key": "title",
+"en": "Lotions & emulsions",
+"es_new": "Lociones y emulsiones"
+},
+{
+"id": "gid://shopify/Link/653643186247",
+"key": "title",
+"en": "Lip care",
+"es_new": "Cuidado de labios"
+},
+{
+"id": "gid://shopify/Link/653643284551",
+"key": "title",
+"en": "5. Protect",
+"es_new": "5. Proteger"
+},
+{
+"id": "gid://shopify/Link/653643317319",
+"key": "title",
+"en": "Sun cream",
+"es_new": "Protector solar"
+},
+{
+"id": "gid://shopify/Link/653643481159",
+"key": "title",
+"en": "+ Weekly care",
+"es_new": "+ Cuidado semanal"
+},
+{
+"id": "gid://shopify/Link/653643612231",
+"key": "title",
+"en": "Patches",
+"es_new": "Parches"
+},
+{
+"id": "gid://shopify/Link/653643677767",
+"key": "title",
+"en": "Makeup: face",
+"es_new": "Maquillaje: rostro"
+},
+{
+"id": "gid://shopify/Link/653643776071",
+"key": "title",
+"en": "Concealers & powders",
+"es_new": "Correctores y polvos"
+},
+{
+"id": "gid://shopify/Link/653643808839",
+"key": "title",
+"en": "Makeup: colour",
+"es_new": "Maquillaje: color"
+},
+{
+"id": "gid://shopify/Link/653643841607",
+"key": "title",
+"en": "Cheeks",
+"es_new": "Mejillas"
+},
+{
+"id": "gid://shopify/Link/653643874375",
+"key": "title",
+"en": "Eyes & brows",
+"es_new": "Ojos y cejas"
+},
+{
+"id": "gid://shopify/Link/653643907143",
+"key": "title",
+"en": "Lips",
+"es_new": "Labios"
+},
+{
+"id": "gid://shopify/Link/653644005447",
+"key": "title",
+"en": "Hair",
+"es_new": "Cabello"
+},
+{
+"id": "gid://shopify/Link/653644038215",
+"key": "title",
+"en": "Body",
+"es_new": "Cuerpo"
+},
+{
+"id": "gid://shopify/Link/653644103751",
+"key": "title",
+"en": "Nails",
+"es_new": "Uñas"
+},
+{
+"id": "gid://shopify/Link/653644136519",
+"key": "title",
+"en": "Wellness",
+"es_new": "Bienestar"
+},
+{
+"id": "gid://shopify/Link/653644169287",
+"key": "title",
+"en": "Oral care",
+"es_new": "Cuidado bucal"
+},
+{
+"id": "gid://shopify/Link/653644202055",
+"key": "title",
+"en": "Tools & accessories",
+"es_new": "Herramientas y accesorios"
+},
+{
+"id": "gid://shopify/Link/653644234823",
+"key": "title",
+"en": "Inner beauty",
+"es_new": "Belleza desde adentro"
+},
+{
+"id": "gid://shopify/Link/653644300359",
+"key": "title",
+"en": "Routine",
+"es_new": "Rutina"
+},
+{
+"id": "gid://shopify/Link/653701808199",
+"key": "title",
+"en": "About us",
+"es_new": "Nosotros"
+},
+{
+"id": "gid://shopify/Link/653701873735",
+"key": "title",
+"en": "My routines",
+"es_new": "Mis rutinas"
+},
+{
+"id": "gid://shopify/Link/653701906503",
+"key": "title",
+"en": "Ingredients A–Z",
+"es_new": "Ingredientes de la A a la Z"
+},
+{
+"id": "gid://shopify/Link/653701939271",
+"key": "title",
+"en": "All brands",
+"es_new": "Todas las marcas"
+},
+{
+"id": "gid://shopify/Link/653701972039",
+"key": "title",
+"en": "Shipping & delivery",
+"es_new": "Envío y entrega"
+},
+{
+"id": "gid://shopify/Link/653702004807",
+"key": "title",
+"en": "Returns & refunds",
+"es_new": "Devoluciones y reembolsos"
+},
+{
+"id": "gid://shopify/Link/653702037575",
+"key": "title",
+"en": "Contact",
+"es_new": "Contacto"
+},
+{
+"id": "gid://shopify/Link/653702070343",
+"key": "title",
+"en": "Search",
+"es_new": "Buscar"
+},
+{
+"id": "gid://shopify/Link/653716193351",
+"key": "title",
+"en": "My Beauty Profile",
+"es_new": "Mi perfil de belleza"
+},
+{
+"id": "gid://shopify/Link/653768654919",
+"key": "title",
+"en": "My Beauty Profile",
+"es_new": "Mi perfil de belleza"
+},
+{
+"id": "gid://shopify/Link/654286422087",
+"key": "title",
+"en": "Blush",
+"es_new": "Rubor"
+},
+{
+"id": "gid://shopify/Link/654286454855",
+"key": "title",
+"en": "Eyeshadows",
+"es_new": "Sombras de ojos"
+},
+{
+"id": "gid://shopify/Link/654286585927",
+"key": "title",
+"en": "Lipsticks",
+"es_new": "Labiales"
+},
+{
+"id": "gid://shopify/Link/654286618695",
+"key": "title",
+"en": "Shampoos",
+"es_new": "Champús"
+},
+{
+"id": "gid://shopify/Link/654286651463",
+"key": "title",
+"en": "Body lotions & creams",
+"es_new": "Lociones y cremas corporales"
+},
+{
+"id": "gid://shopify/Link/654286684231",
+"key": "title",
+"en": "Hand & foot care",
+"es_new": "Cuidado de manos y pies"
+},
+{
+"id": "gid://shopify/Link/655415377991",
+"key": "title",
+"en": "Masks & treatments",
+"es_new": "Mascarillas y tratamientos"
+},
+{
+"id": "gid://shopify/Link/655415410759",
+"key": "title",
+"en": "Essences & oils",
+"es_new": "Esencias y aceites"
+},
+{
+"id": "gid://shopify/Link/655415476295",
+"key": "title",
+"en": "Body washes",
+"es_new": "Geles de baño"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082774087",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082774087",
+"key": "description",
+"en": "About 2 weeks",
+"es_new": "Aproximadamente 2 semanas"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082806855",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082806855",
+"key": "description",
+"en": "About 10 business days",
+"es_new": "Aproximadamente 10 días hábiles"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082839623",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082839623",
+"key": "description",
+"en": "About 2 weeks",
+"es_new": "Aproximadamente 2 semanas"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082872391",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082872391",
+"key": "description",
+"en": "About 10 business days",
+"es_new": "Aproximadamente 10 días hábiles"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082905159",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082905159",
+"key": "description",
+"en": "About 10 business days",
+"es_new": "Aproximadamente 10 días hábiles"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082937927",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082937927",
+"key": "description",
+"en": "About 2 weeks",
+"es_new": "Aproximadamente 2 semanas"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082970695",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972082970695",
+"key": "description",
+"en": "About 10 business days",
+"es_new": "Aproximadamente 10 días hábiles"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972083003463",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972083003463",
+"key": "description",
+"en": "About 10 business days",
+"es_new": "Aproximadamente 10 días hábiles"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972083298375",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972083626055",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972084478023",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972084510791",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972084543559",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972084576327",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972084609095",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/DeliveryMethodDefinition/972084641863",
+"key": "name",
+"en": "Standard (DDP) · duties & taxes included",
+"es_new": "Estándar (DDP) · aranceles e impuestos incluidos"
+},
+{
+"id": "gid://shopify/SellingPlan/3436118087",
+"key": "name",
+"en": "Deliver every 4 weeks, 10% off",
+"es_new": "Entrega cada 4 semanas, 10% de descuento"
+},
+{
+"id": "gid://shopify/SellingPlan/3436118087",
+"key": "option1",
+"en": "Deliver every 4 weeks",
+"es_new": "Entrega cada 4 semanas"
+},
+{
+"id": "gid://shopify/SellingPlan/3436150855",
+"key": "name",
+"en": "Deliver every 6 weeks, 10% off",
+"es_new": "Entrega cada 6 semanas, 10% de descuento"
+},
+{
+"id": "gid://shopify/SellingPlan/3436150855",
+"key": "option1",
+"en": "Deliver every 6 weeks",
+"es_new": "Entrega cada 6 semanas"
+},
+{
+"id": "gid://shopify/SellingPlan/3436183623",
+"key": "name",
+"en": "Deliver every 8 weeks, 10% off",
+"es_new": "Entrega cada 8 semanas, 10% de descuento"
+},
+{
+"id": "gid://shopify/SellingPlan/3436183623",
+"key": "option1",
+"en": "Deliver every 8 weeks",
+"es_new": "Entrega cada 8 semanas"
+},
+{
+"id": "gid://shopify/SellingPlan/3436216391",
+"key": "name",
+"en": "Deliver every 12 weeks, 10% off",
+"es_new": "Entrega cada 12 semanas, 10% de descuento"
+},
+{
+"id": "gid://shopify/SellingPlan/3436216391",
+"key": "option1",
+"en": "Deliver every 12 weeks",
+"es_new": "Entrega cada 12 semanas"
+},
+{
+"id": "gid://shopify/SellingPlanGroup/2540765255",
+"key": "name",
+"en": "Subscribe & Save",
+"es_new": "Suscríbete y ahorra"
+},
+{
+"id": "gid://shopify/SellingPlanGroup/2540765255",
+"key": "option1",
+"en": "Delivery frequency",
+"es_new": "Frecuencia de entrega"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63628312647",
+"key": "label",
+"en": "Availability",
+"es_new": "Disponibilidad"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63628345415",
+"key": "label",
+"en": "Price",
+"es_new": "Precio"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63837241415",
+"key": "label",
+"en": "Brand",
+"es_new": "Marca"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63837274183",
+"key": "label",
+"en": "Product type",
+"es_new": "Tipo de producto"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63837306951",
+"key": "label",
+"en": "Skin concern",
+"es_new": "Necesidad de la piel"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63837405255",
+"key": "label",
+"en": "Skin type",
+"es_new": "Tipo de piel"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63837438023",
+"key": "label",
+"en": "Key ingredient",
+"es_new": "Ingrediente clave"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63837470791",
+"key": "label",
+"en": "Routine step",
+"es_new": "Paso de la rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63917457479",
+"key": "label",
+"en": "Base shade",
+"es_new": "Tono de base"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63917490247",
+"key": "label",
+"en": "Hair & body focus",
+"es_new": "Enfoque en cabello y cuerpo"
+},
+{
+"id": "gid://shopify/OnlineStoreFilterSetting/63917588551",
+"key": "label",
+"en": "Makeup finish",
+"es_new": "Acabado del maquillaje"
+}
+]

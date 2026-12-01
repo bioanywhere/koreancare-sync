@@ -1,0 +1,1346 @@
+[
+{
+"id": "gid://shopify/Page/138095231047",
+"key": "title",
+"en": "Contact",
+"es_new": "Contacto"
+},
+{
+"id": "gid://shopify/Page/138253926471",
+"key": "title",
+"en": "Ingredients A–Z",
+"es_new": "Ingredientes de la A a la Z"
+},
+{
+"id": "gid://shopify/Page/138253926471",
+"key": "body_html",
+"en": "<p>Looking for an ingredient? <a href=\"/search\">Search the store</a>.</p>",
+"es_new": "<p>¿Buscas un ingrediente? <a href=\"/search\">Busca en la tienda</a>.</p>"
+},
+{
+"id": "gid://shopify/Page/138301603911",
+"key": "title",
+"en": "Your routine",
+"es_new": "Tu rutina"
+},
+{
+"id": "gid://shopify/Page/138301603911",
+"key": "body_html",
+"en": "<p>The Korean routine is a sequence. Pick a step and we will show you everything that belongs there.</p><ol>\n<li>\n<a href=\"/collections/routine-cleanse\">Cleanse</a>: oil, balm or water first in the evening, then a foam or gel.</li>\n<li>\n<a href=\"/collections/routine-tone\">Tone</a>: toners, pads, mists and essences.</li>\n<li>\n<a href=\"/collections/routine-treat\">Treat</a>: serums and ampoules, eye care and spot care.</li>\n<li>\n<a href=\"/collections/routine-moisturise\">Moisturise</a>: creams, lotions, face oils and lip care, plus sleeping masks at night.</li>\n<li>\n<a href=\"/collections/routine-protect\">Protect</a>: sun cream every morning.</li>\n</ol><p>Once to three times a week: <a href=\"/collections/weekly-care\">weekly care</a> with masks, peels and patches.</p>",
+"es_new": "<p>La rutina coreana es una secuencia. Elige un paso y te mostramos todo lo que va en él.</p><ol>\n<li>\n<a href=\"/collections/routine-cleanse\">Limpiar</a>: por la noche, primero aceite, bálsamo o agua limpiadora; luego una espuma o un gel.</li>\n<li>\n<a href=\"/collections/routine-tone\">Tonificar</a>: tónicos, pads, brumas y esencias.</li>\n<li>\n<a href=\"/collections/routine-treat\">Tratar</a>: sérums y ampollas, contorno de ojos y tratamiento localizado.</li>\n<li>\n<a href=\"/collections/routine-moisturise\">Hidratar</a>: cremas, lociones, aceites faciales y cuidado de labios, además de mascarillas de noche.</li>\n<li>\n<a href=\"/collections/routine-protect\">Proteger</a>: protector solar todas las mañanas.</li>\n</ol><p>De una a tres veces por semana: <a href=\"/collections/weekly-care\">cuidado semanal</a> con mascarillas, peelings y parches.</p>"
+},
+{
+"id": "gid://shopify/Page/138308321351",
+"key": "title",
+"en": "About us",
+"es_new": "Nosotros"
+},
+{
+"id": "gid://shopify/Page/138308321351",
+"key": "body_html",
+"en": "<p>Korean Care is an independent online K-beauty store founded in 2026 in Armenia, Colombia, with 3,300+ Korean skincare and beauty products from 150+ brands, a routine planner and an ingredient library. We deliver to 31 countries in Latin America and Europe, duties and taxes included.</p>",
+"es_new": "<p>Korean Care es una tienda online independiente de K-beauty fundada en 2026 en Armenia, Colombia, con más de 3300 productos coreanos de cuidado de la piel y belleza de más de 150 marcas, un planificador de rutinas y una biblioteca de ingredientes. Hacemos envíos a 31 países de Latinoamérica y Europa, con aranceles e impuestos incluidos.</p>"
+},
+{
+"id": "gid://shopify/Page/138308321351",
+"key": "meta_title",
+"en": "About beauty plan | Korean skincare, planned around your skin",
+"es_new": "Sobre beauty plan | Cuidado de la piel coreano, pensado para tu piel"
+},
+{
+"id": "gid://shopify/Page/138308321351",
+"key": "meta_description",
+"en": "Independent K-beauty store from Armenia, Colombia: 3,300+ products from 150+ Korean brands, delivered to 31 countries in Latin America and Europe, duties included.",
+"es_new": "Tienda independiente de K-beauty desde Armenia, Colombia: más de 3300 productos de más de 150 marcas coreanas, con envío a 31 países de Latinoamérica y Europa, aranceles incluidos."
+},
+{
+"id": "gid://shopify/Page/138309238855",
+"key": "title",
+"en": "All brands",
+"es_new": "Todas las marcas"
+},
+{
+"id": "gid://shopify/Page/138309238855",
+"key": "body_html",
+"en": "<p>All Korean beauty brands sold at Korean Care, A to Z.</p>",
+"es_new": "<p>Todas las marcas de belleza coreana que vendemos en Korean Care, de la A a la Z.</p>"
+},
+{
+"id": "gid://shopify/Page/138309238855",
+"key": "meta_title",
+"en": "All K-beauty brands A–Z | beauty plan",
+"es_new": "Todas las marcas de K-beauty de la A a la Z | beauty plan"
+},
+{
+"id": "gid://shopify/Page/138309238855",
+"key": "meta_description",
+"en": "Browse 155 Korean beauty brands A to Z at beauty plan, from Sulwhasoo and Laneige to COSRX, Anua and SKIN1004, delivered to 31 countries, duties included.",
+"es_new": "Explora 155 marcas de belleza coreana de la A a la Z en beauty plan, desde Sulwhasoo y Laneige hasta COSRX, Anua y SKIN1004, con envío a 31 países y aranceles incluidos."
+},
+{
+"id": "gid://shopify/Page/138311893063",
+"key": "title",
+"en": "Seoul & Soul",
+"es_new": "Seoul & Soul"
+},
+{
+"id": "gid://shopify/Page/138311893063",
+"key": "body_html",
+"en": "<p>K-Beauty is more than how you look. It's how you feel, how you live, and what inspires you.</p>",
+"es_new": "<p>El K-Beauty es más que tu apariencia. Es cómo te sientes, cómo vives y lo que te inspira.</p>"
+},
+{
+"id": "gid://shopify/Page/138311893063",
+"key": "meta_title",
+"en": "Seoul & Soul: K-Beauty, Culture & Calm | beauty plan",
+"es_new": "Seoul & Soul: K-Beauty, cultura y calma | beauty plan"
+},
+{
+"id": "gid://shopify/Page/138311893063",
+"key": "meta_description",
+"en": "Korean ideas of everyday happiness, K-pop style, wellness rituals and places to discover, from Bukchon to Jeju, with K-beauty to match.",
+"es_new": "Ideas coreanas de felicidad cotidiana, estilo K-pop, rituales de bienestar y lugares por descubrir, de Bukchon a Jeju, con K-beauty a juego."
+},
+{
+"id": "gid://shopify/Page/138314514503",
+"key": "title",
+"en": "Shipping & delivery",
+"es_new": "Envío y entrega"
+},
+{
+"id": "gid://shopify/Page/138314514503",
+"key": "body_html",
+"en": "<p>Korean beauty, shipped from Korea to your door with duties and taxes included. Here is everything to know before you order.</p>\n<h2>Where we deliver</h2>\n<p>We currently deliver to 31 countries: Colombia, Chile and Mexico; 26 countries of the European Union (Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Sweden); Switzerland and Norway.</p>\n<h2>Duties and taxes are included (DDP)</h2>\n<p>Every order ships DDP (Delivered Duty Paid): import duties and taxes are included in the total you pay at checkout. You will not be asked to pay anything more when your parcel arrives.</p>\n<h2>Shipping rates and delivery times</h2>\n<table>\n<thead><tr>\n<th>Destination</th>\n<th>Shipping (USD)</th>\n<th>Estimated delivery</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Colombia</td>\n<td>15.99</td>\n<td>About 2 weeks</td>\n</tr>\n<tr>\n<td>Chile</td>\n<td>14.99</td>\n<td>About 2 weeks</td>\n</tr>\n<tr>\n<td>Mexico</td>\n<td>18.99</td>\n<td>About 2 weeks</td>\n</tr>\n<tr>\n<td>Spain</td>\n<td>10.99</td>\n<td>About 10 business days</td>\n</tr>\n<tr>\n<td>France, Germany, Italy, the Netherlands, Belgium, Poland</td>\n<td>11.99</td>\n<td>About 10 business days</td>\n</tr>\n<tr>\n<td>Other EU countries listed above</td>\n<td>13.99</td>\n<td>About 10 business days</td>\n</tr>\n<tr>\n<td>Switzerland</td>\n<td>11.99</td>\n<td>About 10 business days</td>\n</tr>\n<tr>\n<td>Norway</td>\n<td>13.99</td>\n<td>About 10 business days</td>\n</tr>\n</tbody>\n</table>\n<p>Orders are packed and shipped from South Korea. Delivery times are estimates from dispatch and can be longer during holidays, peak seasons or customs checks. You will receive a tracking link by email when your order ships.</p>\n<h2>Order limits for Latin America</h2>\n<p>To ship duties-included, the value of the products in one order (regular price, before discounts) must be under USD 200 for Colombia, USD 300 for Mexico and USD 500 for Chile. If your cart is above the limit, please split it into separate orders.</p>\n<h2>ID number required for Colombia, Chile and Mexico</h2>\n<p>Customs in these countries require the recipient's ID number for imported parcels. In the cart we ask for your Cédula (Colombia), RUT (Chile) or CURP/RFC (Mexico). It is used only to clear customs for your order.</p>\n<p>For Chile we also ask for a 7-digit postal code. We cannot deliver to some remote areas of Chile, including Isla de Pascua, Juan Fernández, Puerto Williams, Cabo de Hornos, Antártica and Cisnes; the full list is shown in the cart.</p>\n<h2>Address and delivery problems</h2>\n<p>Please check your address before you pay. If a parcel is returned because the address was incomplete or nobody collected it, we will contact you about re-sending it; additional shipping may apply. If your tracking has not moved for 10 business days, or your parcel arrives damaged, contact us through our Contact page with your order number and photos, and we will help.</p>\n<h2>Returns</h2>\n<p>See our <a href=\"/policies/refund-policy\">Refund policy</a> for returns, cancellations and refunds.</p>\n<h2>Questions?</h2>\n<p>Write to us through our <a href=\"/pages/contact\">Contact page</a> with your order number and we will reply as soon as we can.</p>\n",
+"es_new": "<p>Belleza coreana enviada desde Corea hasta tu puerta, con aranceles e impuestos incluidos. Aquí tienes todo lo que debes saber antes de hacer tu pedido.</p>\n<h2>A dónde enviamos</h2>\n<p>Actualmente enviamos a 31 países: Colombia, Chile y México; 26 países de la Unión Europea (Austria, Bélgica, Bulgaria, Croacia, Chipre, Chequia, Dinamarca, Estonia, Finlandia, Francia, Alemania, Hungría, Irlanda, Italia, Letonia, Lituania, Luxemburgo, Malta, Países Bajos, Polonia, Portugal, Rumania, Eslovaquia, Eslovenia, España y Suecia); Suiza y Noruega.</p>\n<h2>Aranceles e impuestos incluidos (DDP)</h2>\n<p>Todos los pedidos se envían DDP (Delivered Duty Paid): los aranceles de importación y los impuestos están incluidos en el total que pagas al finalizar la compra. No tendrás que pagar nada más cuando llegue tu paquete.</p>\n<h2>Costos de envío y tiempos de entrega</h2>\n<table>\n<thead><tr>\n<th>Destino</th>\n<th>Envío (USD)</th>\n<th>Entrega estimada</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Colombia</td>\n<td>15.99</td>\n<td>Unas 2 semanas</td>\n</tr>\n<tr>\n<td>Chile</td>\n<td>14.99</td>\n<td>Unas 2 semanas</td>\n</tr>\n<tr>\n<td>México</td>\n<td>18.99</td>\n<td>Unas 2 semanas</td>\n</tr>\n<tr>\n<td>España</td>\n<td>10.99</td>\n<td>Unos 10 días hábiles</td>\n</tr>\n<tr>\n<td>Francia, Alemania, Italia, Países Bajos, Bélgica, Polonia</td>\n<td>11.99</td>\n<td>Unos 10 días hábiles</td>\n</tr>\n<tr>\n<td>Otros países de la UE mencionados arriba</td>\n<td>13.99</td>\n<td>Unos 10 días hábiles</td>\n</tr>\n<tr>\n<td>Suiza</td>\n<td>11.99</td>\n<td>Unos 10 días hábiles</td>\n</tr>\n<tr>\n<td>Noruega</td>\n<td>13.99</td>\n<td>Unos 10 días hábiles</td>\n</tr>\n</tbody>\n</table>\n<p>Los pedidos se empacan y se envían desde Corea del Sur. Los tiempos de entrega son estimados desde el despacho y pueden ser más largos en festivos, temporadas altas o revisiones de aduana. Recibirás un enlace de seguimiento por correo electrónico cuando se envíe tu pedido.</p>\n<h2>Límites de pedido para Latinoamérica</h2>\n<p>Para enviar con aranceles incluidos, el valor de los productos de un pedido (precio regular, antes de descuentos) debe ser inferior a USD 200 para Colombia, USD 300 para México y USD 500 para Chile. Si tu carrito supera el límite, divídelo en pedidos separados.</p>\n<h2>Número de identificación obligatorio para Colombia, Chile y México</h2>\n<p>La aduana de estos países exige el número de identificación del destinatario para los paquetes importados. En el carrito te pedimos tu Cédula (Colombia), RUT (Chile) o CURP/RFC (México). Solo se usa para la liberación aduanera de tu pedido.</p>\n<p>Para Chile también te pedimos un código postal de 7 dígitos. No podemos entregar en algunas zonas remotas de Chile, como Isla de Pascua, Juan Fernández, Puerto Williams, Cabo de Hornos, Antártica y Cisnes; la lista completa aparece en el carrito.</p>\n<h2>Problemas con la dirección y la entrega</h2>\n<p>Revisa tu dirección antes de pagar. Si un paquete se devuelve porque la dirección estaba incompleta o nadie lo recogió, te contactaremos para reenviarlo; puede aplicarse un costo de envío adicional. Si tu seguimiento no se ha actualizado en 10 días hábiles, o tu paquete llega dañado, escríbenos desde nuestra página de Contacto con tu número de pedido y fotos, y te ayudaremos.</p>\n<h2>Devoluciones</h2>\n<p>Consulta nuestra <a href=\"/policies/refund-policy\">Política de reembolso</a> para devoluciones, cancelaciones y reembolsos.</p>\n<h2>¿Preguntas?</h2>\n<p>Escríbenos desde nuestra <a href=\"/pages/contact\">página de Contacto</a> con tu número de pedido y te responderemos lo antes posible.</p>\n"
+},
+{
+"id": "gid://shopify/Page/138314514503",
+"key": "meta_title",
+"en": "Shipping & delivery: 31 countries, duties included | beauty plan",
+"es_new": "Envío y entrega: 31 países, aranceles incluidos | beauty plan"
+},
+{
+"id": "gid://shopify/Page/138314514503",
+"key": "meta_description",
+"en": "We ship Korean beauty from Korea to Colombia, Chile, Mexico, the EU, Switzerland and Norway, with duties and taxes included. Rates, times and limits.",
+"es_new": "Enviamos belleza coreana desde Corea a Colombia, Chile, México, la UE, Suiza y Noruega, con aranceles e impuestos incluidos. Costos, tiempos y límites."
+},
+{
+"id": "gid://shopify/Page/138318118983",
+"key": "title",
+"en": "My Beauty Profile",
+"es_new": "Mi perfil de belleza"
+},
+{
+"id": "gid://shopify/Page/138496671815",
+"key": "title",
+"en": "My beauty routines",
+"es_new": "Mis rutinas de belleza"
+},
+{
+"id": "gid://shopify/Page/138552180807",
+"key": "title",
+"en": "Discover beauty routines",
+"es_new": "Descubre rutinas de belleza"
+},
+{
+"id": "gid://shopify/Page/138754359367",
+"key": "title",
+"en": "Ask Korean Care",
+"es_new": "Pregúntale a Korean Care"
+},
+{
+"id": "gid://shopify/Blog/95260737607",
+"key": "title",
+"en": "News",
+"es_new": "Noticias"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_m9NzUG.group_H6VpwJ__text_LWt8Pz.text:11a6kwfibxsn8",
+"en": "<h2>Join our email list</h2>",
+"es_new": "<h2>Únete a nuestra lista de correo</h2>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_m9NzUG.group_H6VpwJ__text_f9CFLH.text:ne10ekm1b2pz",
+"en": "<p>Get exclusive deals and early access to new products.</p>",
+"es_new": "<p>Recibe ofertas exclusivas y acceso anticipado a productos nuevos.</p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_m9NzUG.email_signup_crihX7.label:r7nsgb9ylyzk",
+"en": "Sign up",
+"es_new": "Suscribirme"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_m9NzUG.menu_bp_links.heading:3hc6w4krrzv5l",
+"en": "koreancare.ai",
+"es_new": "koreancare.ai"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_utilities_jLGE8U.social_links_Ew63Kq.facebook_url:mb9k3oghtwqg",
+"en": "https://www.facebook.com/",
+"es_new": "https://www.facebook.com/"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_utilities_jLGE8U.social_links_Ew63Kq.instagram_url:3m6tnkaonfzxk",
+"en": "https://www.instagram.com/",
+"es_new": "https://www.instagram.com/"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_utilities_jLGE8U.social_links_Ew63Kq.youtube_url:87mto2fefvx1",
+"en": "https://www.youtube.com/",
+"es_new": "https://www.youtube.com/"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_utilities_jLGE8U.social_links_Ew63Kq.tiktok_url:3jf8oti9ofhiu",
+"en": "https://www.tiktok.com/",
+"es_new": "https://www.tiktok.com/"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/footer-group?theme_id=162404663367",
+"key": "section.sections/footer-group.json.footer_utilities_jLGE8U.social_links_Ew63Kq.twitter_url:8nzeol02h31p",
+"en": "https://x.com/",
+"es_new": "https://x.com/"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeSectionGroup/header-group?theme_id=162404663367",
+"key": "section.sections/header-group.json.header_announcements_9jGBFp.announcement_BxgCk9.text:pmxvxwkljjsj",
+"en": "3,300+ K-beauty products from 150+ brands, in one place",
+"es_new": "Más de 3300 productos de K-beauty de más de 150 marcas, en un solo lugar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=162404663367",
+"key": "section.404.json.main.text_GqmVFf.text:2i368gao346xo",
+"en": "<h1>Page not found</h1>",
+"es_new": "<h1>Página no encontrada</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=162404663367",
+"key": "section.404.json.main.text_Ua9XAW.text:10io0lm5gwd3m",
+"en": "<p>The link may be incorrect, or the page has been removed. </p>",
+"es_new": "<p>Es posible que el enlace sea incorrecto o que la página se haya eliminado. </p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=162404663367",
+"key": "section.404.json.main.button_PAQMwR.label:30ry970vkw0bt",
+"en": "Continue shopping",
+"es_new": "Seguir comprando"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=162404663367",
+"key": "section.404.json.main.button_PAQMwR.link:ss0bdhvde5fz",
+"en": "shopify://collections/all",
+"es_new": "shopify://collections/all"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=162404663367",
+"key": "section.404.json.product_list_iA96Tq.static-header__text_WJEa9Q.text:3gwqztskn9i3u",
+"en": "<p>Discover something new</p>",
+"es_new": "<p>Descubre algo nuevo</p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/article?theme_id=162404663367",
+"key": "section.article.json.section.blog-post-title.text:2qmlk8swrysm3",
+"en": "<h1>{{ article.title }}</h1>",
+"es_new": "<h1>{{ article.title }}</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/blog?theme_id=162404663367",
+"key": "section.blog.json.main.title.text:3mkg0fvh31gw5",
+"en": "<h1>{{ closest.blog.title }}</h1>",
+"es_new": "<h1>{{ closest.blog.title }}</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/cart?theme_id=162404663367",
+"key": "section.cart.json.cart-section.cart-page-title.title:ffson5e94pnq",
+"en": "Cart",
+"es_new": "Carrito"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/cart?theme_id=162404663367",
+"key": "section.cart.json.product_list_NNFgcy.static-header__product_list_text_fifeh4.text:27h7qdg4ek6cv",
+"en": "<h3>You may also like</h3>",
+"es_new": "<h3>También te puede gustar</h3>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/cart?theme_id=162404663367",
+"key": "section.cart.json.product_list_NNFgcy.static-header__product_list_button_eibbma.label:2bkjyggphdm8f",
+"en": "View all",
+"es_new": "Ver todo"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/collection?theme_id=162404663367",
+"key": "section.collection.json.section.text_tqQTNE.text:1vmb3k4ct6g4e",
+"en": "<h1>{{ closest.collection.title }}</h1>",
+"es_new": "<h1>{{ closest.collection.title }}</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/collection?theme_id=162404663367",
+"key": "section.collection.json.section.text_twGGkJ.text:b8a2nm6fwj13",
+"en": "{{ closest.collection.description }}",
+"es_new": "{{ closest.collection.description }}"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_hero.heading:3ll9me7dbo35x",
+"en": "The World's No. 1 Korean Beauty experience.",
+"es_new": "La experiencia de belleza coreana n.º 1 del mundo."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_hero.text:14xpx3z44f07k",
+"en": "Discover authentic K beauty, follow personalized beauty routines, and shop your favorite brands, all in one intelligent destination.",
+"es_new": "Descubre K-beauty auténtico, sigue rutinas de belleza personalizadas y compra tus marcas favoritas, todo en un destino inteligente."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_hero.button_label:1ew7eas7ju6hu",
+"en": "Discover routines",
+"es_new": "Descubre rutinas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_hero.button_link:2zpsb14ont7xg",
+"en": "/pages/discover",
+"es_new": "/pages/discover"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_hero.button2_label:3tvi5dfe42u8g",
+"en": "Shop everything",
+"es_new": "Ver todo"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_hero.button2_link:1ew7eordj4b9y",
+"en": "shopify://collections/all",
+"es_new": "shopify://collections/all"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.heading:1h38e89exb64r",
+"en": "Shop every step of your routine",
+"es_new": "Compra cada paso de tu rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.text:2tm1zw0a2ezmm",
+"en": "Choose morning or evening, tell us what your skin needs, and shop every step, from first cleanse to SPF, across 150+ Korean brands.",
+"es_new": "Elige mañana o noche, cuéntanos qué necesita tu piel y compra cada paso, de la primera limpieza al SPF, entre más de 150 marcas coreanas."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s1.title:3adn9hnf3u4hm",
+"en": "Cleanse",
+"es_new": "Limpiar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s1.text:kkpbbklupa6f",
+"en": "Oils, foams and waters that take the day off.",
+"es_new": "Aceites, espumas y aguas que retiran todo lo del día."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s1.cta:2m21e4bvrvcek",
+"en": "Shop this step",
+"es_new": "Comprar este paso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s2.title:14ftz9jkw7sex",
+"en": "Tone",
+"es_new": "Tonificar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s2.text:2ietgzvfdawhw",
+"en": "Toners, pads, mists and essences that prep and balance.",
+"es_new": "Tónicos, pads, brumas y esencias que preparan y equilibran."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s2.cta:1yovp0id1npnz",
+"en": "Shop this step",
+"es_new": "Comprar este paso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s3.title:32ojqa7fvwl14",
+"en": "Treat",
+"es_new": "Tratar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s3.text:1ibfimigtfsud",
+"en": "Serums, ampoules, eye and spot care for what your skin needs most.",
+"es_new": "Sérums, ampollas, contorno de ojos y tratamiento localizado para lo que más necesita tu piel."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s3.cta:1tcm4azcscszy",
+"en": "Shop this step",
+"es_new": "Comprar este paso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s4.title:2rmsd78th6b4v",
+"en": "Moisturise",
+"es_new": "Hidratar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s4.text:158pev1xz2via",
+"en": "Creams and lotions that seal everything in.",
+"es_new": "Cremas y lociones que sellan todo."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s4.cta:1sycln8o9icbt",
+"en": "Shop this step",
+"es_new": "Comprar este paso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s5.title:2kea8qkugakse",
+"en": "Protect",
+"es_new": "Proteger"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s5.text:357y9swvpiuo3",
+"en": "Daily SPF, the step that keeps the rest working.",
+"es_new": "SPF diario, el paso que hace que todo lo demás funcione."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_routine.s5.cta:2t3zwnfl7a2o8",
+"en": "Shop this step",
+"es_new": "Comprar este paso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_subscribe.s1.title:7f0z85rzk8i4",
+"en": "Pick your products",
+"es_new": "Elige tus productos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_subscribe.s1.text:3jmt59xs0hhdd",
+"en": "Add them to a routine, or choose Subscribe on any product page.",
+"es_new": "Agrégalos a una rutina o elige Suscribirse en la página de cualquier producto."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_subscribe.s2.title:219a092lwnfn3",
+"en": "Each on its own schedule",
+"es_new": "Cada uno con su propio calendario"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_subscribe.s2.text:eyl7qjwmnnqq",
+"en": "We suggest a refill interval from the size of the product and how it is used. Change it whenever you like.",
+"es_new": "Te sugerimos un intervalo de reposición según el tamaño del producto y cómo se usa. Cámbialo cuando quieras."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_subscribe.s3.title:2a0ytezr66ry",
+"en": "Stay in control",
+"es_new": "Tú tienes el control"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_subscribe.s3.text:8k9luerepjjn",
+"en": "Pause, skip a delivery or cancel any time from your account. No minimum.",
+"es_new": "Pausa, omite una entrega o cancela cuando quieras desde tu cuenta. Sin mínimo."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.product_list_fa6P9H.static-header__product_list_text_YFtzcL.text:3swl12a07tofk",
+"en": "<h3>{{ closest.collection.title }}</h3>",
+"es_new": "<h3>{{ closest.collection.title }}</h3>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.product_list_fa6P9H.static-header__product_list_button_MWeP9V.label:11xltcn0p7x4u",
+"en": "View all",
+"es_new": "Ver todo"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_chips.heading:36jroavjuq0r8",
+"en": "Shop by ingredient",
+"es_new": "Compra por ingrediente"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_chips.text:3e8y62h746c9t",
+"en": "Know what your skin likes? Go straight to it.",
+"es_new": "¿Sabes qué le gusta a tu piel? Ve directo a ello."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_brands.heading:2fyk8e49q5cjh",
+"en": "The brands people ask for",
+"es_new": "Las marcas más pedidas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_brands.link_label:2dhmm39qco38s",
+"en": "See all brands",
+"es_new": "Ver todas las marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_brands.link:1hib9qvp7vxf9",
+"en": "/pages/brands",
+"es_new": "/pages/brands"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_facts.f1.figure:131tx9wegt2oo",
+"en": "3,300+",
+"es_new": "3,300+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_facts.f1.label:3klbh7l1rc7jo",
+"en": "products in one place",
+"es_new": "productos en un solo lugar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_facts.f2.figure:s943fmafbq6z",
+"en": "150+",
+"es_new": "150+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_facts.f2.label:1sk6i0x9s5oif",
+"en": "Korean brands",
+"es_new": "marcas coreanas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_facts.f3.figure:1whg9p7vabyoq",
+"en": "5 steps",
+"es_new": "5 pasos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/index?theme_id=162404663367",
+"key": "section.index.json.bp_facts.f3.label:3pqbhmbtx2kja",
+"en": "one routine, made for you",
+"es_new": "una rutina hecha para ti"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/list-collections?theme_id=162404663367",
+"key": "section.list-collections.json.collection_list_Wfgh3m.group_4FtiAg__text_fRMQMR.text:1vvq2zaj6zyve",
+"en": "<h1>Collections</h1>",
+"es_new": "<h1>Colecciones</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page?theme_id=162404663367",
+"key": "section.page.json.main.heading.text:53ake9i3ihjs",
+"en": "<h1>{{ closest.page.title }}</h1>",
+"es_new": "<h1>{{ closest.page.title }}</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.eyebrow:1756y41fnznes",
+"en": "About Korean Care",
+"es_new": "Sobre Korean Care"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.heading:1756smk0z2725",
+"en": "We help you plan K-beauty around your skin.",
+"es_new": "Te ayudamos a planear tu K-beauty según tu piel."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.intro:2dhrqelqiqvq3",
+"en": "<p>Korean Care is an independent online K-beauty store, founded in 2026 in Armenia, Colombia. We bring more than 3,300 Korean skincare and beauty products from over 150 brands together in one place, with the tools to choose them well: a step-by-step routine planner and an ingredient library of more than 3,000 entries.</p><p>We don&#39;t make our own products. We choose them: we curate Korean brands, from heritage names to young labs, source authentic products from Korea through an established wholesale partner, and deliver them to 31 countries in Latin America and Europe with duties and taxes included.</p>",
+"es_new": "<p>Korean Care es una tienda online independiente de K-beauty, fundada en 2026 en Armenia, Colombia. Reunimos más de 3300 productos coreanos de cuidado de la piel y belleza de más de 150 marcas en un solo lugar, con las herramientas para elegirlos bien: un planificador de rutinas paso a paso y una biblioteca de ingredientes con más de 3000 entradas.</p><p>No fabricamos nuestros propios productos. Los elegimos: seleccionamos marcas coreanas, desde nombres tradicionales hasta laboratorios jóvenes, conseguimos productos auténticos desde Corea a través de un socio mayorista consolidado y los enviamos a 31 países de Latinoamérica y Europa con aranceles e impuestos incluidos.</p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact1_figure:1ypehkms1waw1",
+"en": "3,300+",
+"es_new": "3,300+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact1_label:3ljunah3sntbh",
+"en": "Korean beauty products",
+"es_new": "productos de belleza coreana"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact2_figure:1ypd76grnowzm",
+"en": "150+",
+"es_new": "150+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact2_label:3ljulvxh3mjzi",
+"en": "brands from Korea",
+"es_new": "marcas de Corea"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact3_figure:1ypbuumbj3lur",
+"en": "3,000+",
+"es_new": "3,000+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact3_label:3ljukf2v18omn",
+"en": "ingredients explained",
+"es_new": "ingredientes explicados"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact4_figure:1ype0c0w6lqv8",
+"en": "31",
+"es_new": "31"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.fact4_label:3ljumrjhh8sh4",
+"en": "countries we deliver to, duties included",
+"es_new": "países a los que enviamos, aranceles incluidos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.mv_heading:3rrl2ugr77at5",
+"en": "Why we exist",
+"es_new": "Por qué existimos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.mission_label:32cgqg4bib8m8",
+"en": "Our mission",
+"es_new": "Nuestra misión"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.mission:1756u4oprtgqh",
+"en": "To make Korean skincare easy to understand and easy to get right: the right product, in the right step, for your skin.",
+"es_new": "Hacer que el cuidado de la piel coreano sea fácil de entender y fácil de acertar: el producto correcto, en el paso correcto, para tu piel."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.vision_label:1uui9znly0xig",
+"en": "Our vision",
+"es_new": "Nuestra visión"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.vision:iamn97y0ro6p",
+"en": "To be where people start their K-beauty routine, with every product showing its step, its ingredients and a clear reason to choose it.",
+"es_new": "Ser el lugar donde la gente empieza su rutina de K-beauty, con cada producto mostrando su paso, sus ingredientes y una razón clara para elegirlo."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.story_heading:17p0jhjd6i9sx",
+"en": "Our story",
+"es_new": "Nuestra historia"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.story_text:3pa1lj4juc6s",
+"en": "<p>Korean skincare has a reputation for long routines, and choosing products can be hard: thousands of products, unfamiliar ingredient names, and a lot of conflicting advice. Korean Care started with a simple idea: shopping for K-beauty should work like planning a routine.</p><p>So we built the store around the steps of a routine and the ingredients inside each product, not around a list of bestsellers. We're new, and we're growing in the open: everything below is where we are today.</p>",
+"es_new": "<p>El cuidado de la piel coreano tiene fama de rutinas largas, y elegir productos puede ser difícil: miles de productos, nombres de ingredientes desconocidos y muchos consejos contradictorios. Korean Care nació de una idea sencilla: comprar K-beauty debería funcionar como planear una rutina.</p><p>Por eso construimos la tienda en torno a los pasos de una rutina y los ingredientes de cada producto, no en torno a una lista de los más vendidos. Somos nuevos y crecemos de forma transparente: todo lo que verás abajo es donde estamos hoy.</p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.brands_heading:pk8m3izb8ciy",
+"en": "Our brand portfolio",
+"es_new": "Nuestro portafolio de marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.brands_text:2cn0z3wmjipjz",
+"en": "Over 150 Korean beauty brands, from heritage houses to small labs. Use the arrows or swipe, and open any brand to see its products in our store.",
+"es_new": "Más de 150 marcas de belleza coreana, desde casas tradicionales hasta pequeños laboratorios. Usa las flechas o desliza, y abre cualquier marca para ver sus productos en nuestra tienda."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.brands_all_label:2fp1pir1vj656",
+"en": "Show all brands",
+"es_new": "Ver todas las marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.brands_note:2cn0z3wqogb6a",
+"en": "Brand names and logos are trademarks of their respective owners and are shown to identify the brands we sell. Korean Care is an independent retailer and is not affiliated with or endorsed by these brands.",
+"es_new": "Los nombres y logotipos de las marcas son marcas registradas de sus respectivos propietarios y se muestran para identificar las marcas que vendemos. Korean Care es un minorista independiente y no está afiliado ni respaldado por estas marcas."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.values_heading:27hidyuww4n7e",
+"en": "What we stand for",
+"es_new": "Lo que defendemos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.diff_heading:mjf3pl5fz7kf",
+"en": "What makes us different",
+"es_new": "Lo que nos hace diferentes"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach_heading:296xhr8rjeein",
+"en": "From Korea to 31 countries",
+"es_new": "De Corea a 31 países"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach_text:4bx4mhmkb0oa",
+"en": "<p>Our products come from Korea, where the brands make them. Our home base is Armenia, in Colombia&#39;s coffee region, and today we deliver to 31 countries in Latin America and Europe.</p><p>Every delivery is DDP: duties and taxes are included in what you pay at checkout, so there is nothing more to pay when your order arrives.</p>",
+"es_new": "<p>Nuestros productos vienen de Corea, donde las marcas los fabrican. Nuestra base está en Armenia, en el Eje Cafetero de Colombia, y hoy enviamos a 31 países de Latinoamérica y Europa.</p><p>Todas las entregas son DDP: los aranceles e impuestos están incluidos en lo que pagas al finalizar la compra, así que no hay nada más que pagar cuando llega tu pedido.</p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach1_title:2jnadqbu987ja",
+"en": "Sourced in Korea",
+"es_new": "Origen en Corea"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach1_text:2rz81vzwgifv",
+"en": "Authentic products from Korean brands, sourced through an established Korean wholesale partner.",
+"es_new": "Productos auténticos de marcas coreanas, conseguidos a través de un socio mayorista coreano consolidado."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach2_title:2jnabbtsgbyat",
+"en": "Shipped from Korea",
+"es_new": "Enviado desde Corea"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach2_text:2rz7z9mr7t14",
+"en": "Your order is packed and shipped from Korea.",
+"es_new": "Tu pedido se empaca y se envía desde Corea."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach3_title:2jnaauxlf5k84",
+"en": "Delivered in 31 countries",
+"es_new": "Entregas en 31 países"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.reach3_text:2rz7yr79q8t5",
+"en": "Colombia, Chile and Mexico; 26 countries of the European Union; Switzerland and Norway. Duties and taxes included.",
+"es_new": "Colombia, Chile y México; 26 países de la Unión Europea; Suiza y Noruega. Aranceles e impuestos incluidos."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta_heading:1zzwbcw67md2s",
+"en": "Start your routine",
+"es_new": "Empieza tu rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta_text:m9g6137ngmo1",
+"en": "Explore the brands, plan your routine step by step, or get in touch. We read every message.",
+"es_new": "Explora las marcas, planea tu rutina paso a paso o escríbenos. Leemos cada mensaje."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta1_label:3u3157qkxyvfv",
+"en": "Discover routines",
+"es_new": "Descubre rutinas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta1_link:xwvdgtmiatvx",
+"en": "/pages/discover",
+"es_new": "/pages/discover"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta2_label:3u315ompgqe5k",
+"en": "Explore all brands",
+"es_new": "Explora todas las marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta2_link:xwvdhc1x1r72",
+"en": "/pages/brands",
+"es_new": "/pages/brands"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta3_label:3u31834tpe04p",
+"en": "Contact us",
+"es_new": "Contáctanos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.cta3_link:xwvdjyf4y3rj",
+"en": "/pages/contact",
+"es_new": "/pages/contact"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms1.when:26xhk9dq6hmlx",
+"en": "2026",
+"es_new": "2026"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms1.title:2a0322lyza9pd",
+"en": "Founded in Armenia, Colombia",
+"es_new": "Fundada en Armenia, Colombia"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms1.text:26xhk9dutc6ws",
+"en": "Korean Care opens as an independent online store dedicated to Korean beauty.",
+"es_new": "Korean Care abre como tienda online independiente dedicada a la belleza coreana."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms2.when:2lm0fyru9eyye",
+"en": "November 2026",
+"es_new": "Noviembre de 2026"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms2.title:5vu087klez42",
+"en": "3,300+ products from 150+ brands",
+"es_new": "Más de 3300 productos de más de 150 marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms2.text:2lm0fyrv4elof",
+"en": "Our catalogue grows to more than 3,300 products from over 150 Korean brands, sourced from Korea through our wholesale partner.",
+"es_new": "Nuestro catálogo crece a más de 3300 productos de más de 150 marcas coreanas, traídos desde Corea a través de nuestro socio mayorista."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms3.when:2s0c1uwy583sn",
+"en": "November 2026",
+"es_new": "Noviembre de 2026"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms3.title:24v31nv6qw7z7",
+"en": "An ingredient library of 3,000+ entries",
+"es_new": "Una biblioteca de ingredientes con más de 3000 entradas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms3.text:2s0c1ux0ccpvi",
+"en": "Every ingredient list is matched against the EU CosIng cosmetic ingredient inventory, and each ingredient gets its own page, linked to the products that contain it.",
+"es_new": "Cada lista de ingredientes se compara con el inventario de ingredientes cosméticos CosIng de la UE, y cada ingrediente tiene su propia página, enlazada a los productos que lo contienen."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms4.when:p10vtiq66s4w",
+"en": "November 2026",
+"es_new": "Noviembre de 2026"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms4.title:3h6v0wxyb1xxg",
+"en": "The routine planner",
+"es_new": "El planificador de rutinas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms4.text:p10vtitbf6ex",
+"en": "Every skincare product is sorted into a routine step, from double cleanse to SPF, with morning and evening routines and filters for your skin's needs.",
+"es_new": "Cada producto de cuidado de la piel está clasificado en un paso de la rutina, de la doble limpieza al SPF, con rutinas de la mañana y de la noche y filtros según las necesidades de tu piel."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms5.when:vfchpnu1zwz5",
+"en": "Next",
+"es_new": "Próximamente"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms5.title:1k0q1bjebqq05",
+"en": "Growing with our customers",
+"es_new": "Crecemos con nuestros clientes"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms5.text:vfchpnyjdam0",
+"en": "More brands, more ingredient explanations, and more ways to plan your routine, shaped by what you ask us for.",
+"es_new": "Más marcas, más explicaciones de ingredientes y más formas de planear tu rutina, según lo que nos pidas."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v1.title:1dldd15agqpl5",
+"en": "Clarity over hype",
+"es_new": "Claridad antes que moda"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v1.text:1c7wcqkind0gk",
+"en": "We explain what a product does and where it fits in a routine, in plain words, instead of chasing trends.",
+"es_new": "Explicamos qué hace un producto y dónde encaja en una rutina, con palabras sencillas, en lugar de perseguir tendencias."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v2.title:3jj6n994od1nu",
+"en": "Ingredients in the open",
+"es_new": "Ingredientes a la vista"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v2.text:3aj683bv9juxj",
+"en": "Full ingredient lists, matched to an official cosmetic ingredient inventory, with a page for each ingredient.",
+"es_new": "Listas completas de ingredientes, comparadas con un inventario oficial de ingredientes cosméticos, con una página para cada ingrediente."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v3.title:3qrorpx3p8s0b",
+"en": "Authentic products",
+"es_new": "Productos auténticos"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v3.text:1ajxd5gxj3vrq",
+"en": "We sell products from Korean brands, sourced from Korea through an established wholesale partner.",
+"es_new": "Vendemos productos de marcas coreanas, traídos desde Corea a través de un socio mayorista consolidado."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v4.title:2luq3aqksvyi4",
+"en": "Your skin, your routine",
+"es_new": "Tu piel, tu rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v4.text:2wrrcujtybhap",
+"en": "No single routine fits everyone. We help you choose by step and by skin need, and you decide.",
+"es_new": "No hay una rutina única para todos. Te ayudamos a elegir por paso y por necesidad de la piel, y tú decides."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v5.title:nm0ca2pt75vx",
+"en": "Honest information",
+"es_new": "Información honesta"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.v5.text:pra6umde45s",
+"en": "Our ingredient notes are information, not medical advice. When something is uncertain, we say so.",
+"es_new": "Nuestras notas sobre ingredientes son información, no consejo médico. Cuando algo no es seguro, lo decimos."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d1.figure:yl5d3soa50dt",
+"en": "1 → 5",
+"es_new": "1 → 5"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d1.title:1wzzbtac66uxn",
+"en": "Shop by routine step",
+"es_new": "Compra por paso de la rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d1.text:2as6yrogwy8ue",
+"en": "Every skincare product sits in a step: cleanse, tone, treat, moisturise, protect, plus weekly care. Build a morning or evening routine in minutes.",
+"es_new": "Cada producto de cuidado de la piel tiene su paso: limpiar, tonificar, tratar, hidratar, proteger, además del cuidado semanal. Arma una rutina de la mañana o de la noche en minutos."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d1.link:2as6yrobig8bf",
+"en": "/pages/my-beauty-routines?new=1",
+"es_new": "/pages/my-beauty-routines?new=1"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d1.link_label:38d4zwt5mj39e",
+"en": "Build your routine",
+"es_new": "Arma tu rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d2.figure:r9n5060kjho2",
+"en": "3,000+",
+"es_new": "3,000+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d2.title:1oa7qryk38hfc",
+"en": "An ingredient library",
+"es_new": "Una biblioteca de ingredientes"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d2.text:3gzlafyl71gjp",
+"en": "Look up any ingredient, see what it does, and find the products that contain it, from Centella to Niacinamide.",
+"es_new": "Busca cualquier ingrediente, mira qué hace y encuentra los productos que lo contienen, de la centella a la niacinamida."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d2.link:3gzlafyfsme6w",
+"en": "/pages/ingredients-a-z",
+"es_new": "/pages/ingredients-a-z"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d2.link_label:26xocx0hav3ep",
+"en": "Browse ingredients A–Z",
+"es_new": "Explora ingredientes de la A a la Z"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d3.figure:1ovota3hdxigj",
+"en": "150+",
+"es_new": "150+"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d3.title:1pavslucy9bh5",
+"en": "One store, many brands",
+"es_new": "Una tienda, muchas marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d3.text:38ix62mbvoric",
+"en": "Heritage houses and young labs side by side, so you can compare products across brands in one place.",
+"es_new": "Casas tradicionales y laboratorios jóvenes lado a lado, para que compares productos de distintas marcas en un solo lugar."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d3.link:38ix62m6h3rfd",
+"en": "/pages/brands",
+"es_new": "/pages/brands"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d3.link_label:22qjz86gt1000",
+"en": "Explore all brands",
+"es_new": "Explora todas las marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d4.figure:ijpijmqid4tw",
+"en": "9",
+"es_new": "9"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d4.title:3bh64pnso705a",
+"en": "Filters for your skin",
+"es_new": "Filtros para tu piel"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d4.text:23th8b53stfk3",
+"en": "Shop by skin concern, such as dryness, dark spots or redness, and by skin type, from oily to sensitive.",
+"es_new": "Compra por necesidad de la piel, como sequedad, manchas oscuras o rojez, y por tipo de piel, de grasa a sensible."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d4.link:23th8b4yjycpq",
+"en": "/collections/skin-concern-dryness",
+"es_new": "/collections/skin-concern-dryness"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.d4.link_label:wk9rbrzp28sn",
+"en": "Shop by skin concern",
+"es_new": "Compra por necesidad de la piel"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms6.when:1a3vdf1y4x9bm",
+"en": "November 2026",
+"es_new": "Noviembre de 2026"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms6.title:3c1v0i762nw7a",
+"en": "Delivering to 31 countries",
+"es_new": "Envíos a 31 países"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.about?theme_id=162404663367",
+"key": "section.page.about.json.main.ms6.text:1a3vdf1yufpdn",
+"en": "Shipping opens to Colombia, Chile, Mexico, 26 countries of the European Union, Switzerland and Norway, with duties and taxes included at checkout.",
+"es_new": "Se abren los envíos a Colombia, Chile, México, 26 países de la Unión Europea, Suiza y Noruega, con aranceles e impuestos incluidos al pagar."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.brands?theme_id=162404663367",
+"key": "section.page.brands.json.main.heading:18agljfr1itq0",
+"en": "All brands",
+"es_new": "Todas las marcas"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.brands?theme_id=162404663367",
+"key": "section.page.brands.json.main.text:22midjkps1tsd",
+"en": "[count] Korean beauty brands, from heritage houses to young labs. Pick a letter or type a name.",
+"es_new": "[count] marcas de belleza coreana, desde casas tradicionales hasta laboratorios jóvenes. Elige una letra o escribe un nombre."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.brands?theme_id=162404663367",
+"key": "section.page.brands.json.main.filter_label:dh9uxu19gomh",
+"en": "Find a brand",
+"es_new": "Busca una marca"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.brands?theme_id=162404663367",
+"key": "section.page.brands.json.main.none_text:kxfgvjw3rtdk",
+"en": "No brand matches that name. Try a shorter word.",
+"es_new": "Ninguna marca coincide con ese nombre. Prueba con una palabra más corta."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.brands?theme_id=162404663367",
+"key": "section.page.brands.json.main.note:22midjkbr9ohs",
+"en": "Brand names and logos are trademarks of their respective owners and are shown to identify the brands we sell. Korean Care is an independent retailer and is not affiliated with or endorsed by these brands.",
+"es_new": "Los nombres y logotipos de las marcas son marcas registradas de sus respectivos propietarios y se muestran para identificar las marcas que vendemos. Korean Care es un minorista independiente y no está afiliado ni respaldado por estas marcas."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.contact?theme_id=162404663367",
+"key": "section.page.contact.json.main.title.text:1g0er5b0k3roe",
+"en": "<h1>{{ closest.page.title }}</h1>",
+"es_new": "<h1>{{ closest.page.title }}</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.contact?theme_id=162404663367",
+"key": "section.page.contact.json.main.content.text:69a0qmhvsct3",
+"en": "{{ closest.page.content }}",
+"es_new": "{{ closest.page.content }}"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.contact?theme_id=162404663367",
+"key": "section.page.contact.json.form.contact_form_UwiCkQ__submit-button.label:1691dx6kcaglv",
+"en": "Submit",
+"es_new": "Enviar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.routine?theme_id=162404663367",
+"key": "section.page.routine.json.main.heading:3rlo2oqhyqm7i",
+"en": "Build your routine",
+"es_new": "Arma tu rutina"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/page.routine?theme_id=162404663367",
+"key": "section.page.routine.json.main.text:db5xsi2iszx7",
+"en": "Pick morning or evening, choose what your skin needs, and shop each step.",
+"es_new": "Elige mañana o noche, escoge lo que necesita tu piel y compra cada paso."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/password?theme_id=162404663367",
+"key": "section.password.json.main.text.text:24k3p54lm9141",
+"en": "<h1>Opening soon</h1>",
+"es_new": "<h1>Abrimos pronto</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/password?theme_id=162404663367",
+"key": "section.password.json.main.text-2.text:2z5rzsvzqixb2",
+"en": "<p>Sign up for our newsletter to be the first to know when we launch.</p>",
+"es_new": "<p>Suscríbete a nuestro boletín y sé el primero en saber cuándo abrimos.</p>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/password?theme_id=162404663367",
+"key": "section.password.json.main.email-signup.label:2frgv6ufbt1g0",
+"en": "Sign up",
+"es_new": "Suscribirme"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.disclosures_g9mWze.heading:167y68so16c79",
+"en": "Disclosures",
+"es_new": "Información legal"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__group_icgrde__text_xrnftG.text:3i8e8otiq02ld",
+"en": "<h1>{{ closest.product.title }}</h1>",
+"es_new": "<h1>{{ closest.product.title }}</h1>"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.step_label:trcq8g52k4dh",
+"en": "Step",
+"es_new": "Paso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.of_label:al8jcfiv2jz2",
+"en": "of",
+"es_new": "de"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.next_label:13s9q7xrgquk0",
+"en": "Next:",
+"es_new": "Siguiente:"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_1:2qz5wwbgzg8sn",
+"en": "Cleanse",
+"es_new": "Limpiar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_2:2qz5wwbgzg9l0",
+"en": "Tone",
+"es_new": "Tonificar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_3:2qz5wwbgzgadh",
+"en": "Treat",
+"es_new": "Tratar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_4:2qz5wwbgzgbcy",
+"en": "Moisturise",
+"es_new": "Hidratar"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_5:2qz5wwbgzgc5f",
+"en": "Protect",
+"es_new": "Proteger"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.evening_label:277t17fwtigxb",
+"en": "Evening",
+"es_new": "Noche"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.optional_label:3qu3g2f4dssex",
+"en": "(optional)",
+"es_new": "(opcional)"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_first_cleanse:3lx28g355gbcw",
+"en": "First cleanse",
+"es_new": "Primera limpieza"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_second_cleanse:2ijn77ekj5022",
+"en": "Second cleanse",
+"es_new": "Segunda limpieza"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_essence:22nf6ozad5kfy",
+"en": "Essence",
+"es_new": "Esencia"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.name_sleeping:28xiheg7scgbd",
+"en": "Sleeping mask",
+"es_new": "Mascarilla de noche"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.weekly_label:3p8aufdirp2m6",
+"en": "Weekly care",
+"es_new": "Cuidado semanal"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.weekly_name:169cvqxrgean3",
+"en": "Masks, peels and patches",
+"es_new": "Mascarillas, peelings y parches"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_step.makeup_label:1dfwesovx2z4g",
+"en": "Makeup",
+"es_new": "Maquillaje"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.about_label:3byx7w3rkas12",
+"en": "About this product",
+"es_new": "Sobre este producto"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.how_label:pm9vcchz30jf",
+"en": "How to use",
+"es_new": "Modo de uso"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.ingredients_label:2sjpk94jknnwd",
+"en": "Ingredients",
+"es_new": "Ingredientes"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.original_label:3i1b2uyo8dsk2",
+"en": "Original list from the supplier",
+"es_new": "Lista original del proveedor"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.partial_note:2v1jtgzodh2xa",
+"en": "Not every ingredient is linked yet. The original list below is the complete record.",
+"es_new": "Aún no todos los ingredientes están enlazados. La lista original de abajo es el registro completo."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.short_note:d5egouvik84v",
+"en": "The supplier provided only a short list for this product, so it may not be the full formula.",
+"es_new": "El proveedor solo entregó una lista corta para este producto, así que puede no ser la fórmula completa."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.concerns_label:1g4l2e87e6eyo",
+"en": "Ingredients often used for",
+"es_new": "Ingredientes que suelen usarse para"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.skin_types_label:oz65khjj2v4",
+"en": "Skin types",
+"es_new": "Tipos de piel"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.fit_note:257zy0291hofa",
+"en": "Based on the ingredient list and the product description. Not medical advice.",
+"es_new": "Basado en la lista de ingredientes y la descripción del producto. No es consejo médico."
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.delivery_label:2wu26ejpspl7b",
+"en": "Delivery",
+"es_new": "Envío"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.main.product-details__bp_info.returns_label:1zvp6wgfff5w2",
+"en": "Returns",
+"es_new": "Devoluciones"
+},
+{
+"id": "gid://shopify/OnlineStoreThemeJsonTemplate/product?theme_id=162404663367",
+"key": "section.product.json.product_recommendations_qggXJq.text_cbcgyb.text:26lmab1lb8sv0",
+"en": "<h3>You may also like </h3>",
+"es_new": "<h3>También te puede gustar </h3>"
+}
+]

@@ -43,3 +43,14 @@ there is no established Spanish name (copolymers, most colour codes, names ident
 On /es the A–Z page shows, sorts and groups by the Spanish name with the INCI name under it, and search finds either;
 the ingredient page heading is the Spanish name, with the INCI name in the facts below it.
 2,758 of 3,122 names were written on 1 Dec 2026.
+
+## Claude retranslation of Translate & Adapt content (1 Dec 2026)
+
+- `STYLE_ES.md`: voice, Latin American vocabulary and the fixed glossary for all Spanish on the store.
+- `claude_es/*.json`: what Claude translated from English (templates and pages `a`, collections/menus/shipping/filters
+  `b`, policies and packing slip `c`, theme interface `d` (also in koreancare-theme locales/es.json), AI product
+  descriptions `e`, variant quantity words `optval`). Re-apply with `apply.py`.
+- `remove_technical.py`: removes Spanish translations of technical metafields (status codes, hashes, brands, pack data);
+  machine translations of these broke theme logic. Variant (shade) names keep the brand's wording (`remove.py`).
+- `dump.py` exports content of a resource type for review; `apply.py` registers translations.
+- Not yet retranslated: product descriptions (body_html, 3,333 products) and Shopify notification emails.

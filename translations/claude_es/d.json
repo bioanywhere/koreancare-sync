@@ -1,0 +1,1946 @@
+[
+{
+"id": "theme-locale",
+"key": "accessibility.account",
+"en": "Account",
+"es_new": "Cuenta"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.active_filters",
+"en": "Active filters:",
+"es_new": "Filtros activos:"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.cart",
+"en": "Cart",
+"es_new": "Carrito"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.cart_count",
+"en": "Total items in cart",
+"es_new": "Total de productos en el carrito"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.close_dialog",
+"en": "Close dialog",
+"es_new": "Cerrar cuadro de diálogo"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.country_region",
+"en": "Country/Region",
+"es_new": "País/región"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.country_results_count",
+"en": "{{ count }} results",
+"es_new": "{{ count }} resultados"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.product_details",
+"en": "Product details",
+"es_new": "Detalles del producto"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.show_product_details",
+"en": "Show product details for {{ product_name }}",
+"es_new": "Ver detalles del producto {{ product_name }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.show_submenu",
+"en": "Show {{ title }} submenu",
+"es_new": "Mostrar el submenú {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.decrease_quantity",
+"en": "Decrease quantity",
+"es_new": "Disminuir cantidad"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.discount",
+"en": "Apply a discount code",
+"es_new": "Aplicar un código de descuento"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.discount_menu",
+"en": "Discount Codes",
+"es_new": "Códigos de descuento"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.discount_applied",
+"en": "Applied discount code: {{ code }}",
+"es_new": "Código de descuento aplicado: {{ code }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.featured_product",
+"en": "Featured product",
+"es_new": "Producto destacado"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.filters",
+"en": "Filters",
+"es_new": "Filtros"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.filter_count.one",
+"en": "{{ count }} filter applied",
+"es_new": "{{ count }} filtro aplicado"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.filter_count.other",
+"en": "{{ count }} filters applied",
+"es_new": "{{ count }} filtros aplicados"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.home_logo_alt",
+"en": "{{ store_name }} - Home",
+"es_new": "{{ store_name }} - Inicio"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.increase_quantity",
+"en": "Increase quantity",
+"es_new": "Aumentar cantidad"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.inventory_status",
+"en": "Inventory status",
+"es_new": "Estado del inventario"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.localization_region_and_language",
+"en": "Region and language selector",
+"es_new": "Selector de región e idioma"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.menu",
+"en": "Menu",
+"es_new": "Menú"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.header_navigation_label",
+"en": "Primary",
+"es_new": "Principal"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.nested_product",
+"en": "{{ product_title }} for {{ parent_title }}",
+"es_new": "{{ product_title }} para {{ parent_title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.new_window",
+"en": "Opens in a new window.",
+"es_new": "Se abre en una nueva ventana."
+},
+{
+"id": "theme-locale",
+"key": "accessibility.quantity",
+"en": "Quantity",
+"es_new": "Cantidad"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.pause_video",
+"en": "Pause video",
+"es_new": "Pausar video"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.play_model",
+"en": "Play 3D model",
+"es_new": "Reproducir modelo 3D"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.play_video",
+"en": "Play video",
+"es_new": "Reproducir video"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.loading_product_recommendations",
+"en": "Loading product recommendations",
+"es_new": "Cargando recomendaciones de productos"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.rating",
+"en": "Rating of this product is {{ rating }} out of 5",
+"es_new": "La calificación de este producto es {{ rating }} de 5"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.remove_item",
+"en": "Remove {{ title}}",
+"es_new": "Eliminar {{ title}}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.remove",
+"en": "Remove",
+"es_new": "Eliminar"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.reset_search",
+"en": "Reset search",
+"es_new": "Restablecer búsqueda"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.scroll_to",
+"en": "Scroll to {{ title }}",
+"es_new": "Desplazarse a {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.search_results_count",
+"en": "{{ count }} search results found for \"{{ query }}\"",
+"es_new": "Se encontraron {{ count }} resultados para \"{{ query }}\""
+},
+{
+"id": "theme-locale",
+"key": "accessibility.search_results_no_results",
+"en": "No results found for \"{{ query }}\"",
+"es_new": "No se encontraron resultados para \"{{ query }}\""
+},
+{
+"id": "theme-locale",
+"key": "accessibility.search_suggestions_available",
+"en": "Search suggestions available for \"{{ query }}\"",
+"es_new": "Hay sugerencias de búsqueda para \"{{ query }}\""
+},
+{
+"id": "theme-locale",
+"key": "accessibility.skip_to_product_info",
+"en": "Skip to product information",
+"es_new": "Ir a la información del producto"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.skip_to_results_list",
+"en": "Skip to results list",
+"es_new": "Ir a la lista de resultados"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.skip_to_text",
+"en": "Skip to content",
+"es_new": "Ir al contenido"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.slide_status",
+"en": "Slide {{ index }} of {{ length }}",
+"es_new": "Diapositiva {{ index }} de {{ length }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.slideshow",
+"en": "Slideshow",
+"es_new": "Presentación de diapositivas"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.slideshow_next",
+"en": "Next slide",
+"es_new": "Siguiente diapositiva"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.slideshow_pause",
+"en": "Pause slideshow",
+"es_new": "Pausar presentación"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.slideshow_play",
+"en": "Play slideshow",
+"es_new": "Reproducir presentación"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.slideshow_previous",
+"en": "Previous slide",
+"es_new": "Diapositiva anterior"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.unit_price",
+"en": "Unit price",
+"es_new": "Precio unitario"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.find_country",
+"en": "Find country",
+"es_new": "Buscar país"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.view_disclosure_information_for_product",
+"en": "View disclosure information for {{ product_title }}",
+"es_new": "Ver información legal de {{ product_title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.view_pricing_info",
+"en": "View pricing information",
+"es_new": "Ver información de precios"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.price_filter_low",
+"en": "Low price",
+"es_new": "Precio mínimo"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.price_filter_high",
+"en": "High price",
+"es_new": "Precio máximo"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_product",
+"en": "Product: {{ title }}",
+"es_new": "Producto: {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_collection",
+"en": "Collection: {{ title }}",
+"es_new": "Colección: {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_page",
+"en": "Page: {{ title }}",
+"es_new": "Página: {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_blog",
+"en": "Blog: {{ title }}",
+"es_new": "Blog: {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_article",
+"en": "Article: {{ title }}",
+"es_new": "Artículo: {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_policy",
+"en": "Policy: {{ title }}",
+"es_new": "Política: {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_home",
+"en": "Home",
+"es_new": "Inicio"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_catalog",
+"en": "All products",
+"es_new": "Todos los productos"
+},
+{
+"id": "theme-locale",
+"key": "accessibility.link_to_collections",
+"en": "All collections",
+"es_new": "Todas las colecciones"
+},
+{
+"id": "theme-locale",
+"key": "actions.add",
+"en": "Add",
+"es_new": "Agregar"
+},
+{
+"id": "theme-locale",
+"key": "actions.add_to_cart",
+"en": "Add to cart",
+"es_new": "Agregar al carrito"
+},
+{
+"id": "theme-locale",
+"key": "actions.added",
+"en": "Added",
+"es_new": "Agregado"
+},
+{
+"id": "theme-locale",
+"key": "actions.apply",
+"en": "Apply",
+"es_new": "Aplicar"
+},
+{
+"id": "theme-locale",
+"key": "actions.back",
+"en": "Back",
+"es_new": "Volver"
+},
+{
+"id": "theme-locale",
+"key": "actions.back_to",
+"en": "Back to {{ title }}",
+"es_new": "Volver a {{ title }}"
+},
+{
+"id": "theme-locale",
+"key": "actions.back_to_main_menu",
+"en": "Back to main menu",
+"es_new": "Volver al menú principal"
+},
+{
+"id": "theme-locale",
+"key": "actions.choose",
+"en": "Choose",
+"es_new": "Elegir"
+},
+{
+"id": "theme-locale",
+"key": "actions.clear",
+"en": "Clear",
+"es_new": "Borrar"
+},
+{
+"id": "theme-locale",
+"key": "actions.clear_all",
+"en": "Clear all",
+"es_new": "Borrar todo"
+},
+{
+"id": "theme-locale",
+"key": "actions.close",
+"en": "Close",
+"es_new": "Cerrar"
+},
+{
+"id": "theme-locale",
+"key": "actions.open",
+"en": "Open",
+"es_new": "Abrir"
+},
+{
+"id": "theme-locale",
+"key": "actions.continue_shopping",
+"en": "Continue shopping",
+"es_new": "Seguir comprando"
+},
+{
+"id": "theme-locale",
+"key": "actions.enter_password",
+"en": "Enter password",
+"es_new": "Ingresa la contraseña"
+},
+{
+"id": "theme-locale",
+"key": "actions.log_in_html",
+"en": "Have an account? <a href=\"{{ link }}\">Log in</a> to check out faster.",
+"es_new": "¿Tienes una cuenta? <a href=\"{{ link }}\">Inicia sesión</a> para pagar más rápido."
+},
+{
+"id": "theme-locale",
+"key": "actions.log_in",
+"en": "Sign in",
+"es_new": "Iniciar sesión"
+},
+{
+"id": "theme-locale",
+"key": "actions.log_out",
+"en": "Log out",
+"es_new": "Cerrar sesión"
+},
+{
+"id": "theme-locale",
+"key": "actions.open_image_in_full_screen",
+"en": "Open image in full screen",
+"es_new": "Abrir imagen en pantalla completa"
+},
+{
+"id": "theme-locale",
+"key": "actions.remove",
+"en": "Remove",
+"es_new": "Eliminar"
+},
+{
+"id": "theme-locale",
+"key": "actions.remove_discount",
+"en": "Remove discount {{ code }}",
+"es_new": "Eliminar descuento {{ code }}"
+},
+{
+"id": "theme-locale",
+"key": "actions.show_all_options",
+"en": "Show all options",
+"es_new": "Mostrar todas las opciones"
+},
+{
+"id": "theme-locale",
+"key": "actions.see_items.one",
+"en": "See {{ count }} item",
+"es_new": "Ver {{ count }} producto"
+},
+{
+"id": "theme-locale",
+"key": "actions.see_items.other",
+"en": "See {{ count }} items",
+"es_new": "Ver {{ count }} productos"
+},
+{
+"id": "theme-locale",
+"key": "actions.show_filters",
+"en": "Filter",
+"es_new": "Filtrar"
+},
+{
+"id": "theme-locale",
+"key": "actions.show_less",
+"en": "Show less",
+"es_new": "Mostrar menos"
+},
+{
+"id": "theme-locale",
+"key": "actions.show_more",
+"en": "Show more",
+"es_new": "Mostrar más"
+},
+{
+"id": "theme-locale",
+"key": "actions.sign_in_options",
+"en": "Other sign in options",
+"es_new": "Otras formas de iniciar sesión"
+},
+{
+"id": "theme-locale",
+"key": "actions.view_in_your_space",
+"en": "View in your space",
+"es_new": "Ver en tu espacio"
+},
+{
+"id": "theme-locale",
+"key": "actions.view_all",
+"en": "View all",
+"es_new": "Ver todo"
+},
+{
+"id": "theme-locale",
+"key": "actions.more",
+"en": "More",
+"es_new": "Más"
+},
+{
+"id": "theme-locale",
+"key": "actions.zoom",
+"en": "Zoom",
+"es_new": "Zoom"
+},
+{
+"id": "theme-locale",
+"key": "actions.zoom_media",
+"en": "Zoom media {{ index }}",
+"es_new": "Ampliar elemento multimedia {{ index }}"
+},
+{
+"id": "theme-locale",
+"key": "actions.close_dialog",
+"en": "Close dialog",
+"es_new": "Cerrar cuadro de diálogo"
+},
+{
+"id": "theme-locale",
+"key": "actions.reset",
+"en": "Reset",
+"es_new": "Restablecer"
+},
+{
+"id": "theme-locale",
+"key": "actions.enter_using_password",
+"en": "Enter using password",
+"es_new": "Entrar con contraseña"
+},
+{
+"id": "theme-locale",
+"key": "actions.sign_up",
+"en": "Sign up",
+"es_new": "Suscribirme"
+},
+{
+"id": "theme-locale",
+"key": "actions.submit",
+"en": "Submit",
+"es_new": "Enviar"
+},
+{
+"id": "theme-locale",
+"key": "actions.view_store_information",
+"en": "View store information",
+"es_new": "Ver información de la tienda"
+},
+{
+"id": "theme-locale",
+"key": "actions.sort",
+"en": "Sort",
+"es_new": "Ordenar"
+},
+{
+"id": "theme-locale",
+"key": "blocks.contact_form.name",
+"en": "Name",
+"es_new": "Nombre"
+},
+{
+"id": "theme-locale",
+"key": "blocks.contact_form.email",
+"en": "Email",
+"es_new": "Correo electrónico"
+},
+{
+"id": "theme-locale",
+"key": "blocks.contact_form.phone",
+"en": "Phone",
+"es_new": "Teléfono"
+},
+{
+"id": "theme-locale",
+"key": "blocks.contact_form.comment",
+"en": "Comment",
+"es_new": "Comentario"
+},
+{
+"id": "theme-locale",
+"key": "blocks.contact_form.post_success",
+"en": "Thanks for contacting us. We'll get back to you as soon as possible.",
+"es_new": "Gracias por escribirnos. Te responderemos lo antes posible."
+},
+{
+"id": "theme-locale",
+"key": "blocks.contact_form.error_heading",
+"en": "Please adjust the following:",
+"es_new": "Revisa lo siguiente:"
+},
+{
+"id": "theme-locale",
+"key": "blocks.email_signup.label",
+"en": "Email",
+"es_new": "Correo electrónico"
+},
+{
+"id": "theme-locale",
+"key": "blocks.email_signup.placeholder",
+"en": "Email address",
+"es_new": "Dirección de correo electrónico"
+},
+{
+"id": "theme-locale",
+"key": "blocks.email_signup.success",
+"en": "Thanks for subscribing!",
+"es_new": "¡Gracias por suscribirte!"
+},
+{
+"id": "theme-locale",
+"key": "blocks.filter",
+"en": "Filter",
+"es_new": "Filtrar"
+},
+{
+"id": "theme-locale",
+"key": "blocks.load_video",
+"en": "Load video: {{ description }}",
+"es_new": "Cargar video: {{ description }}"
+},
+{
+"id": "theme-locale",
+"key": "blocks.sold_out",
+"en": "Sold out",
+"es_new": "Agotado"
+},
+{
+"id": "theme-locale",
+"key": "blocks.payment_methods",
+"en": "Payment methods",
+"es_new": "Métodos de pago"
+},
+{
+"id": "theme-locale",
+"key": "blocks.slider_label",
+"en": "Slider",
+"es_new": "Carrusel"
+},
+{
+"id": "theme-locale",
+"key": "blogs.article.comments_heading.one",
+"en": "{{ count }} comment",
+"es_new": "{{ count }} comentario"
+},
+{
+"id": "theme-locale",
+"key": "blogs.article.comments_heading.other",
+"en": "{{ count }} comments",
+"es_new": "{{ count }} comentarios"
+},
+{
+"id": "theme-locale",
+"key": "blogs.article.comment_author_separator",
+"en": "•",
+"es_new": "•"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.email",
+"en": "Email",
+"es_new": "Correo electrónico"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.error",
+"en": "Comment failed to post, please address the following:",
+"es_new": "No se pudo publicar el comentario. Revisa lo siguiente:"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.heading",
+"en": "Leave a comment",
+"es_new": "Deja un comentario"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.message",
+"en": "Message",
+"es_new": "Mensaje"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.moderated",
+"en": "Please note, comments need to be approved before they are published.",
+"es_new": "Ten en cuenta que los comentarios deben aprobarse antes de publicarse."
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.name",
+"en": "Name",
+"es_new": "Nombre"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.post",
+"en": "Post comment",
+"es_new": "Publicar comentario"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.success_moderated",
+"en": "Comment posted, awaiting moderation",
+"es_new": "Comentario publicado, pendiente de moderación"
+},
+{
+"id": "theme-locale",
+"key": "blogs.comment_form.success",
+"en": "Comment posted",
+"es_new": "Comentario publicado"
+},
+{
+"id": "theme-locale",
+"key": "content.cancel",
+"en": "Cancel",
+"es_new": "Cancelar"
+},
+{
+"id": "theme-locale",
+"key": "content.discount",
+"en": "Discount",
+"es_new": "Descuento"
+},
+{
+"id": "theme-locale",
+"key": "content.account_title",
+"en": "Account",
+"es_new": "Cuenta"
+},
+{
+"id": "theme-locale",
+"key": "content.terms_and_policies",
+"en": "Terms and Policies",
+"es_new": "Términos y políticas"
+},
+{
+"id": "theme-locale",
+"key": "content.account_title_personalized",
+"en": "Hi {{ first_name }}",
+"es_new": "Hola, {{ first_name }}"
+},
+{
+"id": "theme-locale",
+"key": "content.account_orders",
+"en": "Orders",
+"es_new": "Pedidos"
+},
+{
+"id": "theme-locale",
+"key": "content.account_profile",
+"en": "Profile",
+"es_new": "Perfil"
+},
+{
+"id": "theme-locale",
+"key": "content.blog_details_separator",
+"en": "|",
+"es_new": "|"
+},
+{
+"id": "theme-locale",
+"key": "content.cart_estimated_total",
+"en": "Estimated total",
+"es_new": "Total estimado"
+},
+{
+"id": "theme-locale",
+"key": "content.cart_title",
+"en": "Cart",
+"es_new": "Carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.cart_subtotal",
+"en": "Subtotal",
+"es_new": "Subtotal"
+},
+{
+"id": "theme-locale",
+"key": "content.cart_total",
+"en": "Cart total",
+"es_new": "Total del carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.checkout",
+"en": "Check out",
+"es_new": "Pagar"
+},
+{
+"id": "theme-locale",
+"key": "content.collection_placeholder",
+"en": "Collection title",
+"es_new": "Título de la colección"
+},
+{
+"id": "theme-locale",
+"key": "content.discount_code",
+"en": "Discount code",
+"es_new": "Código de descuento"
+},
+{
+"id": "theme-locale",
+"key": "content.shipping_discount_error",
+"en": "Shipping discounts are shown at checkout after adding an address",
+"es_new": "Los descuentos de envío se muestran al pagar, después de agregar una dirección"
+},
+{
+"id": "theme-locale",
+"key": "content.discount_code_error",
+"en": "Discount code cannot be applied to your cart",
+"es_new": "El código de descuento no se puede aplicar a tu carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.discounts",
+"en": "Discounts",
+"es_new": "Descuentos"
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included",
+"en": "Duties and taxes included.",
+"es_new": "Aranceles e impuestos incluidos."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_with_policy_html",
+"en": "Duties and taxes included. Discounts and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. Descuentos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_with_policy_with_fees_html",
+"en": "Duties and taxes included. Discounts, fees and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. Descuentos, cargos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_with_policy_without_discounts_html",
+"en": "Duties and taxes included. Shipping is calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. El envío se calcula al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_with_policy_without_discounts_with_fees_html",
+"en": "Duties and taxes included. Fees and shipping calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. Cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_without_policy",
+"en": "Duties and taxes included. Discounts and shipping calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. Descuentos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_without_policy_with_fees",
+"en": "Duties and taxes included. Discounts, fees and shipping calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. Descuentos, cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_without_policy_without_discounts",
+"en": "Duties and taxes included. Shipping is calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. El envío se calcula al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_and_taxes_included_shipping_at_checkout_without_policy_without_discounts_with_fees",
+"en": "Duties and taxes included. Fees and shipping calculated at checkout.",
+"es_new": "Aranceles e impuestos incluidos. Cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included",
+"en": "Duties included.",
+"es_new": "Aranceles incluidos."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html",
+"en": "Duties included. Taxes, discounts and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Aranceles incluidos. Impuestos, descuentos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_with_fees_html",
+"en": "Duties included. Taxes, discounts, fees and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Aranceles incluidos. Impuestos, descuentos, cargos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_html",
+"en": "Duties included. Shipping is calculated at checkout.",
+"es_new": "Aranceles incluidos. El envío se calcula al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_with_fees_html",
+"en": "Duties included. Fees and shipping calculated at checkout.",
+"es_new": "Aranceles incluidos. Cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_without_policy",
+"en": "Duties included. Taxes, discounts and shipping calculated at checkout.",
+"es_new": "Aranceles incluidos. Impuestos, descuentos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_without_policy_with_fees",
+"en": "Duties included. Taxes, discounts, fees and shipping calculated at checkout.",
+"es_new": "Aranceles incluidos. Impuestos, descuentos, cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts",
+"en": "Duties included. Shipping is calculated at checkout.",
+"es_new": "Aranceles incluidos. El envío se calcula al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.duties_included_taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts_with_fees",
+"en": "Duties included. Fees and shipping calculated at checkout.",
+"es_new": "Aranceles incluidos. Cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.featured_products",
+"en": "Featured products",
+"es_new": "Productos destacados"
+},
+{
+"id": "theme-locale",
+"key": "content.filters",
+"en": "Filters",
+"es_new": "Filtros"
+},
+{
+"id": "theme-locale",
+"key": "content.grid_view.default_view",
+"en": "Default",
+"es_new": "Predeterminada"
+},
+{
+"id": "theme-locale",
+"key": "content.grid_view.grid_fieldset",
+"en": "Column grid",
+"es_new": "Cuadrícula de columnas"
+},
+{
+"id": "theme-locale",
+"key": "content.grid_view.single_item",
+"en": "Single",
+"es_new": "Individual"
+},
+{
+"id": "theme-locale",
+"key": "content.grid_view.zoom_out",
+"en": "Zoom out",
+"es_new": "Alejar"
+},
+{
+"id": "theme-locale",
+"key": "content.inventory_low_stock_show_count.one",
+"en": "{{ count }} left",
+"es_new": "Queda {{ count }}"
+},
+{
+"id": "theme-locale",
+"key": "content.inventory_low_stock_show_count.other",
+"en": "{{ count }} left",
+"es_new": "Quedan {{ count }}"
+},
+{
+"id": "theme-locale",
+"key": "content.inventory_low_stock",
+"en": "Low stock",
+"es_new": "Pocas unidades"
+},
+{
+"id": "theme-locale",
+"key": "content.inventory_in_stock",
+"en": "In stock",
+"es_new": "Disponible"
+},
+{
+"id": "theme-locale",
+"key": "content.inventory_out_of_stock",
+"en": "Out of stock",
+"es_new": "Agotado"
+},
+{
+"id": "theme-locale",
+"key": "content.item_count.one",
+"en": "{{ count }} item",
+"es_new": "{{ count }} producto"
+},
+{
+"id": "theme-locale",
+"key": "content.item_count.other",
+"en": "{{ count }} items",
+"es_new": "{{ count }} productos"
+},
+{
+"id": "theme-locale",
+"key": "content.item_count_cutoff",
+"en": "More than {{ count }} items",
+"es_new": "Más de {{ count }} productos"
+},
+{
+"id": "theme-locale",
+"key": "content.language",
+"en": "Language",
+"es_new": "Idioma"
+},
+{
+"id": "theme-locale",
+"key": "content.localization_region_and_language",
+"en": "Region and language",
+"es_new": "Región e idioma"
+},
+{
+"id": "theme-locale",
+"key": "content.no_products_found",
+"en": "No products found.",
+"es_new": "No se encontraron productos."
+},
+{
+"id": "theme-locale",
+"key": "content.no_results_found",
+"en": "No results found",
+"es_new": "No se encontraron resultados"
+},
+{
+"id": "theme-locale",
+"key": "content.page_placeholder_title",
+"en": "Page title",
+"es_new": "Título de la página"
+},
+{
+"id": "theme-locale",
+"key": "content.page_placeholder_content",
+"en": "Select a page to display its content.",
+"es_new": "Selecciona una página para mostrar su contenido."
+},
+{
+"id": "theme-locale",
+"key": "content.pagination.nav_label",
+"en": "Pagination",
+"es_new": "Paginación"
+},
+{
+"id": "theme-locale",
+"key": "content.pagination.previous",
+"en": "Previous",
+"es_new": "Anterior"
+},
+{
+"id": "theme-locale",
+"key": "content.pagination.next",
+"en": "Next",
+"es_new": "Siguiente"
+},
+{
+"id": "theme-locale",
+"key": "content.pagination.page",
+"en": "Page {{ page }}",
+"es_new": "Página {{ page }}"
+},
+{
+"id": "theme-locale",
+"key": "content.pickup_available_at_html",
+"en": "Pickup available at <b>{{ location }}</b>",
+"es_new": "Retiro disponible en <b>{{ location }}</b>"
+},
+{
+"id": "theme-locale",
+"key": "content.pickup_available_in",
+"en": "Pickup available, {{ pickup_time }}",
+"es_new": "Retiro disponible, {{ pickup_time }}"
+},
+{
+"id": "theme-locale",
+"key": "content.pickup_not_available",
+"en": "Pickup currently not available",
+"es_new": "El retiro no está disponible por ahora"
+},
+{
+"id": "theme-locale",
+"key": "content.pickup_ready_in",
+"en": "{{ pickup_time }}",
+"es_new": "{{ pickup_time }}"
+},
+{
+"id": "theme-locale",
+"key": "content.in_store_available_at_html",
+"en": "In stock at <b>{{ location }}</b>",
+"es_new": "Disponible en <b>{{ location }}</b>"
+},
+{
+"id": "theme-locale",
+"key": "content.in_store_available",
+"en": "In stock in store",
+"es_new": "Disponible en tienda"
+},
+{
+"id": "theme-locale",
+"key": "content.in_store_only",
+"en": "Buy in person at this store. Pickup isn't offered here.",
+"es_new": "Compra en persona en esta tienda. Aquí no ofrecemos retiro."
+},
+{
+"id": "theme-locale",
+"key": "content.in_store_also_available",
+"en": "Also sold in store — you can buy this here in person",
+"es_new": "También se vende en tienda: puedes comprarlo aquí en persona"
+},
+{
+"id": "theme-locale",
+"key": "content.powered_by",
+"en": "This shop will be powered by",
+"es_new": "Esta tienda funcionará con"
+},
+{
+"id": "theme-locale",
+"key": "content.price",
+"en": "Price",
+"es_new": "Precio"
+},
+{
+"id": "theme-locale",
+"key": "content.price_compare_at",
+"en": "Compare at price",
+"es_new": "Precio de comparación"
+},
+{
+"id": "theme-locale",
+"key": "content.price_from",
+"en": "From {{ price }}",
+"es_new": "Desde {{ price }}"
+},
+{
+"id": "theme-locale",
+"key": "content.price_regular",
+"en": "Regular price",
+"es_new": "Precio habitual"
+},
+{
+"id": "theme-locale",
+"key": "content.price_sale",
+"en": "Sale price",
+"es_new": "Precio de oferta"
+},
+{
+"id": "theme-locale",
+"key": "content.price_filter_html",
+"en": "The highest price is {{ price }}",
+"es_new": "El precio más alto es {{ price }}"
+},
+{
+"id": "theme-locale",
+"key": "content.product_image",
+"en": "Product image",
+"es_new": "Imagen del producto"
+},
+{
+"id": "theme-locale",
+"key": "content.product_information",
+"en": "Product information",
+"es_new": "Información del producto"
+},
+{
+"id": "theme-locale",
+"key": "content.product_disclosures",
+"en": "Product disclosures",
+"es_new": "Información legal del producto"
+},
+{
+"id": "theme-locale",
+"key": "content.product_subtotal",
+"en": "Product subtotal",
+"es_new": "Subtotal del producto"
+},
+{
+"id": "theme-locale",
+"key": "content.product_total",
+"en": "Product total",
+"es_new": "Total del producto"
+},
+{
+"id": "theme-locale",
+"key": "content.product_badge_sold_out",
+"en": "Sold out",
+"es_new": "Agotado"
+},
+{
+"id": "theme-locale",
+"key": "content.product_badge_sale",
+"en": "Sale",
+"es_new": "Oferta"
+},
+{
+"id": "theme-locale",
+"key": "content.product_card_placeholder",
+"en": "Product title",
+"es_new": "Título del producto"
+},
+{
+"id": "theme-locale",
+"key": "content.placeholder_image",
+"en": "Placeholder image",
+"es_new": "Imagen de ejemplo"
+},
+{
+"id": "theme-locale",
+"key": "content.quantity",
+"en": "Quantity",
+"es_new": "Cantidad"
+},
+{
+"id": "theme-locale",
+"key": "content.quantity_per_item",
+"en": "/ea",
+"es_new": "/u."
+},
+{
+"id": "theme-locale",
+"key": "content.quick_order_list",
+"en": "Quick order list",
+"es_new": "Lista de pedido rápido"
+},
+{
+"id": "theme-locale",
+"key": "content.recently_viewed_products",
+"en": "Recently viewed",
+"es_new": "Vistos recientemente"
+},
+{
+"id": "theme-locale",
+"key": "content.remove_all",
+"en": "Remove all",
+"es_new": "Eliminar todo"
+},
+{
+"id": "theme-locale",
+"key": "content.remove_all_items_confirmation",
+"en": "Remove all {{ count }} items from your cart?",
+"es_new": "¿Eliminar los {{ count }} productos de tu carrito?"
+},
+{
+"id": "theme-locale",
+"key": "content.remove_one_item_confirmation",
+"en": "Remove 1 item from your cart?",
+"es_new": "¿Eliminar 1 producto de tu carrito?"
+},
+{
+"id": "theme-locale",
+"key": "content.reviews",
+"en": "reviews",
+"es_new": "reseñas"
+},
+{
+"id": "theme-locale",
+"key": "content.read_more",
+"en": "Read more...",
+"es_new": "Leer más..."
+},
+{
+"id": "theme-locale",
+"key": "content.search_input_label",
+"en": "Search",
+"es_new": "Buscar"
+},
+{
+"id": "theme-locale",
+"key": "content.search_input_placeholder",
+"en": "Search",
+"es_new": "Buscar"
+},
+{
+"id": "theme-locale",
+"key": "content.search",
+"en": "Search",
+"es_new": "Buscar"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results",
+"en": "Search results",
+"es_new": "Resultados de búsqueda"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_label",
+"en": "Search results",
+"es_new": "Resultados de búsqueda"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_no_results",
+"en": "No results found for \"{{ terms }}\". Try another search.",
+"es_new": "No se encontraron resultados para \"{{ terms }}\". Prueba con otra búsqueda."
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_no_results_check_spelling",
+"en": "No results found for \"{{ terms }}\". Check the spelling or use a different word or phrase.",
+"es_new": "No se encontraron resultados para \"{{ terms }}\". Revisa la ortografía o usa otra palabra o frase."
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_articles",
+"en": "Blog posts",
+"es_new": "Artículos del blog"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_collections",
+"en": "Collections",
+"es_new": "Colecciones"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_pages",
+"en": "Pages",
+"es_new": "Páginas"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_products",
+"en": "Products",
+"es_new": "Productos"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_products_count.one",
+"en": "{{ count }} product",
+"es_new": "{{ count }} producto"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_products_count.other",
+"en": "{{ count }} products",
+"es_new": "{{ count }} productos"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_resource_queries",
+"en": "Search suggestions",
+"es_new": "Sugerencias de búsqueda"
+},
+{
+"id": "theme-locale",
+"key": "content.total_items",
+"en": "Total items",
+"es_new": "Total de productos"
+},
+{
+"id": "theme-locale",
+"key": "content.variant",
+"en": "Variant",
+"es_new": "Variante"
+},
+{
+"id": "theme-locale",
+"key": "content.variant_total",
+"en": "Variant total",
+"es_new": "Total de la variante"
+},
+{
+"id": "theme-locale",
+"key": "content.view_cart",
+"en": "View cart",
+"es_new": "Ver carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.your_cart",
+"en": "Your cart",
+"es_new": "Tu carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.items_added_to_cart.one",
+"en": "1 item added to cart",
+"es_new": "1 producto agregado al carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.items_added_to_cart.other",
+"en": "{{ count }} items added to cart",
+"es_new": "{{ count }} productos agregados al carrito"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_view_all",
+"en": "View all",
+"es_new": "Ver todo"
+},
+{
+"id": "theme-locale",
+"key": "content.search_results_view_all_button",
+"en": "View all",
+"es_new": "Ver todo"
+},
+{
+"id": "theme-locale",
+"key": "content.seller_note",
+"en": "Special instructions",
+"es_new": "Instrucciones especiales"
+},
+{
+"id": "theme-locale",
+"key": "content.shipping_policy",
+"en": "Shipping calculated at checkout.",
+"es_new": "Envío calculado al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.shipping_policy_html",
+"en": "<a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+"es_new": "<a href=\"{{ link }}\">Envío</a> calculado al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.store_owner_link_html",
+"en": "Are you the store owner? <a href=\"{{ link }}\">Log in here</a>",
+"es_new": "¿Eres el dueño de la tienda? <a href=\"{{ link }}\">Inicia sesión aquí</a>"
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_with_policy_html",
+"en": "Taxes, discounts and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Impuestos, descuentos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_with_policy_with_fees_html",
+"en": "Taxes, discounts, fees and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Impuestos, descuentos, cargos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_html",
+"en": "Taxes and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Impuestos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_with_policy_without_discounts_with_fees_html",
+"en": "Taxes, fees and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Impuestos, cargos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_without_policy",
+"en": "Taxes, discounts and shipping calculated at checkout.",
+"es_new": "Impuestos, descuentos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_without_policy_with_fees",
+"en": "Taxes, discounts, fees and shipping calculated at checkout.",
+"es_new": "Impuestos, descuentos, cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts",
+"en": "Taxes and shipping calculated at checkout.",
+"es_new": "Impuestos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_at_checkout_shipping_at_checkout_without_policy_without_discounts_with_fees",
+"en": "Taxes, fees and shipping calculated at checkout.",
+"es_new": "Impuestos, cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included",
+"en": "Taxes included.",
+"es_new": "Impuestos incluidos."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included_shipping_at_checkout_with_policy_html",
+"en": "Taxes included. Discounts and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Impuestos incluidos. Descuentos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included_shipping_at_checkout_with_policy_with_fees_html",
+"en": "Taxes included. Discounts, fees and <a href=\"{{ link }}\">shipping</a> calculated at checkout.",
+"es_new": "Impuestos incluidos. Descuentos, cargos y <a href=\"{{ link }}\">envío</a> calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included_shipping_at_checkout_with_policy_without_discounts_html",
+"en": "Taxes included. Shipping is calculated at checkout.",
+"es_new": "Impuestos incluidos. El envío se calcula al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included_shipping_at_checkout_without_policy",
+"en": "Taxes included. Discounts and shipping calculated at checkout.",
+"es_new": "Impuestos incluidos. Descuentos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included_shipping_at_checkout_without_policy_with_fees",
+"en": "Taxes included. Discounts, fees and shipping calculated at checkout.",
+"es_new": "Impuestos incluidos. Descuentos, cargos y envío calculados al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.taxes_included_shipping_at_checkout_without_policy_without_discounts",
+"en": "Taxes included. Shipping is calculated at checkout.",
+"es_new": "Impuestos incluidos. El envío se calcula al pagar."
+},
+{
+"id": "theme-locale",
+"key": "content.unavailable",
+"en": "Unavailable",
+"es_new": "No disponible"
+},
+{
+"id": "theme-locale",
+"key": "content.use_fewer_filters_html",
+"en": "Try using fewer filters, or <a class=\"{{ class }}\" href=\"{{ link }}\">clear all filters</a>.",
+"es_new": "Prueba con menos filtros o <a class=\"{{ class }}\" href=\"{{ link }}\">borra todos los filtros</a>."
+},
+{
+"id": "theme-locale",
+"key": "content.view_more_details",
+"en": "View more details",
+"es_new": "Ver más detalles"
+},
+{
+"id": "theme-locale",
+"key": "content.volume_pricing_available",
+"en": "Volume pricing available",
+"es_new": "Precios por volumen disponibles"
+},
+{
+"id": "theme-locale",
+"key": "content.volume_pricing",
+"en": "Volume pricing",
+"es_new": "Precios por volumen"
+},
+{
+"id": "theme-locale",
+"key": "content.at_price_each",
+"en": "at {{ price }}/ea",
+"es_new": "a {{ price }}/u."
+},
+{
+"id": "theme-locale",
+"key": "content.each",
+"en": "{{ price }}/ea",
+"es_new": "{{ price }}/u."
+},
+{
+"id": "theme-locale",
+"key": "content.each_abbreviation",
+"en": "ea",
+"es_new": "u."
+},
+{
+"id": "theme-locale",
+"key": "content.price_at",
+"en": "at",
+"es_new": "a"
+},
+{
+"id": "theme-locale",
+"key": "content.price_range",
+"en": "Price range",
+"es_new": "Rango de precios"
+},
+{
+"id": "theme-locale",
+"key": "content.your_cart_is_empty",
+"en": "Your cart is empty",
+"es_new": "Tu carrito está vacío"
+},
+{
+"id": "theme-locale",
+"key": "content.product_count",
+"en": "Product count",
+"es_new": "Cantidad de productos"
+},
+{
+"id": "theme-locale",
+"key": "content.errors",
+"en": "Errors",
+"es_new": "Errores"
+},
+{
+"id": "theme-locale",
+"key": "content.wrong_password",
+"en": "Wrong password",
+"es_new": "Contraseña incorrecta"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_send_to",
+"en": "Send to",
+"es_new": "Enviar a"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_email_label",
+"en": "Recipient’s email",
+"es_new": "Correo electrónico del destinatario"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_email_label_my_email",
+"en": "My email",
+"es_new": "Mi correo electrónico"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_email_address",
+"en": "Recipient email address",
+"es_new": "Dirección de correo electrónico del destinatario"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_name_label",
+"en": "Recipient name (optional)",
+"es_new": "Nombre del destinatario (opcional)"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_message",
+"en": "Message (optional)",
+"es_new": "Mensaje (opcional)"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_characters_used",
+"en": "{{ used_chars }}/{{ max_chars }} characters used",
+"es_new": "{{ used_chars }}/{{ max_chars }} caracteres usados"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_send_on",
+"en": "YYYY-MM-DD",
+"es_new": "AAAA-MM-DD"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_send_on_label",
+"en": "Send on (optional)",
+"es_new": "Enviar el (opcional)"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_fields_visible",
+"en": "Recipient form fields are now visible",
+"es_new": "Los campos del destinatario ahora están visibles"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_fields_hidden",
+"en": "Recipient form fields are now hidden",
+"es_new": "Los campos del destinatario ahora están ocultos"
+},
+{
+"id": "theme-locale",
+"key": "content.recipient_form_error",
+"en": "There was an error with the form submission",
+"es_new": "Hubo un error al enviar el formulario"
+},
+{
+"id": "theme-locale",
+"key": "content.product_custom_property_character_count",
+"en": "{{ used_chars }}/{{ max_chars }} characters used",
+"es_new": "{{ used_chars }}/{{ max_chars }} caracteres usados"
+},
+{
+"id": "theme-locale",
+"key": "fields.separator",
+"en": "to",
+"es_new": "a"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.how_to_use_gift_card",
+"en": "Use the gift card code online or QR code in-store",
+"es_new": "Usa el código de la tarjeta de regalo en línea o el código QR en la tienda"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.title",
+"en": "Here's your {{ value }} gift card balance for {{ shop }}!",
+"es_new": "¡Este es el saldo de {{ value }} de tu tarjeta de regalo para {{ shop }}!"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.subtext",
+"en": "Your gift card",
+"es_new": "Tu tarjeta de regalo"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.shop_link",
+"en": "Visit online store",
+"es_new": "Visitar la tienda en línea"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.add_to_apple_wallet",
+"en": "Add to Apple Wallet",
+"es_new": "Agregar a Apple Wallet"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.qr_image_alt",
+"en": "QR code — scan to redeem gift card",
+"es_new": "Código QR: escanéalo para canjear la tarjeta de regalo"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.copy_code",
+"en": "Copy gift card code",
+"es_new": "Copiar código de la tarjeta de regalo"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.expiration_date_html",
+"en": "Expires <bdi>{{ expires_on }}</bdi>",
+"es_new": "Vence el <bdi>{{ expires_on }}</bdi>"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.copy_code_success",
+"en": "Code copied successfully",
+"es_new": "Código copiado"
+},
+{
+"id": "theme-locale",
+"key": "gift_cards.issued.expired",
+"en": "Expired",
+"es_new": "Vencida"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.password",
+"en": "Password",
+"es_new": "Contraseña"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.search",
+"en": "Search",
+"es_new": "Buscar"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.product_title",
+"en": "Product title",
+"es_new": "Título del producto"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.collection_title",
+"en": "Collection title",
+"es_new": "Título de la colección"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.blog_posts",
+"en": "Blog posts",
+"es_new": "Artículos del blog"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.blog_post_title",
+"en": "Title",
+"es_new": "Título"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.blog_post_author",
+"en": "Author",
+"es_new": "Autor"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.blog_post_date",
+"en": "Date",
+"es_new": "Fecha"
+},
+{
+"id": "theme-locale",
+"key": "placeholders.blog_post_description",
+"en": "An excerpt of your blog post's content",
+"es_new": "Un extracto del contenido de tu artículo del blog"
+},
+{
+"id": "theme-locale",
+"key": "products.product.add_to_cart",
+"en": "Add to cart",
+"es_new": "Agregar al carrito"
+},
+{
+"id": "theme-locale",
+"key": "products.product.adding_to_cart",
+"en": "Adding...",
+"es_new": "Agregando..."
+},
+{
+"id": "theme-locale",
+"key": "products.product.added_to_cart",
+"en": "Added to cart",
+"es_new": "Agregado al carrito"
+},
+{
+"id": "theme-locale",
+"key": "products.product.add_to_cart_error",
+"en": "Error adding to cart",
+"es_new": "Error al agregar al carrito"
+},
+{
+"id": "theme-locale",
+"key": "products.product.quantity_error_max",
+"en": "This item has a maximum of {{ maximum }}",
+"es_new": "Este producto tiene un máximo de {{ maximum }}"
+},
+{
+"id": "theme-locale",
+"key": "products.product.sold_out",
+"en": "Sold out",
+"es_new": "Agotado"
+},
+{
+"id": "theme-locale",
+"key": "products.product.unavailable",
+"en": "Unavailable",
+"es_new": "No disponible"
+},
+{
+"id": "theme-locale",
+"key": "products.product.quantity",
+"en": "Quantity",
+"es_new": "Cantidad"
+},
+{
+"id": "theme-locale",
+"key": "products.product.quantity_increments",
+"en": "Increments of {{ increment }}",
+"es_new": "Incrementos de {{ increment }}"
+},
+{
+"id": "theme-locale",
+"key": "products.product.quantity_minimum",
+"en": "Minimum of {{ minimum }}",
+"es_new": "Mínimo de {{ minimum }}"
+},
+{
+"id": "theme-locale",
+"key": "products.product.quantity_maximum",
+"en": "Maximum of {{ maximum }}",
+"es_new": "Máximo de {{ maximum }}"
+},
+{
+"id": "theme-locale",
+"key": "products.product.in_cart",
+"en": "in cart",
+"es_new": "en el carrito"
+},
+{
+"id": "theme-locale",
+"key": "products.product.default_title",
+"en": "Default Title",
+"es_new": "Título predeterminado"
+},
+{
+"id": "theme-locale",
+"key": "products.product.sticky_add_to_cart",
+"en": "Quick add to cart bar",
+"es_new": "Barra rápida para agregar al carrito"
+}
+]
