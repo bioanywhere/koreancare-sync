@@ -1,0 +1,39 @@
+{
+ "_about": "Spanish texts of theme templates whose section settings are stored in the template (translations/page_texts.py). Keyed by template, then setting id; English text is the theme default.",
+ "page.ingredients-index": {
+  "heading": "Ingredientes de la A a la Z",
+  "intro": "Todos los ingredientes de nuestros productos, en un solo lugar. Busca por nombre o elige una letra y abre un ingrediente para ver qué es y qué productos lo contienen. Mostramos el nombre común en español y, debajo, el nombre INCI, que es el nombre oficial que aparece en las etiquetas.",
+  "count_text": "[count] ingredientes",
+  "search_label": "Buscar ingredientes",
+  "placeholder": "Escribe un nombre, por ejemplo niacinamida",
+  "letters_label": "Ir a una letra",
+  "other_label": "0–9 y otros",
+  "status_letter": "[count] ingredientes en la [letter]",
+  "status_search": "[count] ingredientes coinciden con «[query]»",
+  "more_text": "Se muestran los primeros [shown]. Sigue escribiendo para afinar la búsqueda.",
+  "empty_text": "Ningún ingrediente coincide con «[query]». Revisa la ortografía o prueba con una palabra más corta.",
+  "error_text": "No se pudo cargar la lista de ingredientes. Vuelve a cargar la página o usa el buscador de la tienda.",
+  "noscript_text": "Esta lista necesita JavaScript. Usa el buscador de la tienda",
+  "products_text": "(productos: [count])"
+ },
+ "metaobject/ingredient": {
+  "index_label": "Todos los ingredientes de la A a la Z",
+  "inci_label": "Nombre INCI (oficial)",
+  "synonyms_label": "También aparece como",
+  "functions_label": "Función en la fórmula (clasificación de la UE)",
+  "cas_label": "Número CAS",
+  "source_note": "Fuente: inventario de ingredientes cosméticos CosIng de la UE, complementado con conocimiento general de la industria cosmética; esta información no constituye consejo médico.",
+  "concerns_label": "Se usa a menudo para",
+  "skin_types_label": "Tipos de piel",
+  "shop_label": "Comprar productos con [name]",
+  "products_heading": "Productos con [name]",
+  "products_count_text": "[count] productos",
+  "products_count_one": "1 producto",
+  "products_partial_text": "Se muestran los [shown] más recientes de [count]",
+  "see_all_label": "Ver todos los productos con [name]",
+  "pages_label": "Páginas de productos",
+  "page_label": "Página [page]",
+  "prev_label": "Página anterior",
+  "next_label": "Página siguiente"
+ }
+}
