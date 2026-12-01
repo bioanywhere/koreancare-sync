@@ -54,3 +54,8 @@ the ingredient page heading is the Spanish name, with the INCI name in the facts
   machine translations of these broke theme logic. Variant (shade) names keep the brand's wording (`remove.py`).
 - `dump.py` exports content of a resource type for review; `apply.py` registers translations.
 - Not yet retranslated: product descriptions (body_html, 3,333 products) and Shopify notification emails.
+
+## Seoul & Soul in Spanish (`seoul_es.py`, `seoul_es.json`)
+The page's content is one JSON shop metafield (bp_seoul.content, from seoul-soul/build_content.py). `seoul_es.json`
+holds the Spanish of every text (by JSON path, and by English text as a fallback); `seoul_es.py` registers the Spanish
+translation of the metafield. Run it after build_content.py; new English texts stay English and are reported.
