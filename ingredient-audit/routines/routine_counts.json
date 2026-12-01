@@ -47,14 +47,14 @@
   "dry": 0,
   "dull": 0,
   "lines": 0,
-  "oily": 0,
+  "oily": 1,
   "sens": 0
  },
  "mists": {
   "all": 34,
   "blem": 0,
   "dry": 20,
-  "dull": 4,
+  "dull": 5,
   "lines": 2,
   "oily": 0,
   "sens": 8
@@ -67,46 +67,46 @@
  },
  "routine-cleanse": {
   "all": 267,
-  "blem": 23,
-  "dry": 30,
-  "dull": 9,
+  "blem": 31,
+  "dry": 33,
+  "dull": 16,
   "lines": 6,
-  "oily": 31,
-  "sens": 51
+  "oily": 49,
+  "sens": 56
  },
  "routine-creams": {
   "all": 409,
-  "blem": 14,
-  "dry": 250,
-  "dull": 50,
-  "lines": 66,
-  "oily": 13,
-  "sens": 119
+  "blem": 16,
+  "dry": 263,
+  "dull": 59,
+  "lines": 85,
+  "oily": 15,
+  "sens": 125
  },
  "routine-essence": {
   "all": 73,
   "blem": 2,
-  "dry": 27,
-  "dull": 7,
-  "lines": 10,
-  "oily": 3,
-  "sens": 9
+  "dry": 37,
+  "dull": 14,
+  "lines": 20,
+  "oily": 5,
+  "sens": 12
  },
  "routine-eye-care": {
   "all": 74,
   "blem": 0,
-  "dry": 36,
-  "dull": 11,
-  "lines": 32,
+  "dry": 43,
+  "dull": 17,
+  "lines": 49,
   "oily": 0,
   "sens": 7
  },
  "routine-face-oils": {
   "all": 13,
   "blem": 0,
-  "dry": 3,
+  "dry": 5,
   "dull": 3,
-  "lines": 1,
+  "lines": 2,
   "oily": 0,
   "sens": 0
  },
@@ -114,15 +114,15 @@
   "all": 93,
   "blem": 3,
   "dry": 10,
-  "dull": 3,
+  "dull": 4,
   "lines": 2,
-  "oily": 15,
+  "oily": 22,
   "sens": 16
  },
  "routine-lip-care": {
   "all": 50,
   "blem": 0,
-  "dry": 14,
+  "dry": 23,
   "dull": 13,
   "lines": 3,
   "oily": 0,
@@ -131,65 +131,65 @@
  "routine-lotions": {
   "all": 109,
   "blem": 4,
-  "dry": 74,
-  "dull": 9,
-  "lines": 13,
+  "dry": 86,
+  "dull": 11,
+  "lines": 22,
   "oily": 3,
-  "sens": 17
+  "sens": 19
  },
  "routine-moisturise": {
   "all": 610,
-  "blem": 19,
-  "dry": 356,
-  "dull": 79,
-  "lines": 92,
-  "oily": 16,
-  "sens": 145
+  "blem": 21,
+  "dry": 394,
+  "dull": 93,
+  "lines": 122,
+  "oily": 18,
+  "sens": 153
  },
  "routine-protect": {
   "all": 212,
   "blem": 4,
-  "dry": 33,
-  "dull": 37,
-  "lines": 5,
-  "oily": 7,
-  "sens": 58
+  "dry": 47,
+  "dull": 44,
+  "lines": 14,
+  "oily": 11,
+  "sens": 69
  },
  "routine-second-cleanse": {
   "all": 174,
-  "blem": 20,
-  "dry": 20,
-  "dull": 6,
+  "blem": 28,
+  "dry": 23,
+  "dull": 12,
   "lines": 4,
-  "oily": 16,
-  "sens": 35
+  "oily": 27,
+  "sens": 40
  },
  "routine-serums": {
   "all": 486,
-  "blem": 18,
-  "dry": 218,
-  "dull": 131,
-  "lines": 102,
-  "oily": 33,
-  "sens": 164
+  "blem": 21,
+  "dry": 235,
+  "dull": 155,
+  "lines": 125,
+  "oily": 39,
+  "sens": 169
  },
  "routine-sleeping-masks": {
   "all": 29,
   "blem": 1,
-  "dry": 15,
-  "dull": 4,
-  "lines": 9,
+  "dry": 17,
+  "dull": 7,
+  "lines": 10,
   "oily": 0,
   "sens": 7
  },
  "routine-spot-care": {
   "all": 38,
-  "blem": 19,
+  "blem": 22,
   "dry": 8,
   "dull": 3,
   "lines": 2,
-  "oily": 4,
-  "sens": 23
+  "oily": 5,
+  "sens": 24
  },
  "routine-starter-sets": {
   "all": 19
@@ -197,56 +197,56 @@
  "routine-sun-cream": {
   "all": 171,
   "blem": 3,
-  "dry": 30,
-  "dull": 37,
-  "lines": 4,
-  "oily": 5,
-  "sens": 47
+  "dry": 42,
+  "dull": 44,
+  "lines": 12,
+  "oily": 7,
+  "sens": 58
  },
  "routine-sun-sticks": {
   "all": 35,
   "blem": 1,
-  "dry": 3,
+  "dry": 5,
   "dull": 0,
-  "lines": 1,
-  "oily": 2,
+  "lines": 2,
+  "oily": 4,
   "sens": 11
  },
  "routine-tone": {
   "all": 405,
-  "blem": 17,
-  "dry": 185,
-  "dull": 64,
-  "lines": 33,
-  "oily": 25,
-  "sens": 109
+  "blem": 19,
+  "dry": 218,
+  "dull": 85,
+  "lines": 54,
+  "oily": 31,
+  "sens": 120
  },
  "routine-toner-pads": {
   "all": 96,
   "blem": 6,
-  "dry": 39,
-  "dull": 21,
-  "lines": 8,
-  "oily": 12,
-  "sens": 39
+  "dry": 42,
+  "dull": 24,
+  "lines": 9,
+  "oily": 13,
+  "sens": 40
  },
  "routine-toners": {
   "all": 202,
-  "blem": 9,
-  "dry": 99,
-  "dull": 32,
-  "lines": 13,
-  "oily": 10,
-  "sens": 53
+  "blem": 11,
+  "dry": 119,
+  "dull": 42,
+  "lines": 23,
+  "oily": 13,
+  "sens": 60
  },
  "routine-treat": {
   "all": 598,
-  "blem": 37,
-  "dry": 262,
-  "dull": 145,
-  "lines": 136,
-  "oily": 37,
-  "sens": 194
+  "blem": 43,
+  "dry": 286,
+  "dull": 175,
+  "lines": 176,
+  "oily": 44,
+  "sens": 200
  },
  "sun-cushion": {
   "all": 6,
@@ -259,17 +259,17 @@
  },
  "weekly-care": {
   "all": 412,
-  "blem": 15,
-  "dry": 144,
-  "dull": 83,
-  "lines": 79,
-  "oily": 30,
-  "sens": 131
+  "blem": 18,
+  "dry": 162,
+  "dull": 102,
+  "lines": 94,
+  "oily": 42,
+  "sens": 142
  },
  "weekly-patches": {
   "all": 28,
-  "blem": 1,
-  "dry": 8,
+  "blem": 3,
+  "dry": 9,
   "dull": 12,
   "lines": 14,
   "oily": 0,
@@ -281,25 +281,25 @@
   "dry": 0,
   "dull": 5,
   "lines": 0,
-  "oily": 8,
-  "sens": 8
+  "oily": 10,
+  "sens": 9
  },
  "weekly-sheet-masks": {
   "all": 278,
-  "blem": 8,
-  "dry": 123,
-  "dull": 57,
-  "lines": 60,
-  "oily": 9,
-  "sens": 105
+  "blem": 9,
+  "dry": 135,
+  "dull": 70,
+  "lines": 72,
+  "oily": 11,
+  "sens": 112
  },
  "weekly-wash-off-masks": {
   "all": 60,
   "blem": 4,
-  "dry": 13,
-  "dull": 9,
-  "lines": 5,
-  "oily": 13,
-  "sens": 15
+  "dry": 18,
+  "dull": 15,
+  "lines": 8,
+  "oily": 21,
+  "sens": 18
  }
 }
