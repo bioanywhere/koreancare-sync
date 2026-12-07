@@ -1,8 +1,8 @@
 {
- "variants": 4274,
+ "variants": 4273,
  "products": 3401,
  "variant_status": {
-  "ok": 4149,
+  "ok": 4148,
   "n/a": 120,
   "unknown": 5
  },
@@ -10,15 +10,15 @@
   "option": 2584,
   "research": 331,
   "variant": 40,
-  "title": 1189,
+  "title": 1188,
   "description": 5
  },
  "variant_confidence": {
-  "high": 3819,
+  "high": 3818,
   "medium": 330
  },
  "packaging": {
-  "single": 3911,
+  "single": 3910,
   "refill-included": 24,
   "multipack": 193,
   "kit": 21
