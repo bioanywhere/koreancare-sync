@@ -15,10 +15,13 @@ import argparse, collections, datetime, hashlib, json, os, re, sys, time, traceb
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from dirlib import http, match, normalize as N  # noqa: E402
-from connectors import asocolderma, doctoralia, faculty  # noqa: E402
+from connectors import agendamedica, asocolderma, doctoralia, faculty, minsalud  # noqa: E402
+from dirlib import registry  # noqa: E402
 
 DATA = os.environ.get("KC_DIR_DATA", os.path.join(HERE, "data"))
-CONNECTORS = {"asocolderma": asocolderma, "doctoralia": doctoralia, "faculty": faculty}
+CONNECTORS = {"asocolderma": asocolderma, "doctoralia": doctoralia, "faculty": faculty,
+              "agendamedica": agendamedica, "minsalud": minsalud}
+WHOLE = {"faculty", "agendamedica", "minsalud"}  # connectors that yield all their records from records()
 
 
 def _p(*a):
@@ -112,10 +115,19 @@ def sync(source, mode, max_n=None, dry=False, only=None):
     seen = set()
     err = None
     try:
-        if source == "faculty":
-            for r in conn.records(max_age_days=max_age):
+        if source in WHOLE:
+            extra = collections.Counter()
+            gen = conn.records(max_age_days=max_age) if source == "faculty" else conn.records(max_age_days=max_age, stats=extra)
+            for r in gen:
                 stats[upsert(source, recs, r, run_id, dry)] += 1
                 seen.add(r["ext_id"])
+            stats.update({k: v for k, v in extra.items() if isinstance(v, int)})
+            if source != "faculty" and not max_n:  # a complete pass: anything not seen is gone from the source
+                for k, r in list(recs.items()):
+                    if k not in seen and not r.get("gone"):
+                        stats[upsert(source, recs, dict(r, gone=True, fetched_at=time.time()), run_id, dry)] += 1
+            if extra.get("truncated"):
+                append("truncated.jsonl", {"run": run_id, "source": source, "queries": extra["truncated"]})
         else:
             start = st.get("cursor_page", 0 if source == "asocolderma" else 1) if st.get("status") == "interrupted" else (0 if source == "asocolderma" else 1)
             items = [(0, {"slug": only})] if only else conn.discover(max_age_days=None if mode == "incremental" else 0, start_page=start)
@@ -204,7 +216,13 @@ def consolidate(write=True, records=None):
     for r, pid in sorted(ids.items()):
         sticky[pid].append(r)
     distinct_pairs = load_json("distinct.json", [])  # [[ref, ref], ...] decided in the admin
-    people, cands, merges = match.consolidate(records, sticky=list(sticky.values()), distinct=distinct_pairs)
+    # Official registry records (no city or contacts) are linked by their own deterministic pass, then everything
+    # is consolidated together with those links kept as sticky groups (dirlib/registry.py).
+    others = [r for r in records if r["source"] not in registry.REGISTRIES]
+    base, _, _ = match.consolidate(others, sticky=list(sticky.values()), distinct=distinct_pairs)
+    links, reg_cands = registry.attach(base, [r for r in records if r["source"] in registry.REGISTRIES], distinct_pairs)
+    people, cands, merges = match.consolidate(records, sticky=list(sticky.values()) + links, distinct=distinct_pairs)
+    merges += [{"records": g, "why": ["official registry: name and specialty agree, one match"]} for g in links]
     distinct = set()  # pairs are already excluded inside match.consolidate
     for p in people:
         refs = [f"{r['source']}:{r['ext_id']}" for r in p["records"]]
@@ -215,9 +233,12 @@ def consolidate(write=True, records=None):
         for r in refs:
             ids.setdefault(r, p["id"])
     people = [p for p in people if p["id"] not in removed]
-    for p in people:  # only dermatologists are listed; others stay in the data for audit
-        p["listed"] = any(s["value"] == "Dermatology" for s in p["fields"].get("specialties", []))
+    for p in people:  # only dermatologists are listed publicly; every professional is kept with a category
+        specs = {s["value"] for s in p["fields"].get("specialties", [])}
+        p["listed"] = "Dermatology" in specs
+        p["category"] = registry.category(specs)
     by_ref = {f"{r['source']}:{r['ext_id']}": p["id"] for p in people for r in p["records"]}
+    cands = cands + reg_cands
     cands = [dict(c, a=by_ref.get(c["records"][0]), b=by_ref.get(c["records"][1])) for c in cands
              if tuple(sorted((by_ref.get(c["records"][0], ""), by_ref.get(c["records"][1], "")))) not in distinct]
     if write:

@@ -1,22 +1,22 @@
-# Dermatologist directory: coverage (2026-12-11)
+# Dermatologist directory: coverage (2026-12-12)
 
 | Measure | Count |
 |---|---|
-| Unique dermatologists (listed) | 1879 |
-| Excluded: not a dermatologist | 11 |
-| With a professional email | 266 (14%) |
-| With a phone (not shared) | 915 (49%) |
-| With a mobile (possible WhatsApp) | 495 (26%) |
-| With a registration number | 253 (13%) |
-| With coordinates | 1614 (86%) |
-| With a photo | 621 (33%) |
-| With prices | 387 (21%) |
-| Offering video consultation | 265 (14%) |
-| With no contact at all | 876 (47%) |
-| In more than one source | 657 (35%) |
-| With a field conflict between sources | 189 (10%) |
-| Automatic merges this run | 768 |
-| Possible duplicates for review | 227 |
+| Unique dermatologists (listed) | 1983 |
+| Excluded: not a dermatologist | 3254 |
+| With a professional email | 313 (16%) |
+| With a phone (not shared) | 940 (47%) |
+| With a mobile (possible WhatsApp) | 518 (26%) |
+| With a registration number | 254 (13%) |
+| With coordinates | 1431 (72%) |
+| With a photo | 600 (30%) |
+| With prices | 388 (20%) |
+| Offering video consultation | 266 (13%) |
+| With no contact at all | 945 (48%) |
+| In more than one source | 1340 (68%) |
+| With a field conflict between sources | 290 (15%) |
+| Automatic merges this run | 2139 |
+| Possible duplicates for review | 84 |
 
 ## Source records
 
@@ -25,61 +25,77 @@
 | asocolderma | 1252 | 0 |
 | doctoralia | 1350 | 0 |
 | faculty | 17 | 0 |
+| agendamedica | 674 | 0 |
+| minsalud | 4273 | 0 |
 
 ## People by source combination
 
 | Sources | People |
 |---|---|
-| asocolderma + doctoralia | 645 |
-| doctoralia | 628 |
-| asocolderma | 594 |
-| asocolderma + doctoralia + faculty | 11 |
-| asocolderma + faculty | 1 |
+| asocolderma + doctoralia + minsalud | 701 |
+| minsalud | 334 |
+| asocolderma + minsalud | 307 |
+| doctoralia + minsalud | 189 |
+| doctoralia | 187 |
+| asocolderma | 114 |
+| asocolderma + doctoralia | 64 |
+| agendamedica + asocolderma + doctoralia + minsalud | 38 |
+| agendamedica + doctoralia + minsalud | 11 |
+| asocolderma + doctoralia + faculty + minsalud | 11 |
+| agendamedica + asocolderma + minsalud | 10 |
+| agendamedica | 8 |
+| agendamedica + minsalud | 2 |
+| faculty + minsalud | 2 |
+| asocolderma + faculty + minsalud | 1 |
+| agendamedica + faculty + minsalud | 1 |
+| agendamedica + asocolderma | 1 |
+| agendamedica + asocolderma + doctoralia | 1 |
+| agendamedica + doctoralia | 1 |
 
 ## Cities (top 30)
 
 | City | Dermatologists |
 |---|---|
-| Bogotá | 515 |
-| Medellín | 322 |
-| (no city) | 181 |
-| Cali | 177 |
-| Barranquilla | 113 |
-| Cartagena | 45 |
-| Bucaramanga | 39 |
-| Pereira | 38 |
-| Villavicencio | 28 |
-| Ibagué | 26 |
-| Manizales | 25 |
-| Pasto | 20 |
-| Cúcuta | 20 |
-| Armenia | 18 |
-| Floridablanca | 18 |
-| Valledupar | 17 |
+| (no city) | 474 |
+| Bogotá | 454 |
+| Medellín | 289 |
+| Cali | 162 |
+| Barranquilla | 98 |
+| Cartagena | 37 |
+| Pereira | 35 |
+| Bucaramanga | 34 |
+| Villavicencio | 25 |
+| Manizales | 23 |
+| Ibagué | 22 |
+| Cúcuta | 18 |
+| Armenia | 17 |
+| Pasto | 17 |
 | Tunja | 17 |
-| Sincelejo | 15 |
+| Valledupar | 16 |
 | Neiva | 15 |
+| Floridablanca | 15 |
 | Montería | 14 |
-| Rionegro | 14 |
-| Tuluá | 12 |
-| Popayán | 12 |
+| Popayán | 13 |
 | Palmira | 12 |
-| Santa Marta | 11 |
+| Tuluá | 11 |
+| Sincelejo | 10 |
 | Cajica | 10 |
-| Riohacha | 8 |
-| Buga | 8 |
-| Yopal | 7 |
+| Santa Marta | 9 |
+| Rionegro | 8 |
 | Envigado | 7 |
+| Riohacha | 6 |
+| Yopal | 6 |
+| Buga | 5 |
 
-88 distinct cities in all.
+87 distinct cities in all.
 
 ## Latest runs
 
 | Run | Mode | Seconds | Result |
 |---|---|---|---|
-| 20261211T184837-asocolderma | incremental | 0 | {'same': 40} |
-| 20261211T185634-asocolderma | full | 185 | {'new': 20, 'same': 40} |
-| 20261211T190016-asocolderma | full | 3813 | {'new': 1192, 'same': 63} |
-| 20261211T185634-doctoralia | full | 4173 | {'new': 1330, 'same': 21} |
-| 20261211T200612-faculty | incremental | 0 | {'same': 17} |
-| 20261211T200733-doctoralia | incremental | 7 | {'changed': 11, 'same': 1340} |
+| 20261212T110833-doctoralia | incremental | 12 | {'changed': 1350, 'same': 1} |
+| 20261212T123956-minsalud | full | 0 | BLOCKED: robots.txt disallows https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/TH/listado-de-profesionales-aplicacion-de-sustancias-modelantes-permitidas.pdf. Use the partner access route; no workaround attempted. |
+| 20261212T124041-agendamedica | full | 917 | {'new': 127, 'skipped_no_person_name': 2, 'skipped_organization': 27, 'truncated_searches': 1} |
+| 20261212T132653-minsalud | full | 4 | {'new': 4273, 'rows_in_pdf': 4273} |
+| 20261212T125608-agendamedica | incremental | 5148 | {'cards_found': 938, 'new': 547, 'same': 127, 'skipped_no_person_name': 4, 'skipped_organization': 260, 'truncated_searches': 3} |
+| 20261212T142229-agendamedica | incremental | 1 | {'cards_found': 938, 'changed': 1, 'same': 673, 'skipped_no_person_name': 4, 'skipped_organization': 260} |

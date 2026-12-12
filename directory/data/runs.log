@@ -12,3 +12,8 @@
 {"error": null, "mode": "incremental", "run": "20261211T200612-faculty", "seconds": 0, "source": "faculty", "stats": {"same": 17}}
 {"error": null, "mode": "incremental", "run": "20261211T200733-doctoralia", "seconds": 7, "source": "doctoralia", "stats": {"changed": 11, "same": 1340}}
 {"error": null, "mode": "incremental", "run": "20261212T110833-doctoralia", "seconds": 12, "source": "doctoralia", "stats": {"changed": 1350, "same": 1}}
+{"error": "BLOCKED: robots.txt disallows https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/TH/listado-de-profesionales-aplicacion-de-sustancias-modelantes-permitidas.pdf. Use the partner access route; no workaround attempted.", "mode": "full", "run": "20261212T123956-minsalud", "seconds": 0, "source": "minsalud", "stats": {}}
+{"error": null, "mode": "full", "run": "20261212T124041-agendamedica", "seconds": 917, "source": "agendamedica", "stats": {"new": 127, "skipped_no_person_name": 2, "skipped_organization": 27, "truncated_searches": 1}}
+{"error": null, "mode": "full", "run": "20261212T132653-minsalud", "seconds": 4, "source": "minsalud", "stats": {"new": 4273, "rows_in_pdf": 4273}}
+{"error": null, "mode": "incremental", "run": "20261212T125608-agendamedica", "seconds": 5148, "source": "agendamedica", "stats": {"cards_found": 938, "new": 547, "same": 127, "skipped_no_person_name": 4, "skipped_organization": 260, "truncated_searches": 3}}
+{"error": null, "mode": "incremental", "run": "20261212T142229-agendamedica", "seconds": 1, "source": "agendamedica", "stats": {"cards_found": 938, "changed": 1, "same": 673, "skipped_no_person_name": 4, "skipped_organization": 260}}

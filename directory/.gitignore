@@ -2,3 +2,4 @@ cache/
 data/testcases_result.json
 *.tmp
 data/*.out
+data/private/

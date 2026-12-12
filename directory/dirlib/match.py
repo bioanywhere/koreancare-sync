@@ -12,7 +12,8 @@ A phone or email seen on records with different names is marked shared automatic
 import collections, difflib, hashlib, json
 from dirlib import normalize as N
 
-PRIORITY = {"self": 0, "reviewer": 0, "asocolderma": 1, "doctoralia": 2, "faculty": 3, "patient": 4}
+PRIORITY = {"self": 0, "reviewer": 0, "asocolderma": 1, "doctoralia": 2, "agendamedica": 3, "faculty": 3, "patient": 4,
+            "minsalud": 5}  # the official list has legal names in capitals; other sources name people better
 
 
 def _keys(r):
@@ -63,6 +64,8 @@ HOMONYMS = set()  # name keys seen more than once inside one source (set by cons
 
 
 def _pair(a, b):
+    if "minsalud" in (a["source"], b["source"]):
+        return None, []  # official registry records are linked by dirlib/registry.attach, never by name alone here
     fa, fb = a.get("fields", {}), b.get("fields", {})
     ra, rb = fa.get("registration"), fb.get("registration")
     if ra and rb and ra != rb:
@@ -172,7 +175,8 @@ def _person(recs):
         if len(by) > 1:
             conflicts.append({"field": field, "values": {k: [s for s, _ in v] for k, v in by.items()},
                               "chosen": best[0][1]})
-    for f in ("registration", "rating", "profile_text"):
+    for f in ("registration", "rating", "profile_text", "rethus_profile", "rethus_act_date", "sanctions", "official_list",
+              "specialty_text"):
         pick(f)
     pick("city", N.city_key)
     pick("coords", lambda c: [round(c[0], 3), round(c[1], 3)])

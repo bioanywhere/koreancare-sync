@@ -1,4 +1,9 @@
 {
+ "agendamedica": {
+  "last_good": "20261212T142229-agendamedica",
+  "last_mode": "incremental",
+  "last_run": "20261212T142229-agendamedica"
+ },
  "asocolderma": {
   "cursor_page": 20,
   "last_good": "20261211T190016-asocolderma",
@@ -17,5 +22,10 @@
   "last_good": "20261211T200612-faculty",
   "last_mode": "incremental",
   "last_run": "20261211T200612-faculty"
+ },
+ "minsalud": {
+  "last_good": "20261212T132653-minsalud",
+  "last_mode": "full",
+  "last_run": "20261212T132653-minsalud"
  }
 }
