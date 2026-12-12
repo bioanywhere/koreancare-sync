@@ -1,0 +1,5 @@
+{
+ "asocolderma": {"enabled": true, "incremental": "daily", "full": "sunday", "refetch_after_days": 7},
+ "doctoralia":  {"enabled": true, "incremental": "daily", "full": "sunday", "refetch_after_days": 7},
+ "faculty":     {"enabled": true, "incremental": "weekly", "full": "monthly", "refetch_after_days": 30}
+}

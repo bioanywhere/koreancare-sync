@@ -1,0 +1,21 @@
+{
+ "asocolderma": {
+  "cursor_page": 20,
+  "last_good": "20261211T190016-asocolderma",
+  "last_mode": "full",
+  "last_run": "20261211T190016-asocolderma",
+  "status": "complete"
+ },
+ "doctoralia": {
+  "cursor_page": 73,
+  "last_good": "20261211T200733-doctoralia",
+  "last_mode": "incremental",
+  "last_run": "20261211T200733-doctoralia",
+  "status": "complete"
+ },
+ "faculty": {
+  "last_good": "20261211T200612-faculty",
+  "last_mode": "incremental",
+  "last_run": "20261211T200612-faculty"
+ }
+}

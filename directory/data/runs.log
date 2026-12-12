@@ -1,0 +1,13 @@
+{"error": null, "mode": "incremental", "run": "20261211T184236-asocolderma", "seconds": 124, "source": "asocolderma", "stats": {"new": 40}}
+{"error": null, "mode": "incremental", "run": "20261211T184441-doctoralia", "seconds": 3, "source": "doctoralia", "stats": {}}
+{"error": null, "mode": "incremental", "run": "20261211T184445-faculty", "seconds": 0, "source": "faculty", "stats": {"new": 17}}
+{"error": null, "mode": "incremental", "run": "20261211T184509-asocolderma", "seconds": 3, "source": "asocolderma", "stats": {"same": 40}}
+{"error": null, "mode": "incremental", "run": "20261211T184514-doctoralia", "seconds": 62, "source": "doctoralia", "stats": {"new": 20}}
+{"error": null, "mode": "incremental", "run": "20261211T184734-asocolderma", "seconds": 0, "source": "asocolderma", "stats": {"changed": 5, "same": 35}}
+{"error": null, "mode": "incremental", "run": "20261211T184735-doctoralia", "seconds": 0, "source": "doctoralia", "stats": {"changed": 20}}
+{"error": null, "mode": "incremental", "run": "20261211T184837-asocolderma", "seconds": 0, "source": "asocolderma", "stats": {"same": 40}}
+{"error": null, "mode": "full", "run": "20261211T185634-asocolderma", "seconds": 185, "source": "asocolderma", "stats": {"new": 20, "same": 40}}
+{"error": null, "mode": "full", "run": "20261211T190016-asocolderma", "seconds": 3813, "source": "asocolderma", "stats": {"new": 1192, "same": 63}}
+{"error": null, "mode": "full", "run": "20261211T185634-doctoralia", "seconds": 4173, "source": "doctoralia", "stats": {"new": 1330, "same": 21}}
+{"error": null, "mode": "incremental", "run": "20261211T200612-faculty", "seconds": 0, "source": "faculty", "stats": {"same": 17}}
+{"error": null, "mode": "incremental", "run": "20261211T200733-doctoralia", "seconds": 7, "source": "doctoralia", "stats": {"changed": 11, "same": 1340}}

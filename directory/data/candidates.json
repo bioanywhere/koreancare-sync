@@ -1,0 +1,2722 @@
+[
+ {
+  "a": "dir-a116842ed4",
+  "b": "dir-9fee3a83fe",
+  "records": [
+   "asocolderma:dermatologo-adelita-vargas",
+   "doctoralia:adela-vargas-cuellar"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a332bc124e",
+  "b": "dir-c2b81e8618",
+  "records": [
+   "asocolderma:dermatologo-carlos-alberto-ceron-gomez",
+   "doctoralia:carlos-alberto-ceron-gomez-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Popayán / Cali"
+  ]
+ },
+ {
+  "a": "dir-93f82926f8",
+  "b": "dir-1893a7db45",
+  "records": [
+   "asocolderma:dermatologo-gilma-stella-montemayor-gomez",
+   "doctoralia:gilma-montemayor-gomez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d8f64b7365",
+  "b": "dir-16548416e0",
+  "records": [
+   "asocolderma:dermatologo-jorge-calderon",
+   "doctoralia:jorge-enrique-calderon-gomez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-1e8d5d787e",
+  "b": "dir-0b7f1b2dba",
+  "records": [
+   "asocolderma:dermatologo-liliana-gomez-pradilla",
+   "doctoralia:liliana-amparo-gomez-pradilla"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-20a1b7349c",
+  "b": "dir-83f0bfccd9",
+  "records": [
+   "asocolderma:dermatologo-luis-manuel-munoz-ruiz",
+   "doctoralia:luis-manuel-munoz-ruiz"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Cúcuta"
+  ]
+ },
+ {
+  "a": "dir-7fe9b7f924",
+  "b": "dir-db90aeda28",
+  "records": [
+   "asocolderma:dermatologo-paola-andrea-tejada-munoz",
+   "doctoralia:paola-andrea-tejeda-munoz"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ee8561117c",
+  "b": "dir-d5a2386d25",
+  "records": [
+   "asocolderma:dermatologo-paula-munoz",
+   "doctoralia:paula-natalia-munoz-freyre"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-9adad208b7",
+  "b": "dir-5f64f86731",
+  "records": [
+   "asocolderma:dermatologo-victor-munoz",
+   "doctoralia:victor-javier-munoz-marin"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-dfc665c45a",
+  "b": "dir-18b23e9895",
+  "records": [
+   "asocolderma:dermatologo-adriana-gaita",
+   "doctoralia:adriana-gaita-ramirez"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Montería / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-0bf54bede5",
+  "b": "dir-43a60d53f0",
+  "records": [
+   "asocolderma:dermatologo-ana-francisca-ramirez-escobar",
+   "doctoralia:ana-francisca-ramirez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-85a2260805",
+  "b": "dir-ee4f77ef67",
+  "records": [
+   "asocolderma:dermatologo-martha-ramirez",
+   "doctoralia:martha-ines-ramirez-castro"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d983c2f2b8",
+  "b": "dir-ec57dff234",
+  "records": [
+   "asocolderma:dermatologo-natalia-ramirez",
+   "doctoralia:natalia-milena-ramirez-blanco"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-327769470c",
+  "b": "dir-f26f9f6d32",
+  "records": [
+   "asocolderma:dermatologo-yamileth-ramirez",
+   "doctoralia:yamileth-ramirez-villamuez"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Santander De Quilichao / Cali"
+  ]
+ },
+ {
+  "a": "dir-43a60d53f0",
+  "b": "dir-0bf54bede5",
+  "records": [
+   "doctoralia:ana-francisca-ramirez",
+   "doctoralia:ana-francisca-ramirez-escobar"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-6987cffe89",
+  "b": "dir-288f481c7f",
+  "records": [
+   "asocolderma:dermatologo-ingrid-angulo-moreno",
+   "doctoralia:ingrid-angulo-moreno"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cajica / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-e14f6977d7",
+  "b": "dir-eac2800f89",
+  "records": [
+   "asocolderma:dermatologo-ivonne-constanza-angulo-moreno",
+   "doctoralia:ivonne-constanza-angulo-moreno"
+  ],
+  "why": [
+   "exact name",
+   "city differs: San Gil-Bucaramanga / San Gil"
+  ]
+ },
+ {
+  "a": "dir-7f59b8a0bf",
+  "b": "dir-812eca1487",
+  "records": [
+   "asocolderma:dermatologo-maria-isabel-moreno-pedraza",
+   "doctoralia:maria-isabel-moreno-pedraza"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Sogamoso / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-2e9aa31b04",
+  "b": "dir-cb85e81e3c",
+  "records": [
+   "asocolderma:dermatologo-sthefany-moreno",
+   "doctoralia:sthefany-moreno"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a00e43e2ce",
+  "b": "dir-feb4c0168e",
+  "records": [
+   "doctoralia:ana-insuasty-moreno",
+   "doctoralia:ana-patricia-insuasty-moreno"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-541a952605",
+  "b": "dir-4e3d730220",
+  "records": [
+   "asocolderma:dermatologo-angela-zuluaga-de-cadena",
+   "doctoralia:angela-ines-zuluaga-de-cadena"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c21959f24a",
+  "b": "dir-6c276cc996",
+  "records": [
+   "asocolderma:dermatologo-carmen-alicia-martinez-de-la-rosa",
+   "doctoralia:carmen-martinez-de-la-rosa"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d677132170",
+  "b": "dir-415d03bac4",
+  "records": [
+   "asocolderma:dermatologo-diana-carolina-de-la-cruz-martinez",
+   "doctoralia:diana-carolina-de-la-cruz-martinez"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Soledad / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-48b1ccd9cb",
+  "b": "dir-6047d8fd12",
+  "records": [
+   "asocolderma:dermatologo-johana-de-la-espriella-morales",
+   "doctoralia:yohanna-de-la-espriella-morales"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-e09ae221e1",
+  "b": "dir-a9cb2fb1d4",
+  "records": [
+   "asocolderma:dermatologo-maria-jose-de-los-angeles-guerrero-mass",
+   "doctoralia:maria-jose-de-los-angeles-guerrero-mass"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Barranquilla / Cartagena"
+  ]
+ },
+ {
+  "a": "dir-623e3ab0a3",
+  "b": "dir-da29a52af1",
+  "records": [
+   "asocolderma:dermatologo-myriam-mesa-de-sanclemente",
+   "doctoralia:miryam-mesa-de-sanclemente"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-42d299269a",
+  "b": "dir-eeefe59597",
+  "records": [
+   "asocolderma:dermatologo-yolima-esther-mercado-de-la-hoz",
+   "doctoralia:yolima-mercado-de-la-hoz"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-4e3d730220",
+  "b": "dir-541a952605",
+  "records": [
+   "doctoralia:angela-ines-zuluaga-de-cadena",
+   "doctoralia:angela-zuluaga-de-cadena"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-42d299269a",
+  "b": "dir-eeefe59597",
+  "records": [
+   "doctoralia:yolima-esther-mercado-de-la-hoz",
+   "doctoralia:yolima-mercado-de-la-hoz"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c75efd5807",
+  "b": "dir-ac2c2a1949",
+  "records": [
+   "asocolderma:dermatologo-sandra-beltran",
+   "doctoralia:sandra-milena-beltran-duran"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-be95aa484c",
+  "b": "dir-2b08a00bb0",
+  "records": [
+   "asocolderma:dermatologo-jhoana-patricia-jojoa-chiran",
+   "doctoralia:jhoana-patricia-jojoa-chiran"
+  ],
+  "why": [
+   "exact name",
+   "city differs: La ceja / Rionegro"
+  ]
+ },
+ {
+  "a": "dir-ce2ec822e4",
+  "b": "dir-e99beb1daa",
+  "records": [
+   "asocolderma:dermatologo-luz-cruz",
+   "doctoralia:luz-carime-cruz-parra"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ad4f58a122",
+  "b": "dir-6814b291a1",
+  "records": [
+   "doctoralia:tatiana-carolina-sanchez-solano",
+   "doctoralia:tatiana-sanchez-solano"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-23cc0453e6",
+  "b": "dir-261cccf42b",
+  "records": [
+   "doctoralia:william-charles-sanchez-bottomiey",
+   "doctoralia:william-charles-sanchez-bottomley"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-3aa0720315",
+  "b": "dir-534db6a865",
+  "records": [
+   "asocolderma:dermatologo-adriana-tellez",
+   "doctoralia:adriana-tellez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-534db6a865",
+  "b": "dir-3aa0720315",
+  "records": [
+   "doctoralia:adriana-tellez",
+   "doctoralia:adriana-tellez-rodriguez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-eeade465d3",
+  "b": "dir-0098d96cd0",
+  "records": [
+   "asocolderma:dermatologo-ivonne-rodriguez-hernandez",
+   "doctoralia:ivonne-dannesy-rodriguez-hernandez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-8f5e130082",
+  "b": "dir-4f073d35a4",
+  "records": [
+   "asocolderma:dermatologo-jairo-hernan-rodriguez",
+   "asocolderma:dermatologo-jairo-rodriguez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-4f073d35a4",
+  "b": "dir-8f5e130082",
+  "records": [
+   "asocolderma:dermatologo-jairo-rodriguez",
+   "doctoralia:jairo-hernan-rodriguez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-6bb75ab0f1",
+  "b": "dir-5ab8a12522",
+  "records": [
+   "asocolderma:dermatologo-jose-rodriguez",
+   "doctoralia:jose-javier-rodriguez-rodriguez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-981f94cc8d",
+  "b": "dir-3d60ad563d",
+  "records": [
+   "asocolderma:dermatologo-maria-alejandra-rodriguez-florez",
+   "doctoralia:maria-alejandra-rodriguez-florez-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Floridablanca / Bucaramanga"
+  ]
+ },
+ {
+  "a": "dir-8e2301fc12",
+  "b": "dir-4c896a47e9",
+  "records": [
+   "asocolderma:dermatologo-maria-claudia-rodriguez-galvis",
+   "doctoralia:maria-claudia-rodriguez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-43d9fa3ce8",
+  "b": "dir-5fbb970ced",
+  "records": [
+   "asocolderma:dermatologo-adriana-wagner",
+   "doctoralia:adriana-wagner"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-5fbb970ced",
+  "b": "dir-43d9fa3ce8",
+  "records": [
+   "doctoralia:adriana-wagner",
+   "doctoralia:adriana-wagner-lopez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-eb35c2b62d",
+  "b": "dir-27c6ab2a22",
+  "records": [
+   "asocolderma:dermatologo-erika-lucia-ariza-lopez",
+   "doctoralia:erika-ariza-lopez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bfe4235202",
+  "b": "dir-c82bdfff95",
+  "records": [
+   "asocolderma:dermatologo-leidy-johana-lopez-gonzalez",
+   "doctoralia:leidy-lopez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bb67c689a5",
+  "b": "dir-d66fce28b8",
+  "records": [
+   "asocolderma:dermatologo-ricardo-flamino-rojas-lopez",
+   "doctoralia:ricardo-flaminio-rojas-lopez"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c6722c5812",
+  "b": "dir-ac4c4ea65a",
+  "records": [
+   "asocolderma:dermatologo-adriana-walteros-rincon",
+   "doctoralia:adriana-walteros-rincon-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Bogotá / Ibagué"
+  ]
+ },
+ {
+  "a": "dir-b09863732f",
+  "b": "dir-c86d119e63",
+  "records": [
+   "asocolderma:dermatologo-adriana-zamudio",
+   "doctoralia:adriana-zamudio"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-308f52a2b2",
+  "b": "dir-d118f79efb",
+  "records": [
+   "doctoralia:jeimmy-paola-vidal-bojanini",
+   "doctoralia:jeimmy-paola-vidal-bojanini-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Barranquilla / Pereira"
+  ]
+ },
+ {
+  "a": "dir-e06e96c28e",
+  "b": "dir-203fd7a994",
+  "records": [
+   "asocolderma:dermatologo-diana-carolina-diaz-rojas",
+   "doctoralia:diana-diaz-rojas"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-7087b878e6",
+  "b": "dir-eee430f68c",
+  "records": [
+   "asocolderma:dermatologo-maria-mercedes-torres-sanz",
+   "doctoralia:maria-mercedes-torres-sanz"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Pereira / Cartago"
+  ]
+ },
+ {
+  "a": "dir-a361dd17e4",
+  "b": "dir-99b2a57a8c",
+  "records": [
+   "asocolderma:dermatologo-milton-mejia-montoya",
+   "doctoralia:milton-edwin-mejia-montoya"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-cdf3d58c1f",
+  "b": "dir-0dd31939e4",
+  "records": [
+   "asocolderma:dermatologo-alberto-maestre",
+   "doctoralia:alberto-maestre-2"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bf894f82f9",
+  "b": "dir-4d4e57b386",
+  "records": [
+   "asocolderma:dermatologo-yudy-amparo-palencia",
+   "doctoralia:yudy-amparo-palencia-garrido"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-4c42cf507c",
+  "b": "dir-4d4e57b386",
+  "records": [
+   "doctoralia:yudi-amparo-palencia-garrido",
+   "doctoralia:yudy-amparo-palencia-garrido"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-77f7ebb7b8",
+  "b": "dir-12c5aa8b52",
+  "records": [
+   "asocolderma:dermatologo-mildred-paez",
+   "doctoralia:mildred-doraliz-paez-alvarez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-29a33ca321",
+  "b": "dir-e6f7abd9f1",
+  "records": [
+   "asocolderma:dermatologo-paola-andrea-alvarez-escobar",
+   "doctoralia:paola-andrea-alvarez-escobar"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cota / Ibagué"
+  ]
+ },
+ {
+  "a": "dir-7f1dceb260",
+  "b": "dir-77fa7801d6",
+  "records": [
+   "asocolderma:dermatologo-angela-galeano",
+   "doctoralia:angela-patricia-galeano-parra"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c91f42bdda",
+  "b": "dir-d988cc8183",
+  "records": [
+   "asocolderma:dermatologo-olga-parra",
+   "doctoralia:olga-del-carmen-parra-mosquera"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-719832fdfd",
+  "b": "dir-47867f0645",
+  "records": [
+   "asocolderma:dermatologo-clara-jaramillo",
+   "doctoralia:clara-marcela-jaramillo-garcia"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-654e95095d",
+  "b": "dir-5bd51255ec",
+  "records": [
+   "asocolderma:dermatologo-cesar-gonzalez-ardila",
+   "doctoralia:cesar-fernando-gonzalez-ardila"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-5e40623321",
+  "b": "dir-31d15a7a5f",
+  "records": [
+   "asocolderma:dermatologo-david-alonso-gonzalez-yepes",
+   "doctoralia:david-alonso-gonzalez-yepes"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Chigorodó / Apartadó"
+  ]
+ },
+ {
+  "a": "dir-11772805ff",
+  "b": "dir-17d2f508fa",
+  "records": [
+   "asocolderma:dermatologo-luis-fernando-gonzalez-cortes",
+   "doctoralia:luis-fernando-gonzalez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-6c4bbc3465",
+  "b": "dir-b658829d98",
+  "records": [
+   "asocolderma:dermatologo-maria-del-carmen-gonzalez-payares",
+   "asocolderma:dermatologo-maria-del-carmen-gonzalez-payares-0"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Rionegro / Medellín"
+  ]
+ },
+ {
+  "a": "dir-b658829d98",
+  "b": "dir-6c4bbc3465",
+  "records": [
+   "asocolderma:dermatologo-maria-del-carmen-gonzalez-payares-0",
+   "doctoralia:maria-del-carmen-gonzalez-payares"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Rionegro"
+  ]
+ },
+ {
+  "a": "dir-9b8325c06e",
+  "b": "dir-7bb49c1607",
+  "records": [
+   "asocolderma:dermatologo-ana-maria-gutierrez-delgadillo",
+   "doctoralia:ana-maria-gutierrez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d7a7535104",
+  "b": "dir-a568ed81a5",
+  "records": [
+   "asocolderma:dermatologo-angelica-maria-morales-mancera",
+   "doctoralia:angelica-maria-morales-mancera"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Villavicencio / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-7ccadffacf",
+  "b": "dir-9d326e9a5b",
+  "records": [
+   "asocolderma:dermatologo-delsy-del-rio",
+   "doctoralia:delsy-yurledy-del-rio-cobaleda"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-efa2140043",
+  "b": "dir-61dd889d85",
+  "records": [
+   "asocolderma:dermatologo-lucero-del-pilar-quiroga-jimenez",
+   "doctoralia:lucero-del-pilar-quiroga-jimenez"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Floridablanca / Bucaramanga"
+  ]
+ },
+ {
+  "a": "dir-de602f2ecb",
+  "b": "dir-a2a48c1991",
+  "records": [
+   "asocolderma:dermatologo-maria-del-pilar-arbelaez-giraldo",
+   "doctoralia:maria-del-pilar-arbelaez-giraldo"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Armenia / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-ebb9b73660",
+  "b": "dir-179e7ebad3",
+  "records": [
+   "asocolderma:dermatologo-maria-del-pilar-avellaneda-nieto",
+   "doctoralia:maria-del-p-avellaneda-nieto"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-03593efa3b",
+  "b": "dir-8e9eac0c46",
+  "records": [
+   "asocolderma:dermatologo-silvana-marcela-castillo-loaiza",
+   "doctoralia:silvana-castillo-loaiza"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-fa30f01f3a",
+  "b": "dir-acfcbb3c10",
+  "records": [
+   "asocolderma:dermatologo-alejandra-maria-toro-alvarez",
+   "doctoralia:alejandra-toro-2"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-046c54ad00",
+  "b": "dir-02177fb65c",
+  "records": [
+   "asocolderma:dermatologo-diana-cristina-zuluaga-giraldo",
+   "doctoralia:diana-cristina-zuluaga-giraldo"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Rionegro"
+  ]
+ },
+ {
+  "a": "dir-fde5bca4ce",
+  "b": "dir-412e0aae41",
+  "records": [
+   "asocolderma:dermatologo-elsa-elvira-acosta-garcia",
+   "doctoralia:elsa-acosta-garcia"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-43de20d9ab",
+  "b": "dir-c3efc784ea",
+  "records": [
+   "asocolderma:dermatologo-martha-liliana-acosta-quiroz",
+   "doctoralia:martha-acosta"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c3efc784ea",
+  "b": "dir-43de20d9ab",
+  "records": [
+   "doctoralia:martha-acosta",
+   "doctoralia:martha-liliana-acosta-quiroz"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-9da7bc6a20",
+  "b": "dir-4959f6e7f3",
+  "records": [
+   "asocolderma:dermatologo-ambar-cecilia-suarez-martinez",
+   "doctoralia:ambar-suarez-martinez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-aef8575dce",
+  "b": "dir-ff2a214664",
+  "records": [
+   "asocolderma:dermatologo-jose-suarez",
+   "doctoralia:jose-andres-suarez-perico-2"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-cb7f93fb65",
+  "b": "dir-597ef1d607",
+  "records": [
+   "asocolderma:dermatologo-istina-isabel-pandales-garcia",
+   "doctoralia:istina-isabel-pandales-garcia"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cali / Medellín"
+  ]
+ },
+ {
+  "a": "dir-6ea4a2bad3",
+  "b": "dir-5ee5baa58e",
+  "records": [
+   "asocolderma:dermatologo-victor-h-garcia-montoya",
+   "doctoralia:victor-garcia-montoya"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-6ea4a2bad3",
+  "b": "dir-4244f95b8c",
+  "records": [
+   "asocolderma:dermatologo-victor-h-garcia-montoya",
+   "faculty:victor-hugo-garcia-montoya"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-3aa6a20fe5",
+  "b": "dir-0b5881a0c4",
+  "records": [
+   "asocolderma:dermatologo-ximena-alexandra-pinilla-garcia",
+   "doctoralia:ximena-alexandra-pinilla-garcia"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Barranquilla / Puerto Colombia"
+  ]
+ },
+ {
+  "a": "dir-5ee5baa58e",
+  "b": "dir-4244f95b8c",
+  "records": [
+   "doctoralia:victor-garcia-montoya",
+   "faculty:victor-hugo-garcia-montoya"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-36ecf3012e",
+  "b": "dir-1a88993096",
+  "records": [
+   "asocolderma:dermatologo-alicia-caiza-rosero",
+   "doctoralia:alicia-del-carmen-caiza-rosero"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-36ecf3012e",
+  "b": "dir-1a88993096",
+  "records": [
+   "doctoralia:alicia-caiza-rosero",
+   "doctoralia:alicia-del-carmen-caiza-rosero"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b206c38721",
+  "b": "dir-4c593ed828",
+  "records": [
+   "asocolderma:dermatologo-jaime-hernando-cortes-munoz",
+   "doctoralia:jaime-hernando-cortes-munos"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b275842834",
+  "b": "dir-e18f6646ce",
+  "records": [
+   "doctoralia:gustavo-acevedo-merino",
+   "doctoralia:gustavo-alfonso-acevedo-merino"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-554af6923f",
+  "b": "dir-ed70216308",
+  "records": [
+   "asocolderma:dermatologo-alvaro-arevalo-duran",
+   "doctoralia:alvaro-arevalo-duran"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cúcuta / Ocaña"
+  ]
+ },
+ {
+  "a": "dir-ed70216308",
+  "b": "dir-554af6923f",
+  "records": [
+   "doctoralia:alvaro-arevalo-duran",
+   "doctoralia:alvaro-arevalo-duran-3"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Ocaña / Cúcuta"
+  ]
+ },
+ {
+  "a": "dir-8644e923ec",
+  "b": "dir-1a1746fed1",
+  "records": [
+   "asocolderma:dermatologo-nelson-augusto-campos-diaz",
+   "doctoralia:nelson-augusto-campos-diaz"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cali / Ibagué"
+  ]
+ },
+ {
+  "a": "dir-f079a1a84a",
+  "b": "dir-627fcc034e",
+  "records": [
+   "asocolderma:dermatologo-xiomara-rios-diaz",
+   "doctoralia:xiomara-rios-diaz"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Floridablanca / Bucaramanga"
+  ]
+ },
+ {
+  "a": "dir-d0c8316c05",
+  "b": "dir-31db4d8ecb",
+  "records": [
+   "asocolderma:dermatologo-alvaro-jose-tovar-cock",
+   "doctoralia:alvaro-tovar-cock"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-742bb2d6ca",
+  "b": "dir-4a74ad4f8f",
+  "records": [
+   "asocolderma:dermatologo-jose-manuel-tovar-berandinelli",
+   "doctoralia:jose-manuel-tovar-berardinelli"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-7511e15795",
+  "b": "dir-8013bba009",
+  "records": [
+   "asocolderma:dermatologo-amalia-londono-correa",
+   "doctoralia:amalia-londono"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-8013bba009",
+  "b": "dir-7511e15795",
+  "records": [
+   "doctoralia:amalia-londono",
+   "doctoralia:amalia-londono-correa"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a8c05db3b3",
+  "b": "dir-ecfbb471eb",
+  "records": [
+   "asocolderma:dermatologo-rosario-betancourt-garrido",
+   "doctoralia:rosario-bernarda-betancourt-garrido"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-806416b698",
+  "b": "dir-faf5ced955",
+  "records": [
+   "asocolderma:dermatologo-ana-martinez",
+   "doctoralia:ana-cecilia-martinez-ibarra"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d87f3b50bc",
+  "b": "dir-91ebbb1bf2",
+  "records": [
+   "asocolderma:dermatologo-milton-martinez-valdeblanquez",
+   "doctoralia:milton-martinez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d44cbfe61c",
+  "b": "dir-5c907097ca",
+  "records": [
+   "asocolderma:dermatologo-pedro-segundo-martinez-amador",
+   "doctoralia:pedro-segundo-martinez-amador"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Reynosa / Barranquilla"
+  ]
+ },
+ {
+  "a": "dir-3f1f76af0c",
+  "b": "dir-efd6b9d39e",
+  "records": [
+   "asocolderma:dermatologo-sergio-alejandro-martinez-lecompte",
+   "doctoralia:sergio-martinez-lecompte"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-9ff7b08ac5",
+  "b": "dir-4a5a2f74cf",
+  "records": [
+   "asocolderma:dermatologo-wilber-javier-martinez-corredor",
+   "doctoralia:wilber-javier-martinez-corredor"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Floridablanca"
+  ]
+ },
+ {
+  "a": "dir-9ff7b08ac5",
+  "b": "dir-9ea0159d66",
+  "records": [
+   "asocolderma:dermatologo-wilber-javier-martinez-corredor",
+   "doctoralia:wilber-javier-martinez-corredor-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Sogamoso"
+  ]
+ },
+ {
+  "a": "dir-faf5ced955",
+  "b": "dir-806416b698",
+  "records": [
+   "doctoralia:ana-cecilia-martinez-ibarra",
+   "doctoralia:ana-martinez-ibarra"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-3f1f76af0c",
+  "b": "dir-efd6b9d39e",
+  "records": [
+   "doctoralia:sergio-alejandro-martinez-lecompte",
+   "doctoralia:sergio-martinez-lecompte"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-4a5a2f74cf",
+  "b": "dir-9ea0159d66",
+  "records": [
+   "doctoralia:wilber-javier-martinez-corredor",
+   "doctoralia:wilber-javier-martinez-corredor-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Floridablanca / Sogamoso"
+  ]
+ },
+ {
+  "a": "dir-2a34aea08a",
+  "b": "dir-a109c2815d",
+  "records": [
+   "asocolderma:dermatologo-amin-cristobal-ariza-fontalvo",
+   "doctoralia:amin-cristobal-ariza-fontalvo-2"
+  ],
+  "why": [
+   "exact name"
+  ]
+ },
+ {
+  "a": "dir-2a34aea08a",
+  "b": "dir-a109c2815d",
+  "records": [
+   "doctoralia:amin-cristobal-ariza-fontalvo",
+   "doctoralia:amin-cristobal-ariza-fontalvo-2"
+  ],
+  "why": [
+   "exact name"
+  ]
+ },
+ {
+  "a": "dir-102cdb3c1c",
+  "b": "dir-2e0e3c368b",
+  "records": [
+   "asocolderma:dermatologo-raquel-eraso-bravo",
+   "doctoralia:raquel-eraso-bravo"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Bogotá / Pasto"
+  ]
+ },
+ {
+  "a": "dir-2bdee1c9d3",
+  "b": "dir-cc9687a00c",
+  "records": [
+   "asocolderma:dermatologo-martha-catalina-restrepo-llano",
+   "doctoralia:marta-catalina-restrepo-llano"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-01dd3f4902",
+  "b": "dir-086b8bef49",
+  "records": [
+   "asocolderma:dermatologo-constanza-molina-campo",
+   "asocolderma:dermatologo-constanza-molina-campo-0"
+  ],
+  "why": [
+   "exact name"
+  ]
+ },
+ {
+  "a": "dir-01dd3f4902",
+  "b": "dir-086b8bef49",
+  "records": [
+   "asocolderma:dermatologo-constanza-molina-campo",
+   "doctoralia:constanza-molina-campo"
+  ],
+  "why": [
+   "exact name"
+  ]
+ },
+ {
+  "a": "dir-0160bfc9e2",
+  "b": "dir-7cb441e2eb",
+  "records": [
+   "asocolderma:dermatologo-veronica-molina-velez",
+   "doctoralia:veronica-maria-molina-velez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-7cb441e2eb",
+  "b": "dir-0160bfc9e2",
+  "records": [
+   "doctoralia:veronica-maria-molina-velez",
+   "doctoralia:veronica-molina-velez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c9f13e184c",
+  "b": "dir-76e069e5a7",
+  "records": [
+   "asocolderma:dermatologo-victoria-davila-osorio",
+   "doctoralia:victoria-davila"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bf70b31081",
+  "b": "dir-afe469230b",
+  "records": [
+   "asocolderma:dermatologo-julio-cesar-velez-rivero",
+   "doctoralia:julio-cesar-velez-rivera"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-e48f1dc10c",
+  "b": "dir-0b910e9937",
+  "records": [
+   "asocolderma:dermatologo-marghi-lizeth-guerra-perez",
+   "doctoralia:marghi-guerra-perez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-2543f463c1",
+  "b": "dir-d2818c0d5c",
+  "records": [
+   "doctoralia:laureano-augusto-osorio-gutierrez",
+   "doctoralia:laureano-osorio-gutierrez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-afb65bdeaf",
+  "b": "dir-8661166973",
+  "records": [
+   "asocolderma:dermatologo-carlos-lozano-guarin",
+   "doctoralia:carlos-ariel-lozano-guarin"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-429146d0e7",
+  "b": "dir-5181a2130c",
+  "records": [
+   "asocolderma:dermatologo-clara-ortiz",
+   "doctoralia:clara-ines-ortiz-serrano"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-0235934ba1",
+  "b": "dir-2bdec21034",
+  "records": [
+   "asocolderma:dermatologo-cecilia-pulido",
+   "doctoralia:cecilia-pulido"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-1ee5651aa5",
+  "b": "dir-9231c4deb3",
+  "records": [
+   "doctoralia:marysol-rebolledo",
+   "doctoralia:marysol-rebolledo-quiros"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-4ff686896c",
+  "b": "dir-1799c2799b",
+  "records": [
+   "asocolderma:dermatologo-claudia-milena-velasco-melo",
+   "doctoralia:claudia-milena-velasco-melo"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Barranquilla / Puerto Colombia"
+  ]
+ },
+ {
+  "a": "dir-14bf519079",
+  "b": "dir-5f9543810b",
+  "records": [
+   "asocolderma:dermatologo-lucia-margarita-montes-madrid",
+   "doctoralia:lucia-margarita-montes-madrid"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Sampués / Sincelejo"
+  ]
+ },
+ {
+  "a": "dir-016b511891",
+  "b": "dir-7e091493f7",
+  "records": [
+   "asocolderma:dermatologo-daniela-giraldo-martinez",
+   "doctoralia:daniela-giraldo"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-fe18d5e3e3",
+  "b": "dir-7ff3665670",
+  "records": [
+   "asocolderma:dermatologo-luz-adriana-castaneda-giraldo",
+   "doctoralia:adriana-castaneda-giraldo"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-fe18d5e3e3",
+  "b": "dir-c540fb33f8",
+  "records": [
+   "asocolderma:dermatologo-luz-adriana-castaneda-giraldo",
+   "doctoralia:luz-adriana-cataneda-giraldo"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-cc20f674a9",
+  "b": "dir-67eec92c38",
+  "records": [
+   "asocolderma:dermatologo-natalia-giraldo-lopez",
+   "doctoralia:natalia-giraldo"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-fd78e6acc9",
+  "b": "dir-24c0f7345d",
+  "records": [
+   "asocolderma:dermatologo-sandra-restrepo",
+   "doctoralia:sandra-lilia-restrepo-giraldo"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-81c85f26b5",
+  "b": "dir-7cde98fe3c",
+  "records": [
+   "asocolderma:dermatologo-yury-nahidu-pardo-giraldo",
+   "doctoralia:yury-nahidu-pardo-giraldo"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Bogotá / Chía"
+  ]
+ },
+ {
+  "a": "dir-8532c82262",
+  "b": "dir-a38816aeaf",
+  "records": [
+   "asocolderma:dermatologo-jenny-marcela-miranda-orozco",
+   "doctoralia:jenny-miranda"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-be58b36a2a",
+  "b": "dir-ed989a1010",
+  "records": [
+   "asocolderma:dermatologo-luisa-castano",
+   "doctoralia:luisa-castano"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a10f7d1b2a",
+  "b": "dir-4ce8f1f6a2",
+  "records": [
+   "asocolderma:dermatologo-tatiana-maria-restrepo-castano",
+   "doctoralia:tatiana-restrepo-castano"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-19ffaba9a4",
+  "b": "dir-0e6ed994e5",
+  "records": [
+   "asocolderma:dermatologo-gustavo-adolfo-perez-ruiz-0",
+   "asocolderma:dermatologo-gustavo-perez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ce2a0bc7d8",
+  "b": "dir-4d475f34e8",
+  "records": [
+   "asocolderma:dermatologo-liliana-anaya-torres",
+   "doctoralia:liliana-del-s-anaya-torres"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ce2a0bc7d8",
+  "b": "dir-aa24f37287",
+  "records": [
+   "asocolderma:dermatologo-liliana-anaya-torres",
+   "doctoralia:liliana-del-socorro-anaya-torres"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ce2a0bc7d8",
+  "b": "dir-4d475f34e8",
+  "records": [
+   "doctoralia:liliana-anaya-torres",
+   "doctoralia:liliana-del-s-anaya-torres"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ce2a0bc7d8",
+  "b": "dir-aa24f37287",
+  "records": [
+   "doctoralia:liliana-anaya-torres",
+   "doctoralia:liliana-del-socorro-anaya-torres"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a330abfb98",
+  "b": "dir-5a5a5762ed",
+  "records": [
+   "asocolderma:dermatologo-claudia-gaviria-giraldo",
+   "doctoralia:claudia-gaviria"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-380616aa2b",
+  "b": "dir-3db57e82c4",
+  "records": [
+   "asocolderma:dermatologo-piedad-penaranda",
+   "doctoralia:piedad-eugenia-penaranda-lara-2"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d5b36d45ea",
+  "b": "dir-d4f09a3ff3",
+  "records": [
+   "asocolderma:dermatologo-blanca-pena-zapata",
+   "doctoralia:blanca-ana-pena-zapata"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d5b36d45ea",
+  "b": "dir-90b6ca6e2a",
+  "records": [
+   "asocolderma:dermatologo-blanca-pena-zapata",
+   "doctoralia:blanca-emilia-pena-zapata"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-676128c1eb",
+  "b": "dir-52642fa436",
+  "records": [
+   "asocolderma:dermatologo-elsa-pena",
+   "doctoralia:elsa-bibiana-pena-zuniga"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-381a437ee0",
+  "b": "dir-34bae265ac",
+  "records": [
+   "asocolderma:dermatologo-diana-marcela-cardozo-aguirre",
+   "doctoralia:diana-marcela-cardozo-aguirre"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Mariquita / Ibagué"
+  ]
+ },
+ {
+  "a": "dir-7d86ff8b32",
+  "b": "dir-6556b7aff8",
+  "records": [
+   "asocolderma:dermatologo-catalina-restrepo-restrepo",
+   "doctoralia:catalina-restrepo-restrepo"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Itagüi / Medellín"
+  ]
+ },
+ {
+  "a": "dir-fd78e6acc9",
+  "b": "dir-3e5ec93de3",
+  "records": [
+   "asocolderma:dermatologo-sandra-restrepo",
+   "doctoralia:sandra-restrepo"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-24c0f7345d",
+  "b": "dir-3e5ec93de3",
+  "records": [
+   "doctoralia:sandra-lilia-restrepo-giraldo",
+   "doctoralia:sandra-restrepo"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-0f6ce3f4b9",
+  "b": "dir-aa44415272",
+  "records": [
+   "asocolderma:dermatologo-angelica-mabel-jimenez-garcia",
+   "doctoralia:angelica-jimenez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-2223f782d9",
+  "b": "dir-a58b79fd40",
+  "records": [
+   "asocolderma:dermatologo-martha-helena-campo-jimenez",
+   "doctoralia:martha-elena-campo-jimenez"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a58b79fd40",
+  "b": "dir-2223f782d9",
+  "records": [
+   "doctoralia:martha-elena-campo-jimenez",
+   "doctoralia:martha-helena-campo-jimenez"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-92c5e8706f",
+  "b": "dir-20efca8048",
+  "records": [
+   "asocolderma:dermatologo-catalina-marcela-morales-posada",
+   "doctoralia:catalina-morales-posada"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-a5dde1db09",
+  "b": "dir-474772fd68",
+  "records": [
+   "asocolderma:dermatologo-isabel-vasquez",
+   "doctoralia:isabel-cristina-vasquez-yasser"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-27c28c8308",
+  "b": "dir-7ce4f5daf3",
+  "records": [
+   "asocolderma:dermatologo-raul-fernando-argote-bolanos",
+   "doctoralia:raul-fernando-argote-bolanos"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cali / Tuluá"
+  ]
+ },
+ {
+  "a": "dir-f496899ad1",
+  "b": "dir-83d110c22b",
+  "records": [
+   "asocolderma:dermatologo-astrid-lorena-ruiz-rodriguez",
+   "doctoralia:astrid-ruiz"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-41686bdcf1",
+  "b": "dir-be3c61a1a4",
+  "records": [
+   "asocolderma:dermatologo-hernan-duque",
+   "doctoralia:hernan-emilio-duque-romero"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-f332cead0b",
+  "b": "dir-5837b4c043",
+  "records": [
+   "doctoralia:luis-fernado-balcazar-romero",
+   "doctoralia:luis-fernando-balcazar-romero"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-86edbc89eb",
+  "b": "dir-4ba3016293",
+  "records": [
+   "asocolderma:dermatologo-javier-eduardo-pineres-payares",
+   "doctoralia:javier-pineres-payares"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-80e04d433c",
+  "b": "dir-a58b79fd40",
+  "records": [
+   "doctoralia:martha-elena-campo",
+   "doctoralia:martha-elena-campo-jimenez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bcdb239eab",
+  "b": "dir-b9498edcf5",
+  "records": [
+   "asocolderma:dermatologo-beatriz-elena-orozco-seba",
+   "doctoralia:beatriz-orozco-seba"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bcdb239eab",
+  "b": "dir-b9498edcf5",
+  "records": [
+   "doctoralia:beatriz-elena-orozco-seba",
+   "doctoralia:beatriz-orozco-seba"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-af09d77e96",
+  "b": "dir-bead7ecb04",
+  "records": [
+   "asocolderma:dermatologo-german-castro",
+   "doctoralia:german-francisco-castro-espinosa"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-cd3a0f02b7",
+  "b": "dir-515866fd55",
+  "records": [
+   "asocolderma:dermatologo-jorge-anibal-zapata-rubio",
+   "doctoralia:jorge-anibal-zapata-rubio"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Rionegro"
+  ]
+ },
+ {
+  "a": "dir-e0fb856614",
+  "b": "dir-27d3086370",
+  "records": [
+   "asocolderma:dermatologo-luisa-hernandez-0",
+   "doctoralia:luisa-hernandez-tejada"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-9a0204d0d2",
+  "b": "dir-dbaaa9c2fd",
+  "records": [
+   "asocolderma:dermatologo-maria-fernanda-hernandez",
+   "doctoralia:maria-fernanda-hernandez-amaris"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-e8f4211aec",
+  "b": "dir-13f9905250",
+  "records": [
+   "asocolderma:dermatologo-oscar-hernandez",
+   "doctoralia:oscar-javier-hernandez-pabon-2"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-2f0a16cdb8",
+  "b": "dir-477439b981",
+  "records": [
+   "asocolderma:dermatologo-brigitte-muller-paetz",
+   "doctoralia:brigitte-muller-paetz-hana-sibyle"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-1ec5fa9ff1",
+  "b": "dir-6f53e5d129",
+  "records": [
+   "asocolderma:dermatologo-mayra-alejandra-carrillo-uribe",
+   "doctoralia:mayra-alejandra-carrillo-uribe"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Sincelejo"
+  ]
+ },
+ {
+  "a": "dir-4f98da2caa",
+  "b": "dir-77e898687b",
+  "records": [
+   "asocolderma:dermatologo-david-andres-arias-quintero",
+   "doctoralia:david-arias-quintero"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-3538ae90bc",
+  "b": "dir-6806da5d2f",
+  "records": [
+   "asocolderma:dermatologo-nilsa-arias",
+   "doctoralia:nilsa-yamile-arias-delgado"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-4f98da2caa",
+  "b": "dir-77e898687b",
+  "records": [
+   "doctoralia:david-andres-arias-quintero",
+   "doctoralia:david-arias-quintero"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-3538ae90bc",
+  "b": "dir-6806da5d2f",
+  "records": [
+   "doctoralia:nilsa-arias",
+   "doctoralia:nilsa-yamile-arias-delgado"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b9964cf910",
+  "b": "dir-aa49170fbd",
+  "records": [
+   "asocolderma:dermatologo-jennifer-deina-forero-pedraza",
+   "doctoralia:jennifer-forero"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-366092119b",
+  "b": "dir-d13b42e656",
+  "records": [
+   "asocolderma:dermatologo-diego-mauricio-ordonez-benavides",
+   "doctoralia:diego-mauricio-ordonez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d13b42e656",
+  "b": "dir-366092119b",
+  "records": [
+   "doctoralia:diego-mauricio-ordonez",
+   "doctoralia:diego-mauricio-ordonez-benavides"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-57715c96ff",
+  "b": "dir-2aca32b97c",
+  "records": [
+   "asocolderma:dermatologo-liliana-montero-garavito",
+   "doctoralia:liliana-maria-montero-garavito"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b7709e31e9",
+  "b": "dir-202fcf6f29",
+  "records": [
+   "asocolderma:dermatologo-maria-paulina-uribe-posada",
+   "doctoralia:maria-paulina-uribe-posada"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Envigado / Medellín"
+  ]
+ },
+ {
+  "a": "dir-799389695c",
+  "b": "dir-efd0758fe7",
+  "records": [
+   "asocolderma:dermatologo-libardo-alba-castellanos",
+   "doctoralia:libardo-alba-castellanos-2"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Bucaramanga / Piedecuesta"
+  ]
+ },
+ {
+  "a": "dir-e9e9c589e3",
+  "b": "dir-e008288c34",
+  "records": [
+   "asocolderma:dermatologo-claudia-arenas",
+   "doctoralia:claudia-marcela-arenas-soto"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-36cc5a4b65",
+  "b": "dir-7abcc1315a",
+  "records": [
+   "asocolderma:dermatologo-jenny-alexandra-ardila-rojas",
+   "doctoralia:jenny-alexandra-ardila"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-806eab5680",
+  "b": "dir-7dd949fd24",
+  "records": [
+   "asocolderma:dermatologo-constanza-eugenia-tejada-figueroa",
+   "doctoralia:constanza-tejada-figueroa"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-806eab5680",
+  "b": "dir-7dd949fd24",
+  "records": [
+   "doctoralia:constanza-eugenia-tejada-figueroa",
+   "doctoralia:constanza-tejada-figueroa"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-0be930c369",
+  "b": "dir-ad8dfbb482",
+  "records": [
+   "asocolderma:dermatologo-claudia-escandon-galvis",
+   "doctoralia:claudia-felisa-escandon-galvis"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-0be930c369",
+  "b": "dir-ad8dfbb482",
+  "records": [
+   "doctoralia:claudia-escandon-galvis",
+   "doctoralia:claudia-felisa-escandon-galvis"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-fe087e21b1",
+  "b": "dir-2d2ee30542",
+  "records": [
+   "asocolderma:dermatologo-ricardo-galvis-vela",
+   "doctoralia:ricardo-eberth-galvis-vela"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-75334953b6",
+  "b": "dir-8e9e05c248",
+  "records": [
+   "asocolderma:dermatologo-claudia-gonzalez",
+   "doctoralia:claudia-ubarnes"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-32c5fc9be3",
+  "b": "dir-201aeb8605",
+  "records": [
+   "asocolderma:dermatologo-juan-pabon",
+   "doctoralia:juan-guillermo-pabon-montoya"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-00f3dd3cfc",
+  "b": "dir-239eba7c61",
+  "records": [
+   "asocolderma:dermatologo-claudia-marcela-covelli-mora",
+   "doctoralia:claudia-covelli"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-239eba7c61",
+  "b": "dir-00f3dd3cfc",
+  "records": [
+   "doctoralia:claudia-covelli",
+   "doctoralia:claudia-marcela-covelli-mora"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-dda37c1922",
+  "b": "dir-5f8496d459",
+  "records": [
+   "asocolderma:dermatologo-cristian-eduardo-rocha-londono",
+   "doctoralia:cristian-rocha"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-dda37c1922",
+  "b": "dir-5f8496d459",
+  "records": [
+   "doctoralia:cristian-eduardo-rocha-londono",
+   "doctoralia:cristian-rocha"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b6db154272",
+  "b": "dir-e859f9801e",
+  "records": [
+   "asocolderma:dermatologo-daniela-chaparro-reyes",
+   "doctoralia:daniela-chaparro"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-92bd45fb15",
+  "b": "dir-3029917a0e",
+  "records": [
+   "asocolderma:dermatologo-maria-estrada",
+   "doctoralia:maria-paulina-estrada-fernandez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-dbbbdbcfa8",
+  "b": "dir-90740a2617",
+  "records": [
+   "asocolderma:dermatologo-isabel-bustamante",
+   "doctoralia:isabel-bustamante-benjumea"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b532a9c816",
+  "b": "dir-72fd2e0594",
+  "records": [
+   "asocolderma:dermatologo-diana-vanessa-rondon-barrios",
+   "doctoralia:diana-rondon"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-2b726ae021",
+  "b": "dir-592b5534b6",
+  "records": [
+   "asocolderma:dermatologo-sandra-espinosa",
+   "doctoralia:sandra-espinosa"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d381850fe1",
+  "b": "dir-f93f77e327",
+  "records": [
+   "asocolderma:dermatologo-paula-dubeibe",
+   "doctoralia:paula-alejandra-dubeibe-abril"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-c73a0e1a4b",
+  "b": "dir-96f9c554b3",
+  "records": [
+   "asocolderma:dermatologo-edgar-miguel-olmos-perez",
+   "asocolderma:dermatologo-edgar-olmos-olmos"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-96f9c554b3",
+  "b": "dir-c73a0e1a4b",
+  "records": [
+   "asocolderma:dermatologo-edgar-olmos-olmos",
+   "doctoralia:edgar-miguel-olmos-perez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-468517f4cc",
+  "b": "dir-cf267a83ca",
+  "records": [
+   "asocolderma:dermatologo-eduardo-fierro-abella",
+   "doctoralia:eduardo-fierro"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-468517f4cc",
+  "b": "dir-096f73cc24",
+  "records": [
+   "asocolderma:dermatologo-eduardo-fierro-abella",
+   "doctoralia:eduardo-fierro-abella"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Cali / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-d40818a4a5",
+  "b": "dir-8c4775c41a",
+  "records": [
+   "asocolderma:dermatologo-edwin-enrique-vega-munive",
+   "doctoralia:edwin-vega-munive"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-df96c0c98a",
+  "b": "dir-db86d1705b",
+  "records": [
+   "asocolderma:dermatologo-wilmar-de-jesus-polo-vega",
+   "doctoralia:wilmar-polo-vega"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d40818a4a5",
+  "b": "dir-8c4775c41a",
+  "records": [
+   "doctoralia:edwin-enrique-vega-munive",
+   "doctoralia:edwin-vega-munive"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-34a6fb163c",
+  "b": "dir-6453be67c4",
+  "records": [
+   "doctoralia:eliana-mayorga",
+   "doctoralia:eliana-mayorga-2"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ea5254dd93",
+  "b": "dir-c2000e86de",
+  "records": [
+   "asocolderma:dermatologo-margarita-maria-velasquez-lopera",
+   "doctoralia:margarita-velasquez-lopera"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ea5254dd93",
+  "b": "dir-c2000e86de",
+  "records": [
+   "doctoralia:margarita-maria-velasquez-lopera",
+   "doctoralia:margarita-velasquez-lopera"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d1c8cc6387",
+  "b": "dir-db1cbe0ee3",
+  "records": [
+   "doctoralia:yuanet-omar-solias-villalta",
+   "doctoralia:yuanet-omar-solias-villata"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-df96c0c98a",
+  "b": "dir-b56c0122a6",
+  "records": [
+   "asocolderma:dermatologo-wilmar-de-jesus-polo-vega",
+   "doctoralia:wilmar-polo"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b56c0122a6",
+  "b": "dir-db86d1705b",
+  "records": [
+   "doctoralia:wilmar-polo",
+   "doctoralia:wilmar-polo-vega"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-af5aa1365a",
+  "b": "dir-45881a9147",
+  "records": [
+   "asocolderma:dermatologo-german-enrique-covo-segrera",
+   "doctoralia:german-covo-segrera"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-99b06f6ae6",
+  "b": "dir-6ac38833df",
+  "records": [
+   "asocolderma:dermatologo-hilda-cecilia-herrera-robles",
+   "doctoralia:hilda-herrera-robles"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-99b06f6ae6",
+  "b": "dir-6ac38833df",
+  "records": [
+   "doctoralia:hilda-cecilia-herrera-robles",
+   "doctoralia:hilda-herrera-robles"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-1f6abe7e52",
+  "b": "dir-59b06f4865",
+  "records": [
+   "asocolderma:dermatologo-ingrid-rosalba-salas-barrera",
+   "doctoralia:ingrid-salas"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-e0a399bffa",
+  "b": "dir-59b06f4865",
+  "records": [
+   "doctoralia:ingrid-paola-salas-barrera",
+   "doctoralia:ingrid-salas"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-eccd3d2cd2",
+  "b": "dir-88f8f49329",
+  "records": [
+   "asocolderma:dermatologo-irina-alejandra-paipilla-hernandez",
+   "doctoralia:irina-paipilla"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-62692fb21b",
+  "b": "dir-d646b116d2",
+  "records": [
+   "asocolderma:dermatologo-johvana-tamayo-borja",
+   "doctoralia:johvana-tamayo-borja"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Tuluá / Buga"
+  ]
+ },
+ {
+  "a": "dir-37fddfcc56",
+  "b": "dir-6d041db163",
+  "records": [
+   "asocolderma:dermatologo-karen-julieth-chavez-cuam",
+   "doctoralia:karen-juliet-chavez-cuam"
+  ],
+  "why": [
+   "close name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d3d7deb39e",
+  "b": "dir-70b64f9920",
+  "records": [
+   "asocolderma:dermatologo-nancy-del-socorro-leano-pelaez",
+   "doctoralia:nancy-leano-pelaez"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-b957fe84b9",
+  "b": "dir-ab1ef0b95b",
+  "records": [
+   "asocolderma:dermatologo-manuel-safi",
+   "doctoralia:manuel-jesus-safi-cabeza"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-ab1ef0b95b",
+  "b": "dir-b957fe84b9",
+  "records": [
+   "doctoralia:manuel-jesus-safi-cabeza",
+   "doctoralia:manuel-safi-cabeza"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-bee0a645bb",
+  "b": "dir-6a58c2cef9",
+  "records": [
+   "asocolderma:dermatologo-maria-adelaida-garces-abad",
+   "doctoralia:maria-adelaida-garces-abad"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Medellín / Rionegro"
+  ]
+ },
+ {
+  "a": "dir-5be11ba091",
+  "b": "dir-86b8c0ebe6",
+  "records": [
+   "asocolderma:dermatologo-maria-bernarda-durango-larios",
+   "doctoralia:maria-bernarda-durango-larios"
+  ],
+  "why": [
+   "exact name",
+   "city differs: Miami / Bogotá"
+  ]
+ },
+ {
+  "a": "dir-b58d845039",
+  "b": "dir-94e37ad2d1",
+  "records": [
+   "asocolderma:dermatologo-maria-chamorro",
+   "doctoralia:maria-carol-chamorro-chamorro"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-fee03b2fb8",
+  "b": "dir-6346f01d32",
+  "records": [
+   "asocolderma:dermatologo-nelson-barros",
+   "doctoralia:nelson-barros"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-2c1dff321d",
+  "b": "dir-a5d5a5228c",
+  "records": [
+   "asocolderma:dermatologo-silvia-judith-canas-lebolo",
+   "doctoralia:silvia-canas"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ },
+ {
+  "a": "dir-d870383cda",
+  "b": "dir-a3804bc10a",
+  "records": [
+   "asocolderma:dermatologo-xilene-luz-manga-nigro",
+   "doctoralia:xilene-manga-nigro"
+  ],
+  "why": [
+   "partial name",
+   "same city"
+  ]
+ }
+]
