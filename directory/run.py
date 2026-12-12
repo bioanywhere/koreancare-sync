@@ -233,10 +233,10 @@ def consolidate(write=True, records=None):
         for r in refs:
             ids.setdefault(r, p["id"])
     people = [p for p in people if p["id"] not in removed]
-    for p in people:  # only dermatologists are listed publicly; every professional is kept with a category
+    for p in people:  # every professional is kept with a category; all but "other" are listed (dermatology first)
         specs = {s["value"] for s in p["fields"].get("specialties", [])}
-        p["listed"] = "Dermatology" in specs
         p["category"] = registry.category(specs)
+        p["listed"] = p["category"] != "other"
     by_ref = {f"{r['source']}:{r['ext_id']}": p["id"] for p in people for r in p["records"]}
     cands = cands + reg_cands
     cands = [dict(c, a=by_ref.get(c["records"][0]), b=by_ref.get(c["records"][1])) for c in cands
