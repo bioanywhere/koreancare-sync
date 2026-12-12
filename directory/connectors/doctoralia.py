@@ -58,6 +58,9 @@ def parse_profile(body):
         price = re.search(r'((?:Desde\s+)?\$\s*[\d.]+)', _text(blk))
         if name:
             services.append({"name": _text(name.group(1)), "price": price.group(1).replace("\xa0", " ") if price else ""})
+    # "Enfermedades tratadas": the conditions the dermatologist lists (links to /enfermedades/<slug>).
+    dis = re.search(r'<ul[^>]*id="disease"[^>]*>(.*?)</ul>', body, re.S)
+    conditions = [_text(x) for x in re.findall(r'<a\s+href="/enfermedades/[^"]+"[^>]*>(.*?)</a>', dis.group(1), re.S)] if dis else []
     about = re.search(r'data-test-id="about-description"[^>]*>(.*?)</div>', body, re.S)
     about = _text(about.group(1)) if about else ""
     education = sorted(set(re.findall(r"Universidad (?:Tecnológica |Nacional |Pontificia |Industrial |Militar |Javeriana|del |de |CES|El Bosque)[A-ZÁÉÍÓÚa-záéíóúñ ]{2,40}?(?=[,.;]| y | realic)", about)))
@@ -71,6 +74,7 @@ def parse_profile(body):
         "specialties": [_text(re.split(r'"\s*>', a)[-1]) for a in re.findall(r"<a\b(.*?)</a>", spec.group(1), re.S)] if spec else [],
         "addresses": addresses,
         "services": services,
+        "conditions": conditions,
         "online": any("línea" in s["name"].lower() for s in services),
         "education": education,
         "rating": {"value": rating.get("ratingValue"), "count": rating.get("reviewCount")} if rating else None,
@@ -95,6 +99,7 @@ def record(slug, max_age_days=None, refresh=False):
             "registration": p["registration"],
             "specialties": sorted({spec_map.get(s.lower(), s) for s in p["specialties"]}),
             "services": [s["name"] for s in p["services"]],
+            "conditions": p["conditions"],
             "prices": [s for s in p["services"] if s["price"]],
             "modalities": ["in_person"] + (["video"] if p["online"] else []),
             "education": p["education"],

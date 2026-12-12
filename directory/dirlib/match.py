@@ -189,7 +189,7 @@ def _person(recs):
             pts = [json.loads(k) for k in c["values"]]
             if max(_km(p, q) for p in pts for q in pts) <= 2.0:
                 conflicts.remove(c)
-    for f in ("specialties", "services", "education", "websites", "modalities", "affiliations", "prices", "booking"):
+    for f in ("specialties", "services", "conditions", "education", "websites", "modalities", "affiliations", "prices", "booking"):
         merged = {}
         for r in recs:
             v = r.get("fields", {}).get(f)
