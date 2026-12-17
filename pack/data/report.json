@@ -1,9 +1,9 @@
 {
- "variants": 4273,
+ "variants": 4272,
  "products": 3401,
  "variant_status": {
   "ok": 4148,
-  "n/a": 120,
+  "n/a": 119,
   "unknown": 5
  },
  "variant_source": {
