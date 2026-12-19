@@ -22,7 +22,7 @@ Spanish name for each (English -> Spanish). To change a Spanish name, edit it th
   metafields on every product (product type, routine step, finish, hair/body focus, key ingredients, base shade),
   replacing Shopify's automatic ones, which were wrong in places (Primer -> "Primero", Mist -> "Niebla") and split one
   value into several filter entries (Mugwort -> "Artemisa", "Hierba mora"...). Only differences are written. Nightly.
-- `python3 translations/data_values.py shopify`: Spanish names and descriptions of the skin_concern and skin_type
+- `python3 translations/data_values.py shopify`: Spanish names and descriptions of the skin_concern, skin_type and beauty_choice (hair, body, makeup)
   metaobjects (the "Problema de la piel" and "Tipo de piel" filters). Their definitions are translatable since 1 Dec 2026.
 - `python3 translations/data_values.py snippet`: rebuilds `snippets/bp-value-es.liquid` in a clone of koreancare-theme
   (KC_THEME_DIR, default ../koreancare-theme); commit it there. The profile page, fit reasons and filters use it.

@@ -35,3 +35,8 @@ Guests: the profile stays in the browser (same localStorage key) and is saved to
 ## Refresh
 `python3 profile/build_index.py --write` (nightly, after filters/build_filters.py). The version stamp busts the
 browser cache.
+
+**Filter IDs.** Options of shade, finish, hair and body also carry `id` (the shared Shopify entry, type `beauty_choice`), `h` (its fixed handle)
+and `f` (the storefront filter that uses it), so filters work in every language. The list is `filters/choices.json`; a value without its
+entry in Shopify stops the build. New value: add the entry in Shopify, then the line in `choices.json` and its Spanish name in
+`translations/data_values_es.json` (`metaobjects.beauty_choice`).

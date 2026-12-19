@@ -1,0 +1,30 @@
+{
+ "_about": "Hair, body and makeup values as shared Shopify entries (metaobject type beauty_choice), so filters work by ID in every language. One entry per value: handle (fixed, never change it) and the English value that filters/build_filters.py works out. Spanish names are in translations/data_values_es.json. Text field -> field with the IDs.",
+ "fields": {
+  "base_shade": "shade_choice",
+  "makeup_finish": "finish_choice",
+  "care_focus": "focus_choice"
+ },
+ "values": {
+  "base_shade": {
+   "Fair (13–17)": "shade-fair",
+   "Light (19–21)": "shade-light",
+   "Medium (22–23)": "shade-medium",
+   "Tan (25–27)": "shade-tan",
+   "Deep (29+)": "shade-deep"
+  },
+  "makeup_finish": {
+   "Matte & velvet": "finish-matte-velvet",
+   "Glow & dewy": "finish-glow-dewy"
+  },
+  "care_focus": {
+   "Scalp care": "hair-scalp-care",
+   "Hair loss & thinning": "hair-loss-thinning",
+   "Damage repair": "hair-damage-repair",
+   "Volume & curl": "hair-volume-curl",
+   "Hand care": "body-hand-care",
+   "Body moisturisers": "body-moisturisers",
+   "Body wash & scrub": "body-wash-scrub"
+  }
+ }
+}

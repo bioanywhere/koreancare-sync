@@ -4,7 +4,7 @@
   python3 translations/data_values.py metafields [--dry-run] -> Spanish translations of the beauty.* filter metafields on every
                                        product (product type, routine step, finish, hair/body focus, key ingredients,
                                        base shade), replacing Shopify's automatic ones. Idempotent; run after build_filters.py.
-  python3 translations/data_values.py shopify  -> registers Spanish translations of the skin_concern / skin_type metaobjects
+  python3 translations/data_values.py shopify  -> registers Spanish translations of the skin_concern / skin_type / beauty_choice metaobjects
                                        (name + description), so the storefront filters "Problema de la piel" and
                                        "Tipo de piel" show Spanish values. Idempotent.
 """

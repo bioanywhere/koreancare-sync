@@ -14,6 +14,8 @@ import json, os, re, sys, time, hashlib
 H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(H, "..", "about"))
 from brands_list import gql
+sys.path.insert(0, os.path.join(H, "..", "filters"))
+import choices
 WRITE = "--write" in sys.argv
 
 def paged(q, path, var=None):
@@ -102,10 +104,12 @@ PREFS = [
  {"k": "body", "title": "Body", "hint": "What you look for in body care.", "groups": [
    {"k": "body", "label": "Body care", "mf": "care_focus", "options": ["Hand care", "Body moisturisers", "Body wash & scrub"]}]},
 ]
+CHOICE = choices.load(gql)   # fixed IDs of the values that are storefront filters
 ATTR = []
 for sec in PREFS:
     for g in sec["groups"]:
-        g["options"] = [{"v": "attr:%s:%s" % (g["k"], o), "label": o, "i": (ATTR.append((g, o)) or len(ATTR) - 1)} for o in g["options"]]
+        g["options"] = [{"v": "attr:%s:%s" % (g["k"], o), "label": o, "i": (ATTR.append((g, o)) or len(ATTR) - 1),
+                         **({"id": CHOICE[g["mf"]][o], "h": choices.VALUES[g["mf"]][o], "f": "filter.p.m.beauty." + choices.FIELDS[g["mf"]]} if g.get("mf") else {})} for o in g["options"]]
 AIDX = {(g["k"], o): i for i, (g, o) in enumerate(ATTR)}
 def attrs(p, title, tags):
     m, typ, out = p["mf"], p["mf"].get("product_type", ""), []

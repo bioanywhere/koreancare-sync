@@ -5,6 +5,8 @@ Writes four product metafields (namespace beauty), all storefront-readable so th
   beauty.product_type     single_line_text_field   from the bp-type / bp-sub / bp-makeup / bp-hb tags
   beauty.routine_step     single_line_text_field   "Step 1 · Cleanse" ... "Weekly care", from bp-step-* / bp-weekly
   beauty.key_ingredients  list.single_line_text_field  curated hero ingredients (see KEY below)
+  beauty.shade_choice / finish_choice / focus_choice  list.metaobject_reference  the same values as base_shade,
+                          makeup_finish and care_focus, as shared entries with fixed IDs (see choices.json)
 and makes the existing beauty.concerns / beauty.skin_types definitions storefront-readable.
 
 The product vendor and product type fields are NOT touched (Hypercape owns them).
@@ -17,6 +19,7 @@ import json, os, re, sys, time, collections, subprocess
 H = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(H, "..", "about"))
 from brands_list import gql
+import choices
 
 WRITE = "--write" in sys.argv
 if WRITE or not os.path.exists(os.path.join(H, "products.json")):
@@ -190,17 +193,20 @@ def ensure_definitions():
             print("storefront access", key, json.dumps(r.get("data") or r))
 
 # ---------- build ----------
+CHOICE = choices.load(gql)
 sets, deletes, preview = [], [], []
-stats = {k: collections.Counter() for k in ["brand", "product_type", "routine_step", "key_ingredients", "base_shade", "makeup_finish", "care_focus"]}
+stats = {k: collections.Counter() for k in ["brand", "product_type", "routine_step", "key_ingredients", "base_shade", "makeup_finish", "care_focus", *choices.FIELDS.values()]}
 for p in P:
     _t = ptype(p)
     want = {"brand": brand(p), "product_type": _t, "routine_step": step(p), "key_ingredients": key_ings(p),
             "base_shade": base_shades(p, _t), "makeup_finish": makeup_finish(p, _t), "care_focus": care_focus(p, _t)}
     preview.append({"title": p["title"], **want})
+    for k, f in choices.FIELDS.items():
+        want[f] = [CHOICE[k][x] for x in want[k]]
     for k, v in want.items():
         for x in (v if isinstance(v, list) else [v]):
             stats[k][x or "(none)"] += 1
-        typ = "list.single_line_text_field" if isinstance(v, list) else "single_line_text_field"
+        typ = "list.metaobject_reference" if k in choices.FIELDS.values() else "list.single_line_text_field" if isinstance(v, list) else "single_line_text_field"
         val = json.dumps(v, ensure_ascii=False, separators=(",", ":")) if isinstance(v, list) else v
         cur = p["mf"].get(k)
         same = cur is not None and (json.loads(cur) == v if isinstance(v, list) else cur == v)

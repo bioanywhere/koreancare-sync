@@ -60,6 +60,64 @@
     "Normal",
     null
    ]
+  },
+  "beauty_choice": {
+   "shade-fair": [
+    "Muy claro (13–17)",
+    null
+   ],
+   "shade-light": [
+    "Claro (19–21)",
+    null
+   ],
+   "shade-medium": [
+    "Medio (22–23)",
+    null
+   ],
+   "shade-tan": [
+    "Bronceado (25–27)",
+    null
+   ],
+   "shade-deep": [
+    "Oscuro (29+)",
+    null
+   ],
+   "finish-matte-velvet": [
+    "Mate y aterciopelado",
+    null
+   ],
+   "finish-glow-dewy": [
+    "Luminoso y jugoso",
+    null
+   ],
+   "hair-scalp-care": [
+    "Cuidado del cuero cabelludo",
+    null
+   ],
+   "hair-loss-thinning": [
+    "Caída y debilitamiento",
+    null
+   ],
+   "hair-damage-repair": [
+    "Reparación del daño",
+    null
+   ],
+   "hair-volume-curl": [
+    "Volumen y rizos",
+    null
+   ],
+   "body-hand-care": [
+    "Cuidado de manos",
+    null
+   ],
+   "body-moisturisers": [
+    "Hidratantes corporales",
+    null
+   ],
+   "body-wash-scrub": [
+    "Gel de baño y exfoliantes",
+    null
+   ]
   }
  },
  "values": {
