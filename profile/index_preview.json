@@ -3957,27 +3957,42 @@
 {
 "v": "attr:shade:Fair (13–17)",
 "label": "Fair (13–17)",
-"i": 0
+"i": 0,
+"id": "gid://shopify/Metaobject/384862027847",
+"h": "shade-fair",
+"f": "filter.p.m.beauty.shade_choice"
 },
 {
 "v": "attr:shade:Light (19–21)",
 "label": "Light (19–21)",
-"i": 1
+"i": 1,
+"id": "gid://shopify/Metaobject/384862060615",
+"h": "shade-light",
+"f": "filter.p.m.beauty.shade_choice"
 },
 {
 "v": "attr:shade:Medium (22–23)",
 "label": "Medium (22–23)",
-"i": 2
+"i": 2,
+"id": "gid://shopify/Metaobject/384862093383",
+"h": "shade-medium",
+"f": "filter.p.m.beauty.shade_choice"
 },
 {
 "v": "attr:shade:Tan (25–27)",
 "label": "Tan (25–27)",
-"i": 3
+"i": 3,
+"id": "gid://shopify/Metaobject/384862126151",
+"h": "shade-tan",
+"f": "filter.p.m.beauty.shade_choice"
 },
 {
 "v": "attr:shade:Deep (29+)",
 "label": "Deep (29+)",
-"i": 4
+"i": 4,
+"id": "gid://shopify/Metaobject/384862158919",
+"h": "shade-deep",
+"f": "filter.p.m.beauty.shade_choice"
 }
 ]
 },
@@ -4011,12 +4026,18 @@
 {
 "v": "attr:finish:Matte & velvet",
 "label": "Matte & velvet",
-"i": 8
+"i": 8,
+"id": "gid://shopify/Metaobject/384862191687",
+"h": "finish-matte-velvet",
+"f": "filter.p.m.beauty.finish_choice"
 },
 {
 "v": "attr:finish:Glow & dewy",
 "label": "Glow & dewy",
-"i": 9
+"i": 9,
+"id": "gid://shopify/Metaobject/384862224455",
+"h": "finish-glow-dewy",
+"f": "filter.p.m.beauty.finish_choice"
 }
 ]
 },
@@ -4096,22 +4117,34 @@
 {
 "v": "attr:hair:Scalp care",
 "label": "Scalp care",
-"i": 18
+"i": 18,
+"id": "gid://shopify/Metaobject/384862257223",
+"h": "hair-scalp-care",
+"f": "filter.p.m.beauty.focus_choice"
 },
 {
 "v": "attr:hair:Hair loss & thinning",
 "label": "Hair loss & thinning",
-"i": 19
+"i": 19,
+"id": "gid://shopify/Metaobject/384862289991",
+"h": "hair-loss-thinning",
+"f": "filter.p.m.beauty.focus_choice"
 },
 {
 "v": "attr:hair:Damage repair",
 "label": "Damage repair",
-"i": 20
+"i": 20,
+"id": "gid://shopify/Metaobject/384862322759",
+"h": "hair-damage-repair",
+"f": "filter.p.m.beauty.focus_choice"
 },
 {
 "v": "attr:hair:Volume & curl",
 "label": "Volume & curl",
-"i": 21
+"i": 21,
+"id": "gid://shopify/Metaobject/384862355527",
+"h": "hair-volume-curl",
+"f": "filter.p.m.beauty.focus_choice"
 }
 ]
 }
@@ -4130,17 +4163,26 @@
 {
 "v": "attr:body:Hand care",
 "label": "Hand care",
-"i": 22
+"i": 22,
+"id": "gid://shopify/Metaobject/384862388295",
+"h": "body-hand-care",
+"f": "filter.p.m.beauty.focus_choice"
 },
 {
 "v": "attr:body:Body moisturisers",
 "label": "Body moisturisers",
-"i": 23
+"i": 23,
+"id": "gid://shopify/Metaobject/384862421063",
+"h": "body-moisturisers",
+"f": "filter.p.m.beauty.focus_choice"
 },
 {
 "v": "attr:body:Body wash & scrub",
 "label": "Body wash & scrub",
-"i": 24
+"i": 24,
+"id": "gid://shopify/Metaobject/384862453831",
+"h": "body-wash-scrub",
+"f": "filter.p.m.beauty.focus_choice"
 }
 ]
 }

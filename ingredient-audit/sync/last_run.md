@@ -1,8 +1,8 @@
 # Ingredient sync: last run
 
-- Started 2026-12-19T08:19:59Z, finished 2026-12-19T08:20:25Z (UTC). Mode: products updated since 2026-12-18T08:04:51Z. Drafts: --activate-drafts.
+- Started 2026-12-19T14:28:07Z, finished 2026-12-19T14:28:30Z (UTC). Mode: products updated since 2026-12-19T08:04:59Z. Drafts: --activate-drafts.
 - Result: **OK**
-- Products scanned: 0. Needed work: 0 (no hash 0, source text changed 0). Written: 0.
+- Products scanned: 385. Needed work: 0 (no hash 0, source text changed 0). Written: 0.
 - Status of the written products: complete 0, partial 0, missing 0. Changes: none.
 - New ingredient records: 0.
 - Supplier drafts found: 0; set to ACTIVE: 0; given regulated tags: 0; published to the Online Store by this run: 0.
